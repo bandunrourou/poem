@@ -6,6 +6,12 @@ import { fileURLToPath } from 'node:url';
 const __dir = dirname(fileURLToPath(import.meta.url));
 const root = join(__dir, '..');
 
+// 李白收录数按数据实时计算，避免后续补幕时写死数字
+const _anth = JSON.parse(readFileSync(join(root, 'data/poets/anthology.json'), 'utf8'));
+const _libai = _anth.eras.flatMap(e => e.poets).find(p => p.name === '李白');
+const LIBAI_TOTAL = _libai.works.length;
+const LIBAI_TB = _libai.works.filter(w => w.textbook).length;
+
 function parseEls(html) {
   const out = [];
   const re = /<([a-z][a-z0-9-]*)\b([^>]*)>/gi;
@@ -79,6 +85,21 @@ globalThis.document = {
 };
 globalThis.window = {};
 globalThis.sessionStorage = { getItem() { return null; }, setItem() {} };
+// localStorage 桩：播种一份“第 1、2 幕已点亮、第 3 幕待挑战”的李白存档，供回看序号测试
+const _ls = {};
+globalThis.localStorage = {
+  getItem(k) { return k in _ls ? _ls[k] : null; },
+  setItem(k, v) { _ls[k] = String(v); },
+  removeItem(k) { delete _ls[k]; }
+};
+_ls['shiyun.save.v1.libai'] = JSON.stringify({
+  poetId: 'libai', currentActNo: 3, cleared: false, updatedAt: '2026-01-01T00:00:00.000Z',
+  acts: [
+    { actNo: 1, cleared: true, firstScore: 92, reciteBest: 96 },
+    { actNo: 2, cleared: true, firstScore: 88, reciteBest: 91 },
+    { actNo: 3, cleared: false, firstScore: 0, reciteBest: 0 }
+  ]
+});
 globalThis.confirm = () => false;
 globalThis.fetch = async (url) => {
   const u = String(url);
@@ -144,7 +165,7 @@ check('切到先秦显示诗经与屈原名片', appEl.innerHTML.includes('诗�
 const suitang = appEl.querySelector('[data-act="era"][data-era="suitang"]');
 if (suitang) suitang.click();
 check('切回隋唐恢复李白展卷', appEl.innerHTML.includes('李白') && !!appEl.querySelector('[data-act="start"]'));
-check('诗人名片显示收录数与教材数', appEl.innerHTML.includes('收录 20 首（教材 20 首）'));
+check('诗人名片显示收录数与教材数', appEl.innerHTML.includes('收录 ' + LIBAI_TOTAL + ' 首（教材 ' + LIBAI_TB + ' 首）'));
 
 // 名作一览弹窗：查看李白全部作品、筛选教材篇目、关闭
 const worksBtn = appEl.querySelector('[data-act="works"][data-poet="李白"]');
@@ -152,11 +173,11 @@ check('存在名作一览按钮', !!worksBtn);
 if (worksBtn) worksBtn.click();
 const worksOv = document.getElementById('works-overlay');
 check('名作一览弹窗打开并列出作品', !!worksOv && worksOv.innerHTML.includes('静夜思')
-  && worksOv.innerHTML.includes('将进酒') && worksOv.innerHTML.includes('共 20 首'));
+  && worksOv.innerHTML.includes('将进酒') && worksOv.innerHTML.includes('共 ' + LIBAI_TOTAL + ' 首'));
 if (worksOv) {
   const onlyTb = worksOv.querySelector('[data-act="works-filter"][data-filter="textbook"]');
   if (onlyTb) onlyTb.click();
-  check('可按教材篇目筛选', worksOv.innerHTML.includes('仅看教材篇目（20）'));
+  check('可按教材篇目筛选', worksOv.innerHTML.includes('仅看教材篇目（' + LIBAI_TB + '）'));
   const close = worksOv.querySelector('[data-act="works-close"]');
   if (close) close.click();
   check('名作一览可关闭', !document.getElementById('works-overlay'));
@@ -177,5 +198,25 @@ await new Promise(r => setTimeout(r, 700));
 wheel(120);
 check('滚轮向下从卷首二到卷首三', appEl.innerHTML.includes('卷首三') && appEl.innerHTML.includes('era-bar'));
 
+// 已点亮的幕：按左上角序号回看（只读浏览），可返回当前进度
+const openLibai = appEl.querySelector('[data-act="start"][data-poetid="libai"]');
+check('卷首三可展卷李白', !!openLibai);
+if (openLibai) openLibai.click();
+await new Promise(r => setTimeout(r, 600));
+check('进度点标出已点亮的幕（可点序号）',
+  appEl.innerHTML.includes('dot lit') && appEl.innerHTML.includes('data-goto="1"')
+  && !appEl.innerHTML.includes('data-goto="2"'));
+const dotBack = appEl.querySelector('[data-goto="1"]');
+if (dotBack) dotBack.click();
+await new Promise(r => setTimeout(r, 600));
+check('点已点亮序号进入回看态（无挑战按钮）',
+  appEl.innerHTML.includes('data-act="back-progress"') && !appEl.innerHTML.includes('id="challenge"'));
+const backProgress = appEl.querySelector('[data-act="back-progress"]');
+check('回看态给出返回进度按钮', !!backProgress && appEl.innerHTML.includes('返回第 3 幕'));
+if (backProgress) backProgress.click();
+await new Promise(r => setTimeout(r, 600));
+check('返回进度回到待挑战的第 3 幕', appEl.innerHTML.includes('开始挑战') && !appEl.innerHTML.includes('back-progress'));
+
 console.log(ok ? '=== 启动冒烟 PASS ===' : '=== 启动冒烟 FAIL ===');
 process.exit(ok ? 0 : 1);
+

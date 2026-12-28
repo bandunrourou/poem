@@ -3,5 +3,8 @@
   "version": "1.0.0",
   "description": "诗云 · 诗人诗境舆图（仓颉后端 + 原生前端）",
   "type": "module",
-  "private": true
+  "private": true,
+  "scripts": {
+    "test": "node tests/run_all.mjs"
+  }
 }

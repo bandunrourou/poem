@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "poetId": "qijiguang",
+  "name": "戚继光",
+  "reading": "qī jì guāng",
+  "dynasty": "明",
+  "era": "mingqing",
+  "mapPeriod": "ming",
+  "birthYear": 1528,
+  "deathYear": 1588,
+  "intro": "字元敬，号南塘，登州人。抗倭名将，练“戚家军”，转战浙闽，后镇蓟州十六年。工诗能文，著有《纪效新书》《练兵实纪》《止止堂集》。",
+  "packVersion": "1.0.0",
+  "sourceNote": "诗据《止止堂集》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+ },
+ "eraMap": {
+  "mingqing": {
+   "name": "明清",
+   "yearStart": 1368,
+   "yearEnd": 1912,
+   "mapPeriod": "ming"
+  }
+ },
+ "acts": [
+  {
+   "title": "马上作",
+   "author": "戚继光",
+   "year": 1568,
+   "yearLabel": "约隆庆二年",
+   "era": "mingqing",
+   "mapPeriod": "ming",
+   "poemText": [
+    "南北驱驰报主情，江花边草笑平生。",
+    "一年三百六十日，多是横戈马上行。"
+   ],
+   "background": "约隆庆二年（1568年），戚继光四十岁，奉命由浙闽北调，总理蓟州、昌平、保定练兵事。此前十余年转战东南抗倭，此后镇守蓟门，一生皆在马背上。此诗自道行迹，语言极直。",
+   "appreciation": "首句“南北驱驰报主情”一句总括半生，次句“江花边草笑平生”以拟人写岁月：江南的花、塞上的草，都看着他老去。三四句以“三百六十日”与“横戈马上”相扣，数目字入诗而毫不生硬，是把一生写成一句的写法。",
+   "translation": [
+    "南北奔走驱驰，为报答君主之恩，江南的花与边塞的草都笑看我这一生。",
+    "一年三百六十天，大多是在马背上横着长戈行军中度过。"
+   ],
+   "glossary": [
+    {
+     "word": "驱驰",
+     "reading": "qū chí",
+     "meaning": "策马疾行，喻奔走效劳。"
+    },
+    {
+     "word": "江花边草",
+     "reading": "jiāng huā biān cǎo",
+     "meaning": "江南的花与边塞的草，代指南北征战之地。"
+    },
+    {
+     "word": "横戈",
+     "reading": "héng gē",
+     "meaning": "横持兵器，指行军作战。"
+    }
+   ],
+   "place": {
+    "placeName": "登州府",
+    "lat": 37.8,
+    "lon": 120.75,
+    "approx": true
+   },
+   "questions": [
+    {
+     "questionId": "q-qijiguang-01-1",
+     "type": "single",
+     "stem": "“江花边草笑平生”中的“笑”应理解为？",
+     "options": [
+      {
+       "key": "A",
+       "text": "嘲笑诗人无能"
+      },
+      {
+       "key": "B",
+       "text": "花草原是见证，含自嘲与自许"
+      },
+      {
+       "key": "C",
+       "text": "花草繁茂之态"
+      },
+      {
+       "key": "D",
+       "text": "诗人心情愉悦"
+      }
+     ],
+     "answer": "B",
+     "analysis": "以拟人写花草看尽一生奔走，语带自嘲而实含自负。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-qijiguang-01-2",
+     "type": "single",
+     "stem": "“一年三百六十日，多是横戈马上行”表现了？",
+     "options": [
+      {
+       "key": "A",
+       "text": "行军生活之常态，见其辛劳与忠勤"
+      },
+      {
+       "key": "B",
+       "text": "对战争的厌倦"
+      },
+      {
+       "key": "C",
+       "text": "骑术高超"
+      },
+      {
+       "key": "D",
+       "text": "边地风光"
+      }
+     ],
+     "answer": "A",
+     "analysis": "以具体日数写常年征战，语极朴素而形象鲜明。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ],
+   "actNo": 1,
+   "actId": "qijiguang-01",
+   "trajectory": {
+    "order": 1,
+    "prevActId": null
+   }
+  }
+ ]
+}

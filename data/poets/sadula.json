@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "poetId": "sadula",
+  "name": "萨都剌",
+  "reading": "sà dū là",
+  "dynasty": "元",
+  "era": "songyuan",
+  "mapPeriod": "songyuan",
+  "birthYear": 1272,
+  "deathYear": 1355,
+  "intro": "字天锡，号直斋，回回（一说答失蛮）人，居雁门。泰定进士，官至江南诸道行御史台侍御史。诗清丽俊逸，兼擅宫词与塞外风物。",
+  "packVersion": "1.0.0",
+  "sourceNote": "诗据《雁门集》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+ },
+ "eraMap": {
+  "songyuan": {
+   "name": "宋元",
+   "yearStart": 960,
+   "yearEnd": 1368,
+   "mapPeriod": "songyuan"
+  }
+ },
+ "acts": [
+  {
+   "title": "上京即事（其三）",
+   "author": "萨都剌",
+   "year": 1330,
+   "yearLabel": "约至顺元年",
+   "era": "songyuan",
+   "mapPeriod": "songyuan",
+   "poemText": [
+    "牛羊散漫落日下，野草生香乳酪甜。",
+    "卷地朔风沙似雪，家家行帐下毡帘。"
+   ],
+   "background": "约至顺元年（1330年），萨都剌五十八岁，随驾北赴上都。上都开平在今内蒙古正蓝旗，是元朝夏都。塞外风物与江南大异，他以二十八字写草原黄昏：牛羊、乳酪、朔风、行帐，笔笔皆实。",
+   "appreciation": "前两句写柔：落日、散漫牛羊、草香、乳酪甜，色声香味俱到，是草原的丰饶与安详。后两句写刚：朔风卷地、沙似雪、毡帘齐下，一转眼便见塞外之烈。四句两两成对，一暖一寒，元人绝句中最见塞外气象者。",
+   "translation": [
+    "牛羊散落在落日之下，野草生香，乳酪甘甜。",
+    "卷地而来的北风把沙吹得像雪，家家毡帐都放下了毡帘。"
+   ],
+   "glossary": [
+    {
+     "word": "上京",
+     "reading": "shàng jīng",
+     "meaning": "元上都，在今内蒙古正蓝旗，元帝夏季驻跸之地。"
+    },
+    {
+     "word": "散漫",
+     "reading": "sǎn màn",
+     "meaning": "分散、零散。"
+    },
+    {
+     "word": "行帐",
+     "reading": "xíng zhàng",
+     "meaning": "游牧所用的毡帐，即蒙古包。"
+    }
+   ],
+   "place": {
+    "placeName": "上京",
+    "lat": 42.35,
+    "lon": 116.18,
+    "approx": true
+   },
+   "questions": [
+    {
+     "questionId": "q-sadula-01-1",
+     "type": "single",
+     "stem": "本诗前两句与后两句在色调上的关系是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "皆写苦寒"
+      },
+      {
+       "key": "B",
+       "text": "前柔后刚，暖寒对照"
+      },
+      {
+       "key": "C",
+       "text": "皆写丰饶"
+      },
+      {
+       "key": "D",
+       "text": "前刚后柔"
+      }
+     ],
+     "answer": "B",
+     "analysis": "前两句写落日牛羊、草香乳酪之温软，后两句写朔风卷沙之凛冽，两相对照。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-sadula-01-2",
+     "type": "single",
+     "stem": "“家家行帐下毡帘”反映了？",
+     "options": [
+      {
+       "key": "A",
+       "text": "牧民生活富足"
+      },
+      {
+       "key": "B",
+       "text": "塞外风沙骤起，人们闭帐避风"
+      },
+      {
+       "key": "C",
+       "text": "夜间安寝"
+      },
+      {
+       "key": "D",
+       "text": "迎接客人"
+      }
+     ],
+     "answer": "B",
+     "analysis": "紧承“沙似雪”，因风沙大而放下毡帘，写塞外气候之烈。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ],
+   "actNo": 1,
+   "actId": "sadula-01",
+   "trajectory": {
+    "order": 1,
+    "prevActId": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "meta": {
+  "poetId": "wuwenying",
+  "name": "吴文英",
+  "reading": "wú wén yīng",
+  "dynasty": "南宋",
+  "era": "songyuan",
+  "mapPeriod": "songyuan",
+  "birthYear": 1200,
+  "deathYear": 1260,
+  "intro": "字君特，号梦窗，四明人。一生未第，往来苏杭，为权贵幕客。词尚密丽，讲究锤炼，时人称“七宝楼台”，亦有讥其碎拆不成片段者。",
+  "packVersion": "1.0.0",
+  "sourceNote": "词据《梦窗词》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+ },
+ "eraMap": {
+  "songyuan": {
+   "name": "宋元",
+   "yearStart": 960,
+   "yearEnd": 1368,
+   "mapPeriod": "songyuan"
+  }
+ },
+ "acts": [
+  {
+   "title": "风入松·听风听雨过清明",
+   "author": "吴文英",
+   "year": 1240,
+   "yearLabel": "约嘉熙四年",
+   "era": "songyuan",
+   "mapPeriod": "songyuan",
+   "poemText": [
+    "听风听雨过清明。愁草瘗花铭。",
+    "楼前绿暗分携路，一丝柳、一寸柔情。",
+    "料峭春寒中酒，交加晓梦啼莺。",
+    "西园日日扫林亭。依旧赏新晴。",
+    "黄蜂频扑秋千索，有当时、纤手香凝。",
+    "惆怅双鸳不到，幽阶一夜苔生。"
+   ],
+   "background": "约嘉熙四年（1240年），吴文英四十岁前后，寓居苏州，怀念已离去的恋人。清明风雨中独过，园中柳色转深，秋千索上似有余香，人去阶空，一夜生苔，遂作此词。",
+   "appreciation": "上片“听风听雨过清明”一句把节日写成愁日，“一丝柳、一寸柔情”以量词写情，极细。下片“黄蜂频扑秋千索，有当时、纤手香凝”是全词奇笔：由蜂扑之细景，想见旧人纤手之余香，虚处藏实。末以“幽阶一夜苔生”收，人不到而苔自生，寂寞无声。",
+   "translation": [
+    "在风声雨声里过了清明，满怀愁绪起草葬花的铭文。",
+    "楼前绿荫转深，那是当年分手的小路，一丝柳条便是一寸柔情。",
+    "料峭春寒中饮醉了酒，晓梦里莺声交错相唤。",
+    "西园里天天打扫林亭，依旧去赏新晴的景致。",
+    "黄蜂频频扑向秋千的绳索，那里有当时纤手留下的余香。",
+    "惆怅那双鸳鸯不再来到，幽静的台阶一夜之间长满青苔。"
+   ],
+   "glossary": [
+    {
+     "word": "瘗花铭",
+     "reading": "yì huā míng",
+     "meaning": "葬花的铭文。瘗，埋葬。"
+    },
+    {
+     "word": "分携",
+     "reading": "fēn xié",
+     "meaning": "分手、离别。"
+    },
+    {
+     "word": "中酒",
+     "reading": "zhòng jiǔ",
+     "meaning": "醉酒。"
+    },
+    {
+     "word": "双鸳",
+     "reading": "shuāng yuān",
+     "meaning": "绣着鸳鸯的鞋，代指所思念的女子。"
+    }
+   ],
+   "place": {
+    "placeName": "吴郡",
+    "lat": 31.3,
+    "lon": 120.58,
+    "approx": true
+   },
+   "questions": [
+    {
+     "questionId": "q-wuwenying-01-1",
+     "type": "single",
+     "stem": "“黄蜂频扑秋千索，有当时、纤手香凝”的妙处在于？",
+     "options": [
+      {
+       "key": "A",
+       "text": "实写蜂多"
+      },
+      {
+       "key": "B",
+       "text": "由眼前细景想象旧人余香，虚处藏实"
+      },
+      {
+       "key": "C",
+       "text": "写秋千年久失修"
+      },
+      {
+       "key": "D",
+       "text": "写春日游乐"
+      }
+     ],
+     "answer": "B",
+     "analysis": "蜂扑秋千索是实景，由此想见纤手香凝是虚写，虚实相生，情致幽细。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-wuwenying-01-2",
+     "type": "single",
+     "stem": "“幽阶一夜苔生”主要表达？",
+     "options": [
+      {
+       "key": "A",
+       "text": "庭院潮湿"
+      },
+      {
+       "key": "B",
+       "text": "人去楼空、无人来往的寂寥"
+      },
+      {
+       "key": "C",
+       "text": "春景将尽"
+      },
+      {
+       "key": "D",
+       "text": "作者懒于打扫"
+      }
+     ],
+     "answer": "B",
+     "analysis": "一夜生苔，极言人迹罕至，以景写寂寞，收得极静。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ],
+   "actNo": 1,
+   "actId": "wuwenying-01",
+   "trajectory": {
+    "order": 1,
+    "prevActId": null
+   }
+  }
+ ]
+}

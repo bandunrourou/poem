@@ -1,767 +1,912 @@
 {
-  "meta": {
-    "poetId": "luyou",
-    "name": "陆游",
-    "reading": "lù yóu",
-    "dynasty": "南宋",
-    "era": "songyuan",
-    "mapPeriod": "songyuan",
-    "birthYear": 1125,
-    "deathYear": 1210,
-    "intro": "字务观，号放翁，越州山阴人。一生力主抗金，存诗九千余首，为古代存诗最多的诗人。《示儿》《游山西村》传诵不绝。",
-    "packVersion": "1.0.0",
-    "sourceNote": "诗原文据《剑南诗稿》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
-  },
-  "eraMap": {
-    "songyuan": {
-      "name": "宋元",
-      "yearStart": 960,
-      "yearEnd": 1368,
-      "mapPeriod": "songyuan"
+ "meta": {
+  "poetId": "luyou",
+  "name": "陆游",
+  "reading": "lù yóu",
+  "dynasty": "南宋",
+  "era": "songyuan",
+  "mapPeriod": "songyuan",
+  "birthYear": 1125,
+  "deathYear": 1210,
+  "intro": "字务观，号放翁，越州山阴人。一生力主抗金，存诗九千余首，为古代存诗最多的诗人。《示儿》《游山西村》传诵不绝。",
+  "packVersion": "1.0.0",
+  "sourceNote": "诗原文据《剑南诗稿》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+ },
+ "eraMap": {
+  "songyuan": {
+   "name": "宋元",
+   "yearStart": 960,
+   "yearEnd": 1368,
+   "mapPeriod": "songyuan"
+  }
+ },
+ "acts": [
+  {
+   "actNo": 1,
+   "actId": "luyou-01",
+   "title": "游山西村",
+   "author": "陆游",
+   "year": 1167,
+   "yearLabel": "乾道三年",
+   "era": "songyuan",
+   "mapPeriod": "songyuan",
+   "poemText": [
+    "莫笑农家腊酒浑，丰年留客足鸡豚。",
+    "山重水复疑无路，柳暗花明又一村。",
+    "箫鼓追随春社近，衣冠简朴古风存。",
+    "从今若许闲乘月，拄杖无时夜叩门。"
+   ],
+   "background": "乾道三年（1167年），陆游四十三岁。前一年他因力主抗金、赞助张浚北伐，被劾罢官，归山阴镜湖三山故居。春社日游村，农家腊酒鸡豚、箫鼓衣冠，“山重水复疑无路，柳暗花明又一村”，是山水之趣，也是他自宽的话。",
+   "appreciation": "首联以“莫笑”二字起，写农家酒浑而情厚；颔联“山重水复疑无路，柳暗花明又一村”写行路之奇，遂成千古哲理名句；颈联写春社箫鼓、衣冠简朴，见古风犹存；尾联预约月夜叩门，见与村民之亲。",
+   "translation": [
+    "莫笑农家腊酒浑，丰年留客鸡豚充足。",
+    "山重水复疑无路，柳暗花明又一村。",
+    "箫鼓追随春社将近，衣冠简朴古风犹存。",
+    "从今若许闲乘月色，拄杖随时夜叩门。"
+   ],
+   "glossary": [
+    {
+     "word": "腊酒",
+     "reading": "là jiǔ",
+     "meaning": "腊月所酿的酒"
+    },
+    {
+     "word": "豚",
+     "reading": "tún",
+     "meaning": "小猪，此指猪肉"
+    },
+    {
+     "word": "春社",
+     "reading": "chūn shè",
+     "meaning": "立春后祭土地神祈丰年的日子"
+    },
+    {
+     "word": "无时",
+     "reading": "wú shí",
+     "meaning": "随时、没有定时"
     }
-  },
-  "acts": [
+   ],
+   "place": {
+    "placeName": "山阴（绍兴）",
+    "lat": 30,
+    "lon": 120.58,
+    "approx": false
+   },
+   "trajectory": {
+    "order": 1,
+    "prevActId": null
+   },
+   "questions": [
     {
-      "actNo": 1,
-      "actId": "luyou-01",
-      "title": "游山西村",
-      "author": "陆游",
-      "year": 1167,
-      "yearLabel": "乾道三年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "莫笑农家腊酒浑，丰年留客足鸡豚。",
-        "山重水复疑无路，柳暗花明又一村。",
-        "箫鼓追随春社近，衣冠简朴古风存。",
-        "从今若许闲乘月，拄杖无时夜叩门。"
-      ],
-      "background": "乾道三年（1167年），陆游四十三岁。前一年他因力主抗金、赞助张浚北伐，被劾罢官，归山阴镜湖三山故居。春社日游村，农家腊酒鸡豚、箫鼓衣冠，“山重水复疑无路，柳暗花明又一村”，是山水之趣，也是他自宽的话。",
-      "appreciation": "首联以“莫笑”二字起，写农家酒浑而情厚；颔联“山重水复疑无路，柳暗花明又一村”写行路之奇，遂成千古哲理名句；颈联写春社箫鼓、衣冠简朴，见古风犹存；尾联预约月夜叩门，见与村民之亲。",
-      "glossary": [
-        {
-          "word": "腊酒",
-          "reading": "là jiǔ",
-          "meaning": "腊月所酿的酒"
-        },
-        {
-          "word": "豚",
-          "reading": "tún",
-          "meaning": "小猪，此指猪肉"
-        },
-        {
-          "word": "春社",
-          "reading": "chūn shè",
-          "meaning": "立春后祭土地神祈丰年的日子"
-        },
-        {
-          "word": "无时",
-          "reading": "wú shí",
-          "meaning": "随时、没有定时"
-        }
-      ],
-      "place": {
-        "placeName": "山阴（绍兴）",
-        "lat": 30,
-        "lon": 120.58,
-        "approx": false
+     "questionId": "q-luyou-01-1",
+     "type": "single",
+     "stem": "“山重水复疑无路，柳暗花明又一村”除写景外，还常被用来比喻？",
+     "options": [
+      {
+       "key": "A",
+       "text": "路途遥远难行"
       },
-      "trajectory": {
-        "order": 1,
-        "prevActId": null
+      {
+       "key": "B",
+       "text": "陷入困境而忽逢转机"
       },
-      "questions": [
-        {
-          "questionId": "q-luyou-01-1",
-          "type": "single",
-          "stem": "“山重水复疑无路，柳暗花明又一村”除写景外，还常被用来比喻？",
-          "options": [
-            {
-              "key": "A",
-              "text": "路途遥远难行"
-            },
-            {
-              "key": "B",
-              "text": "陷入困境而忽逢转机"
-            },
-            {
-              "key": "C",
-              "text": "山村景色的优美"
-            },
-            {
-              "key": "D",
-              "text": "世事变化无常"
-            }
-          ],
-          "answer": "B",
-          "analysis": "由山水回环的行路实感，升为绝处逢生的普遍经验，故后世多引以喻困境中的转机。",
-          "source": "改编",
-          "sourceNote": "改编自公开初中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-luyou-01-2",
-          "type": "judge",
-          "stem": "此诗写于陆游因主张抗金被罢官、闲居山阴之时。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "乾道二年陆游罢官归山阴，次年春游山西村，诗中“农家”“春社”正见其村居生活。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
+      {
+       "key": "C",
+       "text": "山村景色的优美"
+      },
+      {
+       "key": "D",
+       "text": "世事变化无常"
+      }
+     ],
+     "answer": "B",
+     "analysis": "由山水回环的行路实感，升为绝处逢生的普遍经验，故后世多引以喻困境中的转机。",
+     "source": "改编",
+     "sourceNote": "改编自公开初中语文试题",
+     "maxScore": 10
     },
     {
-      "actNo": 2,
-      "actId": "luyou-02",
-      "title": "剑门道中遇微雨",
-      "author": "陆游",
-      "year": 1172,
-      "yearLabel": "乾道八年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "衣上征尘杂酒痕，远游无处不销魂。",
-        "此身合是诗人未？细雨骑驴入剑门。"
-      ],
-      "background": "乾道八年（1172年），陆游四十八岁。这年他入四川宣抚使王炎幕，曾亲历南郑前线；十月王炎召还，幕府解散，他改任成都府安抚司参议官，骑驴入蜀，途经剑门遇雨。“此身合是诗人未？细雨骑驴入剑门”，是壮志被撤后的自嘲。",
-      "appreciation": "前两句写征尘与酒痕相杂、远游处处销魂，身世飘零尽在其中；后两句忽以自问出之：“此身合是诗人未？”——不甘只作诗人，而“细雨骑驴入剑门”偏偏是一幅十足的诗人行状，自嘲与不甘交织，含蓄深婉。",
-      "glossary": [
-        {
-          "word": "征尘",
-          "reading": "zhēng chén",
-          "meaning": "旅途中的尘土"
-        },
-        {
-          "word": "销魂",
-          "reading": "xiāo hún",
-          "meaning": "极言伤感、黯然神伤"
-        },
-        {
-          "word": "合是",
-          "reading": "hé shì",
-          "meaning": "应该是"
-        },
-        {
-          "word": "剑门",
-          "reading": "jiàn mén",
-          "meaning": "剑门关，在今四川剑阁县北"
-        }
-      ],
-      "place": {
-        "placeName": "剑门关",
-        "lat": 32.2,
-        "lon": 105.55,
-        "approx": false
+     "questionId": "q-luyou-01-2",
+     "type": "judge",
+     "stem": "此诗写于陆游因主张抗金被罢官、闲居山阴之时。",
+     "options": [
+      {
+       "key": "T",
+       "text": "正确"
       },
-      "trajectory": {
-        "order": 2,
-        "prevActId": "luyou-01"
-      },
-      "questions": [
-        {
-          "questionId": "q-luyou-02-1",
-          "type": "single",
-          "stem": "“此身合是诗人未”一句表达的情感是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "以诗人自许的得意"
-            },
-            {
-              "key": "B",
-              "text": "不甘仅以诗人终身的自嘲与感慨"
-            },
-            {
-              "key": "C",
-              "text": "对骑驴远行的厌倦"
-            },
-            {
-              "key": "D",
-              "text": "对剑门风光的赞叹"
-            }
-          ],
-          "answer": "B",
-          "analysis": "陆游志在恢复、以军功自期，如今幕府解散、骑驴入蜀，只能作诗人，故以自问出之，语含不甘。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文习题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-luyou-02-2",
-          "type": "judge",
-          "stem": "此诗作于陆游自南郑赴成都、途经剑门之时。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "王炎召还、幕府解散后，陆游改官成都，途中遇微雨入剑门，故有“衣上征尘”之语。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 3,
-      "actId": "luyou-03",
-      "title": "卜算子·咏梅",
-      "author": "陆游",
-      "year": 1179,
-      "yearLabel": "淳熙六年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "驿外断桥边，寂寞开无主。",
-        "已是黄昏独自愁，更著风和雨。",
-        "无意苦争春，一任群芳妒。",
-        "零落成泥碾作尘，只有香如故。"
-      ],
-      "background": "淳熙六年（1179年），陆游五十五岁。此期他辗转蜀中、闽中，屡遭主和派排抑，一度奉祠闲居。词写驿外断桥的野梅：无意争春，一任群芳妒，“零落成泥碾作尘，只有香如故”。梅即其人，孤高而不改其节。",
-      "appreciation": "上片写梅之境遇：开在驿站外、断桥边，寂寞而无主；已是黄昏添愁，又兼风雨相侵。境愈苦，梅愈显。下片写梅之志：无意争春，听凭群芳嫉妒；“零落成泥碾作尘，只有香如故”—— 纵然凋落成泥、被碾作尘土，香气依然如故。以梅之香写人之节，是咏物词中最见骨力的一种。",
-      "glossary": [
-        {
-          "word": "驿",
-          "reading": "yì",
-          "meaning": "驿站，古代传递公文者途中歇宿处"
-        },
-        {
-          "word": "无主",
-          "reading": "wú zhǔ",
-          "meaning": "无人照管、无人欣赏"
-        },
-        {
-          "word": "著",
-          "reading": "zhuó",
-          "meaning": "遭受"
-        },
-        {
-          "word": "一任",
-          "reading": "yī rèn",
-          "meaning": "任凭"
-        }
-      ],
-      "place": {
-        "placeName": "成都（今四川成都）",
-        "lat": 30.66,
-        "lon": 104.06,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "luyou-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-luyou-03-1",
-          "type": "single",
-          "stem": "“零落成泥碾作尘，只有香如故”所表现的是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "梅花凋谢后香气更浓"
-            },
-            {
-              "key": "B",
-              "text": "纵然身被摧折，品格节操依然不改"
-            },
-            {
-              "key": "C",
-              "text": "惋惜梅花不能长久"
-            },
-            {
-              "key": "D",
-              "text": "说明尘土也有香味"
-            }
-          ],
-          "answer": "B",
-          "analysis": "形可毁而香不可夺，正是词人自守之志。",
-          "source": "改编",
-          "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-luyou-03-2",
-          "type": "judge",
-          "stem": "上片写梅的处境，愈是孤苦，愈见下片“香如故”的可贵。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "境遇与品格相形，是全词的结构用意。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "luyou-04",
-      "title": "书愤",
-      "author": "陆游",
-      "year": 1186,
-      "yearLabel": "淳熙十三年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "早岁那知世事艰，中原北望气如山。",
-        "楼船夜雪瓜洲渡，铁马秋风大散关。",
-        "塞上长城空自许，镜中衰鬓已先斑。",
-        "出师一表真名世，千载谁堪伯仲间。"
-      ],
-      "background": "淳熙十三年（1186年）春，陆游六十二岁，罢官闲居山阴。他追忆早岁北望中原的意气：楼船夜雪、铁马秋风，都是亲历的战地；如今自许为塞上长城，镜中衰鬓却已先白。《出师表》千载之下无人可比。心境是老去而志不衰的愤慨。",
-      "appreciation": "首联写少年之气，“那知世事艰”五字后面全是辛酸。颔联两句不用一个动词，只把“楼船夜雪瓜洲渡”“铁马秋风大散关”两组名物并置，战地的壮阔与肃杀便全出来了，是陆游最见笔力的一联。颈联一“空”字陡然转悲。尾联抬出诸葛亮，既是仰慕，也是自伤：千载之下，谁还能与他并肩。",
-      "glossary": [
-        {
-          "word": "楼船",
-          "reading": "lóu chuán",
-          "meaning": "有楼的车船，指水军战舰"
-        },
-        {
-          "word": "塞上长城",
-          "reading": "sài shàng cháng chéng",
-          "meaning": "南朝檀道济自许为“万里长城”，喻守边之将"
-        },
-        {
-          "word": "伯仲",
-          "reading": "bó zhòng",
-          "meaning": "兄弟长幼，引申为不相上下"
-        }
-      ],
-      "place": {
-        "placeName": "山阴（今浙江绍兴）",
-        "lat": 30,
-        "lon": 120.58,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 4,
-        "prevActId": "luyou-03"
-      },
-      "questions": [
-        {
-          "questionId": "q-luyou-04-1",
-          "type": "single",
-          "stem": "“楼船夜雪瓜洲渡，铁马秋风大散关”两句的特点是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "详细叙述两次战役的过程"
-            },
-            {
-              "key": "B",
-              "text": "纯以名物并置构成画面，不着一动词而气势自足"
-            },
-            {
-              "key": "C",
-              "text": "写诗人游览两处名胜"
-            },
-            {
-              "key": "D",
-              "text": "对偶工整而已，并无深意"
-            }
-          ],
-          "answer": "B",
-          "analysis": "六样名物两两相叠，战地风雪扑面而来，是陆游的名联。",
-          "source": "改编",
-          "sourceNote": "改编自公开中小学语文试题与教材注释",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 5,
-      "actId": "luyou-05",
-      "title": "临安春雨初霁",
-      "author": "陆游",
-      "year": 1186,
-      "yearLabel": "淳熙十三年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "世味年来薄似纱，谁令骑马客京华。",
-        "小楼一夜听春雨，深巷明朝卖杏花。",
-        "矮纸斜行闲作草，晴窗细乳戏分茶。",
-        "素衣莫起风尘叹，犹及清明可到家。"
-      ],
-      "background": "淳熙十三年（1186年）春，陆游六十二岁，奉召至临安等候召对，寓居客栈。世情淡薄如纱，他却还是骑马进了京城；小楼一夜听雨，次日深巷有人卖杏花。闲来写草书、分茶，只等清明前赶回家去。心境是不得不来的冷淡与不耐。",
-      "appreciation": "首联一“薄”一“谁令”，语气里全是不情愿。颔联是名句：“小楼一夜听春雨，深巷明朝卖杏花。”——一夜听雨是心事，明朝卖花是市声，一静一动，江南春色尽在其中，而“一夜”二字又透出未眠。颈联写闲：作草书、分茶，看似雅致，实是无聊。尾联“素衣莫起风尘叹”，是自解，也是决意归去。",
-      "glossary": [
-        {
-          "word": "世味",
-          "reading": "shì wèi",
-          "meaning": "世态人情"
-        },
-        {
-          "word": "矮纸",
-          "reading": "ǎi zhǐ",
-          "meaning": "短纸"
-        },
-        {
-          "word": "细乳",
-          "reading": "xì rǔ",
-          "meaning": "茶汤面上泛起的细沫，分茶之戏"
-        }
-      ],
-      "place": {
-        "placeName": "临安（今浙江杭州）",
-        "lat": 30.25,
-        "lon": 120.16,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 5,
-        "prevActId": "luyou-04"
-      },
-      "questions": [
-        {
-          "questionId": "q-luyou-05-1",
-          "type": "single",
-          "stem": "“小楼一夜听春雨，深巷明朝卖杏花”的妙处是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "写江南春天多雨"
-            },
-            {
-              "key": "B",
-              "text": "一夜听雨与明朝卖花相对，春色与心事并见"
-            },
-            {
-              "key": "C",
-              "text": "说明诗人买了杏花"
-            },
-            {
-              "key": "D",
-              "text": "表现临安商业繁荣"
-            }
-          ],
-          "answer": "B",
-          "analysis": "一夜未眠是心事，卖花声是市声，冷热相形。",
-          "source": "改编",
-          "sourceNote": "改编自公开中小学语文试题与教材注释",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 6,
-      "actId": "luyou-06",
-      "title": "秋夜将晓出篱门迎凉有感（其二）",
-      "author": "陆游",
-      "year": 1192,
-      "yearLabel": "绍熙三年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "三万里河东入海，五千仞岳上摩天。",
-        "遗民泪尽胡尘里，南望王师又一年。"
-      ],
-      "background": "绍熙三年（1192年），陆游六十八岁，闲居山阴。中原沦陷已近七十年，遗民“泪尽胡尘里”，年年南望王师；而王师北定竟只是空望。“三万里河东入海，五千仞岳上摩天”，山河愈壮，失落愈深。",
-      "appreciation": "前两句写山河：黄河三万里东流入海，华山五千仞上摩青天 —— 一是水，一是山，皆以极大之数写其壮，而这片山河已非我有。后两句写人：“遗民泪尽胡尘里，南望王师又一年。”泪已流尽，说明哭了很久；又一年，说明等了很久。前两句的雄阔与后两句的悲凉，正是山河之大与人事之哀的对照。二十八字，写尽一代人的失望。",
-      "glossary": [
-        {
-          "word": "三万里河",
-          "reading": "sān wàn lǐ hé",
-          "meaning": "指黄河，极言其长"
-        },
-        {
-          "word": "五千仞岳",
-          "reading": "wǔ qiān rèn yuè",
-          "meaning": "指华山，仞为古长度单位"
-        },
-        {
-          "word": "遗民",
-          "reading": "yí mín",
-          "meaning": "沦陷区的宋朝百姓"
-        },
-        {
-          "word": "王师",
-          "reading": "wáng shī",
-          "meaning": "指南宋朝廷的军队"
-        }
-      ],
-      "place": {
-        "placeName": "山阴（今浙江绍兴）",
-        "lat": 30,
-        "lon": 120.58,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 6,
-        "prevActId": "luyou-05"
-      },
-      "questions": [
-        {
-          "questionId": "q-luyou-06-1",
-          "type": "single",
-          "stem": "“遗民泪尽胡尘里，南望王师又一年”中的“又”字含意是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "只是表示时间过去一年"
-            },
-            {
-              "key": "B",
-              "text": "年复一年的等待与失望，愈见沉痛"
-            },
-            {
-              "key": "C",
-              "text": "说明王师明年就来"
-            },
-            {
-              "key": "D",
-              "text": "写季节又到秋天"
-            }
-          ],
-          "answer": "B",
-          "analysis": "“又”字轻而重，一年复一年，盼望终于成空。",
-          "source": "改编",
-          "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-luyou-06-2",
-          "type": "judge",
-          "stem": "前两句写山河之壮阔，反衬后两句遗民之悲。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "山河愈壮，沦陷之痛愈深，是强烈的对照。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 7,
-      "actId": "luyou-07",
-      "title": "十一月四日风雨大作（其二）",
-      "author": "陆游",
-      "year": 1192,
-      "yearLabel": "绍熙三年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "僵卧孤村不自哀，尚思为国戍轮台。",
-        "夜阑卧听风吹雨，铁马冰河入梦来。"
-      ],
-      "background": "绍熙三年（1192年），陆游六十八岁，闲居山阴。老病僵卧孤村，风雨之夜，他梦见的不是安眠，而是“铁马冰河”的战场。二十八字里，一个不能再上马的老兵，把一生的念头都留在了边关。",
-      "appreciation": "首句写境况：僵卧孤村，本可自哀，偏说“不自哀”—— 这是骨力。次句写出志愿：还想着为国戍守轮台（边疆）。后两句最见奇气：夜深卧听风吹雨，风雨之声竟化成铁马冰河入梦来 —— 现实的雨声与梦中的军声接在一起，是虚实相生的妙笔。老病之身，犹有铁马之心，二十八字而见一生。",
-      "glossary": [
-        {
-          "word": "僵卧",
-          "reading": "jiāng wò",
-          "meaning": "躺卧不动，指老病之状"
-        },
-        {
-          "word": "轮台",
-          "reading": "lún tái",
-          "meaning": "汉西域地名，此借指边疆"
-        },
-        {
-          "word": "夜阑",
-          "reading": "yè lán",
-          "meaning": "夜深"
-        },
-        {
-          "word": "铁马",
-          "reading": "tiě mǎ",
-          "meaning": "披甲的战马"
-        }
-      ],
-      "place": {
-        "placeName": "山阴（今浙江绍兴）",
-        "lat": 30,
-        "lon": 120.58,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 7,
-        "prevActId": "luyou-06"
-      },
-      "questions": [
-        {
-          "questionId": "q-luyou-07-1",
-          "type": "single",
-          "stem": "“夜阑卧听风吹雨，铁马冰河入梦来”的妙处是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "写风雨太大，诗人睡不着"
-            },
-            {
-              "key": "B",
-              "text": "以风雨声化为铁马冰河之梦，虚实相生，见报国之志"
-            },
-            {
-              "key": "C",
-              "text": "写诗人梦见下雨"
-            },
-            {
-              "key": "D",
-              "text": "说明诗人身体康复"
-            }
-          ],
-          "answer": "B",
-          "analysis": "窗外风雨即梦中军声，现实与梦境相接，是此诗最奇处。",
-          "source": "改编",
-          "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-luyou-07-2",
-          "type": "judge",
-          "stem": "“僵卧孤村不自哀”中的“不自哀”，见出诗人虽老病孤穷而不肯自伤。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "境可哀而不自哀，故能尚思戍边，气骨自见。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 8,
-      "actId": "luyou-08",
-      "title": "示儿",
-      "author": "陆游",
-      "year": 1210,
-      "yearLabel": "嘉定三年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "死去元知万事空，但悲不见九州同。",
-        "王师北定中原日，家祭无忘告乃翁。"
-      ],
-      "background": "嘉定三年（1210年），陆游八十六岁，病卒于山阴。临终作此诗付子：死去元知万事空，但悲不见九州同。“王师北定中原日，家祭无忘告乃翁”——一首绝笔，八十五年的心事只剩这一句。",
-      "appreciation": "首句以“元知万事空”作一让步，次句“但悲不见九州同”陡然转出，一生所系唯此一事；后两句以“王师北定”为必然之期，嘱儿家祭相告，明知身不能见而仍坚信其必见，悲慨中带着不可折的执念，故千载之下读之犹动人。",
-      "glossary": [
-        {
-          "word": "元知",
-          "reading": "yuán zhī",
-          "meaning": "本来就知道"
-        },
-        {
-          "word": "九州同",
-          "reading": "jiǔ zhōu tóng",
-          "meaning": "全国统一"
-        },
-        {
-          "word": "家祭",
-          "reading": "jiā jì",
-          "meaning": "家中祭祖"
-        },
-        {
-          "word": "乃翁",
-          "reading": "nǎi wēng",
-          "meaning": "你们的父亲"
-        }
-      ],
-      "place": {
-        "placeName": "山阴（绍兴）",
-        "lat": 30,
-        "lon": 120.58,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 8,
-        "prevActId": "luyou-07"
-      },
-      "questions": [
-        {
-          "questionId": "q-luyou-08-1",
-          "type": "single",
-          "stem": "“但悲不见九州同”中的“悲”所指是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "悲伤自己将死"
-            },
-            {
-              "key": "B",
-              "text": "悲伤未能见到国家统一"
-            },
-            {
-              "key": "C",
-              "text": "悲伤子孙不能尽孝"
-            },
-            {
-              "key": "D",
-              "text": "悲伤家业无人继承"
-            }
-          ],
-          "answer": "B",
-          "analysis": "上句已言“万事空”，所不能放下者唯“九州同”，故悲在国土未复。",
-          "source": "改编",
-          "sourceNote": "改编自公开小学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-luyou-08-2",
-          "type": "judge",
-          "stem": "《示儿》是陆游的临终绝笔。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "此诗作于嘉定三年陆游去世前，嘱儿于家祭时以恢复中原相告，是公认的绝笔之作。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
+      {
+       "key": "F",
+       "text": "错误"
+      }
+     ],
+     "answer": "T",
+     "analysis": "乾道二年陆游罢官归山阴，次年春游山西村，诗中“农家”“春社”正见其村居生活。",
+     "source": "自编",
+     "sourceNote": "编者编写",
+     "maxScore": 10
     }
-  ]
+   ]
+  },
+  {
+   "actNo": 2,
+   "actId": "luyou-02",
+   "title": "剑门道中遇微雨",
+   "author": "陆游",
+   "year": 1172,
+   "yearLabel": "乾道八年",
+   "era": "songyuan",
+   "mapPeriod": "songyuan",
+   "poemText": [
+    "衣上征尘杂酒痕，远游无处不销魂。",
+    "此身合是诗人未？细雨骑驴入剑门。"
+   ],
+   "background": "乾道八年（1172年），陆游四十八岁。这年他入四川宣抚使王炎幕，曾亲历南郑前线；十月王炎召还，幕府解散，他改任成都府安抚司参议官，骑驴入蜀，途经剑门遇雨。“此身合是诗人未？细雨骑驴入剑门”，是壮志被撤后的自嘲。",
+   "appreciation": "前两句写征尘与酒痕相杂、远游处处销魂，身世飘零尽在其中；后两句忽以自问出之：“此身合是诗人未？”——不甘只作诗人，而“细雨骑驴入剑门”偏偏是一幅十足的诗人行状，自嘲与不甘交织，含蓄深婉。",
+   "translation": [
+    "衣上征尘杂着酒痕，远游无处不销魂。",
+    "此身该是诗人吗？细雨骑驴入剑门。"
+   ],
+   "glossary": [
+    {
+     "word": "征尘",
+     "reading": "zhēng chén",
+     "meaning": "旅途中的尘土"
+    },
+    {
+     "word": "销魂",
+     "reading": "xiāo hún",
+     "meaning": "极言伤感、黯然神伤"
+    },
+    {
+     "word": "合是",
+     "reading": "hé shì",
+     "meaning": "应该是"
+    },
+    {
+     "word": "剑门",
+     "reading": "jiàn mén",
+     "meaning": "剑门关，在今四川剑阁县北"
+    }
+   ],
+   "place": {
+    "placeName": "剑门关",
+    "lat": 32.2,
+    "lon": 105.55,
+    "approx": false
+   },
+   "trajectory": {
+    "order": 2,
+    "prevActId": "luyou-01"
+   },
+   "questions": [
+    {
+     "questionId": "q-luyou-02-1",
+     "type": "single",
+     "stem": "“此身合是诗人未”一句表达的情感是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "以诗人自许的得意"
+      },
+      {
+       "key": "B",
+       "text": "不甘仅以诗人终身的自嘲与感慨"
+      },
+      {
+       "key": "C",
+       "text": "对骑驴远行的厌倦"
+      },
+      {
+       "key": "D",
+       "text": "对剑门风光的赞叹"
+      }
+     ],
+     "answer": "B",
+     "analysis": "陆游志在恢复、以军功自期，如今幕府解散、骑驴入蜀，只能作诗人，故以自问出之，语含不甘。",
+     "source": "改编",
+     "sourceNote": "改编自公开高中语文习题",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-luyou-02-2",
+     "type": "judge",
+     "stem": "此诗作于陆游自南郑赴成都、途经剑门之时。",
+     "options": [
+      {
+       "key": "T",
+       "text": "正确"
+      },
+      {
+       "key": "F",
+       "text": "错误"
+      }
+     ],
+     "answer": "T",
+     "analysis": "王炎召还、幕府解散后，陆游改官成都，途中遇微雨入剑门，故有“衣上征尘”之语。",
+     "source": "自编",
+     "sourceNote": "编者编写",
+     "maxScore": 10
+    }
+   ]
+  },
+  {
+   "actNo": 3,
+   "actId": "luyou-03",
+   "title": "卜算子·咏梅",
+   "author": "陆游",
+   "year": 1179,
+   "yearLabel": "淳熙六年",
+   "era": "songyuan",
+   "mapPeriod": "songyuan",
+   "poemText": [
+    "驿外断桥边，寂寞开无主。",
+    "已是黄昏独自愁，更著风和雨。",
+    "无意苦争春，一任群芳妒。",
+    "零落成泥碾作尘，只有香如故。"
+   ],
+   "background": "淳熙六年（1179年），陆游五十五岁。此期他辗转蜀中、闽中，屡遭主和派排抑，一度奉祠闲居。词写驿外断桥的野梅：无意争春，一任群芳妒，“零落成泥碾作尘，只有香如故”。梅即其人，孤高而不改其节。",
+   "appreciation": "上片写梅之境遇：开在驿站外、断桥边，寂寞而无主；已是黄昏添愁，又兼风雨相侵。境愈苦，梅愈显。下片写梅之志：无意争春，听凭群芳嫉妒；“零落成泥碾作尘，只有香如故”—— 纵然凋落成泥、被碾作尘土，香气依然如故。以梅之香写人之节，是咏物词中最见骨力的一种。",
+   "translation": [
+    "驿外断桥边，寂寞开无主。",
+    "已是黄昏独自愁，更遭风和雨。",
+    "无意苦争春，一任群芳妒。",
+    "零落成泥碾作尘，只有香如故。"
+   ],
+   "glossary": [
+    {
+     "word": "驿",
+     "reading": "yì",
+     "meaning": "驿站，古代传递公文者途中歇宿处"
+    },
+    {
+     "word": "无主",
+     "reading": "wú zhǔ",
+     "meaning": "无人照管、无人欣赏"
+    },
+    {
+     "word": "著",
+     "reading": "zhuó",
+     "meaning": "遭受"
+    },
+    {
+     "word": "一任",
+     "reading": "yī rèn",
+     "meaning": "任凭"
+    }
+   ],
+   "place": {
+    "placeName": "成都（今四川成都）",
+    "lat": 30.66,
+    "lon": 104.06,
+    "approx": true
+   },
+   "trajectory": {
+    "order": 3,
+    "prevActId": "luyou-02"
+   },
+   "questions": [
+    {
+     "questionId": "q-luyou-03-1",
+     "type": "single",
+     "stem": "“零落成泥碾作尘，只有香如故”所表现的是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "梅花凋谢后香气更浓"
+      },
+      {
+       "key": "B",
+       "text": "纵然身被摧折，品格节操依然不改"
+      },
+      {
+       "key": "C",
+       "text": "惋惜梅花不能长久"
+      },
+      {
+       "key": "D",
+       "text": "说明尘土也有香味"
+      }
+     ],
+     "answer": "B",
+     "analysis": "形可毁而香不可夺，正是词人自守之志。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-luyou-03-2",
+     "type": "judge",
+     "stem": "上片写梅的处境，愈是孤苦，愈见下片“香如故”的可贵。",
+     "options": [
+      {
+       "key": "T",
+       "text": "正确"
+      },
+      {
+       "key": "F",
+       "text": "错误"
+      }
+     ],
+     "answer": "T",
+     "analysis": "境遇与品格相形，是全词的结构用意。",
+     "source": "自编",
+     "sourceNote": "编者编写",
+     "maxScore": 10
+    }
+   ]
+  },
+  {
+   "actNo": 4,
+   "actId": "luyou-04",
+   "title": "书愤",
+   "author": "陆游",
+   "year": 1186,
+   "yearLabel": "淳熙十三年",
+   "era": "songyuan",
+   "mapPeriod": "songyuan",
+   "poemText": [
+    "早岁那知世事艰，中原北望气如山。",
+    "楼船夜雪瓜洲渡，铁马秋风大散关。",
+    "塞上长城空自许，镜中衰鬓已先斑。",
+    "出师一表真名世，千载谁堪伯仲间。"
+   ],
+   "background": "淳熙十三年（1186年）春，陆游六十二岁，罢官闲居山阴。他追忆早岁北望中原的意气：楼船夜雪、铁马秋风，都是亲历的战地；如今自许为塞上长城，镜中衰鬓却已先白。《出师表》千载之下无人可比。心境是老去而志不衰的愤慨。",
+   "appreciation": "首联写少年之气，“那知世事艰”五字后面全是辛酸。颔联两句不用一个动词，只把“楼船夜雪瓜洲渡”“铁马秋风大散关”两组名物并置，战地的壮阔与肃杀便全出来了，是陆游最见笔力的一联。颈联一“空”字陡然转悲。尾联抬出诸葛亮，既是仰慕，也是自伤：千载之下，谁还能与他并肩。",
+   "translation": [
+    "早岁哪知世事艰难，北望中原气如山。",
+    "楼船夜雪瓜洲渡，铁马秋风大散关。",
+    "塞上长城空自许，镜中衰鬓已先斑。",
+    "出师一表真名世，千载谁堪与之相比。"
+   ],
+   "glossary": [
+    {
+     "word": "楼船",
+     "reading": "lóu chuán",
+     "meaning": "有楼的车船，指水军战舰"
+    },
+    {
+     "word": "塞上长城",
+     "reading": "sài shàng cháng chéng",
+     "meaning": "南朝檀道济自许为“万里长城”，喻守边之将"
+    },
+    {
+     "word": "伯仲",
+     "reading": "bó zhòng",
+     "meaning": "兄弟长幼，引申为不相上下"
+    }
+   ],
+   "place": {
+    "placeName": "山阴（今浙江绍兴）",
+    "lat": 30,
+    "lon": 120.58,
+    "approx": false
+   },
+   "trajectory": {
+    "order": 4,
+    "prevActId": "luyou-03"
+   },
+   "questions": [
+    {
+     "questionId": "q-luyou-04-1",
+     "type": "single",
+     "stem": "“楼船夜雪瓜洲渡，铁马秋风大散关”两句的特点是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "详细叙述两次战役的过程"
+      },
+      {
+       "key": "B",
+       "text": "纯以名物并置构成画面，不着一动词而气势自足"
+      },
+      {
+       "key": "C",
+       "text": "写诗人游览两处名胜"
+      },
+      {
+       "key": "D",
+       "text": "对偶工整而已，并无深意"
+      }
+     ],
+     "answer": "B",
+     "analysis": "六样名物两两相叠，战地风雪扑面而来，是陆游的名联。",
+     "source": "改编",
+     "sourceNote": "改编自公开中小学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ]
+  },
+  {
+   "actNo": 5,
+   "actId": "luyou-05",
+   "title": "临安春雨初霁",
+   "author": "陆游",
+   "year": 1186,
+   "yearLabel": "淳熙十三年",
+   "era": "songyuan",
+   "mapPeriod": "songyuan",
+   "poemText": [
+    "世味年来薄似纱，谁令骑马客京华。",
+    "小楼一夜听春雨，深巷明朝卖杏花。",
+    "矮纸斜行闲作草，晴窗细乳戏分茶。",
+    "素衣莫起风尘叹，犹及清明可到家。"
+   ],
+   "background": "淳熙十三年（1186年）春，陆游六十二岁，奉召至临安等候召对，寓居客栈。世情淡薄如纱，他却还是骑马进了京城；小楼一夜听雨，次日深巷有人卖杏花。闲来写草书、分茶，只等清明前赶回家去。心境是不得不来的冷淡与不耐。",
+   "appreciation": "首联一“薄”一“谁令”，语气里全是不情愿。颔联是名句：“小楼一夜听春雨，深巷明朝卖杏花。”——一夜听雨是心事，明朝卖花是市声，一静一动，江南春色尽在其中，而“一夜”二字又透出未眠。颈联写闲：作草书、分茶，看似雅致，实是无聊。尾联“素衣莫起风尘叹”，是自解，也是决意归去。",
+   "translation": [
+    "世味年来薄似纱，谁让我骑马客居京华。",
+    "小楼一夜听春雨，深巷明朝卖杏花。",
+    "矮纸斜行闲写草书，晴窗细乳戏分茶。",
+    "素衣莫起风尘之叹，还赶得上清明到家。"
+   ],
+   "glossary": [
+    {
+     "word": "世味",
+     "reading": "shì wèi",
+     "meaning": "世态人情"
+    },
+    {
+     "word": "矮纸",
+     "reading": "ǎi zhǐ",
+     "meaning": "短纸"
+    },
+    {
+     "word": "细乳",
+     "reading": "xì rǔ",
+     "meaning": "茶汤面上泛起的细沫，分茶之戏"
+    }
+   ],
+   "place": {
+    "placeName": "临安（今浙江杭州）",
+    "lat": 30.25,
+    "lon": 120.16,
+    "approx": false
+   },
+   "trajectory": {
+    "order": 5,
+    "prevActId": "luyou-04"
+   },
+   "questions": [
+    {
+     "questionId": "q-luyou-05-1",
+     "type": "single",
+     "stem": "“小楼一夜听春雨，深巷明朝卖杏花”的妙处是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "写江南春天多雨"
+      },
+      {
+       "key": "B",
+       "text": "一夜听雨与明朝卖花相对，春色与心事并见"
+      },
+      {
+       "key": "C",
+       "text": "说明诗人买了杏花"
+      },
+      {
+       "key": "D",
+       "text": "表现临安商业繁荣"
+      }
+     ],
+     "answer": "B",
+     "analysis": "一夜未眠是心事，卖花声是市声，冷热相形。",
+     "source": "改编",
+     "sourceNote": "改编自公开中小学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ]
+  },
+  {
+   "actNo": 6,
+   "actId": "luyou-06",
+   "title": "秋夜将晓出篱门迎凉有感（其二）",
+   "author": "陆游",
+   "year": 1192,
+   "yearLabel": "绍熙三年",
+   "era": "songyuan",
+   "mapPeriod": "songyuan",
+   "poemText": [
+    "三万里河东入海，五千仞岳上摩天。",
+    "遗民泪尽胡尘里，南望王师又一年。"
+   ],
+   "background": "绍熙三年（1192年），陆游六十八岁，闲居山阴。中原沦陷已近七十年，遗民“泪尽胡尘里”，年年南望王师；而王师北定竟只是空望。“三万里河东入海，五千仞岳上摩天”，山河愈壮，失落愈深。",
+   "appreciation": "前两句写山河：黄河三万里东流入海，华山五千仞上摩青天 —— 一是水，一是山，皆以极大之数写其壮，而这片山河已非我有。后两句写人：“遗民泪尽胡尘里，南望王师又一年。”泪已流尽，说明哭了很久；又一年，说明等了很久。前两句的雄阔与后两句的悲凉，正是山河之大与人事之哀的对照。二十八字，写尽一代人的失望。",
+   "translation": [
+    "三万里河东入海，五千仞岳上摩天。",
+    "遗民泪尽胡尘里，南望王师又一年。"
+   ],
+   "glossary": [
+    {
+     "word": "三万里河",
+     "reading": "sān wàn lǐ hé",
+     "meaning": "指黄河，极言其长"
+    },
+    {
+     "word": "五千仞岳",
+     "reading": "wǔ qiān rèn yuè",
+     "meaning": "指华山，仞为古长度单位"
+    },
+    {
+     "word": "遗民",
+     "reading": "yí mín",
+     "meaning": "沦陷区的宋朝百姓"
+    },
+    {
+     "word": "王师",
+     "reading": "wáng shī",
+     "meaning": "指南宋朝廷的军队"
+    }
+   ],
+   "place": {
+    "placeName": "山阴（今浙江绍兴）",
+    "lat": 30,
+    "lon": 120.58,
+    "approx": false
+   },
+   "trajectory": {
+    "order": 6,
+    "prevActId": "luyou-05"
+   },
+   "questions": [
+    {
+     "questionId": "q-luyou-06-1",
+     "type": "single",
+     "stem": "“遗民泪尽胡尘里，南望王师又一年”中的“又”字含意是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "只是表示时间过去一年"
+      },
+      {
+       "key": "B",
+       "text": "年复一年的等待与失望，愈见沉痛"
+      },
+      {
+       "key": "C",
+       "text": "说明王师明年就来"
+      },
+      {
+       "key": "D",
+       "text": "写季节又到秋天"
+      }
+     ],
+     "answer": "B",
+     "analysis": "“又”字轻而重，一年复一年，盼望终于成空。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-luyou-06-2",
+     "type": "judge",
+     "stem": "前两句写山河之壮阔，反衬后两句遗民之悲。",
+     "options": [
+      {
+       "key": "T",
+       "text": "正确"
+      },
+      {
+       "key": "F",
+       "text": "错误"
+      }
+     ],
+     "answer": "T",
+     "analysis": "山河愈壮，沦陷之痛愈深，是强烈的对照。",
+     "source": "自编",
+     "sourceNote": "编者编写",
+     "maxScore": 10
+    }
+   ]
+  },
+  {
+   "actNo": 7,
+   "actId": "luyou-07",
+   "title": "十一月四日风雨大作（其二）",
+   "author": "陆游",
+   "year": 1192,
+   "yearLabel": "绍熙三年",
+   "era": "songyuan",
+   "mapPeriod": "songyuan",
+   "poemText": [
+    "僵卧孤村不自哀，尚思为国戍轮台。",
+    "夜阑卧听风吹雨，铁马冰河入梦来。"
+   ],
+   "background": "绍熙三年（1192年），陆游六十八岁，闲居山阴。老病僵卧孤村，风雨之夜，他梦见的不是安眠，而是“铁马冰河”的战场。二十八字里，一个不能再上马的老兵，把一生的念头都留在了边关。",
+   "appreciation": "首句写境况：僵卧孤村，本可自哀，偏说“不自哀”—— 这是骨力。次句写出志愿：还想着为国戍守轮台（边疆）。后两句最见奇气：夜深卧听风吹雨，风雨之声竟化成铁马冰河入梦来 —— 现实的雨声与梦中的军声接在一起，是虚实相生的妙笔。老病之身，犹有铁马之心，二十八字而见一生。",
+   "translation": [
+    "僵卧孤村不自哀，还想着为国戍守轮台。",
+    "夜深卧听风吹雨，铁马冰河入梦来。"
+   ],
+   "glossary": [
+    {
+     "word": "僵卧",
+     "reading": "jiāng wò",
+     "meaning": "躺卧不动，指老病之状"
+    },
+    {
+     "word": "轮台",
+     "reading": "lún tái",
+     "meaning": "汉西域地名，此借指边疆"
+    },
+    {
+     "word": "夜阑",
+     "reading": "yè lán",
+     "meaning": "夜深"
+    },
+    {
+     "word": "铁马",
+     "reading": "tiě mǎ",
+     "meaning": "披甲的战马"
+    }
+   ],
+   "place": {
+    "placeName": "山阴（今浙江绍兴）",
+    "lat": 30,
+    "lon": 120.58,
+    "approx": false
+   },
+   "trajectory": {
+    "order": 7,
+    "prevActId": "luyou-06"
+   },
+   "questions": [
+    {
+     "questionId": "q-luyou-07-1",
+     "type": "single",
+     "stem": "“夜阑卧听风吹雨，铁马冰河入梦来”的妙处是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "写风雨太大，诗人睡不着"
+      },
+      {
+       "key": "B",
+       "text": "以风雨声化为铁马冰河之梦，虚实相生，见报国之志"
+      },
+      {
+       "key": "C",
+       "text": "写诗人梦见下雨"
+      },
+      {
+       "key": "D",
+       "text": "说明诗人身体康复"
+      }
+     ],
+     "answer": "B",
+     "analysis": "窗外风雨即梦中军声，现实与梦境相接，是此诗最奇处。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-luyou-07-2",
+     "type": "judge",
+     "stem": "“僵卧孤村不自哀”中的“不自哀”，见出诗人虽老病孤穷而不肯自伤。",
+     "options": [
+      {
+       "key": "T",
+       "text": "正确"
+      },
+      {
+       "key": "F",
+       "text": "错误"
+      }
+     ],
+     "answer": "T",
+     "analysis": "境可哀而不自哀，故能尚思戍边，气骨自见。",
+     "source": "自编",
+     "sourceNote": "编者编写",
+     "maxScore": 10
+    }
+   ]
+  },
+  {
+   "title": "冬夜读书示子聿",
+   "author": "陆游",
+   "year": 1199,
+   "yearLabel": "庆元五年",
+   "era": "songyuan",
+   "mapPeriod": "songyuan",
+   "poemText": [
+    "古人学问无遗力，少壮工夫老始成。",
+    "纸上得来终觉浅，绝知此事要躬行。"
+   ],
+   "background": "庆元五年（1199年），陆游七十五岁，退居山阴。幼子子聿（陆子遹）从学，他冬夜读书有感，写诗相示。一生读书破万卷、又亲历边塞与农事，故能说出“纸上得来终觉浅”这样的话。",
+   "appreciation": "前两句从古人说起，“无遗力”“老始成”写学问之难与岁月之长；后两句忽然落到自身经验，“纸上得来终觉浅”是全诗警句，“绝知此事要躬行”一句把读书与实行并举。二十八字说理而不枯，因有“躬行”二字作底。",
+   "translation": [
+    "古人做学问不遗余力，少年壮年的功夫到老年才有所成。",
+    "从书本上得来的终究觉得浅薄，要真正弄懂这件事必须亲身实践。"
+   ],
+   "glossary": [
+    {
+     "word": "遗力",
+     "reading": "yí lì",
+     "meaning": "保留余力。"
+    },
+    {
+     "word": "子聿",
+     "reading": "zǐ yù",
+     "meaning": "陆游幼子陆子遹，聿为其名。"
+    },
+    {
+     "word": "躬行",
+     "reading": "gōng xíng",
+     "meaning": "亲身实行。"
+    }
+   ],
+   "place": {
+    "placeName": "会稽",
+    "lat": 30,
+    "lon": 120.58,
+    "approx": true
+   },
+   "questions": [
+    {
+     "questionId": "q-luyou-08-1",
+     "type": "single",
+     "stem": "“纸上得来终觉浅”强调的是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "读书无用"
+      },
+      {
+       "key": "B",
+       "text": "书本知识须经实践检验"
+      },
+      {
+       "key": "C",
+       "text": "古人书多难读"
+      },
+      {
+       "key": "D",
+       "text": "少年读书易忘"
+      }
+     ],
+     "answer": "B",
+     "analysis": "下句“绝知此事要躬行”承此而来，重在实践，非否定读书。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-luyou-08-2",
+     "type": "single",
+     "stem": "“少壮工夫老始成”说明？",
+     "options": [
+      {
+       "key": "A",
+       "text": "学问须长期积累"
+      },
+      {
+       "key": "B",
+       "text": "老年才有学问"
+      },
+      {
+       "key": "C",
+       "text": "少年不必用功"
+      },
+      {
+       "key": "D",
+       "text": "做学问靠天分"
+      }
+     ],
+     "answer": "A",
+     "analysis": "“无遗力”与“老始成”相承，写学问非一日之功。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ],
+   "actNo": 8,
+   "actId": "luyou-08",
+   "trajectory": {
+    "order": 8,
+    "prevActId": "luyou-07"
+   }
+  },
+  {
+   "actNo": 9,
+   "actId": "luyou-09",
+   "title": "示儿",
+   "author": "陆游",
+   "year": 1210,
+   "yearLabel": "嘉定三年",
+   "era": "songyuan",
+   "mapPeriod": "songyuan",
+   "poemText": [
+    "死去元知万事空，但悲不见九州同。",
+    "王师北定中原日，家祭无忘告乃翁。"
+   ],
+   "background": "嘉定三年（1210年），陆游八十六岁，病卒于山阴。临终作此诗付子：死去元知万事空，但悲不见九州同。“王师北定中原日，家祭无忘告乃翁”——一首绝笔，八十五年的心事只剩这一句。",
+   "appreciation": "首句以“元知万事空”作一让步，次句“但悲不见九州同”陡然转出，一生所系唯此一事；后两句以“王师北定”为必然之期，嘱儿家祭相告，明知身不能见而仍坚信其必见，悲慨中带着不可折的执念，故千载之下读之犹动人。",
+   "translation": [
+    "死去原知万事空，只悲不见九州统一。",
+    "王师北定中原之日，家祭不要忘了告诉你们的父亲。"
+   ],
+   "glossary": [
+    {
+     "word": "元知",
+     "reading": "yuán zhī",
+     "meaning": "本来就知道"
+    },
+    {
+     "word": "九州同",
+     "reading": "jiǔ zhōu tóng",
+     "meaning": "全国统一"
+    },
+    {
+     "word": "家祭",
+     "reading": "jiā jì",
+     "meaning": "家中祭祖"
+    },
+    {
+     "word": "乃翁",
+     "reading": "nǎi wēng",
+     "meaning": "你们的父亲"
+    }
+   ],
+   "place": {
+    "placeName": "山阴（绍兴）",
+    "lat": 30,
+    "lon": 120.58,
+    "approx": false
+   },
+   "trajectory": {
+    "order": 9,
+    "prevActId": "luyou-08"
+   },
+   "questions": [
+    {
+     "questionId": "q-luyou-09-1",
+     "type": "single",
+     "stem": "“但悲不见九州同”中的“悲”所指是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "悲伤自己将死"
+      },
+      {
+       "key": "B",
+       "text": "悲伤未能见到国家统一"
+      },
+      {
+       "key": "C",
+       "text": "悲伤子孙不能尽孝"
+      },
+      {
+       "key": "D",
+       "text": "悲伤家业无人继承"
+      }
+     ],
+     "answer": "B",
+     "analysis": "上句已言“万事空”，所不能放下者唯“九州同”，故悲在国土未复。",
+     "source": "改编",
+     "sourceNote": "改编自公开小学语文试题",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-luyou-09-2",
+     "type": "judge",
+     "stem": "《示儿》是陆游的临终绝笔。",
+     "options": [
+      {
+       "key": "T",
+       "text": "正确"
+      },
+      {
+       "key": "F",
+       "text": "错误"
+      }
+     ],
+     "answer": "T",
+     "analysis": "此诗作于嘉定三年陆游去世前，嘱儿于家祭时以恢复中原相告，是公认的绝笔之作。",
+     "source": "自编",
+     "sourceNote": "编者编写",
+     "maxScore": 10
+    }
+   ]
+  }
+ ]
 }

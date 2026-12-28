@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "poetId": "zhuyizun",
+  "name": "朱彝尊",
+  "reading": "zhū yí zūn",
+  "dynasty": "清",
+  "era": "mingqing",
+  "mapPeriod": "ming",
+  "birthYear": 1629,
+  "deathYear": 1709,
+  "intro": "字锡鬯，号竹垞，秀水人。康熙时以布衣召试博学鸿词，授检讨，入直南书房，后罢归。浙西词派开山，编《词综》，诗与王士禛并称“南朱北王”。",
+  "packVersion": "1.0.0",
+  "sourceNote": "词据《曝书亭集》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+ },
+ "eraMap": {
+  "mingqing": {
+   "name": "明清",
+   "yearStart": 1368,
+   "yearEnd": 1912,
+   "mapPeriod": "ming"
+  }
+ },
+ "acts": [
+  {
+   "title": "桂殿秋·思往事",
+   "author": "朱彝尊",
+   "year": 1656,
+   "yearLabel": "约顺治十三年",
+   "era": "mingqing",
+   "mapPeriod": "ming",
+   "poemText": [
+    "思往事，渡江干，青蛾低映越山看。",
+    "共眠一舸听秋雨，小簟轻衾各自寒。"
+   ],
+   "background": "约顺治十三年（1656年），朱彝尊二十八岁，往来江浙间，曾有一段无果的情事。此词追忆同舟夜雨的一段旧事，二十余字，写尽相对而不能相亲的处境，后人推为清词第一等作品。",
+   "appreciation": "“思往事”三字直起，不设铺垫。“青蛾低映越山看”一句写人：眉影低垂，与越中山色相映。“共眠一舸听秋雨”把两人写得极近，末句“小簟轻衾各自寒”一转，同舟同雨而各自寒冷，距离尽在这一“各”字里。含蓄至极，故清人谓其“复振词坛”。",
+   "translation": [
+    "回想往事，在江边渡口，她的眉影低低映着越中山色。",
+    "同睡在一条船上听着秋雨，各自盖着薄席轻被，各自觉得寒冷。"
+   ],
+   "glossary": [
+    {
+     "word": "江干",
+     "reading": "jiāng gān",
+     "meaning": "江岸。"
+    },
+    {
+     "word": "青蛾",
+     "reading": "qīng é",
+     "meaning": "指女子，以青黛画的眉代称。"
+    },
+    {
+     "word": "簟",
+     "reading": "diàn",
+     "meaning": "竹席。"
+    },
+    {
+     "word": "衾",
+     "reading": "qīn",
+     "meaning": "被子。"
+    }
+   ],
+   "place": {
+    "placeName": "嘉兴",
+    "lat": 30.75,
+    "lon": 120.76,
+    "approx": true
+   },
+   "questions": [
+    {
+     "questionId": "q-zhuyizun-01-1",
+     "type": "single",
+     "stem": "“小簟轻衾各自寒”中“各自”二字的意味是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "两人都很冷"
+      },
+      {
+       "key": "B",
+       "text": "同处一舟而心不能相亲的隔膜"
+      },
+      {
+       "key": "C",
+       "text": "各自安睡"
+      },
+      {
+       "key": "D",
+       "text": "天气骤冷"
+      }
+     ],
+     "answer": "B",
+     "analysis": "同眠一舸而“各自寒”，物理相近而情不可通，含蓄处最动人。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-zhuyizun-01-2",
+     "type": "single",
+     "stem": "本词的写法特点是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "铺陈排比"
+      },
+      {
+       "key": "B",
+       "text": "以极简的白描写旧事，含蓄不尽"
+      },
+      {
+       "key": "C",
+       "text": "大量用典"
+      },
+      {
+       "key": "D",
+       "text": "直抒胸臆"
+      }
+     ],
+     "answer": "B",
+     "analysis": "二十余字只写渡口、眉影、秋雨、薄衾，全以白描出之，情在言外。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ],
+   "actNo": 1,
+   "actId": "zhuyizun-01",
+   "trajectory": {
+    "order": 1,
+    "prevActId": null
+   }
+  }
+ ]
+}

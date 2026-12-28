@@ -10,6 +10,7 @@ let speaking = false;      // 整体是否在朗读
 let token = 0;             // 递增令牌，用于丢弃过期的回调
 let handlers = {};
 let cachedVoice = null;
+let rate = 0.86; // 语速，可由界面调节并持久保存
 
 export function isSpeechSupported() {
   return !!(synth && Utter);
@@ -17,6 +18,17 @@ export function isSpeechSupported() {
 
 export function isSpeaking() {
   return speaking;
+}
+
+/** 设置朗读语速（0.5–1.6），返回生效值 */
+export function setRate(r) {
+  const v = Math.min(1.6, Math.max(0.5, Number(r) || 0.86));
+  rate = v;
+  return v;
+}
+
+export function getRate() {
+  return rate;
 }
 
 // ---------- 选择系统语音包 ----------
@@ -74,7 +86,7 @@ function speakNext(myToken) {
   const v = pickVoice();
   if (v) u.voice = v;
   u.lang = 'zh-CN';
-  u.rate = 0.86;   // 略慢，便于跟读
+  u.rate = rate;   // 默认略慢，便于跟读
   u.pitch = 1.02;
   u.volume = 1;
   u.onend = () => speakNext(myToken);
@@ -102,6 +114,7 @@ export function speak(lines, opts = {}) {
   token += 1;
   const myToken = token;
   handlers = opts;
+  if (opts.rate) setRate(opts.rate);
   queue = buildSegments(lines);
   cursor = 0;
   speaking = true;

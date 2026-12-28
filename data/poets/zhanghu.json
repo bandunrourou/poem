@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "poetId": "zhanghu",
+  "name": "张祜",
+  "reading": "zhāng hù",
+  "dynasty": "唐（中唐）",
+  "era": "suitang",
+  "mapPeriod": "suitang",
+  "birthYear": 792,
+  "deathYear": 852,
+  "intro": "字承吉，清河人，一说南阳人。以处士终身，性狷介，好游山水，交游多名士。工宫词与题咏，令狐楚曾表荐其诗三百首。",
+  "packVersion": "1.0.0",
+  "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+ },
+ "eraMap": {
+  "suitang": {
+   "name": "隋唐",
+   "yearStart": 581,
+   "yearEnd": 907,
+   "mapPeriod": "suitang"
+  }
+ },
+ "acts": [
+  {
+   "title": "题金陵渡",
+   "author": "张祜",
+   "year": 830,
+   "yearLabel": "约大和四年",
+   "era": "suitang",
+   "mapPeriod": "suitang",
+   "poemText": [
+    "金陵津渡小山楼，一宿行人自可愁。",
+    "潮落夜江斜月里，两三星火是瓜洲。"
+   ],
+   "background": "约大和四年（830年），张祜四十岁前后，漫游江南，屡试不第，以处士自居。夜宿金陵渡口的小楼，江潮退落、斜月当空，对岸瓜洲只剩两三点星火，遂有此作。",
+   "appreciation": "二十八字全是夜景，却句句带愁。首句点地，次句点人，“自可愁”三字轻描；三四句转写所见：潮落、斜月、星火，皆冷色调，而“两三星火”最见空阔与孤清。以景结情，不着一字议论。",
+   "translation": [
+    "金陵渡口有一座小山楼，我这一夜的行人自然会有愁绪。",
+    "潮水退落的夜江上斜月当空，远处两三点灯火，那便是瓜洲。"
+   ],
+   "glossary": [
+    {
+     "word": "金陵津渡",
+     "reading": "jīn líng jīn dù",
+     "meaning": "金陵（今镇江一带）的渡口。"
+    },
+    {
+     "word": "一宿",
+     "reading": "yī xiǔ",
+     "meaning": "一夜。"
+    },
+    {
+     "word": "瓜洲",
+     "reading": "guā zhōu",
+     "meaning": "长江北岸渡口，与京口相对。"
+    }
+   ],
+   "place": {
+    "placeName": "京口",
+    "lat": 32.2,
+    "lon": 119.45,
+    "approx": true
+   },
+   "questions": [
+    {
+     "questionId": "q-zhanghu-01-1",
+     "type": "single",
+     "stem": "“两三星火是瓜洲”一句的写法是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "直抒胸臆"
+      },
+      {
+       "key": "B",
+       "text": "以景结情，以疏淡之景写孤愁"
+      },
+      {
+       "key": "C",
+       "text": "夸张铺陈"
+      },
+      {
+       "key": "D",
+       "text": "用典抒情"
+      }
+     ],
+     "answer": "B",
+     "analysis": "以“两三星火”的疏淡夜景收束，不议而愁自见。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-zhanghu-01-2",
+     "type": "single",
+     "stem": "诗中最能点出旅人心情的三个字是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "小山楼"
+      },
+      {
+       "key": "B",
+       "text": "自可愁"
+      },
+      {
+       "key": "C",
+       "text": "斜月里"
+      },
+      {
+       "key": "D",
+       "text": "是瓜洲"
+      }
+     ],
+     "answer": "B",
+     "analysis": "“自可愁”直点心境，后两句景物皆为此三字作注。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ],
+   "actNo": 1,
+   "actId": "zhanghu-01",
+   "trajectory": {
+    "order": 1,
+    "prevActId": null
+   }
+  }
+ ]
+}

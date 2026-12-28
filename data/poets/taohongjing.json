@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "poetId": "taohongjing",
+  "name": "陶弘景",
+  "reading": "táo hóng jǐng",
+  "dynasty": "南朝梁",
+  "era": "weijin",
+  "mapPeriod": "weijin",
+  "birthYear": 456,
+  "deathYear": 536,
+  "intro": "字通明，丹阳秣陵人，自号华阳隐居。齐梁间隐居句曲山，梁武帝屡召不出，朝廷大事多咨询之，时称“山中宰相”。兼通医药、历算、文学。",
+  "packVersion": "1.0.0",
+  "sourceNote": "文据《陶隐居集》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+ },
+ "eraMap": {
+  "weijin": {
+   "name": "魏晋",
+   "yearStart": 220,
+   "yearEnd": 589,
+   "mapPeriod": "weijin"
+  }
+ },
+ "acts": [
+  {
+   "title": "答谢中书书",
+   "author": "陶弘景",
+   "year": 510,
+   "yearLabel": "约天监九年",
+   "era": "weijin",
+   "mapPeriod": "weijin",
+   "poemText": [
+    "山川之美，古来共谈。高峰入云，清流见底。",
+    "两岸石壁，五色交辉。青林翠竹，四时俱备。",
+    "晓雾将歇，猿鸟乱鸣；夕日欲颓，沉鳞竞跃。",
+    "实是欲界之仙都。自康乐以来，未复有能与其奇者。"
+   ],
+   "background": "约天监九年（510年），陶弘景五十五岁，隐于句曲山已三十余年。谢中书（谢徵）先以书问山水，他答以此书。梁武帝屡加礼聘而不出，山中观云听泉，故笔下皆是亲历之景，末句“自康乐以来”则暗以谢灵运自比。",
+   "appreciation": "全文六十八字，四字句为主，节奏如泉流。“高峰入云，清流见底”上下对举，一仰一俯；“晓雾将歇，猿鸟乱鸣；夕日欲颓，沉鳞竞跃”两两相偶，晨昏动静各具。末以“欲界之仙都”一句作评，再用谢灵运作陪，八字收束，自负与清高俱在。",
+   "translation": [
+    "山川的秀美，自古以来人们就共同称道。高高的山峰插入云中，清澈的溪流可以见底。",
+    "两岸的石壁，五彩交相辉映。青翠的树林、碧绿的竹子，四季都有。",
+    "晨雾将要消散，猿鸟此起彼落地鸣叫；夕阳将要落山，潜游的鱼争相跃出水面。",
+    "这里实在是人间仙境。自谢灵运以来，再没有能欣赏这种奇景的人了。"
+   ],
+   "glossary": [
+    {
+     "word": "歇",
+     "reading": "xiē",
+     "meaning": "消散、停止。"
+    },
+    {
+     "word": "颓",
+     "reading": "tuí",
+     "meaning": "坠落，指太阳西沉。"
+    },
+    {
+     "word": "沉鳞",
+     "reading": "chén lín",
+     "meaning": "潜游在水中的鱼。鳞，代指鱼。"
+    },
+    {
+     "word": "欲界",
+     "reading": "yù jiè",
+     "meaning": "佛教语，指有食欲、淫欲的众生所居之处，此指人间。"
+    },
+    {
+     "word": "康乐",
+     "reading": "kāng lè",
+     "meaning": "谢灵运袭封康乐公，人称谢康乐。"
+    }
+   ],
+   "place": {
+    "placeName": "茅山",
+    "lat": 31.73,
+    "lon": 119.28,
+    "approx": true
+   },
+   "questions": [
+    {
+     "questionId": "q-taohongjing-01-1",
+     "type": "single",
+     "stem": "“晓雾将歇”中“歇”的意思是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "休息"
+      },
+      {
+       "key": "B",
+       "text": "消散"
+      },
+      {
+       "key": "C",
+       "text": "停泊"
+      },
+      {
+       "key": "D",
+       "text": "枯竭"
+      }
+     ],
+     "answer": "B",
+     "analysis": "“歇”在此指雾气消散，与下句“猿鸟乱鸣”相接，写天明之景。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-taohongjing-01-2",
+     "type": "single",
+     "stem": "“自康乐以来，未复有能与其奇者”中“康乐”指？",
+     "options": [
+      {
+       "key": "A",
+       "text": "谢灵运"
+      },
+      {
+       "key": "B",
+       "text": "陶渊明"
+      },
+      {
+       "key": "C",
+       "text": "谢朓"
+      },
+      {
+       "key": "D",
+       "text": "王羲之"
+      }
+     ],
+     "answer": "A",
+     "analysis": "谢灵运袭封康乐公，以山水诗著称，作者引之以自比。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ],
+   "actNo": 1,
+   "actId": "taohongjing-01",
+   "trajectory": {
+    "order": 1,
+    "prevActId": null
+   }
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 import { createApi } from './api.js';
 import { createStorage } from './storage.js';
 import { createMapView } from './mapview.js';
-import { isSpeechSupported, toggleSpeech, stop as stopSpeech, isSpeaking } from './speech.js';
+import { isSpeechSupported, toggleSpeech, stop as stopSpeech, isSpeaking, setRate, getRate } from './speech.js';
 
 const api = createApi();
 const storage = createStorage();
@@ -37,7 +37,8 @@ const state = {
   actTab: 'background',
   worksOpen: false,
   worksPoet: '',
-  worksFilter: 'all'
+  worksFilter: 'all',
+  browse: false
 };
 
 function esc(s) {
@@ -145,7 +146,7 @@ function bindCommon() {
 function pageNav(label, index, total) {
   return '<div class="page-nav">'
     + (index > 1 ? '<button class="btn btn-ghost" data-act="page-prev">← 上一页</button>' : '<span class="pn-space"></span>')
-    + '<span class="pn-label" title="鼠标滚轮可切换卷首页">' + esc(label) + ' · ' + index + ' / ' + total + ' <small>滚轮翻页</small></span>'
+    + '<span class="pn-label" title="鼠标滚轮可切换卷首页">' + esc(label) + ' · ' + index + ' / ' + total + ' <small class="pn-wheel">滚轮翻页</small></span>'
     + (index < total ? '<button class="btn btn-ghost" data-act="page-next">下一页 →</button>' : '<span class="pn-space"></span>')
     + '</div>';
 }
@@ -221,8 +222,7 @@ function renderHomeCover() {
 
   const cta = '<button class="btn btn-primary btn-lg" data-act="start">展卷启程</button>'
     + (resumed ? '<button class="btn btn-lg" data-act="resume">续卷 · 第 ' + resumeNo + ' 幕</button>' : '')
-    + '<button class="btn btn-lg" data-act="to-how">玩法介绍</button>'
-    + '<button class="btn btn-ghost btn-lg" data-act="guide">玩法指南</button>';
+    + '<button class="btn btn-lg" data-act="to-how">玩法介绍</button>';
 
   app.innerHTML = topbar('')
     + '<div class="screen home-cover">'
@@ -277,7 +277,7 @@ function renderHomeHow() {
     + '<div class="sec-head"><h2>新手引导</h2><span>三步上手</span></div>'
     + '<ol class="guide-list">'
     + '<li>点「展卷启程」，在卷首三选择时代与诗人，进入按年代编排的第一幕，先看舆图与诗篇讲解。</li>'
-    + '<li>点「开始挑战」，依次完成背诵（键盘或语音）与阅读理解（单选、判断）。</li>'
+    + '<li>点「开始挑战」，教材必背篇目依次完成背诵（键盘或语音）与阅读理解；其余篇目直接进入阅读理解。</li>'
     + '<li>查看单幕评分与卷末钩沉，继续下一幕；进度自动保存，随时可以续卷。</li>'
     + '</ol>'
     + '<div class="actions"><button class="btn btn-primary" data-act="start">去择诗人</button></div>'
@@ -441,7 +441,8 @@ function renderPoemBook() {
     const meta = w.works.length
       ? '收录 ' + w.works.length + ' 首（教材 ' + tb + ' 首）'
       : (avail ? '篇目 · ' + (p.actCount || state.acts.length || 3) + ' 首' : '诗卷筹备中');
-    cards += '<div class="poet-card' + (avail ? ' available' : ' upcoming') + '">'
+    const hay = [p.name, p.title, p.years, p.dynasty, p.intro].filter(Boolean).join(' ');
+    cards += '<div class="poet-card' + (avail ? ' available' : ' upcoming') + '" data-hay="' + esc(hay) + '">'
       + '<div class="pc-head"><div class="pc-name">' + esc(p.name) + '</div>'
       + '<div class="pc-seal">' + esc(p.title || '诗人') + '</div></div>'
       + '<div class="pc-dyn">' + esc(p.years || '') + '</div>'
@@ -452,11 +453,15 @@ function renderPoemBook() {
       + (w.works.length ? '<button class="btn btn-ghost" data-act="works" data-poet="' + esc(p.name) + '">名作一览</button>' : '')
       + '</div></div>';
   }
+  const stat = globalProgress(eras);
   app.innerHTML = topbar('')
     + '<div class="screen poem-book">'
     + '<p class="lead">择时代、择诗人，展其诗卷；按其行年次第读诗，背诵以记，答题以悟，循迹于九州舆图。</p>'
-    + '<div class="era-bar" role="tablist" aria-label="选择时代">' + eraTabs + '</div>'
+    + '<div class="era-bar" role="tablist" aria-label="选择时代">' + eraTabs
+    + '<input class="poet-filter" id="poet-filter" type="search" placeholder="检索诗人、朝代或关键词" aria-label="检索诗人" value="' + esc(state.filter || '') + '">'
+    + '</div>'
     + eraNote
+    + '<div class="book-stat">全站已点亮 <b>' + stat.lit + '</b> / ' + stat.total + ' 幕 · 收录诗人 <b>' + stat.poets + '</b> 位</div>'
     + '<div class="cards">' + cards + '</div>'
     + pageNav('卷首三', 3, 3)
     + '</div>';
@@ -469,6 +474,49 @@ function renderPoemBook() {
       else if (act === 'works') showWorks(btn.getAttribute('data-poet'));
     });
   });
+  const filter = app.querySelector('#poet-filter');
+  if (filter) {
+    const applyFilter = () => {
+      const q = filter.value.trim().toLowerCase();
+      state.filter = q;
+      let shown = 0;
+      app.querySelectorAll('.poet-card').forEach(c => {
+        const hit = !q || (c.getAttribute('data-hay') || '').toLowerCase().includes(q);
+        c.style.display = hit ? '' : 'none';
+        if (hit) shown += 1;
+      });
+      const st = app.querySelector('.book-stat');
+      if (st) st.innerHTML = (q ? '筛选出 <b>' + shown + '</b> 位诗人' : '全站已点亮 <b>' + stat.lit + '</b> / ' + stat.total + ' 幕 · 收录诗人 <b>' + stat.poets + '</b> 位');
+    };
+    filter.addEventListener('input', applyFilter);
+    if (state.filter) applyFilter();
+  }
+}
+
+// 全站进度：累加各卷存档中已点亮的幕数
+function globalProgress(eras) {
+  let total = 0;
+  let poets = 0;
+  for (const e of eras) {
+    for (const p of (e.poets || [])) {
+      poets += 1;
+      total += p.actCount || 0;
+    }
+  }
+  if (!total) total = (state.poets || []).reduce((n, p) => n + (p.actCount || 0), 0);
+  let lit = 0;
+  try {
+    for (let i = 0; i < localStorage.length; i += 1) {
+      const k = localStorage.key(i);
+      if (!k || !k.startsWith('shiyun.save.v1.')) continue;
+      const raw = localStorage.getItem(k);
+      if (!raw) continue;
+      const s = JSON.parse(raw);
+      if (s && Array.isArray(s.acts)) lit += s.acts.filter(a => a && a.cleared).length;
+      else if (s && s.cleared && typeof s.cleared === 'object') lit += Object.keys(s.cleared).length;
+    }
+  } catch (err) { /* ignore */ }
+  return { lit, total, poets };
 }
 
 // ---------- 切换诗卷：换诗人名片时清空上一卷的幕与进度 ----------
@@ -517,8 +565,9 @@ async function startPoet(idx, poetIdParam) {
   } catch (e) { app.innerHTML = topbar('错误') + '<div class="screen"><p class="err">' + esc(e.message) + '</p></div>'; }
 }
 
-async function enterAct() {
+async function enterAct(browse) {
   const act = state.acts[state.actIndex];
+  state.browse = !!browse;
   state.detail = await api.getActDetail(POET_ID, act.actNo);
   try { const q = await api.getQuestions(act.actId); state.questions = q.questions; }
   catch (e) { state.questions = []; }
@@ -529,6 +578,22 @@ async function enterAct() {
   state.quizResults = null;
   state.actScore = null;
   renderAct();
+}
+
+// 当前进度所在幕：第一处未点亮的幕；全部点亮则停在最后一幕
+function progressIndex() {
+  const lit = new Set(litActNos());
+  const i = state.acts.findIndex(a => !lit.has(a.actNo));
+  return i >= 0 ? i : Math.max(0, state.acts.length - 1);
+}
+
+// 回看已点亮的幕：只读浏览，不发新挑战、不改动进度
+function browseAct(i) {
+  const target = state.acts[i];
+  if (!target) return;
+  if (!litActNos().includes(target.actNo)) return;
+  state.actIndex = i;
+  enterAct(i !== progressIndex());
 }
 
 // ---------- 幕卷页 ----------
@@ -561,13 +626,50 @@ function toggleActSpeech() {
   applySpeakState(isSpeaking());
 }
 
+// 朗读语速：三档循环，记住用户上次选择
+const RATE_KEY = 'shiyun.speech.rate.v1';
+const RATES = [0.75, 0.86, 1.1];
+function initRate() {
+  try {
+    const v = Number(localStorage.getItem(RATE_KEY));
+    if (v) setRate(v);
+  } catch (e) { /* ignore */ }
+}
+function speakRateLabel() {
+  return String(Number(getRate().toFixed(2))) + '×';
+}
+function cycleRate() {
+  const cur = getRate();
+  const i = RATES.findIndex(r => Math.abs(r - cur) < 0.01);
+  const next = RATES[(i < 0 ? 0 : i + 1) % RATES.length];
+  setRate(next);
+  try { localStorage.setItem(RATE_KEY, String(next)); } catch (e) { /* ignore */ }
+  const btn = app.querySelector('#speak-rate');
+  if (btn) btn.textContent = speakRateLabel();
+  const d = state.detail;
+  if (d && isSpeaking()) {
+    stopSpeech(true);
+    toggleSpeech(d.poemText || [], { title: d.title, onState: applySpeakState });
+    applySpeakState(true);
+  }
+}
+initRate();
+
 function renderAct() {
   state.screen = 'act';
   const d = state.detail;
   const idx = state.actIndex;
   const poem = (d.poemText || []).map(l => '<div class="poem-line">' + esc(l) + '</div>').join('');
   const glos = (d.glossary || []).map(g => '<li><b>' + esc(g.word) + '</b>（' + esc(g.reading) + '）：' + esc(g.meaning) + '</li>').join('');
-  const progress = state.acts.map((a, i) => '<span class="dot' + (i === idx ? ' active' : '') + (i < idx ? ' done' : '') + '">' + a.actNo + '</span>').join('');
+  const litSet = new Set(litActNos());
+  const curNo = state.acts[progressIndex()] ? state.acts[progressIndex()].actNo : 1;
+  const progress = state.acts.map((a, i) => {
+    const lit = litSet.has(a.actNo);
+    const cls = 'dot' + (i === idx ? ' active' : '') + (lit ? ' lit' : '');
+    return '<span class="' + cls + '"'
+      + (lit ? ' data-goto="' + i + '" role="button" tabindex="0" title="回看第 ' + a.actNo + ' 幕"' : '')
+      + '>' + a.actNo + '</span>';
+  }).join('');
   const needRecite = reciteRequired(d);
   app.innerHTML = topbar('第 ' + d.actNo + ' 幕 · ' + d.title, '<button class="tb-guide" data-act="to-book">返回卷首</button>')
     + '<div class="screen act">'
@@ -585,23 +687,32 @@ function renderAct() {
     + (needRecite ? '<span class="recite-badge">背诵</span>' : '') + '</div>'
     + '<div class="poem-wrap"><div class="poem">' + poem + '</div>'
     + (isSpeechSupported()
-      ? '<button class="speak-btn" id="speak-btn" data-act="speak" title="朗读本诗" aria-label="朗读本诗" aria-pressed="false">' + ICON_SPEAK + '</button>'
+      ? '<button class="speak-rate" id="speak-rate" data-act="rate" title="切换朗读语速">' + speakRateLabel() + '</button>'
+        + '<button class="speak-btn" id="speak-btn" data-act="speak" title="朗读本诗" aria-label="朗读本诗" aria-pressed="false">' + ICON_SPEAK + '</button>'
       : '')
     + '</div>'
     + '<div class="act-tabs">'
     + '<button class="act-tab' + (state.actTab === 'background' ? ' active' : '') + '" data-tab="background">背景</button>'
     + '<button class="act-tab' + (state.actTab === 'appreciation' ? ' active' : '') + '" data-tab="appreciation">讲解</button>'
     + '<button class="act-tab' + (state.actTab === 'glossary' ? ' active' : '') + '" data-tab="glossary">注释</button>'
+    + '<button class="act-tab' + (state.actTab === 'translation' ? ' active' : '') + '" data-tab="translation">释文</button>'
     + '</div>'
     + '<div class="act-info" data-tab="background"' + (state.actTab === 'background' ? '' : ' style="display:none"') + '><h4>背景</h4><p>' + esc(d.background) + '</p></div>'
     + '<div class="act-info" data-tab="appreciation"' + (state.actTab === 'appreciation' ? '' : ' style="display:none"') + '><h4>讲解</h4><p>' + esc(d.appreciation) + '</p></div>'
     + '<div class="act-info" data-tab="glossary"' + (state.actTab === 'glossary' ? '' : ' style="display:none"') + '><h4>注释</h4><ul class="glossary">' + glos + '</ul></div>'
-    + '<div class="actions">'
-    + (state.unlocked ? '' : '<button class="btn btn-primary" data-act="unlock">开始挑战</button>')
-    + '<div id="challenge" class="challenge' + (state.unlocked ? '' : ' hidden') + '">'
-    + (needRecite ? '<button class="btn" data-act="recite">背诵</button>' : '')
-    + '<button class="btn" data-act="quiz"' + (state.questions.length ? '' : ' disabled') + '>阅读理解' + (state.questions.length ? '' : '（本幕暂缺）') + '</button>'
+    + '<div class="act-info tx" data-tab="translation"' + (state.actTab === 'translation' ? '' : ' style="display:none"') + '><h4>释文</h4>'
+    + ((d.translation && d.translation.length)
+      ? d.translation.map(l => '<p>' + esc(l) + '</p>').join('')
+      : '<p class="hint">释文整理中。</p>')
     + '</div>'
+    + '<div class="actions">'
+    + (state.browse
+      ? '<button class="btn btn-primary" data-act="back-progress">返回第 ' + curNo + ' 幕</button>'
+      : (state.unlocked ? '' : '<button class="btn btn-primary" data-act="unlock">开始挑战</button>')
+        + '<div id="challenge" class="challenge' + (state.unlocked ? '' : ' hidden') + '">'
+        + (needRecite ? '<button class="btn" data-act="recite">背诵</button>' : '')
+        + '<button class="btn" data-act="quiz"' + (state.questions.length ? '' : ' disabled') + '>阅读理解' + (state.questions.length ? '' : '（本幕暂缺）') + '</button>'
+        + '</div>')
     + '</div></div></div></div>';
 
   bindCommon();
@@ -620,10 +731,24 @@ function renderAct() {
 function bindActEvents() {
   app.querySelectorAll('[data-act]').forEach(btn => {
     const a = btn.getAttribute('data-act');
-    if (a === 'unlock') btn.addEventListener('click', () => { state.unlocked = true; renderAct(); });
+    if (a === 'unlock') btn.addEventListener('click', () => {
+      // 非教材必背篇目：跳过背诵环节，直接进入阅读理解
+      if (!reciteRequired(state.detail) && state.questions.length) { renderQuiz(); return; }
+      state.unlocked = true; renderAct();
+    });
     else if (a === 'recite') btn.addEventListener('click', () => renderRecite());
     else if (a === 'quiz') btn.addEventListener('click', () => renderQuiz());
     else if (a === 'speak') btn.addEventListener('click', () => toggleActSpeech());
+    else if (a === 'rate') btn.addEventListener('click', () => cycleRate());
+    else if (a === 'back-progress') btn.addEventListener('click', () => { state.actIndex = progressIndex(); enterAct(); });
+  });
+  // 已点亮的幕：点序号回看（只读浏览）
+  app.querySelectorAll('[data-goto]').forEach(el => {
+    const go = () => browseAct(Number(el.getAttribute('data-goto')));
+    el.addEventListener('click', go);
+    el.addEventListener('keydown', ev => {
+      if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); go(); }
+    });
   });
   app.querySelectorAll('.act-tab').forEach(btn => {
     btn.addEventListener('click', () => {

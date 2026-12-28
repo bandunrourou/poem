@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "poetId": "songzhiwen",
+  "name": "宋之问",
+  "reading": "sòng zhī wèn",
+  "dynasty": "唐（初唐）",
+  "era": "suitang",
+  "mapPeriod": "suitang",
+  "birthYear": 656,
+  "deathYear": 712,
+  "intro": "字延清，汾州人。武后时以文才受宠，官至考功员外郎；后因附张易之贬泷州，中宗时又贬越州。与沈佺期并称“沈宋”，五七言律诗至其手定型。",
+  "packVersion": "1.0.0",
+  "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+ },
+ "eraMap": {
+  "suitang": {
+   "name": "隋唐",
+   "yearStart": 581,
+   "yearEnd": 907,
+   "mapPeriod": "suitang"
+  }
+ },
+ "acts": [
+  {
+   "title": "渡汉江",
+   "author": "宋之问",
+   "year": 706,
+   "yearLabel": "神龙二年",
+   "era": "suitang",
+   "mapPeriod": "suitang",
+   "poemText": [
+    "岭外音书断，经冬复历春。",
+    "近乡情更怯，不敢问来人。"
+   ],
+   "background": "神龙二年（706年），宋之问五十岁，自泷州（今广东罗定）贬所逃归洛阳，途经汉江。岭外多年音信断绝，家人生死未卜。越近家乡，心里越怕听到坏消息，二十字写尽这种矛盾。",
+   "appreciation": "前两句只叙事实：岭外、书断、经冬历春，时间与距离都写足。后两句一转，“近乡情更怯”的“怯”字最见心理：久别之人不敢问，怕问出噩耗。二十字不用一典，语言极浅而情极深，是初唐五绝中的异调。",
+   "translation": [
+    "在岭外与家中音信断绝，过了一个冬天又过了一个春天。",
+    "越走近家乡心里越是怯惧，不敢向迎面来的人打听消息。"
+   ],
+   "glossary": [
+    {
+     "word": "岭外",
+     "reading": "lǐng wài",
+     "meaning": "五岭以南，指今广东一带，宋之问贬所在此。"
+    },
+    {
+     "word": "音书",
+     "reading": "yīn shū",
+     "meaning": "音信、书信。"
+    },
+    {
+     "word": "来人",
+     "reading": "lái rén",
+     "meaning": "从家乡方向来的人。"
+    }
+   ],
+   "place": {
+    "placeName": "襄阳",
+    "lat": 32.04,
+    "lon": 112.14,
+    "approx": true
+   },
+   "questions": [
+    {
+     "questionId": "q-songzhiwen-01-1",
+     "type": "single",
+     "stem": "“近乡情更怯”中“怯”的原因是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "怕家乡人责怪"
+      },
+      {
+       "key": "B",
+       "text": "久无音信，怕听到家人不幸的消息"
+      },
+      {
+       "key": "C",
+       "text": "怕路途遥远"
+      },
+      {
+       "key": "D",
+       "text": "怕官府追捕"
+      }
+     ],
+     "answer": "B",
+     "analysis": "“岭外音书断”为前提，久别而不知家中存亡，故越近越怯。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-songzhiwen-01-2",
+     "type": "single",
+     "stem": "“不敢问来人”表现了？",
+     "options": [
+      {
+       "key": "A",
+       "text": "羞于见人"
+      },
+      {
+       "key": "B",
+       "text": "想问又不敢问的矛盾心理"
+      },
+      {
+       "key": "C",
+       "text": "对来人的怀疑"
+      },
+      {
+       "key": "D",
+       "text": "旅途疲惫"
+      }
+     ],
+     "answer": "B",
+     "analysis": "想问而不敢问，正写“情更怯”，以动作收束，含蓄不尽。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ],
+   "actNo": 1,
+   "actId": "songzhiwen-01",
+   "trajectory": {
+    "order": 1,
+    "prevActId": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+#!/bin/sh
+# 推送前守卫：跑五套校验，任一失败则中止 git push。
+# 启用一次即可（每个克隆各做一次）：git config core.hooksPath .githooks
+# 临时跳过（不推荐）：git push --no-verify
+
+set -e
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "✖ 未找到 node，跳过推送前校验（请安装 Node 18+ 后重试）" >&2
+  exit 1
+fi
+
+root=$(git rev-parse --show-toplevel)
+cd "$root" || exit 1
+
+echo "▶ 推送前校验：五套测试（node tests/run_all.mjs）"
+if ! node tests/run_all.mjs; then
+  echo "" >&2
+  echo "✖ 校验未通过，已中止推送。修好后重试；确有需要可用 git push --no-verify 跳过。" >&2
+  exit 1
+fi
+echo "✔ 校验通过，继续推送"

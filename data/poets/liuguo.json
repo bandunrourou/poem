@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "poetId": "liuguo",
+  "name": "刘过",
+  "reading": "liú guò",
+  "dynasty": "南宋",
+  "era": "songyuan",
+  "mapPeriod": "songyuan",
+  "birthYear": 1154,
+  "deathYear": 1206,
+  "intro": "字改之，号龙洲道人，吉州太和人。一生布衣，力主北伐，曾上书光宗、宁宗，又谒辛弃疾于军中。词风豪放，近稼轩。",
+  "packVersion": "1.0.0",
+  "sourceNote": "词据《龙洲词》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+ },
+ "eraMap": {
+  "songyuan": {
+   "name": "宋元",
+   "yearStart": 960,
+   "yearEnd": 1368,
+   "mapPeriod": "songyuan"
+  }
+ },
+ "acts": [
+  {
+   "title": "唐多令·芦叶满汀洲",
+   "author": "刘过",
+   "year": 1204,
+   "yearLabel": "开禧二年",
+   "era": "songyuan",
+   "mapPeriod": "songyuan",
+   "poemText": [
+    "芦叶满汀洲，寒沙带浅流。二十年重过南楼。",
+    "柳下系船犹未稳，能几日，又中秋。",
+    "黄鹤断矶头，故人曾到否？旧江山浑是新愁。",
+    "欲买桂花同载酒，终不似，少年游。"
+   ],
+   "background": "开禧二年（1204年），刘过五十一岁，重过武昌南楼。距上次登楼已二十年，其间北伐屡议不成，故交零落，自己也仍是布衣。芦叶寒沙，江景如旧而心境全非，遂有此词。",
+   "appreciation": "上片以“芦叶满汀洲，寒沙带浅流”起，景物萧疏；“二十年重过南楼”一句把时间拉开，“能几日，又中秋”又把时间收紧，迟暮之感顿生。下片“旧江山浑是新愁”是全词警句：江山依旧，愁却是新的。“欲买桂花同载酒”欲寻旧兴，末以“终不似，少年游”一句轻轻放下，愈觉苍凉。",
+   "translation": [
+    "芦叶长满汀洲，寒沙带着浅浅的流水。二十年后再过南楼。",
+    "柳下系船还未系稳，能有几天，又到中秋。",
+    "黄鹤矶头已经断岸，故人可曾来过？旧日江山全是新愁。",
+    "想买桂花同船载酒同游，终究不像少年时那样的游兴了。"
+   ],
+   "glossary": [
+    {
+     "word": "南楼",
+     "reading": "nán lóu",
+     "meaning": "武昌黄鹤山上的楼，一名安远楼。"
+    },
+    {
+     "word": "黄鹤断矶",
+     "reading": "huáng hè duàn jī",
+     "meaning": "黄鹤矶，在武昌蛇山，临江。"
+    },
+    {
+     "word": "浑是",
+     "reading": "hún shì",
+     "meaning": "全是。"
+    }
+   ],
+   "place": {
+    "placeName": "武昌",
+    "lat": 30.55,
+    "lon": 114.3,
+    "approx": true
+   },
+   "questions": [
+    {
+     "questionId": "q-liuguo-01-1",
+     "type": "single",
+     "stem": "“旧江山浑是新愁”中的“新愁”指？",
+     "options": [
+      {
+       "key": "A",
+       "text": "新近的离别"
+      },
+      {
+       "key": "B",
+       "text": "国势日衰、壮志难酬之愁"
+      },
+      {
+       "key": "C",
+       "text": "秋寒之感"
+      },
+      {
+       "key": "D",
+       "text": "旅途劳顿"
+      }
+     ],
+     "answer": "B",
+     "analysis": "江山如旧而国事愈非，故曰“新愁”，与上片“二十年”相呼应。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-liuguo-01-2",
+     "type": "single",
+     "stem": "“终不似，少年游”表达了？",
+     "options": [
+      {
+       "key": "A",
+       "text": "少年游兴更佳"
+      },
+      {
+       "key": "B",
+       "text": "年华已逝、心境难再的怅惘"
+      },
+      {
+       "key": "C",
+       "text": "不愿出游"
+      },
+      {
+       "key": "D",
+       "text": "对友人的责怪"
+      }
+     ],
+     "answer": "B",
+     "analysis": "欲重寻旧游而终不可得，以“不似”三字收，苍凉尽在其中。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ],
+   "actNo": 1,
+   "actId": "liuguo-01",
+   "trajectory": {
+    "order": 1,
+    "prevActId": null
+   }
+  }
+ ]
+}

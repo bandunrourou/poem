@@ -6,7 +6,7 @@ import { dirname, join } from 'node:path';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dir = join(root, 'data', 'poets');
 const META_KEYS = ['poetId', 'name', 'reading', 'dynasty', 'era', 'mapPeriod', 'birthYear', 'deathYear', 'intro', 'packVersion', 'sourceNote'];
-const ACT_KEYS = ['actNo', 'actId', 'title', 'author', 'year', 'yearLabel', 'era', 'mapPeriod', 'poemText', 'background', 'appreciation', 'glossary', 'place', 'trajectory', 'questions'];
+const ACT_KEYS = ['actNo', 'actId', 'title', 'author', 'year', 'yearLabel', 'era', 'mapPeriod', 'poemText', 'background', 'appreciation', 'translation', 'glossary', 'place', 'trajectory', 'questions'];
 
 let pass = 0;
 let fail = 0;
@@ -57,6 +57,12 @@ for (const f of files) {
     else for (const g of a.glossary) {
       if (!g.word || !g.reading || !g.meaning) { bad(f, '第' + a.actNo + '幕 glossary 条目不全'); actOk = false; }
     }
+    if (!Array.isArray(a.translation) || a.translation.length < 1 || a.translation.some(t => typeof t !== 'string' || !t.trim())) {
+      bad(f, '第' + a.actNo + '幕 translation 为空或含空行'); actOk = false;
+    } else if (Math.abs(a.translation.length - a.poemText.length) > 2) {
+      bad(f, '第' + a.actNo + '幕 translation 行数与原文失衡（' + a.translation.length + '/' + a.poemText.length + '）'); actOk = false;
+    }
+    if (a.translation.some(hasBadChar)) { bad(f, '第' + a.actNo + '幕 translation 含乱码字符'); actOk = false; }
     const p = a.place || {};
     if (typeof p.placeName !== 'string' || !p.placeName) { bad(f, '第' + a.actNo + '幕 placeName 缺失'); actOk = false; }
     if (!(p.lat >= 15 && p.lat <= 55) || !(p.lon >= 70 && p.lon <= 140)) { bad(f, '第' + a.actNo + '幕坐标越界 ' + p.lat + ',' + p.lon); actOk = false; }

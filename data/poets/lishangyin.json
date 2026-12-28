@@ -1,496 +1,625 @@
 {
-  "meta": {
-    "poetId": "lishangyin",
-    "name": "李商隐",
-    "reading": "lǐ shāng yǐn",
-    "dynasty": "唐（晚唐）",
-    "era": "suitang",
-    "mapPeriod": "suitang",
-    "birthYear": 813,
-    "deathYear": 858,
-    "intro": "字义山，号玉谿生，怀州河内人。开成二年进士，因娶王茂元女而卷入牛李党争，一生沉沦幕府。诗风秾丽绵密，无题诗最为人称，与杜牧并称“小李杜”。",
-    "packVersion": "1.0.0",
-    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
-  },
-  "eraMap": {
-    "suitang": {
-      "name": "隋唐",
-      "yearStart": 581,
-      "yearEnd": 907,
-      "mapPeriod": "suitang"
+ "meta": {
+  "poetId": "lishangyin",
+  "name": "李商隐",
+  "reading": "lǐ shāng yǐn",
+  "dynasty": "唐（晚唐）",
+  "era": "suitang",
+  "mapPeriod": "suitang",
+  "birthYear": 813,
+  "deathYear": 858,
+  "intro": "字义山，号玉谿生，怀州河内人。开成二年进士，因娶王茂元女而卷入牛李党争，一生沉沦幕府。诗风秾丽绵密，无题诗最为人称，与杜牧并称“小李杜”。",
+  "packVersion": "1.0.0",
+  "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+ },
+ "eraMap": {
+  "suitang": {
+   "name": "隋唐",
+   "yearStart": 581,
+   "yearEnd": 907,
+   "mapPeriod": "suitang"
+  }
+ },
+ "acts": [
+  {
+   "title": "登乐游原",
+   "author": "李商隐",
+   "year": 844,
+   "yearLabel": "会昌四年",
+   "era": "suitang",
+   "mapPeriod": "suitang",
+   "poemText": [
+    "向晚意不适，驱车登古原。",
+    "夕阳无限好，只是近黄昏。"
+   ],
+   "background": "会昌四年（844年），李商隐三十二岁，因母丧闲居长安，仕途偃蹇，又逢党争夹缝。傍晚心绪不佳，驱车登乐游原，见夕阳大好而将落，写下这二十字。",
+   "appreciation": "前两句只写动作：意不适、驱车、登原，平淡如白话。后两句忽然拔起，“夕阳无限好”极赞，“只是近黄昏”一转，赞与惜同时落下。二十字里既有晚景之美，也有身世与时代将暮之感，故千古传诵。",
+   "translation": [
+    "傍晚时心情不舒畅，驱车登上古老的乐游原。",
+    "夕阳无限美好，只是已经接近黄昏。"
+   ],
+   "glossary": [
+    {
+     "word": "向晚",
+     "reading": "xiàng wǎn",
+     "meaning": "傍晚。"
+    },
+    {
+     "word": "意不适",
+     "reading": "yì bù shì",
+     "meaning": "心情不舒畅。"
+    },
+    {
+     "word": "古原",
+     "reading": "gǔ yuán",
+     "meaning": "指乐游原，长安城南的高地。"
     }
-  },
-  "acts": [
+   ],
+   "place": {
+    "placeName": "长安",
+    "lat": 34.34,
+    "lon": 108.94,
+    "approx": true
+   },
+   "questions": [
     {
-      "actNo": 1,
-      "actId": "lishangyin-01",
-      "title": "贾生",
-      "author": "李商隐",
-      "year": 848,
-      "yearLabel": "约大中二年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "宣室求贤访逐臣，贾生才调更无伦。",
-        "可怜夜半虚前席，不问苍生问鬼神。"
-      ],
-      "background": "约大中二年（848年），李商隐三十六岁，辗转桂管、徐州幕府之间，才高而不得用于世。他借汉文帝召见贾谊的旧事成诗：宣室夜半，文帝移席向前，问的却不是苍生，而是鬼神。心境是以古人之遇，照自己的不遇。",
-      "appreciation": "前两句一路扬上去：皇帝求贤，连逐臣也召见，贾生才调无人能比。第三句“可怜”二字忽然一抑：夜半移席，何等郑重；第四句再一跌——“不问苍生问鬼神”。扬得越高，跌得越重。全诗不着一句议论，讽刺却在“虚前席”三字里：礼遇是虚的，所问是荒诞的。",
-      "glossary": [
-        {
-          "word": "宣室",
-          "reading": "xuān shì",
-          "meaning": "汉未央宫前殿正室，文帝曾在此召见贾谊"
-        },
-        {
-          "word": "逐臣",
-          "reading": "zhú chén",
-          "meaning": "被贬逐的臣子，指贾谊"
-        },
-        {
-          "word": "前席",
-          "reading": "qián xí",
-          "meaning": "移坐向前，表示听得入神"
-        }
-      ],
-      "place": {
-        "placeName": "长安（今陕西西安）",
-        "lat": 34.27,
-        "lon": 108.95,
-        "approx": true
+     "questionId": "q-lishangyin-01-1",
+     "type": "single",
+     "stem": "“夕阳无限好，只是近黄昏”中“只是”的意思是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "不过是"
       },
-      "trajectory": {
-        "order": 1,
-        "prevActId": null
+      {
+       "key": "B",
+       "text": "只可惜"
       },
-      "questions": [
-        {
-          "questionId": "q-lishangyin-01-1",
-          "type": "single",
-          "stem": "“可怜夜半虚前席”中“虚”字的意思是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "座位空着"
-            },
-            {
-              "key": "B",
-              "text": "礼遇虽隆而所问非当，一片郑重落了空"
-            },
-            {
-              "key": "C",
-              "text": "夜里宫殿空虚"
-            },
-            {
-              "key": "D",
-              "text": "贾谊的才华被虚耗"
-            }
-          ],
-          "answer": "B",
-          "analysis": "一“虚”字把前面的扬与后面的抑连起来，讽刺由此而生。",
-          "source": "改编",
-          "sourceNote": "改编自公开中小学语文试题与教材注释",
-          "maxScore": 10
-        }
-      ]
+      {
+       "key": "C",
+       "text": "只要是"
+      },
+      {
+       "key": "D",
+       "text": "正是"
+      }
+     ],
+     "answer": "B",
+     "analysis": "“只是”在此为“只可惜”，于极赞之后一转，惜暮之情顿出。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
     },
     {
-      "actNo": 2,
-      "actId": "lishangyin-02",
-      "title": "嫦娥",
-      "author": "李商隐",
-      "year": 849,
-      "yearLabel": "约大中三年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "云母屏风烛影深，长河渐落晓星沉。",
-        "嫦娥应悔偷灵药，碧海青天夜夜心。"
-      ],
-      "background": "约大中三年（849年），李商隐三十七岁，妻王氏卒后，仕途亦辗转无定。这夜他独坐室内，云母屏风上烛影渐深，银河西落，晓星将沉，一夜未眠。他想那偷药飞升的嫦娥，碧海青天之上，夜夜是何等心绪。心境是清冷到极处的孤独。",
-      "appreciation": "前两句只写室内与天象：屏风、烛影、银河、晓星，全是无声之物，而“深”“渐落”“沉”三字把夜一点点耗尽。后两句忽然转向嫦娥：“应悔”是替她设想的两个字，碧海青天之下，夜夜如此。写嫦娥即写自己——高而孤，洁而冷。李商隐的无题与咏物，多是这种把心事托在别处的写法。",
-      "glossary": [
-        {
-          "word": "云母屏风",
-          "reading": "yún mǔ píng fēng",
-          "meaning": "以云母石装饰的屏风"
-        },
-        {
-          "word": "长河",
-          "reading": "cháng hé",
-          "meaning": "银河"
-        },
-        {
-          "word": "碧海青天",
-          "reading": "bì hǎi qīng tiān",
-          "meaning": "指月宫所在的辽阔清冷之境"
-        }
-      ],
-      "place": {
-        "placeName": "长安（今陕西西安）",
-        "lat": 34.27,
-        "lon": 108.95,
-        "approx": true
+     "questionId": "q-lishangyin-01-2",
+     "type": "single",
+     "stem": "本诗常被理解为？",
+     "options": [
+      {
+       "key": "A",
+       "text": "单纯写景"
       },
-      "trajectory": {
-        "order": 2,
-        "prevActId": "lishangyin-01"
+      {
+       "key": "B",
+       "text": "借晚景寄身世与时代将暮之感"
       },
-      "questions": [
-        {
-          "questionId": "q-lishangyin-02-1",
-          "type": "judge",
-          "stem": "“嫦娥应悔偷灵药”是替嫦娥设想之词，其中也寄寓诗人自身高洁而孤独的处境。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "咏嫦娥而自况，是李商隐常见的托寓之法。",
-          "source": "改编",
-          "sourceNote": "改编自公开中小学语文试题与教材注释",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 3,
-      "actId": "lishangyin-03",
-      "title": "锦瑟",
-      "author": "李商隐",
-      "year": 851,
-      "yearLabel": "约大中五年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "锦瑟无端五十弦，一弦一柱思华年。",
-        "庄生晓梦迷蝴蝶，望帝春心托杜鹃。",
-        "沧海月明珠有泪，蓝田日暖玉生烟。",
-        "此情可待成追忆，只是当时已惘然。"
-      ],
-      "background": "约大中五年（851年），李商隐三十九岁。这年他的妻子王氏病卒，他应柳仲郢之辟将赴梓州，行前检点旧物，遂有《锦瑟》之作。一生困于牛李党争，仕途蹉跎，“庄生晓梦”“望帝春心”，五十弦而弦弦有泪。此诗解人最多、定论最少，正是他一生难言的心事。",
-      "appreciation": "首联由锦瑟起兴：瑟本二十五弦，此说“无端五十弦”，一开口便有怨意；一弦一柱都在追想华年，于是乐器成了岁月的账簿。中间四句连用四典，如四幅画并置：庄周梦蝶，是梦与真的难分；望帝化鹃，是怨与春的不绝；沧海月明，珠有泪，是美与悲的相生；蓝田日暖，玉生烟，是美到不可把握的朦胧。四句之间没有逻辑，只有情绪的共振，这正是李商隐的独门手法。尾联收得极冷静：这样的情，本可以等到日后追忆，只是当时就已经惘然了——连“当时”都没弄明白，何况今日。诗的妙处正在不给出答案：它把一个人无法命名的怅惘，写成了人人可代入的形状。",
-      "glossary": [
-        {
-          "word": "锦瑟",
-          "reading": "jǐn sè",
-          "meaning": "装饰华美的瑟，古拨弦乐器"
-        },
-        {
-          "word": "无端",
-          "reading": "wú duān",
-          "meaning": "没来由、平白无故"
-        },
-        {
-          "word": "柱",
-          "reading": "zhù",
-          "meaning": "瑟上系弦的小柱"
-        },
-        {
-          "word": "庄生晓梦",
-          "reading": "zhuāng shēng xiǎo mèng",
-          "meaning": "庄周梦为蝴蝶，醒后不知是庄周梦蝶还是蝶梦庄周"
-        },
-        {
-          "word": "望帝",
-          "reading": "wàng dì",
-          "meaning": "蜀王杜宇，死后魂化杜鹃，啼血悲鸣"
-        },
-        {
-          "word": "珠有泪",
-          "reading": "zhū yǒu lèi",
-          "meaning": "传说南海鲛人泣泪成珠"
-        },
-        {
-          "word": "蓝田",
-          "reading": "lán tián",
-          "meaning": "山名，在今陕西蓝田，以产美玉著名"
-        },
-        {
-          "word": "惘然",
-          "reading": "wǎng rán",
-          "meaning": "失意、迷惘、若有所失的样子"
-        }
-      ],
-      "place": {
-        "placeName": "长安（今陕西西安）",
-        "lat": 34.27,
-        "lon": 108.95,
-        "approx": true
+      {
+       "key": "C",
+       "text": "劝人及时行乐"
       },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "lishangyin-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-lishangyin-03-1",
-          "type": "single",
-          "stem": "“沧海月明珠有泪，蓝田日暖玉生烟”两句在诗中的作用是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "实写自己游历沧海、蓝田的见闻"
-            },
-            {
-              "key": "B",
-              "text": "以两个美丽而朦胧的意象，写可望而不可即的怅惘"
-            },
-            {
-              "key": "C",
-              "text": "交代诗人的籍贯与家世"
-            },
-            {
-              "key": "D",
-              "text": "说明珠玉之贵，暗讽世人重利"
-            }
-          ],
-          "answer": "B",
-          "analysis": "鲛泪成珠、玉暖生烟，皆是美而不可把握之象，与全诗迷离的情调相合。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-lishangyin-03-2",
-          "type": "judge",
-          "stem": "“此情可待成追忆，只是当时已惘然”意为这份情感在当时就已迷惘难明，不必等到追忆时才觉怅然。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "“只是”作“就是”解，意谓当时已然惘然；今昔两层怅惘叠合，愈见其深。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "lishangyin-04",
-      "title": "夜雨寄北",
-      "author": "李商隐",
-      "year": 851,
-      "yearLabel": "约大中五年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "君问归期未有期，巴山夜雨涨秋池。",
-        "何当共剪西窗烛，却话巴山夜雨时。"
-      ],
-      "background": "约大中五年（851年）秋，李商隐三十九岁，赴梓州途中滞留巴蜀。夜雨涨池，他寄诗北方亲友：“何当共剪西窗烛，却话巴山夜雨时。”妻已新丧，家书难寄，一句“未有期”把归期与心事都说尽了。",
-      "appreciation": "第一句直答来信：你问归期，我还没有归期。七个字里两个“期”，一个是你问的，一个是我答不出的，往复之间已见窘迫。第二句不接着说，只说巴山夜雨涨满了秋池——涨的是池水，也是心事。后两句忽然跳到未来：什么时候能一起在西窗下剪烛，那时再回头说今晚巴山夜雨的情景。“何当”是设想，“却话”是回望，时间被折了一下：此刻的苦，成了将来灯下的谈资。这一折，把孤独写得温柔，也把希望写得渺茫。四句诗中“巴山夜雨”重复出现，一在眼前，一在想象中的将来，是唐诗里最精巧的一处回环。",
-      "glossary": [
-        {
-          "word": "寄北",
-          "reading": "jì běi",
-          "meaning": "寄给北方的人（长安在巴蜀之北）"
-        },
-        {
-          "word": "巴山",
-          "reading": "bā shān",
-          "meaning": "泛指巴蜀一带的山"
-        },
-        {
-          "word": "秋池",
-          "reading": "qiū chí",
-          "meaning": "秋日的池塘"
-        },
-        {
-          "word": "何当",
-          "reading": "hé dāng",
-          "meaning": "何时能够"
-        },
-        {
-          "word": "共剪西窗烛",
-          "reading": "gòng jiǎn xī chuāng zhú",
-          "meaning": "同在西窗下剪烛夜谈，形容亲密长谈"
-        },
-        {
-          "word": "却话",
-          "reading": "què huà",
-          "meaning": "回过头来说、再说起"
-        }
-      ],
-      "place": {
-        "placeName": "巴山（今四川东北部）",
-        "lat": 31.87,
-        "lon": 106.75,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 4,
-        "prevActId": "lishangyin-03"
-      },
-      "questions": [
-        {
-          "questionId": "q-lishangyin-04-1",
-          "type": "single",
-          "stem": "“巴山夜雨”在诗中两次出现，其作用是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "重复以凑足音节"
-            },
-            {
-              "key": "B",
-              "text": "一写眼前实景，一写想象中重逢时的追述，形成回环"
-            },
-            {
-              "key": "C",
-              "text": "强调当地多雨的气候"
-            },
-            {
-              "key": "D",
-              "text": "分别指两个不同的地方"
-            }
-          ],
-          "answer": "B",
-          "analysis": "前一处是此刻的孤寂，后一处是将来灯下的谈资；同一景语两用，时间被折叠，情味倍增。",
-          "source": "改编",
-          "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-lishangyin-04-2",
-          "type": "judge",
-          "stem": "“何当共剪西窗烛”是实写眼前与亲人团聚的情景。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "F",
-          "analysis": "“何当”意为“何时能够”，全句是设想未来的虚拟之景，非眼前实况。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 5,
-      "actId": "lishangyin-05",
-      "title": "无题（相见时难别亦难）",
-      "author": "李商隐",
-      "year": 851,
-      "yearLabel": "约大中五年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "相见时难别亦难，东风无力百花残。",
-        "春蚕到死丝方尽，蜡炬成灰泪始干。",
-        "晓镜但愁云鬓改，夜吟应觉月光寒。",
-        "蓬山此去无多路，青鸟殷勤为探看。"
-      ],
-      "background": "约大中五年（851年），李商隐三十九岁。此期他妻亡、幕游，身世飘零；无题诗写“相见时难别亦难”，以春蚕、蜡炬为喻，至死方尽、成灰始干。或谓寄意令狐，或谓悼亡，而那种明知无望仍不肯罢休的执着，是他诗里最动人的地方。",
-      "appreciation": "首句两个“难”字：相见难，别也难 —— 一进一退，都是难。次句以景衬情：东风无力，百花凋残，春已将尽。颔联是千古名句：“春蚕到死丝方尽，蜡炬成灰泪始干。”蚕丝尽而死，烛泪干而灰 —— 以物之耗尽写情之不已，“丝”又谐“思”，一语双关。颈联设想对方：晨起对镜只愁鬓发变白，夜里吟诗应觉月光凄寒 —— 从对面写来，情更曲折。尾联寄一线希望：蓬山不远，青鸟殷勤，替我探看。绝望之中留一痴望。",
-      "glossary": [
-        {
-          "word": "丝",
-          "reading": "sī",
-          "meaning": "蚕丝，谐音“思”"
-        },
-        {
-          "word": "蜡炬",
-          "reading": "là jù",
-          "meaning": "蜡烛"
-        },
-        {
-          "word": "云鬓",
-          "reading": "yún bìn",
-          "meaning": "女子浓密的鬓发"
-        },
-        {
-          "word": "蓬山",
-          "reading": "péng shān",
-          "meaning": "蓬莱仙山，喻所思之人所居"
-        },
-        {
-          "word": "青鸟",
-          "reading": "qīng niǎo",
-          "meaning": "神话中西王母的信使"
-        }
-      ],
-      "place": {
-        "placeName": "长安（今陕西西安）",
-        "lat": 34.27,
-        "lon": 108.95,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 5,
-        "prevActId": "lishangyin-04"
-      },
-      "questions": [
-        {
-          "questionId": "q-lishangyin-05-1",
-          "type": "single",
-          "stem": "“春蚕到死丝方尽，蜡炬成灰泪始干”的表达特点是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "直说思念不止，不用比喻"
-            },
-            {
-              "key": "B",
-              "text": "以蚕丝、烛泪两个物象写至死不已之情，“丝”兼谐“思”"
-            },
-            {
-              "key": "C",
-              "text": "描写养蚕与点烛的生活"
-            },
-            {
-              "key": "D",
-              "text": "以夸张写时间之长"
-            }
-          ],
-          "answer": "B",
-          "analysis": "物尽而情不尽，双关而意更深，故为千古名句。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-lishangyin-05-2",
-          "type": "judge",
-          "stem": "“晓镜但愁云鬓改，夜吟应觉月光寒”从对方着笔，设想其晨夜情状。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "由己之思转写彼之愁，是所谓“对面着笔”，情更深曲。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
+      {
+       "key": "D",
+       "text": "赞美夕阳"
+      }
+     ],
+     "answer": "B",
+     "analysis": "诗仅二十字而情景相生，晚唐衰象与诗人失意皆在其中。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题与教材注释",
+     "maxScore": 10
     }
-  ]
+   ],
+   "actNo": 1,
+   "actId": "lishangyin-01",
+   "trajectory": {
+    "order": 1,
+    "prevActId": null
+   }
+  },
+  {
+   "actNo": 2,
+   "actId": "lishangyin-02",
+   "title": "贾生",
+   "author": "李商隐",
+   "year": 848,
+   "yearLabel": "约大中二年",
+   "era": "suitang",
+   "mapPeriod": "suitang",
+   "poemText": [
+    "宣室求贤访逐臣，贾生才调更无伦。",
+    "可怜夜半虚前席，不问苍生问鬼神。"
+   ],
+   "background": "约大中二年（848年），李商隐三十六岁，辗转桂管、徐州幕府之间，才高而不得用于世。他借汉文帝召见贾谊的旧事成诗：宣室夜半，文帝移席向前，问的却不是苍生，而是鬼神。心境是以古人之遇，照自己的不遇。",
+   "appreciation": "前两句一路扬上去：皇帝求贤，连逐臣也召见，贾生才调无人能比。第三句“可怜”二字忽然一抑：夜半移席，何等郑重；第四句再一跌——“不问苍生问鬼神”。扬得越高，跌得越重。全诗不着一句议论，讽刺却在“虚前席”三字里：礼遇是虚的，所问是荒诞的。",
+   "translation": [
+    "宣室求贤访逐臣，贾生才调更无伦比。",
+    "可怜夜半空自移席向前，不问苍生只问鬼神。"
+   ],
+   "glossary": [
+    {
+     "word": "宣室",
+     "reading": "xuān shì",
+     "meaning": "汉未央宫前殿正室，文帝曾在此召见贾谊"
+    },
+    {
+     "word": "逐臣",
+     "reading": "zhú chén",
+     "meaning": "被贬逐的臣子，指贾谊"
+    },
+    {
+     "word": "前席",
+     "reading": "qián xí",
+     "meaning": "移坐向前，表示听得入神"
+    }
+   ],
+   "place": {
+    "placeName": "长安（今陕西西安）",
+    "lat": 34.27,
+    "lon": 108.95,
+    "approx": true
+   },
+   "trajectory": {
+    "order": 2,
+    "prevActId": "lishangyin-01"
+   },
+   "questions": [
+    {
+     "questionId": "q-lishangyin-02-1",
+     "type": "single",
+     "stem": "“可怜夜半虚前席”中“虚”字的意思是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "座位空着"
+      },
+      {
+       "key": "B",
+       "text": "礼遇虽隆而所问非当，一片郑重落了空"
+      },
+      {
+       "key": "C",
+       "text": "夜里宫殿空虚"
+      },
+      {
+       "key": "D",
+       "text": "贾谊的才华被虚耗"
+      }
+     ],
+     "answer": "B",
+     "analysis": "一“虚”字把前面的扬与后面的抑连起来，讽刺由此而生。",
+     "source": "改编",
+     "sourceNote": "改编自公开中小学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ]
+  },
+  {
+   "actNo": 3,
+   "actId": "lishangyin-03",
+   "title": "嫦娥",
+   "author": "李商隐",
+   "year": 849,
+   "yearLabel": "约大中三年",
+   "era": "suitang",
+   "mapPeriod": "suitang",
+   "poemText": [
+    "云母屏风烛影深，长河渐落晓星沉。",
+    "嫦娥应悔偷灵药，碧海青天夜夜心。"
+   ],
+   "background": "约大中三年（849年），李商隐三十七岁，妻王氏卒后，仕途亦辗转无定。这夜他独坐室内，云母屏风上烛影渐深，银河西落，晓星将沉，一夜未眠。他想那偷药飞升的嫦娥，碧海青天之上，夜夜是何等心绪。心境是清冷到极处的孤独。",
+   "appreciation": "前两句只写室内与天象：屏风、烛影、银河、晓星，全是无声之物，而“深”“渐落”“沉”三字把夜一点点耗尽。后两句忽然转向嫦娥：“应悔”是替她设想的两个字，碧海青天之下，夜夜如此。写嫦娥即写自己——高而孤，洁而冷。李商隐的无题与咏物，多是这种把心事托在别处的写法。",
+   "translation": [
+    "云母屏风上烛影深，长河渐落晓星沉。",
+    "嫦娥应悔偷了灵药，碧海青天夜夜孤心。"
+   ],
+   "glossary": [
+    {
+     "word": "云母屏风",
+     "reading": "yún mǔ píng fēng",
+     "meaning": "以云母石装饰的屏风"
+    },
+    {
+     "word": "长河",
+     "reading": "cháng hé",
+     "meaning": "银河"
+    },
+    {
+     "word": "碧海青天",
+     "reading": "bì hǎi qīng tiān",
+     "meaning": "指月宫所在的辽阔清冷之境"
+    }
+   ],
+   "place": {
+    "placeName": "长安（今陕西西安）",
+    "lat": 34.27,
+    "lon": 108.95,
+    "approx": true
+   },
+   "trajectory": {
+    "order": 3,
+    "prevActId": "lishangyin-02"
+   },
+   "questions": [
+    {
+     "questionId": "q-lishangyin-03-1",
+     "type": "judge",
+     "stem": "“嫦娥应悔偷灵药”是替嫦娥设想之词，其中也寄寓诗人自身高洁而孤独的处境。",
+     "options": [
+      {
+       "key": "T",
+       "text": "正确"
+      },
+      {
+       "key": "F",
+       "text": "错误"
+      }
+     ],
+     "answer": "T",
+     "analysis": "咏嫦娥而自况，是李商隐常见的托寓之法。",
+     "source": "改编",
+     "sourceNote": "改编自公开中小学语文试题与教材注释",
+     "maxScore": 10
+    }
+   ]
+  },
+  {
+   "actNo": 4,
+   "actId": "lishangyin-04",
+   "title": "锦瑟",
+   "author": "李商隐",
+   "year": 851,
+   "yearLabel": "约大中五年",
+   "era": "suitang",
+   "mapPeriod": "suitang",
+   "poemText": [
+    "锦瑟无端五十弦，一弦一柱思华年。",
+    "庄生晓梦迷蝴蝶，望帝春心托杜鹃。",
+    "沧海月明珠有泪，蓝田日暖玉生烟。",
+    "此情可待成追忆，只是当时已惘然。"
+   ],
+   "background": "约大中五年（851年），李商隐三十九岁。这年他的妻子王氏病卒，他应柳仲郢之辟将赴梓州，行前检点旧物，遂有《锦瑟》之作。一生困于牛李党争，仕途蹉跎，“庄生晓梦”“望帝春心”，五十弦而弦弦有泪。此诗解人最多、定论最少，正是他一生难言的心事。",
+   "appreciation": "首联由锦瑟起兴：瑟本二十五弦，此说“无端五十弦”，一开口便有怨意；一弦一柱都在追想华年，于是乐器成了岁月的账簿。中间四句连用四典，如四幅画并置：庄周梦蝶，是梦与真的难分；望帝化鹃，是怨与春的不绝；沧海月明，珠有泪，是美与悲的相生；蓝田日暖，玉生烟，是美到不可把握的朦胧。四句之间没有逻辑，只有情绪的共振，这正是李商隐的独门手法。尾联收得极冷静：这样的情，本可以等到日后追忆，只是当时就已经惘然了——连“当时”都没弄明白，何况今日。诗的妙处正在不给出答案：它把一个人无法命名的怅惘，写成了人人可代入的形状。",
+   "translation": [
+    "锦瑟无缘无故五十弦，一弦一柱都思华年。",
+    "庄生晓梦迷蝴蝶，望帝春心托杜鹃。",
+    "沧海月明，珠有泪；蓝田日暖，玉生烟。",
+    "此情可待成追忆，只是当时已惘然。"
+   ],
+   "glossary": [
+    {
+     "word": "锦瑟",
+     "reading": "jǐn sè",
+     "meaning": "装饰华美的瑟，古拨弦乐器"
+    },
+    {
+     "word": "无端",
+     "reading": "wú duān",
+     "meaning": "没来由、平白无故"
+    },
+    {
+     "word": "柱",
+     "reading": "zhù",
+     "meaning": "瑟上系弦的小柱"
+    },
+    {
+     "word": "庄生晓梦",
+     "reading": "zhuāng shēng xiǎo mèng",
+     "meaning": "庄周梦为蝴蝶，醒后不知是庄周梦蝶还是蝶梦庄周"
+    },
+    {
+     "word": "望帝",
+     "reading": "wàng dì",
+     "meaning": "蜀王杜宇，死后魂化杜鹃，啼血悲鸣"
+    },
+    {
+     "word": "珠有泪",
+     "reading": "zhū yǒu lèi",
+     "meaning": "传说南海鲛人泣泪成珠"
+    },
+    {
+     "word": "蓝田",
+     "reading": "lán tián",
+     "meaning": "山名，在今陕西蓝田，以产美玉著名"
+    },
+    {
+     "word": "惘然",
+     "reading": "wǎng rán",
+     "meaning": "失意、迷惘、若有所失的样子"
+    }
+   ],
+   "place": {
+    "placeName": "长安（今陕西西安）",
+    "lat": 34.27,
+    "lon": 108.95,
+    "approx": true
+   },
+   "trajectory": {
+    "order": 4,
+    "prevActId": "lishangyin-03"
+   },
+   "questions": [
+    {
+     "questionId": "q-lishangyin-04-1",
+     "type": "single",
+     "stem": "“沧海月明珠有泪，蓝田日暖玉生烟”两句在诗中的作用是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "实写自己游历沧海、蓝田的见闻"
+      },
+      {
+       "key": "B",
+       "text": "以两个美丽而朦胧的意象，写可望而不可即的怅惘"
+      },
+      {
+       "key": "C",
+       "text": "交代诗人的籍贯与家世"
+      },
+      {
+       "key": "D",
+       "text": "说明珠玉之贵，暗讽世人重利"
+      }
+     ],
+     "answer": "B",
+     "analysis": "鲛泪成珠、玉暖生烟，皆是美而不可把握之象，与全诗迷离的情调相合。",
+     "source": "改编",
+     "sourceNote": "改编自公开高中语文试题",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-lishangyin-04-2",
+     "type": "judge",
+     "stem": "“此情可待成追忆，只是当时已惘然”意为这份情感在当时就已迷惘难明，不必等到追忆时才觉怅然。",
+     "options": [
+      {
+       "key": "T",
+       "text": "正确"
+      },
+      {
+       "key": "F",
+       "text": "错误"
+      }
+     ],
+     "answer": "T",
+     "analysis": "“只是”作“就是”解，意谓当时已然惘然；今昔两层怅惘叠合，愈见其深。",
+     "source": "改编",
+     "sourceNote": "改编自公开高中语文试题",
+     "maxScore": 10
+    }
+   ]
+  },
+  {
+   "actNo": 5,
+   "actId": "lishangyin-05",
+   "title": "夜雨寄北",
+   "author": "李商隐",
+   "year": 851,
+   "yearLabel": "约大中五年",
+   "era": "suitang",
+   "mapPeriod": "suitang",
+   "poemText": [
+    "君问归期未有期，巴山夜雨涨秋池。",
+    "何当共剪西窗烛，却话巴山夜雨时。"
+   ],
+   "background": "约大中五年（851年）秋，李商隐三十九岁，赴梓州途中滞留巴蜀。夜雨涨池，他寄诗北方亲友：“何当共剪西窗烛，却话巴山夜雨时。”妻已新丧，家书难寄，一句“未有期”把归期与心事都说尽了。",
+   "appreciation": "第一句直答来信：你问归期，我还没有归期。七个字里两个“期”，一个是你问的，一个是我答不出的，往复之间已见窘迫。第二句不接着说，只说巴山夜雨涨满了秋池——涨的是池水，也是心事。后两句忽然跳到未来：什么时候能一起在西窗下剪烛，那时再回头说今晚巴山夜雨的情景。“何当”是设想，“却话”是回望，时间被折了一下：此刻的苦，成了将来灯下的谈资。这一折，把孤独写得温柔，也把希望写得渺茫。四句诗中“巴山夜雨”重复出现，一在眼前，一在想象中的将来，是唐诗里最精巧的一处回环。",
+   "translation": [
+    "你问归期，归期未定，巴山夜雨涨满秋池。",
+    "何时共剪西窗烛，却来说巴山夜雨之时。"
+   ],
+   "glossary": [
+    {
+     "word": "寄北",
+     "reading": "jì běi",
+     "meaning": "寄给北方的人（长安在巴蜀之北）"
+    },
+    {
+     "word": "巴山",
+     "reading": "bā shān",
+     "meaning": "泛指巴蜀一带的山"
+    },
+    {
+     "word": "秋池",
+     "reading": "qiū chí",
+     "meaning": "秋日的池塘"
+    },
+    {
+     "word": "何当",
+     "reading": "hé dāng",
+     "meaning": "何时能够"
+    },
+    {
+     "word": "共剪西窗烛",
+     "reading": "gòng jiǎn xī chuāng zhú",
+     "meaning": "同在西窗下剪烛夜谈，形容亲密长谈"
+    },
+    {
+     "word": "却话",
+     "reading": "què huà",
+     "meaning": "回过头来说、再说起"
+    }
+   ],
+   "place": {
+    "placeName": "巴山（今四川东北部）",
+    "lat": 31.87,
+    "lon": 106.75,
+    "approx": true
+   },
+   "trajectory": {
+    "order": 5,
+    "prevActId": "lishangyin-04"
+   },
+   "questions": [
+    {
+     "questionId": "q-lishangyin-05-1",
+     "type": "single",
+     "stem": "“巴山夜雨”在诗中两次出现，其作用是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "重复以凑足音节"
+      },
+      {
+       "key": "B",
+       "text": "一写眼前实景，一写想象中重逢时的追述，形成回环"
+      },
+      {
+       "key": "C",
+       "text": "强调当地多雨的气候"
+      },
+      {
+       "key": "D",
+       "text": "分别指两个不同的地方"
+      }
+     ],
+     "answer": "B",
+     "analysis": "前一处是此刻的孤寂，后一处是将来灯下的谈资；同一景语两用，时间被折叠，情味倍增。",
+     "source": "改编",
+     "sourceNote": "改编自公开中学语文试题",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-lishangyin-05-2",
+     "type": "judge",
+     "stem": "“何当共剪西窗烛”是实写眼前与亲人团聚的情景。",
+     "options": [
+      {
+       "key": "T",
+       "text": "正确"
+      },
+      {
+       "key": "F",
+       "text": "错误"
+      }
+     ],
+     "answer": "F",
+     "analysis": "“何当”意为“何时能够”，全句是设想未来的虚拟之景，非眼前实况。",
+     "source": "自编",
+     "sourceNote": "编者编写",
+     "maxScore": 10
+    }
+   ]
+  },
+  {
+   "actNo": 6,
+   "actId": "lishangyin-06",
+   "title": "无题（相见时难别亦难）",
+   "author": "李商隐",
+   "year": 851,
+   "yearLabel": "约大中五年",
+   "era": "suitang",
+   "mapPeriod": "suitang",
+   "poemText": [
+    "相见时难别亦难，东风无力百花残。",
+    "春蚕到死丝方尽，蜡炬成灰泪始干。",
+    "晓镜但愁云鬓改，夜吟应觉月光寒。",
+    "蓬山此去无多路，青鸟殷勤为探看。"
+   ],
+   "background": "约大中五年（851年），李商隐三十九岁。此期他妻亡、幕游，身世飘零；无题诗写“相见时难别亦难”，以春蚕、蜡炬为喻，至死方尽、成灰始干。或谓寄意令狐，或谓悼亡，而那种明知无望仍不肯罢休的执着，是他诗里最动人的地方。",
+   "appreciation": "首句两个“难”字：相见难，别也难 —— 一进一退，都是难。次句以景衬情：东风无力，百花凋残，春已将尽。颔联是千古名句：“春蚕到死丝方尽，蜡炬成灰泪始干。”蚕丝尽而死，烛泪干而灰 —— 以物之耗尽写情之不已，“丝”又谐“思”，一语双关。颈联设想对方：晨起对镜只愁鬓发变白，夜里吟诗应觉月光凄寒 —— 从对面写来，情更曲折。尾联寄一线希望：蓬山不远，青鸟殷勤，替我探看。绝望之中留一痴望。",
+   "translation": [
+    "相见时难别也难，东风无力百花残。",
+    "春蚕到死丝方尽，蜡炬成灰泪始干。",
+    "晓镜只愁云鬓改，夜吟应觉月光寒。",
+    "蓬山此去没有多远，青鸟殷勤为我探看。"
+   ],
+   "glossary": [
+    {
+     "word": "丝",
+     "reading": "sī",
+     "meaning": "蚕丝，谐音“思”"
+    },
+    {
+     "word": "蜡炬",
+     "reading": "là jù",
+     "meaning": "蜡烛"
+    },
+    {
+     "word": "云鬓",
+     "reading": "yún bìn",
+     "meaning": "女子浓密的鬓发"
+    },
+    {
+     "word": "蓬山",
+     "reading": "péng shān",
+     "meaning": "蓬莱仙山，喻所思之人所居"
+    },
+    {
+     "word": "青鸟",
+     "reading": "qīng niǎo",
+     "meaning": "神话中西王母的信使"
+    }
+   ],
+   "place": {
+    "placeName": "长安（今陕西西安）",
+    "lat": 34.27,
+    "lon": 108.95,
+    "approx": true
+   },
+   "trajectory": {
+    "order": 6,
+    "prevActId": "lishangyin-05"
+   },
+   "questions": [
+    {
+     "questionId": "q-lishangyin-06-1",
+     "type": "single",
+     "stem": "“春蚕到死丝方尽，蜡炬成灰泪始干”的表达特点是？",
+     "options": [
+      {
+       "key": "A",
+       "text": "直说思念不止，不用比喻"
+      },
+      {
+       "key": "B",
+       "text": "以蚕丝、烛泪两个物象写至死不已之情，“丝”兼谐“思”"
+      },
+      {
+       "key": "C",
+       "text": "描写养蚕与点烛的生活"
+      },
+      {
+       "key": "D",
+       "text": "以夸张写时间之长"
+      }
+     ],
+     "answer": "B",
+     "analysis": "物尽而情不尽，双关而意更深，故为千古名句。",
+     "source": "改编",
+     "sourceNote": "改编自公开高中语文试题",
+     "maxScore": 10
+    },
+    {
+     "questionId": "q-lishangyin-06-2",
+     "type": "judge",
+     "stem": "“晓镜但愁云鬓改，夜吟应觉月光寒”从对方着笔，设想其晨夜情状。",
+     "options": [
+      {
+       "key": "T",
+       "text": "正确"
+      },
+      {
+       "key": "F",
+       "text": "错误"
+      }
+     ],
+     "answer": "T",
+     "analysis": "由己之思转写彼之愁，是所谓“对面着笔”，情更深曲。",
+     "source": "自编",
+     "sourceNote": "编者编写",
+     "maxScore": 10
+    }
+   ]
+  }
+ ]
 }

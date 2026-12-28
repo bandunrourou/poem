@@ -1,6 +1,6 @@
 // 诗云 · Service Worker：让页面可「安装为应用」并在离线时仍能开卷
 // 策略：同源 GET 一律「网络优先 + 缓存兜底」，后端 API 与跨域请求直连不缓存。
-const CACHE = 'shiyun-shell-v2';
+const CACHE = 'shiyun-shell-v9';
 
 const SHELL = [
   './',
@@ -66,3 +66,10 @@ self.addEventListener('fetch', (e) => {
       )
   );
 });
+
+
+
+
+
+
+
