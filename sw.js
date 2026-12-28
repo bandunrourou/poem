@@ -12,6 +12,7 @@ const SHELL = [
   './src/storage.js',
   './src/localverify.js',
   './src/mapview.js',
+  './src/speech.js',
   './assets/cover.svg',
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',

@@ -2,6 +2,7 @@
 import { createApi } from './api.js';
 import { createStorage } from './storage.js';
 import { createMapView } from './mapview.js';
+import { isSpeechSupported, toggleSpeech, stop as stopSpeech, isSpeaking } from './speech.js';
 
 const api = createApi();
 const storage = createStorage();
@@ -82,6 +83,7 @@ function topbar(title, extraBtn) {
 }
 
 function bindCommon() {
+  stopSpeech(); // 换屏即停读，避免旧幕继续朗读
   const homeBtn = app.querySelector('[data-act="home"]');
   if (homeBtn) homeBtn.addEventListener('click', renderHomeCover);
   const guideBtn = app.querySelector('[data-act="guide"]');
@@ -481,6 +483,36 @@ async function enterAct() {
   renderAct();
 }
 
+// ---------- 幕卷页 ----------
+// 朗读按钮的抽象线描图标：喇叭（静读）/ 喇叭＋双竖线（朗读中，可点击停读）
+const ICON_SPEAK = '<svg viewBox="0 0 24 24" aria-hidden="true">'
+  + '<path d="M11 4.8 6.9 8.4H4v7.2h2.9L11 19.2z"/>'
+  + '<path class="wv w1" d="M14.7 9.2c1 .9 1 4.7 0 5.6"/>'
+  + '<path class="wv w2" d="M17.5 6.8c2 1.8 2 8.6 0 10.4"/>'
+  + '</svg>';
+const ICON_SPEAKING = '<svg viewBox="0 0 24 24" aria-hidden="true">'
+  + '<path d="M11 4.8 6.9 8.4H4v7.2h2.9L11 19.2z"/>'
+  + '<path d="M14.9 9.4v5.2"/>'
+  + '<path d="M18.3 9.4v5.2"/>'
+  + '</svg>';
+
+function applySpeakState(on) {
+  const btn = app.querySelector('#speak-btn');
+  if (!btn) return;
+  btn.classList.toggle('speaking', !!on);
+  btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  btn.title = on ? '停止朗读' : '朗读本诗';
+  btn.setAttribute('aria-label', btn.title);
+  btn.innerHTML = on ? ICON_SPEAKING : ICON_SPEAK;
+}
+
+function toggleActSpeech() {
+  const d = state.detail;
+  if (!d) return;
+  toggleSpeech(d.poemText || [], { title: d.title, onState: applySpeakState });
+  applySpeakState(isSpeaking());
+}
+
 function renderAct() {
   state.screen = 'act';
   const d = state.detail;
@@ -501,7 +533,11 @@ function renderAct() {
     + '</div>'
     + '<div class="text-panel">'
     + '<div class="act-title">' + esc(d.title) + ' <span class="by">' + esc(d.author) + '</span></div>'
-    + '<div class="poem">' + poem + '</div>'
+    + '<div class="poem-wrap"><div class="poem">' + poem + '</div>'
+    + (isSpeechSupported()
+      ? '<button class="speak-btn" id="speak-btn" data-act="speak" title="朗读本诗" aria-label="朗读本诗" aria-pressed="false">' + ICON_SPEAK + '</button>'
+      : '')
+    + '</div>'
     + '<div class="act-tabs">'
     + '<button class="act-tab' + (state.actTab === 'background' ? ' active' : '') + '" data-tab="background">背景</button>'
     + '<button class="act-tab' + (state.actTab === 'appreciation' ? ' active' : '') + '" data-tab="appreciation">讲解</button>'
@@ -537,6 +573,7 @@ function bindActEvents() {
     if (a === 'unlock') btn.addEventListener('click', () => { state.unlocked = true; renderAct(); });
     else if (a === 'recite') btn.addEventListener('click', () => renderRecite());
     else if (a === 'quiz') btn.addEventListener('click', () => renderQuiz());
+    else if (a === 'speak') btn.addEventListener('click', () => toggleActSpeech());
   });
   app.querySelectorAll('.act-tab').forEach(btn => {
     btn.addEventListener('click', () => {
