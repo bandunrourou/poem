@@ -142,20 +142,16 @@ if (overlay) {
   check('引导可关闭', !document.getElementById('guide-overlay'));
 }
 
-// 卷首一 → 卷首二（玩法介绍独立页，已去掉首卷篇目）
-const toHow = appEl.querySelector('[data-act="to-how"]');
-if (toHow) toHow.click();
-check('卷首二独立页含玩法介绍与新手引导',
-  appEl.innerHTML.includes('卷首二') && appEl.innerHTML.includes('展卷读诗')
-  && appEl.innerHTML.includes('背诵默写') && appEl.innerHTML.includes('阅读理解')
-  && appEl.innerHTML.includes('评分结业') && appEl.innerHTML.includes('新手引导'));
-check('卷首二已去掉首卷篇目', !appEl.innerHTML.includes('首卷篇目'));
-
-// 卷首二 → 卷首三（时代选择 + 诗人名片）
-const toBook = appEl.querySelector('[data-act="start"]');
+// 卷首一 → 卷首二（择时代与诗人，原来的玩法介绍页已移除）
+check('卷首一只留展卷与续卷，没有玩法介绍入口',
+  !html.includes('data-act="to-how"') && !html.includes('玩法介绍'));
+check('卷首一页码标为 1 / 2', html.includes('卷首一 · 1 / 2'));
+const toBook = appEl.querySelector('[data-act="page-next"]');
+check('卷首一页脚有下一页入口', !!toBook);
 if (toBook) toBook.click();
-check('卷首三含时代选择行', appEl.innerHTML.includes('era-bar')
+check('卷首二含时代选择行', appEl.innerHTML.includes('era-bar')
   && ['先秦', '秦汉', '魏晋', '隋唐', '宋元', '明清'].every(t => appEl.innerHTML.includes(t)));
+check('卷首二页码标为 2 / 2', appEl.innerHTML.includes('卷首二 · 2 / 2'));
 check('隋唐默认显示李白名片与展卷按钮', appEl.innerHTML.includes('李白') && !!appEl.querySelector('[data-act="start"]'));
 
 // 切换时代 → 显示该时期诗人名片
@@ -187,20 +183,14 @@ if (worksOv) {
 const wheel = (dy) => appEl.dispatch('wheel', { deltaY: dy, preventDefault() {} });
 await new Promise(r => setTimeout(r, 700));
 wheel(-120);
-check('滚轮向上从卷首三回到卷首二', appEl.innerHTML.includes('卷首二') && appEl.innerHTML.includes('玩法介绍'));
-await new Promise(r => setTimeout(r, 700));
-wheel(-120);
 check('滚轮向上从卷首二回到卷首一', appEl.innerHTML.includes('卷首一') && appEl.innerHTML.includes('cover-hero'));
 await new Promise(r => setTimeout(r, 700));
 wheel(120);
-check('滚轮向下从卷首一到卷首二', appEl.innerHTML.includes('卷首二') && appEl.innerHTML.includes('how-grid'));
-await new Promise(r => setTimeout(r, 700));
-wheel(120);
-check('滚轮向下从卷首二到卷首三', appEl.innerHTML.includes('卷首三') && appEl.innerHTML.includes('era-bar'));
+check('滚轮向下从卷首一到卷首二', appEl.innerHTML.includes('卷首二') && appEl.innerHTML.includes('era-bar'));
 
 // 已点亮的幕：按左上角序号回看（只读浏览），可返回当前进度
 const openLibai = appEl.querySelector('[data-act="start"][data-poetid="libai"]');
-check('卷首三可展卷李白', !!openLibai);
+check('卷首二可展卷李白', !!openLibai);
 if (openLibai) openLibai.click();
 await new Promise(r => setTimeout(r, 600));
 check('进度点标出已点亮的幕（可点序号）',

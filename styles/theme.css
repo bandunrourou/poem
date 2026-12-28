@@ -90,27 +90,6 @@ body {
 .cover-actions .btn { margin-right: 0; }
 .cover-foot { position: absolute; right: 24px; bottom: 16px; z-index: 2; font-size: clamp(10px, 1.35vh, 12px); letter-spacing: 3px; color: var(--ink-soft); background: rgba(246,241,231,0.72); padding: 4px 12px; border-radius: 20px; }
 
-/* 卷首二 · 玩法介绍 */
-.home-how { padding: 0; }
-.home-how-inner { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: clamp(8px, 1.8vh, 18px); padding: clamp(8px, 2vh, 24px) clamp(14px, 2.5vw, 32px); }
-.home-section { padding: 0; }
-.sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line); padding-bottom: clamp(4px, 0.8vh, 10px); margin-bottom: clamp(8px, 1.3vh, 16px); }
-.sec-head h2 { font-size: clamp(16px, 2.3vh, 20px); letter-spacing: 3px; margin: 0; }
-.sec-head span { font-size: clamp(11px, 1.45vh, 13px); color: var(--muted); }
-.how-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(7px, 1.2vh, 14px); }
-.how-card { background: #fffdf8; border: 1px solid var(--line); border-radius: 8px; padding: clamp(9px, 1.6vh, 18px); }
-.how-head { display: flex; align-items: center; justify-content: space-between; }
-.how-no { color: var(--gold); font-size: clamp(11px, 1.45vh, 13px); letter-spacing: 2px; }
-.how-mark { width: clamp(24px, 3.8vh, 34px); height: clamp(24px, 3.8vh, 34px); border-radius: 50%; border: 1px solid var(--cinnabar); color: var(--cinnabar); display: inline-flex; align-items: center; justify-content: center; font-size: clamp(14px, 2.1vh, 18px); }
-.how-card h3 { font-size: clamp(14px, 2vh, 17px); letter-spacing: 2px; margin: clamp(6px, 1vh, 12px) 0 clamp(4px, 0.7vh, 8px); }
-.how-card p { margin: 0; font-size: clamp(11.5px, 1.55vh, 13.5px); line-height: 1.65; color: var(--ink-soft); }
-.feature-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(6px, 1vh, 12px); margin-top: clamp(6px, 1vh, 12px); }
-.feature { display: flex; align-items: baseline; gap: 7px; padding: clamp(6px, 1vh, 12px) clamp(9px, 1.2vw, 14px); background: rgba(239,231,214,0.55); border-radius: 6px; font-size: clamp(11px, 1.45vh, 13px); line-height: 1.55; color: var(--ink-soft); }
-.feature b { color: var(--ink); white-space: nowrap; }
-.feature-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--cinnabar); flex: none; }
-.guide-list { margin: 0 0 4px; padding-left: 20px; color: var(--ink-soft); font-size: clamp(12px, 1.6vh, 14px); line-height: 1.75; }
-.guide-teaser .actions { padding-top: clamp(6px, 1vh, 12px); }
-.home-foot { flex: none; text-align: center; color: var(--muted); font-size: 11px; letter-spacing: 1px; padding: 2px 0 6px; }
 
 /* 卷首三 · 时代选择与诗人名片 */
 .poem-book { gap: clamp(5px, 0.9vh, 10px); }
@@ -284,7 +263,7 @@ body {
 
 /* 窄屏 / 矮屏适配：保持左右分栏与无滚动 */
 @media (max-width: 860px) {
-  .how-grid, .feature-row, .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cover-foot { display: none; }
   .act-layout { grid-template-columns: 42% 1fr; gap: 10px; }
   .tb-mid { display: none; }
@@ -293,7 +272,6 @@ body {
   .topbar { flex-wrap: wrap; gap: 6px; }
   .cover-veil { background: linear-gradient(180deg, rgba(246,241,231,0.94) 0%, rgba(246,241,231,0.85) 60%, rgba(246,241,231,0.35) 100%); }
   .cover-title-main { font-size: 42px; letter-spacing: 8px; }
-  .how-grid, .feature-row { grid-template-columns: 1fr; }
   .act-layout { grid-template-columns: 38% 1fr; }
   .era-tab { letter-spacing: 1px; }
 }
@@ -301,8 +279,6 @@ body {
   .cover-content { padding: 12px 24px; }
   .cover-tagline { margin: 8px 0 2px; }
   .cover-actions { margin-top: 12px; }
-  .home-foot { display: none; }
-  .guide-list { line-height: 1.55; }
   .poem { padding: 6px 10px; margin: 5px 0; }
   .poem-wrap .poem { padding-right: 38px; margin: 5px 0; }
   .speak-btn { width: 24px; height: 24px; top: 5px; right: 6px; }

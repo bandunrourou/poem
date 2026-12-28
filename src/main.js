@@ -7,7 +7,7 @@ import { isSpeechSupported, toggleSpeech, stop as stopSpeech, isSpeaking, setRat
 const api = createApi();
 const storage = createStorage();
 const app = document.getElementById('app');
-// 当前诗卷：由卷首三名片传入，展卷时切换
+// 当前诗卷：由卷首二名片传入，展卷时切换
 let POET_ID = 'libai';
 
 const state = {
@@ -133,13 +133,11 @@ function bindCommon() {
   if (bookBtn) bookBtn.addEventListener('click', renderPoemBook);
   const prevBtn = app.querySelector('[data-act="page-prev"]');
   if (prevBtn) prevBtn.addEventListener('click', () => {
-    if (state.screen === 'home-how') renderHomeCover();
-    else if (state.screen === 'poem-book') renderHomeHow();
+    if (state.screen === 'poem-book') renderHomeCover();
   });
   const nextBtn = app.querySelector('[data-act="page-next"]');
   if (nextBtn) nextBtn.addEventListener('click', () => {
-    if (state.screen === 'home-cover') renderHomeHow();
-    else if (state.screen === 'home-how') renderPoemBook();
+    if (state.screen === 'home-cover') renderPoemBook();
   });
 }
 
@@ -151,12 +149,12 @@ function pageNav(label, index, total) {
     + '</div>';
 }
 
-// 卷首三页支持鼠标滚轮前后切换（仅卷首页生效，不干扰幕卷舆图缩放）
+// 卷首两页支持鼠标滚轮前后切换（仅卷首页生效，不干扰幕卷舆图缩放）
 let wheelLock = 0;
 let wheelAccum = 0;
 function bindPageWheel() {
-  const pages = ['home-cover', 'home-how', 'poem-book'];
-  const renderers = [renderHomeCover, renderHomeHow, renderPoemBook];
+  const pages = ['home-cover', 'poem-book'];
+  const renderers = [renderHomeCover, renderPoemBook];
   app.addEventListener('wheel', (e) => {
     if (state.guideOpen || state.worksOpen) return;
     const idx = pages.indexOf(state.screen);
@@ -183,19 +181,12 @@ function bindPageWheel() {
   }, { passive: false });
 }
 
-// ---------- 卷首页（封面 / 玩法介绍 / 新手引导） ----------
-const HOW_STEPS = [
-  { no: '01', mark: '读', title: '展卷读诗', desc: '按诗人行年次第展开每一幕。左览隋唐舆图与各城邑名称，定位创作地；右读诗全文、背景、讲解与注释。' },
-  { no: '02', mark: '诵', title: '背诵默写', desc: '键盘默写或语音朗读，标点可省。系统逐句比对，音近字与少量错字宽容放行，并可反复重背。' },
-  { no: '03', mark: '悟', title: '阅读理解', desc: '单选与判断题考察诗意、意象与背景，提交后即刻呈现正确答案与解析。' },
-  { no: '04', mark: '评', title: '评分结业', desc: '背诵与阅读按权重合成单幕得分，附卷末钩沉；每完成一首诗即点亮舆图上一座城市，三幕读毕可查看总评。' }
-];
-
+// ---------- 卷首页（封面 / 择诗人） ----------
 const GUIDE_PAGES = [
   {
     kicker: '引导 1 / 3 · 卷首',
     title: '从一叶诗卷开始',
-    body: '《诗云》卷首分三页：卷首一为封面，卷首二为玩法介绍，卷首三可选择时代与诗人名片。首期开放隋唐·李白，按创作年代排列 3 幕诗境；点「展卷」即可从第一幕开始，已有进度时可点「续卷」。',
+    body: '《诗云》卷首分两页：卷首一为封面，卷首二可选择时代与诗人名片。首期开放隋唐·李白，按创作年代排列 3 幕诗境；点「展卷」即可从第一幕开始，已有进度时可点「续卷」。',
     tips: ['阅读幕卷时，可先通读背景与讲解，再点「开始挑战」', '舆图显示隋唐各城邑名称，支持拖拽平移、滚轮缩放；悬停点位可看今地名', '完成一幕挑战即点亮对应城市（朱砂实点配赭金光晕），已点亮城市间以实线相连']
   },
   {
@@ -221,8 +212,7 @@ function renderHomeCover() {
   const resumed = hasProgress();
 
   const cta = '<button class="btn btn-primary btn-lg" data-act="start">展卷启程</button>'
-    + (resumed ? '<button class="btn btn-lg" data-act="resume">续卷 · 第 ' + resumeNo + ' 幕</button>' : '')
-    + '<button class="btn btn-lg" data-act="to-how">玩法介绍</button>';
+    + (resumed ? '<button class="btn btn-lg" data-act="resume">续卷 · 第 ' + resumeNo + ' 幕</button>' : '');
 
   app.innerHTML = topbar('')
     + '<div class="screen home-cover">'
@@ -238,58 +228,15 @@ function renderHomeCover() {
     + '</div>'
     + '<div class="cover-foot">展卷读诗 · 背诵以记 · 答题以悟 · 循迹九州</div>'
     + '</section>'
-    + pageNav('卷首一', 1, 3)
+    + pageNav('卷首一', 1, 2)
     + '</div>';
 
   bindCommon();
   app.querySelectorAll('[data-act]').forEach(btn => {
     const act = btn.getAttribute('data-act');
     if (act === 'start') btn.addEventListener('click', renderPoemBook);
-    else if (act === 'to-how') btn.addEventListener('click', renderHomeHow);
     else if (act === 'resume') btn.addEventListener('click', () => startPoet(resumeNo - 1));
   });
-}
-
-// ---------- 卷首二：玩法介绍与新手引导（独立一页，无篇目预览） ----------
-function renderHomeHow() {
-  state.screen = 'home-how';
-  const steps = HOW_STEPS.map(s =>
-    '<div class="how-card"><div class="how-head"><span class="how-no">' + s.no + '</span>'
-    + '<span class="how-mark">' + s.mark + '</span></div>'
-    + '<h3>' + s.title + '</h3><p>' + esc(s.desc) + '</p></div>'
-  ).join('');
-
-  const features = [
-    { t: '循年游踪', d: '隋唐舆图显示各城邑名称，完成一幕即点亮一座城市，诗与地相互印证。' },
-    { t: '音近容错', d: '逐句反馈正确率与错字提示，背诵更从容。' },
-    { t: '离线可玩', d: '在线走服务端判分，离线自动切换本地同源校验。' }
-  ].map(f => '<div class="feature"><span class="feature-dot"></span><b>' + f.t + '</b><span>' + f.d + '</span></div>').join('');
-
-  app.innerHTML = topbar('')
-    + '<div class="screen home-how">'
-    + '<div class="home-how-inner">'
-    + '<section class="home-section">'
-    + '<div class="sec-head"><h2>玩法介绍</h2><span>一幕四境，循序而进</span></div>'
-    + '<div class="how-grid">' + steps + '</div>'
-    + '<div class="feature-row">' + features + '</div>'
-    + '</section>'
-    + '<section class="home-section guide-teaser">'
-    + '<div class="sec-head"><h2>新手引导</h2><span>三步上手</span></div>'
-    + '<ol class="guide-list">'
-    + '<li>点「展卷启程」，在卷首三选择时代与诗人，进入按年代编排的第一幕，先看舆图与诗篇讲解。</li>'
-    + '<li>点「开始挑战」，教材必背篇目依次完成背诵（键盘或语音）与阅读理解；其余篇目直接进入阅读理解。</li>'
-    + '<li>查看单幕评分与卷末钩沉，继续下一幕；进度自动保存，随时可以续卷。</li>'
-    + '</ol>'
-    + '<div class="actions"><button class="btn btn-primary" data-act="start">去择诗人</button></div>'
-    + '</section>'
-    + '</div>'
-    + '<footer class="home-foot">诗原文据《全唐诗》通行本（公版）· 地图仅绘自然地理与城邑点位</footer>'
-    + pageNav('卷首二', 2, 3)
-    + '</div>';
-
-  bindCommon();
-  const startBtn = app.querySelector('[data-act="start"]');
-  if (startBtn) startBtn.addEventListener('click', renderPoemBook);
 }
 
 function showGuide(step) {
@@ -416,7 +363,7 @@ function renderGuide() {
   });
 }
 
-// ---------- 卷首三：择时代与诗人名片（独立一页） ----------
+// ---------- 卷首二：择时代与诗人名片（独立一页） ----------
 function renderPoemBook() {
   state.screen = 'poem-book';
   const eras = (state.eraCatalog && state.eraCatalog.eras) || [];
@@ -463,7 +410,7 @@ function renderPoemBook() {
     + eraNote
     + '<div class="book-stat">全站已点亮 <b>' + stat.lit + '</b> / ' + stat.total + ' 幕 · 收录诗人 <b>' + stat.poets + '</b> 位</div>'
     + '<div class="cards">' + cards + '</div>'
-    + pageNav('卷首三', 3, 3)
+    + pageNav('卷首二', 2, 2)
     + '</div>';
   bindCommon();
   app.querySelectorAll('[data-act]').forEach(btn => {
