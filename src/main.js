@@ -229,8 +229,7 @@ function renderHomeHow() {
     + '<li>点「开始挑战」，依次完成背诵（键盘或语音）与阅读理解（单选、判断）。</li>'
     + '<li>查看单幕评分与卷末钩沉，继续下一幕；进度自动保存，随时可以续卷。</li>'
     + '</ol>'
-    + '<div class="actions"><button class="btn" data-act="guide">查看详细上手引导</button>'
-    + '<button class="btn btn-primary" data-act="start">去择诗人</button></div>'
+    + '<div class="actions"><button class="btn btn-primary" data-act="start">去择诗人</button></div>'
     + '</section>'
     + '</div>'
     + '<footer class="home-foot">诗原文据《全唐诗》通行本（公版）· 地图仅绘自然地理与城邑点位</footer>'
@@ -402,9 +401,6 @@ function renderPoemBook() {
       + (w.works.length ? '<button class="btn btn-ghost" data-act="works" data-poet="' + esc(p.name) + '">名作一览</button>' : '')
       + '</div></div>';
   }
-  const hasAvail = list.some(p => p.status === 'available' && p.poetId === POET_ID);
-  const eraHint = hasAvail ? '' : '<div class="era-hint">该时期诗人名片已录入，诗卷正在筹备中；首期已开放「隋唐 · 李白」，可切回隋唐展卷。</div>';
-
   let resume = '';
   if (state.save && state.save.acts && state.save.acts.some(a => a.cleared || a.reciteBest)) {
     const lastAct = state.save.currentActNo || 1;
@@ -418,9 +414,7 @@ function renderPoemBook() {
     + '<div class="era-bar" role="tablist" aria-label="选择时代">' + eraTabs + '</div>'
     + eraNote
     + '<div class="cards">' + cards + '</div>'
-    + eraHint
     + resume
-    + '<div class="actions"><button class="btn btn-ghost" data-act="home">返回卷首页</button></div>'
     + pageNav('卷首三', 3, 3)
     + '</div>';
   bindCommon();

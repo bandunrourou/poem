@@ -53,7 +53,7 @@ python -m http.server 8080 --bind 127.0.0.1
 # 浏览器访问 http://127.0.0.1:8080/
 ```
 
-Windows 下也可双击 `启动游戏.bat`：会自动拉起静态服务并以**应用模式**（`--app=`，无地址栏/工具栏）打开 Chrome 或 Edge。
+Windows 下也可双击 `启动游戏.bat`：会自动拉起静态服务并以**应用模式全屏**（`--app=` + `--start-fullscreen`，无地址栏、无工具栏、无标题栏与窗口图标）打开 Chrome 或 Edge；`F11` 可切回窗口模式，`Alt+F4` 退出。
 
 后端（仓颉）源码位于本地工程的 `server/` 目录，**不随本仓库发布**。启动后端后，从 `127.0.0.1`/`localhost` 打开页面会自动探测 `http://127.0.0.1:18080`：可达即**在线**（走后端判分），不可达即**离线模式**（`src/localverify.js` 本地判分，规则与后端同源，`tests/frontend_test.mjs` 验证一致性）。从 Pages 打开默认**不探测**本机后端（HTTPS 访问本机 HTTP 会被混合内容拦截），确有需要可用 `window.SHIYUN_API_BASE` 显式指定。
 
