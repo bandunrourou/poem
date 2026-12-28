@@ -154,8 +154,11 @@ export function createApi() {
     },
 
     async score(poetId, actId, reciteAccuracy, quizDetail) {
-      const on = await tryOnline(() => post('/api/v1/acts/' + actId + '/score', { poetId, actId, reciteAccuracy, quizDetail }));
-      if (on.ok) return on.data;
+      // 仅按阅读计分（教材非必背作品，reciteAccuracy 为 null）时离线计分，避免后端按背诵权重折算
+      if (reciteAccuracy !== null) {
+        const on = await tryOnline(() => post('/api/v1/acts/' + actId + '/score', { poetId, actId, reciteAccuracy, quizDetail }));
+        if (on.ok) return on.data;
+      }
       const pack = await loadPack(poetId);
       const tol = await loadTol();
       const a = pack.acts.find(x => x.actId === actId);

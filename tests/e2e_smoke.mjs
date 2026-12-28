@@ -134,7 +134,7 @@ check('卷首二已去掉首卷篇目', !appEl.innerHTML.includes('首卷篇目'
 const toBook = appEl.querySelector('[data-act="start"]');
 if (toBook) toBook.click();
 check('卷首三含时代选择行', appEl.innerHTML.includes('era-bar')
-  && ['上古', '商周', '先秦', '秦汉', '魏晋', '隋唐', '宋元', '明清'].every(t => appEl.innerHTML.includes(t)));
+  && ['先秦', '秦汉', '魏晋', '隋唐', '宋元', '明清'].every(t => appEl.innerHTML.includes(t)));
 check('隋唐默认显示李白名片与展卷按钮', appEl.innerHTML.includes('李白') && !!appEl.querySelector('[data-act="start"]'));
 
 // 切换时代 → 显示该时期诗人名片

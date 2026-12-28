@@ -22,6 +22,14 @@ function loadGeo() {
   return geoCache;
 }
 
+// 舆图只标古地名，去掉“（今××）”一类的今地备注
+export function plainName(name) {
+  return String(name == null ? '' : name)
+    .replace(/（今[^）]*）/g, '')
+    .replace(/\(今[^)]*\)/g, '')
+    .trim();
+}
+
 export function project(lon, lat) {
   const rad = Math.PI / 180;
   const rho = PROJ.F / Math.pow(Math.tan(Math.PI / 4 + (lat * rad) / 2), PROJ.n);
@@ -75,29 +83,107 @@ export async function createMapView(container) {
   }
 
   // 避让式标注：优先放置高优先级地名，避免文字重叠
-  function placeLabel(parent, cx, cy, text, size, color, bold, boxes, minX, minY, maxX, maxY) {
+  function placeLabel(parent, cx, cy, text, size, color, bold, boxes, minX, minY, maxX, maxY, pad, force, skip) {
     const w = text.length * size * 1.14 + size * 0.8;
     const h = size * 1.42;
-    const off = size * 0.7;
+    const off = size * 0.7 + (pad || 0);
+    const vpad = (pad || 0) * 0.6;
     const candidates = [
       { x: cx + off, y: cy + size * 0.34, anchor: 'start', bx: cx + off * 0.8 },
       { x: cx - off, y: cy + size * 0.34, anchor: 'end', bx: cx - off * 0.8 - w },
-      { x: cx, y: cy - size * 0.65, anchor: 'middle', bx: cx - w / 2 },
-      { x: cx, y: cy + size * 1.3, anchor: 'middle', bx: cx - w / 2 }
+      { x: cx, y: cy - size * 0.65 - vpad, anchor: 'middle', bx: cx - w / 2 },
+      { x: cx, y: cy + size * 1.3 + vpad, anchor: 'middle', bx: cx - w / 2 },
+      { x: cx + off * 0.9, y: cy - size * 0.5 - vpad * 0.6, anchor: 'start', bx: cx + off * 0.8 },
+      { x: cx - off * 0.9, y: cy - size * 0.5 - vpad * 0.6, anchor: 'end', bx: cx - off * 0.8 - w },
+      { x: cx + off * 0.9, y: cy + size * 1.15 + vpad * 0.6, anchor: 'start', bx: cx + off * 0.8 },
+      { x: cx - off * 0.9, y: cy + size * 1.15 + vpad * 0.6, anchor: 'end', bx: cx - off * 0.8 - w }
     ];
-    for (const c of candidates) {
-      const box = { x: c.bx, y: c.y - size, w, h };
-      if (box.x < minX || box.x + box.w > maxX || box.y < minY || box.y + box.h > maxY) continue;
-      const hit = boxes.some(b =>
-        box.x < b.x + b.w + size * 0.3 && box.x + box.w + size * 0.3 > b.x &&
-        box.y < b.y + b.h + size * 0.2 && box.y + box.h + size * 0.2 > b.y
-      );
-      if (!hit) {
-        boxes.push(box);
-        return addText(parent, text, c.x, c.y, size, color, bold, c.anchor);
+    const tryPlace = (cands) => {
+      for (const c of cands) {
+        const box = { x: c.bx, y: c.y - size, w, h };
+        if (box.x < minX || box.x + box.w > maxX || box.y < minY || box.y + box.h > maxY) continue;
+        const hit = boxes.some(b => b !== skip &&
+          box.x < b.x + b.w + size * 0.3 && box.x + box.w + size * 0.3 > b.x &&
+          box.y < b.y + b.h + size * 0.2 && box.y + box.h + size * 0.2 > b.y
+        );
+        if (!hit) {
+          boxes.push(box);
+          return addText(parent, text, c.x, c.y, size, color, bold, c.anchor);
+        }
       }
+      return null;
+    };
+    const near = tryPlace(candidates);
+    if (near) return near;
+    // 一圈放不下（如长安/渭城/辋川这类相近点位错开后仍挤）：再向外放一圈，宁可远一点也不丢地名
+    const far = candidates.map(c => {
+      const x = c.x + (c.x - cx) * 0.85;
+      const y = c.y + (c.y - cy) * 0.85;
+      const bx = c.anchor === 'middle' ? x - w / 2 : (c.anchor === 'start' ? x : x - w);
+      return { x, y, anchor: c.anchor, bx };
+    });
+    const wider = tryPlace(far);
+    if (wider) return wider;
+    // 诗境合一点位：实在挤不下时仍在地点上方标出，避免点名缺失；其他城邑宁可省略
+    if (!force) return null;
+    const c0 = candidates[2];
+    boxes.push({ x: c0.bx, y: c0.y - size, w, h });
+    return addText(parent, text, c0.x, c0.y - size * 0.4, size, color, bold, c0.anchor);
+  }
+
+  // 轻微错开：不同地名在舆图上挤成一团（默认缩放下相距约十来个像素）时，
+  // 沿连线方向把点位推开到最小间距，圆点、光晕与"1/6/9"字样不再互压。
+  // 位移有上限，只做“轻微错开”，不改变各处的大致地理关系。
+  // 当前 viewBox 下「一个屏幕像素 = 多少个图内单位」，用于把错开幅度换算成屏幕视觉大小
+  function unitsPerPixel() {
+    try {
+      const rect = svg && svg.getBoundingClientRect ? svg.getBoundingClientRect() : null;
+      if (rect && rect.width > 60) return vb.w / rect.width;
+    } catch (e) { /* 无 DOM 度量时退回 1:1 */ }
+    return 1;
+  }
+
+  function separateSites(groups, s, radii, k) {
+    if (!groups || groups.length < 2) return;
+    const scale = k > 0 ? k : 1;      // 每个屏幕像素对应的图内单位，保证错开幅度在任何缩放下都“轻微且可见”
+    const maxShift = 9 * scale;
+    const home = groups.map(g => ({ x: g.x, y: g.y }));
+    // 目标间距：两圆点外径之和，且不小于 18 个屏幕像素（相当于两个 8px 半径的圆点仍留 2px 空隙）
+    const gapOf = (i, j) => Math.max(18 * scale,
+      (radii[i] || 6.8 * s) + (radii[j] || 6.8 * s) + 1.2 * s);
+    const clamp = (g, i) => {
+      const dx = g.x - home[i].x, dy = g.y - home[i].y;
+      const d = Math.hypot(dx, dy);
+      if (d > maxShift) {
+        g.x = home[i].x + (dx / d) * maxShift;
+        g.y = home[i].y + (dy / d) * maxShift;
+      }
+      g.x = Math.max(4 * s, Math.min(MAP_W - 4 * s, g.x));
+      g.y = Math.max(4 * s, Math.min(MAP_H - 4 * s, g.y));
+    };
+    for (let pass = 0; pass < 6; pass++) {
+      let moved = false;
+      for (let i = 0; i < groups.length; i++) {
+        for (let j = i + 1; j < groups.length; j++) {
+          const A = groups[i], B = groups[j];
+          const minGap = gapOf(i, j);
+          let dx = B.x - A.x, dy = B.y - A.y;
+          let d = Math.hypot(dx, dy);
+          if (d >= minGap) continue;
+          if (d < 0.01) { // 投影后完全重合的不同地名：按序号取一个固定方向，避免除零
+            const ang = (i * 2.399963 + j * 0.7) % (Math.PI * 2);
+            dx = Math.cos(ang); dy = Math.sin(ang); d = 1;
+          }
+          const need = (minGap - d) / 2 + 0.05;
+          const ux = dx / d, uy = dy / d;
+          A.x -= ux * need; A.y -= uy * need;
+          B.x += ux * need; B.y += uy * need;
+          clamp(A, i); clamp(B, j);
+          moved = true;
+        }
+      }
+      if (!moved) break;
     }
-    return null;
   }
 
   function renderOverlay() {
@@ -107,53 +193,138 @@ export async function createMapView(container) {
     const s = Math.max(0.55, Math.min(1.5, vb.w / BASE_W)); // 随缩放调节标注尺寸，放大后显示更多城名
     const minX = vb.x, minY = vb.y, maxX = vb.x + vb.w, maxY = vb.y + vb.h;
     overlay.innerHTML = '';
-    const pts = acts.map(a => project(a.lon, a.lat));
+    const rawPts = acts.map(a => project(a.lon, a.lat));
     const boxes = [];
 
-    // 游踪线：两城均已点亮则为朱砂实线，否则青绿虚线
+    // 诗境城市：坐标重合（同一城邑）的多幕合并为一个点位，圆点内以“1/6/9”小字列出幕次
+    const groups = [];
+    acts.forEach((a, i) => {
+      const p = rawPts[i];
+      const nm = plainName(a.placeName) || plainName(a.title);
+      // 归属判定：投影距离 3px 以内视为同一城邑（容许同城坐标的细微差异）
+      let grp = groups.find(g => Math.hypot(g.x - p.x, g.y - p.y) < 3);
+      if (!grp) { grp = { x: p.x, y: p.y, names: [], items: [] }; groups.push(grp); }
+      grp.names.push(nm);
+      grp.items.push({ a, i });
+    });
+    // 不同地名却挤在一处（如王维的长安/渭城/辋川）时轻微错开，圆点与光晕不再互压
+    const radii = groups.map(g => {
+      const multi = g.items.length > 1;
+      const anyLit = g.items.some(it => cleared.has(it.a.actNo));
+      const isCur = g.items.some(it => it.i === currentIndex);
+      if (multi) return 11.5 * Math.max(1, s);       // “1/6/9”字样的合一点位
+      return (anyLit ? 10 : (isCur ? 13 : 6.8)) * s;  // 含光晕外径的估算
+    });
+    separateSites(groups, s, radii, unitsPerPixel());
+    const groupOf = new Map();
+    groups.forEach(g => g.items.forEach(it => groupOf.set(it.i, g)));
+    const pts = acts.map((a, i) => {
+      const g = groupOf.get(i);
+      return g ? { x: g.x, y: g.y } : rawPts[i];
+    });
+
+    // 游踪线：两城均已点亮则为朱砂虚线，否则青绿虚线
     for (let i = 0; i < acts.length - 1; i++) {
       const a = pts[i], b = pts[i + 1];
       const done = cleared.has(acts[i].actNo) && cleared.has(acts[i + 1].actNo);
       overlay.appendChild(el('line', {
         x1: a.x, y1: a.y, x2: b.x, y2: b.y,
         stroke: done ? CINNABAR : TEAL,
-        'stroke-width': (done ? 3.2 : 1.8) * s,
-        'stroke-dasharray': done ? '0' : (7 * s + ' ' + 5 * s),
+        'stroke-width': (done ? 2.6 : 1.8) * s,
+        'stroke-dasharray': done ? (6 * s + ' ' + 4.5 * s) : (7 * s + ' ' + 5 * s),
         'stroke-linecap': 'round', opacity: done ? 0.85 : 0.5
       }));
     }
-
-    // 诗境城市：完成挑战即点亮（朱砂实点 + 赭金光晕），未点亮为空心待挑战
-    acts.forEach((a, i) => {
-      const p = pts[i];
-      const lit = cleared.has(a.actNo);
-      const isCur = i === currentIndex;
-      const g = el('g', { class: 'poem-site' + (lit ? ' lit' : '') + (isCur ? ' current' : '') });
-      const tip = '第 ' + a.actNo + ' 幕《' + a.title + '》· ' + (a.placeName || '') + (lit ? '（已点亮）' : '（待挑战）');
-      if (lit) {
-        g.appendChild(el('circle', { cx: p.x, cy: p.y, r: 15 * s, fill: GOLD, opacity: 0.3 }));
-        g.appendChild(el('circle', { cx: p.x, cy: p.y, r: 11 * s, fill: 'none', stroke: GOLD, 'stroke-width': 1.8 * s, opacity: 0.9 }));
+    // 点位与地名的分层：地名统一画在点位之上，避免被相邻城邑的点压住
+    const dotLayer = el('g', { class: 'site-dots' });
+    const labelLayer = el('g', { class: 'site-labels' });
+    overlay.appendChild(dotLayer);
+    overlay.appendChild(labelLayer);
+    const drawSite = (grp) => {
+      const p = { x: grp.x, y: grp.y };
+      const items = grp.items;
+      const nums = items.map(it => it.a.actNo).sort((x, y) => x - y);
+      const multi = nums.length > 1;
+      const anyLit = items.some(it => cleared.has(it.a.actNo));
+      const isCur = items.some(it => it.i === currentIndex);
+      // 地名取组内出现次数最多的写法（“辋川鹿柴/辋川/辋川竹里馆”合并后显示“辋川”）
+      const freq = new Map();
+      grp.names.forEach(n => freq.set(n, (freq.get(n) || 0) + 1));
+      grp.name = grp.names.slice().sort((x, y) => (freq.get(y) - freq.get(x)) || (x.length - y.length) || x.localeCompare(y))[0];
+      const g = el('g', { class: 'poem-site' + (anyLit ? ' lit' : '') + (isCur ? ' current' : '') });
+      const tip = items.map(it => '第 ' + it.a.actNo + ' 幕《' + it.a.title + '》'
+        + (cleared.has(it.a.actNo) ? '（已点亮）' : '（待挑战）')).join('　');
+      const chars = nums.join('/').length;
+      // 合一点位的尺寸按“屏幕像素”稳住：放大舆图时点位不再缩小，字号仍可读
+      const u = multi ? Math.max(1, s) : s;
+      let r, fs, dy;
+      if (multi) {
+        // 多幕同城：字号随字数缩小，点位半径按文字实际宽度撑开（有上限）
+        fs = (chars <= 3 ? 7 : chars <= 5 ? 6.4 : chars <= 7 ? 5.8 : 5.2) * u;
+        r = Math.min(11.5 * u, chars * fs * 0.3 + 2.4 * u);
+        const fit = (2 * r - 3.4 * u) / (chars * 0.56);
+        if (fs > fit) fs = Math.max(4.4 * u, fit);
+        dy = fs * 0.36;
+      } else {
+        r = (anyLit ? 6.5 : (isCur ? 8.5 : 6.5)) * s;
+        fs = (anyLit ? 7 : (isCur ? 9.5 : 8)) * s;
+        dy = (isCur ? 3.4 : 2.6) * s;
+      }
+      // 多幕点位加一圈纸色隔离环，避免与相邻城邑的点互相压住
+      if (multi) {
+        g.appendChild(el('circle', { cx: p.x, cy: p.y, r: r + 1.6 * u, fill: PAPER, stroke: '#e6d6b8', 'stroke-width': 0.8 * u, opacity: 0.95 }));
+      }
+      if (anyLit) {
+        g.appendChild(el('circle', { cx: p.x, cy: p.y, r: r + 3.5 * u, fill: GOLD, opacity: 0.26 }));
+        g.appendChild(el('circle', { cx: p.x, cy: p.y, r: r + 1.6 * u, fill: 'none', stroke: GOLD, 'stroke-width': 1.2 * u, opacity: 0.85 }));
       } else if (isCur) {
-        g.appendChild(el('circle', { cx: p.x, cy: p.y, r: 13 * s, fill: 'none', stroke: CINNABAR, 'stroke-width': 1.6 * s, 'stroke-dasharray': (4 * s + ' ' + 3 * s), opacity: 0.85 }));
+        g.appendChild(el('circle', { cx: p.x, cy: p.y, r: r + 4.5 * u, fill: 'none', stroke: CINNABAR, 'stroke-width': 1.6 * u, 'stroke-dasharray': (4 * u + ' ' + 3 * u), opacity: 0.85 }));
       }
       g.appendChild(el('circle', {
-        cx: p.x, cy: p.y, r: (lit || isCur ? 8.5 : 6.5) * s,
-        fill: lit ? CINNABAR : PAPER,
-        stroke: lit || isCur ? CINNABAR : '#c98a7e',
-        'stroke-width': (lit || isCur ? 2.6 : 1.8) * s
+        cx: p.x, cy: p.y, r,
+        fill: anyLit ? CINNABAR : PAPER,
+        stroke: anyLit || isCur ? CINNABAR : '#c98a7e',
+        'stroke-width': (anyLit ? 1.8 : (isCur ? 2.6 : 1.8)) * u
       }));
       const num = el('text', {
-        x: p.x, y: p.y + 3.4 * s, 'text-anchor': 'middle',
-        'font-size': (lit || isCur ? 9.5 : 8) * s, 'font-weight': 'bold',
-        fill: lit ? '#fffdf8' : (isCur ? CINNABAR : '#a6746b')
+        x: p.x, y: p.y + dy, 'text-anchor': 'middle',
+        'font-size': fs, 'font-weight': 'bold',
+        fill: anyLit ? '#fffdf8' : (isCur ? CINNABAR : '#a6746b')
       });
-      num.textContent = a.actNo;
+      if (multi) {
+        nums.forEach((n, k) => {
+          const ts = el('tspan', {});
+          const lit = cleared.has(n);
+          ts.setAttribute('fill', anyLit
+            ? (lit ? '#fffdf8' : '#f6d2c6')
+            : (isCur ? CINNABAR : '#a6746b'));
+          ts.setAttribute('opacity', anyLit && !lit ? '0.85' : '1');
+          ts.textContent = (k ? '/' : '') + n;
+          num.appendChild(ts);
+        });
+      } else {
+        num.textContent = nums[0];
+      }
       g.appendChild(num);
-      const label = placeLabel(g, p.x, p.y, a.placeName || a.title, (lit || isCur ? 17 : 14) * s,
-        lit || isCur ? CINNABAR : INK, lit || isCur, boxes, minX, minY, maxX, maxY);
-      if (label) addTitle(label, tip);
       addTitle(g, tip);
-      overlay.appendChild(g);
+      dotLayer.appendChild(g);
+      // 点位本身占位，后面的地名（含自己的）须避开
+      const pad0 = 1.4 * s;
+      const dotBox = { x: p.x - r - pad0, y: p.y - r - pad0, w: (r + pad0) * 2, h: (r + pad0) * 2 };
+      boxes.push(dotBox);
+      return { p, r, tip, name: grp.name, anyLit, isCur, multi, dotBox };
+    };
+    // 先画单幕点位，再画多幕合一点位，保证“1/6/9”字样不被相邻点位压住
+    const sites = [];
+    groups.filter(grp => grp.items.length === 1).forEach(grp => sites.push(drawSite(grp)));
+    groups.filter(grp => grp.items.length > 1).forEach(grp => sites.push(drawSite(grp)));
+    // 地名统一在点位之上排布，且避开所有点位
+    sites.forEach(site => {
+      const lsize = site.anyLit ? 13 : (site.isCur ? 17 : 14);
+      const lcolor = site.anyLit ? '#5a4a3a' : (site.isCur ? CINNABAR : INK);
+      const label = placeLabel(labelLayer, site.p.x, site.p.y, site.name, lsize * s,
+        lcolor, site.isCur, boxes, minX, minY, maxX, maxY, Math.max(0, site.r - 5 * s), true, site.dotBox);
+      if (label) addTitle(label, site.tip);
     });
 
     // 其他城邑：按时期从 geo_data.json 读取；与诗境城市重合者不再重复标注
@@ -167,15 +338,15 @@ export async function createMapView(container) {
 
     for (const x of items) {
       const isCapital = x.kind === 'capital';
-      const tip = x.name + (x.modern ? '（今' + x.modern + '）' : '');
+      const tip = plainName(x.name);
       const dot = el('circle', {
         cx: x.pt.x, cy: x.pt.y, r: (isCapital ? 3.4 : 2.3) * s,
         fill: isCapital ? TEAL : '#7a7365',
         stroke: PAPER, 'stroke-width': 1.2 * s, opacity: 0.9
       });
       addTitle(dot, tip);
-      overlay.appendChild(dot);
-      const t = placeLabel(overlay, x.pt.x, x.pt.y, x.name, (isCapital ? 15 : 13) * s,
+      dotLayer.appendChild(dot);
+      const t = placeLabel(labelLayer, x.pt.x, x.pt.y, x.name, (isCapital ? 15 : 13) * s,
         isCapital ? '#3d6b5c' : '#5a4a3a', isCapital, boxes, minX, minY, maxX, maxY);
       if (t) addTitle(t, tip);
     }

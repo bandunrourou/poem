@@ -196,9 +196,13 @@ body {
 .text-panel { display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
 .act-title { font-size: clamp(18px, 2.7vh, 24px); font-weight: 700; letter-spacing: 2px; flex: none; }
 .act-title .by { font-size: clamp(11px, 1.5vh, 14px); color: var(--muted); font-weight: 400; margin-left: 8px; }
+.recite-badge { display: inline-block; margin-left: 10px; padding: 1px 7px 2px; border-radius: 3px; background: var(--cinnabar); color: #fffdf8; font-size: clamp(10px, 1.4vh, 12px); font-weight: 500; letter-spacing: 2px; line-height: 1.6; vertical-align: middle; }
 .poem { margin: clamp(6px, 1.1vh, 14px) 0; padding: clamp(8px, 1.3vh, 16px); background: #fffdf8; border-left: 3px solid var(--cinnabar); border-radius: 4px; flex: none; }
 .poem-wrap { position: relative; flex: none; }
-.poem-wrap .poem { margin: clamp(6px, 1.1vh, 14px) 0; padding-right: clamp(40px, 5vw, 48px); }
+.poem-wrap .poem { margin: clamp(6px, 1.1vh, 14px) 0; padding-right: clamp(40px, 5vw, 48px); max-height: clamp(140px, 38vh, 420px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #cbbfa8 transparent; }
+.poem-wrap .poem::-webkit-scrollbar { width: 6px; }
+.poem-wrap .poem::-webkit-scrollbar-thumb { background: #cbbfa8; border-radius: 3px; }
+.poem-wrap .poem::-webkit-scrollbar-track { background: transparent; }
 .speak-btn { position: absolute; top: clamp(7px, 1.2vh, 14px); right: clamp(7px, 1vw, 12px); width: 28px; height: 28px; padding: 0; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--ink-soft); cursor: pointer; transition: color .15s, border-color .15s; }
 .speak-btn:hover { color: var(--cinnabar); border-color: var(--cinnabar); }
 .speak-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
@@ -212,10 +216,10 @@ body {
 .act-tabs { display: flex; gap: 6px; flex: none; margin-bottom: clamp(5px, 0.8vh, 10px); }
 .act-tab { font-family: inherit; font-size: clamp(11px, 1.45vh, 13px); letter-spacing: 2px; padding: clamp(3px, 0.6vh, 6px) 12px; border: 1px solid var(--line); border-radius: 5px; background: transparent; color: var(--muted); cursor: pointer; }
 .act-tab.active { border-color: var(--cinnabar); color: var(--cinnabar); background: rgba(178,58,46,0.06); }
-.act-info { flex: 1; min-height: 0; overflow: auto; padding-right: 4px; }
-.act-info h4 { color: var(--cinnabar); font-size: clamp(12px, 1.7vh, 15px); margin: 0 0 5px; letter-spacing: 2px; border-left: 3px solid var(--gold); padding-left: 8px; }
-.act-info p { line-height: 1.75; margin: 0; color: var(--ink-soft); font-size: clamp(12px, 1.6vh, 14px); }
-.glossary { line-height: 1.7; color: var(--ink-soft); padding-left: 18px; margin: 0; font-size: clamp(11.5px, 1.55vh, 13.5px); }
+.act-info { flex: 1 1 auto; min-height: clamp(92px, 13vh, 190px); overflow: auto; padding-right: 4px; }
+.act-info h4 { color: var(--cinnabar); font-size: clamp(13px, 1.85vh, 16px); margin: 0 0 6px; letter-spacing: 2px; border-left: 3px solid var(--gold); padding-left: 8px; }
+.act-info p { line-height: 1.85; margin: 0; color: var(--ink-soft); font-size: clamp(13px, 1.75vh, 15.5px); }
+.glossary { line-height: 1.8; color: var(--ink-soft); padding-left: 18px; margin: 0; font-size: clamp(12.5px, 1.7vh, 15px); }
 .section { margin: clamp(8px, 1.4vh, 16px) 0; }
 .section h4 { color: var(--cinnabar); font-size: clamp(13px, 1.8vh, 15px); margin: 0 0 6px; letter-spacing: 2px; border-left: 3px solid var(--gold); padding-left: 8px; }
 .section p { line-height: 1.75; margin: 0; color: var(--ink-soft); font-size: clamp(12px, 1.6vh, 14px); }

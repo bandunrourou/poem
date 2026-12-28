@@ -44,6 +44,46 @@ function esc(s) {
   return String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 }
 
+// 舆图图例中的城邑按本幕所属时代显示（mapPeriod → 时代名）
+const MAP_PERIOD_LABEL = {
+  shanggu: '上古', shangzhou: '先秦', qinhan: '秦汉', weijin: '魏晋',
+  suitang: '隋唐', songyuan: '宋元', ming: '明清'
+};
+
+function mapPeriodLabel(mapPeriod) {
+  return MAP_PERIOD_LABEL[mapPeriod] || '九州';
+}
+
+// 教材必背判定：名作一览中“作者 + 同名作品”的 textbook 含“必背”者，幕卷标题行标“背诵”
+function normTitle(t) {
+  return String(t || '')
+    .replace(/节选/g, '')
+    .replace(/[《》〈〉【】·・\s（）()［］\[\]]/g, '');
+}
+
+function reciteKey(name, title) {
+  return String(name || '') + '|' + normTitle(title);
+}
+
+let RECITE_SET = null;
+function reciteRequired(d) {
+  if (!d) return false;
+  if (!RECITE_SET && state.anthology) {
+    const set = new Set();
+    for (const e of state.anthology.eras || []) {
+      for (const p of e.poets || []) {
+        for (const w of p.works || []) {
+          if (!/必背/.test(String(w.textbook || ''))) continue;
+          set.add(reciteKey(p.name, w.title));
+          set.add('|' + normTitle(w.title)); // 作者署名不同（如《木兰诗》署名北朝民歌）时按篇名兜底
+        }
+      }
+    }
+    RECITE_SET = set;
+  }
+  return RECITE_SET ? (RECITE_SET.has(reciteKey(d.author, d.title)) || RECITE_SET.has('|' + normTitle(d.title))) : false;
+}
+
 function saveState() {
   const actsProgress = state.acts.map((a, i) => {
     const prev = (state.save && state.save.acts && state.save.acts.find(x => x.actNo === a.actNo)) || {};
@@ -528,6 +568,7 @@ function renderAct() {
   const poem = (d.poemText || []).map(l => '<div class="poem-line">' + esc(l) + '</div>').join('');
   const glos = (d.glossary || []).map(g => '<li><b>' + esc(g.word) + '</b>（' + esc(g.reading) + '）：' + esc(g.meaning) + '</li>').join('');
   const progress = state.acts.map((a, i) => '<span class="dot' + (i === idx ? ' active' : '') + (i < idx ? ' done' : '') + '">' + a.actNo + '</span>').join('');
+  const needRecite = reciteRequired(d);
   app.innerHTML = topbar('第 ' + d.actNo + ' 幕 · ' + d.title, '<button class="tb-guide" data-act="to-book">返回卷首</button>')
     + '<div class="screen act">'
     + '<div class="progress">' + progress + '</div>'
@@ -536,11 +577,12 @@ function renderAct() {
     + '<div class="map-legend">'
     + '<span><i class="lg-dot lit"></i>已点亮城市</span>'
     + '<span><i class="lg-dot cur"></i>本幕待挑战</span>'
-    + '<span><i class="lg-dot city"></i>隋唐城邑</span>'
+    + '<span><i class="lg-dot city"></i>' + esc(mapPeriodLabel(d.mapPeriod)) + '城邑</span>'
     + '</div>'
     + '</div>'
     + '<div class="text-panel">'
-    + '<div class="act-title">' + esc(d.title) + ' <span class="by">' + esc(d.author) + '</span></div>'
+    + '<div class="act-title">' + esc(d.title) + ' <span class="by">' + esc(d.author) + '</span>'
+    + (needRecite ? '<span class="recite-badge">背诵</span>' : '') + '</div>'
     + '<div class="poem-wrap"><div class="poem">' + poem + '</div>'
     + (isSpeechSupported()
       ? '<button class="speak-btn" id="speak-btn" data-act="speak" title="朗读本诗" aria-label="朗读本诗" aria-pressed="false">' + ICON_SPEAK + '</button>'
@@ -557,7 +599,7 @@ function renderAct() {
     + '<div class="actions">'
     + (state.unlocked ? '' : '<button class="btn btn-primary" data-act="unlock">开始挑战</button>')
     + '<div id="challenge" class="challenge' + (state.unlocked ? '' : ' hidden') + '">'
-    + '<button class="btn" data-act="recite">背诵</button>'
+    + (needRecite ? '<button class="btn" data-act="recite">背诵</button>' : '')
     + '<button class="btn" data-act="quiz"' + (state.questions.length ? '' : ' disabled') + '>阅读理解' + (state.questions.length ? '' : '（本幕暂缺）') + '</button>'
     + '</div>'
     + '</div></div></div></div>';
@@ -755,7 +797,8 @@ function renderQuizFeedback() {
 
 // ---------- 评分 / 总评 ----------
 async function finishAct() {
-  const reciteAcc = state.recite ? state.recite.accuracy : state.reciteBest;
+  // 教材必背作品计背诵 + 阅读；其余作品仅按阅读理解计分（reciteAccuracy 传 null）
+  const reciteAcc = reciteRequired(state.detail) ? (state.recite ? state.recite.accuracy : state.reciteBest) : null;
   const quizDetail = (state.quizResults || []).map(r => ({ questionId: r.questionId, correct: r.correct, score: r.score, maxScore: r.maxScore }));
   try {
     const sc = await api.score(POET_ID, state.detail.actId, reciteAcc, quizDetail);
@@ -771,13 +814,16 @@ function renderScore(sc) {
   const d = state.detail;
   const bd = sc.breakdown;
   const isLast = state.actIndex >= state.acts.length - 1;
+  const pct = w => (Math.round(w * 1000) / 10) + '%';
   app.innerHTML = topbar('评分 · ' + d.title)
     + '<div class="screen score">'
     + '<div class="score-card">'
     + '<div class="score-num">' + sc.score + '<span class="score-grade">' + esc(sc.grade) + '</span></div>'
     + '<div class="breakdown">'
-    + '<div>背诵 ' + bd.recite.raw + ' × ' + bd.recite.weight + ' = ' + (Math.round(bd.recite.weighted * 10) / 10) + '</div>'
-    + '<div>阅读 ' + bd.quiz.raw + ' × ' + bd.quiz.weight + ' = ' + (Math.round(bd.quiz.weighted * 10) / 10) + '</div>'
+    + (bd.recite && bd.recite.weight > 0
+      ? '<div>背诵 ' + bd.recite.raw + ' × ' + pct(bd.recite.weight) + ' = ' + (Math.round(bd.recite.weighted * 10) / 10) + '</div>'
+      : '')
+    + '<div>阅读 ' + bd.quiz.raw + ' × ' + pct(bd.quiz.weight) + ' = ' + (Math.round(bd.quiz.weighted * 10) / 10) + '</div>'
     + '</div></div>'
     + '<div class="section"><h4>卷末钩沉</h4>'
     + '<p><b>要旨：</b>' + esc(sc.summary.keyPoint) + '</p>'

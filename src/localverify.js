@@ -87,16 +87,19 @@ export function gradeAnswer(question, answer) {
 }
 
 export function scoreAct(reciteAccuracy, quizDetail, tol, act) {
-  const wr = tol.weights.recite, wc = tol.weights.quiz;
+  // reciteAccuracy 为 null：教材非必背作品，只按阅读理解计分
+  const noRecite = reciteAccuracy === null || reciteAccuracy === undefined;
+  const wr = noRecite ? 0 : tol.weights.recite, wc = noRecite ? 1 : tol.weights.quiz;
+  const rec = noRecite ? 0 : reciteAccuracy;
   let sum = 0, max = 0;
   for (const q of quizDetail) { sum += q.score; max += q.maxScore; }
   const quizRaw = max > 0 ? Math.round((sum * 100) / max) : 100;
-  let total = Math.round(reciteAccuracy * wr + quizRaw * wc);
+  let total = Math.round(rec * wr + quizRaw * wc);
   total = Math.max(0, Math.min(100, total));
   return {
     actId: act.actId, score: total, grade: gradeOf(total, tol.gradeThreshold),
     breakdown: {
-      recite: { raw: reciteAccuracy, weight: wr, weighted: reciteAccuracy * wr },
+      recite: { raw: rec, weight: wr, weighted: rec * wr },
       quiz: { raw: quizRaw, weight: wc, weighted: quizRaw * wc }
     },
     summary: {

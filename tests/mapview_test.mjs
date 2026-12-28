@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { createMapView } from '../src/mapview.js';
+import { createMapView, project } from '../src/mapview.js';
 
 const __dir = dirname(fileURLToPath(import.meta.url));
 const root = join(__dir, '..');
@@ -99,8 +99,37 @@ mv.draw(acts, 2, { cleared: [1, 2] });
 const nodes2 = walk(overlay);
 const sites2 = nodes2.filter(n => n.tagName === 'g' && (n._attrs.class || '').includes('poem-site'));
 check('完成两幕后点亮两座城市', sites2.filter(g => (g._attrs.class || '').includes('lit')).length === 2);
-check('已点亮城市之间有朱砂实线', nodes2.some(n => n.tagName === 'line' && n._attrs.stroke === '#b23a2e'
-  && n._attrs['stroke-dasharray'] === '0'));
+check('已点亮城市之间有朱砂虚线', nodes2.some(n => n.tagName === 'line' && n._attrs.stroke === '#b23a2e'
+  && n._attrs['stroke-dasharray'] && n._attrs['stroke-dasharray'] !== '0'));
+
+// —— 相近点位的轻微错开：王维的长安、渭城、辋川在默认缩放下仅相距 4~12 像素 ——
+const nearActs = [
+  { actNo: 1, actId: 'wangwei-01', title: '九月九日忆山东兄弟', placeName: '长安', lon: 108.94, lat: 34.27 },
+  { actNo: 2, actId: 'wangwei-07', title: '送元二使安西', placeName: '渭城（咸阳）', lon: 108.71, lat: 34.33 },
+  { actNo: 3, actId: 'wangwei-09', title: '山居秋暝', placeName: '辋川（今陕西蓝田）', lon: 109.32, lat: 34.15 }
+];
+mv.draw(nearActs, 0, { cleared: [1, 2] });
+const nodes3 = walk(overlay);
+const sites3 = nodes3.filter(n => n.tagName === 'g' && (n._attrs.class || '').includes('poem-site'));
+const centers = sites3.map(g => {
+  const cs = g.children.filter(c => c.tagName === 'circle');
+  const main = cs[cs.length - 1];
+  return { x: Number(main._attrs.cx), y: Number(main._attrs.cy) };
+});
+const raw = nearActs.map(a => project(a.lon, a.lat));
+const dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+const rawGaps = [[0, 1], [0, 2], [1, 2]].map(([i, j]) => dist(raw[i], raw[j]));
+const gaps = [[0, 1], [0, 2], [1, 2]].map(([i, j]) => dist(centers[i], centers[j]));
+const shifts = centers.map((c, i) => dist(c, raw[i]));
+
+check('长安/渭城/辋川原始投影确实挤在十来个像素内（4~12px）',
+  rawGaps.every(d => d > 3 && d < 12));
+check('相近点位已轻微错开：两两中心间距 ≥ 11px',
+  gaps.every(d => d >= 11));
+check('错开幅度轻微：单点位移不超过 10px，地理关系不乱',
+  shifts.every(d => d <= 10));
+check('错开后三个地名仍全部标出', ['长安', '渭城', '辋川']
+  .every(name => walk(overlay).some(n => n.tagName === 'text' && String(n.textContent).includes(name))));
 
 console.log(ok ? '=== 舆图标注测试 ALL PASS ===' : '=== SOME FAILED ===');
 process.exit(ok ? 0 : 1);
