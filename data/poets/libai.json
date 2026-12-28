@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "poetId": "libai",
+    "name": "李白",
+    "reading": "lǐ bái",
+    "dynasty": "唐（盛唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 701,
+    "deathYear": 762,
+    "intro": "字太白，号青莲居士，唐代浪漫主义诗人，世称“诗仙”。其诗想象雄奇、豪放飘逸。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《全唐诗》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": { "name": "隋唐", "yearStart": 589, "yearEnd": 907, "mapPeriod": "suitang" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "libai-01",
+      "title": "望庐山瀑布",
+      "author": "李白",
+      "year": 725,
+      "yearLabel": "开元十三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": ["日照香炉生紫烟，遥看瀑布挂前川。", "飞流直下三千尺，疑是银河落九天。"],
+      "background": "开元十三年（725年），李白出蜀漫游，途经庐山，见香炉峰瀑布飞泻而下，奇景壮观，遂写下此诗。",
+      "appreciation": "全诗以夸张和想象写庐山瀑布的雄奇壮美。“生紫烟”写日光水汽之幻，“挂前川”化动为静；“三千尺”“银河落九天”以极度夸张和奇妙比喻，尽显浪漫主义气象。",
+      "glossary": [
+        { "word": "香炉", "reading": "xiāng lú", "meaning": "指庐山香炉峰，因形似香炉、云雾缭绕而得名" },
+        { "word": "九天", "reading": "jiǔ tiān", "meaning": "天的最高处，形容极高" }
+      ],
+      "place": { "placeName": "庐山", "lat": 29.55, "lon": 115.99, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-libai-01-1",
+          "type": "single",
+          "stem": "“飞流直下三千尺”主要运用了什么修辞手法？",
+          "options": [ { "key": "A", "text": "比喻" }, { "key": "B", "text": "夸张" }, { "key": "C", "text": "拟人" }, { "key": "D", "text": "排比" } ],
+          "answer": "B",
+          "analysis": "“三千尺”以夸张极言瀑布之高、水势之猛，突出雄奇气势。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-libai-01-2",
+          "type": "judge",
+          "stem": "“疑是银河落九天”中的“疑”是“怀疑”的意思。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "F",
+          "analysis": "此处“疑”意为“好像、仿佛”，是比喻性想象，并非“怀疑”。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "libai-02",
+      "title": "静夜思",
+      "author": "李白",
+      "year": 726,
+      "yearLabel": "开元十四年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": ["床前明月光，疑是地上霜。", "举头望明月，低头思故乡。"],
+      "background": "开元十四年（726年），李白客居扬州，秋夜独处，见床前月光如霜，举头望月，思乡之情油然而生，写下这首千古名篇。",
+      "appreciation": "全诗以白描手法写羁旅思乡之情。由“疑霜”到“望月”再到“思乡”，语言质朴自然，意境清远，于平淡中见深情。",
+      "glossary": [
+        { "word": "床", "reading": "chuáng", "meaning": "一说指井栏，一说指卧具、坐具，此处泛指诗人所处之处" },
+        { "word": "疑", "reading": "yí", "meaning": "好像、仿佛" }
+      ],
+      "place": { "placeName": "扬州", "lat": 32.39, "lon": 119.42, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "libai-01" },
+      "questions": [
+        {
+          "questionId": "q-libai-02-1",
+          "type": "single",
+          "stem": "《静夜思》中“疑是地上霜”的“疑”字意思是？",
+          "options": [ { "key": "A", "text": "怀疑" }, { "key": "B", "text": "好像" }, { "key": "C", "text": "疑惑" }, { "key": "D", "text": "疑问" } ],
+          "answer": "B",
+          "analysis": "“疑”意为“好像、仿佛”，写月光皎洁如霜，并非“怀疑”。",
+          "source": "改编",
+          "sourceNote": "改编自公开中考语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-libai-02-2",
+          "type": "judge",
+          "stem": "《静夜思》表达了诗人羁旅思乡之情。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "全诗由望月到思乡，抒发深切的羁旅思乡之情。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "libai-03",
+      "title": "早发白帝城",
+      "author": "李白",
+      "year": 759,
+      "yearLabel": "乾元二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": ["朝辞白帝彩云间，千里江陵一日还。", "两岸猿声啼不住，轻舟已过万重山。"],
+      "background": "乾元二年（759年），李白因永王事获罪流放夜郎，行至白帝城遇赦放还，惊喜交加，旋即乘舟东下江陵，写下此诗。",
+      "appreciation": "全诗写舟行三峡的迅疾与遇赦东归的喜悦。“彩云间”见地势高峻，“一日还”“已过万重山”以夸张写船行之快，字里行间洋溢轻快欢畅之情。",
+      "glossary": [
+        { "word": "白帝", "reading": "bái dì", "meaning": "白帝城，在今重庆奉节东" },
+        { "word": "江陵", "reading": "jiāng líng", "meaning": "今湖北荆州，距白帝城千里" }
+      ],
+      "place": { "placeName": "白帝城（奉节）", "lat": 31.02, "lon": 109.57, "approx": false },
+      "trajectory": { "order": 3, "prevActId": "libai-02" },
+      "questions": [
+        {
+          "questionId": "q-libai-03-1",
+          "type": "single",
+          "stem": "“千里江陵一日还”主要表现了什么？",
+          "options": [ { "key": "A", "text": "江陵离白帝城很近" }, { "key": "B", "text": "船行速度极快、心情畅快" }, { "key": "C", "text": "旅途十分凶险" }, { "key": "D", "text": "诗人不愿离去" } ],
+          "answer": "B",
+          "analysis": "“千里”与“一日”对比，极写船行之快，衬托遇赦东归的畅快心情。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-libai-03-2",
+          "type": "judge",
+          "stem": "《早发白帝城》抒发了诗人遇赦东归时轻松愉悦的心情。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "遇赦放还、顺流东下，全诗轻快明朗，洋溢喜悦之情。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

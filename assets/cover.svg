@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" role="img" aria-label="水墨山水封面：远山、明月、瀑布与孤舟">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#efe7d6"/>
+      <stop offset="45%" stop-color="#f6f1e7"/>
+      <stop offset="100%" stop-color="#e6ddcc"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8e6" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f4e3c2" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f4e3c2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="farHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b5b8ae" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#d9d5c8" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="midHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6d7a72" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a9b0a5" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="nearHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b4640"/>
+      <stop offset="100%" stop-color="#687269"/>
+    </linearGradient>
+    <linearGradient id="fall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffdf5" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#f6f1e7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#f6f1e7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2ded1" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f6f1e7" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" seed="7" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+    <filter id="mist" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- 宣纸底与月色 -->
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="742" cy="128" r="130" fill="url(#moonGlow)"/>
+  <circle cx="742" cy="128" r="46" fill="#fff9eb" opacity="0.9"/>
+  <circle cx="742" cy="128" r="46" fill="none" stroke="#d9c39d" stroke-width="1.5" opacity="0.45"/>
+
+  <!-- 流云 -->
+  <g fill="#fffdf8" opacity="0.55" filter="url(#mist)">
+    <ellipse cx="230" cy="112" rx="140" ry="16"/>
+    <ellipse cx="620" cy="205" rx="170" ry="14"/>
+    <ellipse cx="840" cy="255" rx="110" ry="12"/>
+  </g>
+
+  <!-- 远山 -->
+  <path d="M0 355 Q90 290 165 315 Q235 245 320 300 Q390 250 470 305 Q560 235 645 295 Q730 265 810 310 Q890 280 960 325 L960 540 L0 540 Z" fill="url(#farHill)"/>
+  <path d="M0 385 Q110 330 205 355 Q300 310 385 355 Q480 320 570 360 Q680 315 780 355 Q875 325 960 360 L960 540 L0 540 Z" fill="#9aa59b" opacity="0.35"/>
+
+  <!-- 中景主峰与庐山瀑布 -->
+  <path d="M110 420 Q175 330 235 285 Q285 232 335 268 Q370 225 415 262 Q470 308 520 380 L525 440 L100 440 Z" fill="url(#midHill)"/>
+  <path d="M235 285 Q285 232 335 268 Q315 285 300 315 Q270 300 235 285 Z" fill="#52635a" opacity="0.5"/>
+  <path d="M335 268 Q370 225 415 262 Q385 275 365 300 Z" fill="#47584f" opacity="0.45"/>
+  <path d="M312 284 C318 320 314 360 322 402 C328 426 336 432 342 404 C348 360 344 320 348 282 C338 276 322 276 312 284 Z" fill="url(#fall)"/>
+  <path d="M326 290 C330 330 328 366 332 404" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.65"/>
+  <ellipse cx="330" cy="420" rx="62" ry="18" fill="#fffdf8" opacity="0.75" filter="url(#mist)"/>
+  <ellipse cx="330" cy="438" rx="110" ry="14" fill="#fffdf8" opacity="0.5" filter="url(#mist)"/>
+
+  <!-- 水岸 -->
+  <path d="M0 420 Q220 405 460 425 Q720 445 960 415 L960 540 L0 540 Z" fill="url(#water)"/>
+  <g stroke="#8a948b" stroke-linecap="round" opacity="0.32" fill="none">
+    <path d="M110 460 Q170 456 230 461" stroke-width="1.4"/>
+    <path d="M390 478 Q460 473 530 479" stroke-width="1.2"/>
+    <path d="M610 452 Q685 448 760 453" stroke-width="1.2"/>
+    <path d="M240 505 Q330 500 420 506" stroke-width="1"/>
+    <path d="M700 498 Q790 493 880 499" stroke-width="1"/>
+  </g>
+
+  <!-- 近岸崖石与松影（左） -->
+  <path d="M0 268 Q45 292 72 338 Q96 380 130 402 Q96 412 62 430 L0 462 Z" fill="url(#nearHill)"/>
+  <path d="M0 270 Q45 292 72 338 Q52 320 30 322 L0 305 Z" fill="#262e2a" opacity="0.55"/>
+  <g stroke="#25302a" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.85">
+    <path d="M56 330 Q60 296 50 272"/>
+    <path d="M50 286 Q28 276 16 282"/>
+    <path d="M53 298 Q78 284 94 292"/>
+    <path d="M52 274 Q68 262 82 266"/>
+  </g>
+  <g fill="#2c3a31" opacity="0.82">
+    <ellipse cx="20" cy="280" rx="22" ry="7"/>
+    <ellipse cx="84" cy="290" rx="24" ry="7"/>
+    <ellipse cx="76" cy="262" rx="20" ry="6"/>
+    <ellipse cx="52" cy="266" rx="17" ry="6"/>
+  </g>
+
+  <!-- 右岸低坡与苇草 -->
+  <path d="M960 338 Q905 366 876 402 Q848 432 810 446 Q880 452 960 470 Z" fill="url(#nearHill)" opacity="0.9"/>
+  <g stroke="#3a463d" stroke-width="2" fill="none" opacity="0.6" stroke-linecap="round">
+    <path d="M878 408 Q872 384 862 376"/>
+    <path d="M890 416 Q890 390 898 380"/>
+    <path d="M900 424 Q910 400 922 394"/>
+  </g>
+
+  <!-- 孤舟与蓑衣人 -->
+  <g transform="translate(618 452)">
+    <path d="M-34 4 Q0 14 38 3 Q28 16 -22 16 Z" fill="#333c36"/>
+    <path d="M-8 2 Q-4 -14 4 -18 Q10 -10 9 2 Z" fill="#4a5550"/>
+    <circle cx="2" cy="-21" r="4" fill="#333c36"/>
+    <path d="M14 0 L26 -26" stroke="#333c36" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="0" cy="19" rx="42" ry="4" fill="#8a948b" opacity="0.25"/>
+  </g>
+
+  <!-- 飞鹤 -->
+  <g stroke="#3b4640" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.7">
+    <path d="M650 164 Q662 154 672 163 Q682 154 694 162"/>
+    <path d="M690 196 Q698 189 705 195 Q712 189 720 194"/>
+    <path d="M608 208 Q615 202 621 207 Q627 202 634 207"/>
+  </g>
+
+  <!-- 朱砂闲章（画面角落） -->
+  <g opacity="0.85">
+    <rect x="868" y="52" width="38" height="38" rx="3" fill="#b23a2e"/>
+    <rect x="872" y="56" width="30" height="30" rx="1" fill="none" stroke="#f6f1e7" stroke-width="1.2" opacity="0.8"/>
+    <path d="M880 66 H894 M887 66 V80 M880 80 H894" stroke="#f6f1e7" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <rect width="960" height="540" filter="url(#grain)" opacity="0.55" pointer-events="none"/>
+</svg>

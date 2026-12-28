@@ -1,0 +1,99 @@
+{
+  "version": "1.0.0",
+  "note": "诗人名片按时代编排；首期开放隋唐·李白，其余时代为筹备中展示。",
+  "eras": [
+    {
+      "id": "shanggu",
+      "name": "上古",
+      "years": "约前2070—前1600",
+      "mapPeriod": "shanggu",
+      "intro": "诗乐未分，歌谣偶发，先民以短句咏农耕、祭神与天时。",
+      "poets": [
+        { "name": "上古歌谣", "title": "无名氏", "years": "先秦以前", "intro": "《弹歌》《击壤歌》等口头短歌，质朴自然，为华夏诗之滥觞。", "status": "soon" }
+      ]
+    },
+    {
+      "id": "shangzhou",
+      "name": "商周",
+      "years": "约前1600—前771",
+      "mapPeriod": "shangzhou",
+      "intro": "礼乐初兴，雅颂相和，甲骨文与金文载录早期咏叹。",
+      "poets": [
+        { "name": "周公旦", "title": "礼乐之宗", "years": "西周初", "intro": "制礼作乐，相传参与《诗经·周颂》篇章的整理与吟咏。", "status": "soon" },
+        { "name": "尹吉甫", "title": "《诗经》采诗官", "years": "西周宣王时", "intro": "相传采录并润色《大雅》诸篇，开现实主义诗风之先。", "status": "soon" }
+      ]
+    },
+    {
+      "id": "preqin",
+      "name": "先秦",
+      "years": "前770—前221",
+      "mapPeriod": "shangzhou",
+      "intro": "《诗经》集十五国风，楚辞起于江汉，赋比兴与浪漫想象并立。",
+      "poets": [
+        { "name": "屈原", "title": "楚辞之祖", "years": "战国·楚", "intro": "名平，字原，作《离骚》《九歌》，以香草美人寄寓家国之思。", "status": "soon" },
+        { "name": "宋玉", "title": "辞赋名家", "years": "战国·楚", "intro": "师承屈原，作《九辩》《高唐赋》，开悲秋与铺陈之体。", "status": "soon" }
+      ]
+    },
+    {
+      "id": "qinhan",
+      "name": "秦汉",
+      "years": "前221—220",
+      "mapPeriod": "qinhan",
+      "intro": "乐府设官采诗，五言渐兴，歌行慷慨，边塞与咏史并盛。",
+      "poets": [
+        { "name": "刘邦", "title": "大风歌主", "years": "西汉开国", "intro": "《大风歌》三句慷慨沉雄，开帝王歌行气象。", "status": "soon" },
+        { "name": "项羽", "title": "垓下悲歌", "years": "秦末", "intro": "《垓下歌》慷慨悲凉，千载之下犹见英雄末路。", "status": "soon" },
+        { "name": "司马相如", "title": "汉赋之宗", "years": "西汉", "intro": "《子虚赋》《上林赋》铺张扬厉，一代赋体之典范。", "status": "soon" }
+      ]
+    },
+    {
+      "id": "weijin",
+      "name": "魏晋",
+      "years": "220—589",
+      "mapPeriod": "weijin",
+      "intro": "建安风骨与正始之音交辉，山水田园初开，玄言渐入诗境。",
+      "poets": [
+        { "name": "曹操", "title": "建安之骨", "years": "东汉末—魏", "intro": "《短歌行》《观沧海》沉雄苍凉，开建安慷慨之风。", "status": "soon" },
+        { "name": "曹植", "title": "陈思王", "years": "三国·魏", "intro": "《白马篇》《洛神赋》骨气奇高，词采华茂。", "status": "soon" },
+        { "name": "陶渊明", "title": "田园诗宗", "years": "东晋", "intro": "字元亮，号五柳先生，《归园田居》《饮酒》淡远自然。", "status": "soon" }
+      ]
+    },
+    {
+      "id": "suitang",
+      "name": "隋唐",
+      "years": "581—907",
+      "mapPeriod": "suitang",
+      "intro": "诗歌鼎盛，格律大备，李杜光芒万丈，山水边塞各臻其妙。",
+      "poets": [
+        { "name": "李白", "title": "诗仙", "years": "唐（盛唐）701—762", "intro": "字太白，号青莲居士，唐代浪漫主义诗人，世称“诗仙”。其诗想象雄奇、豪放飘逸。", "status": "available", "poetId": "libai", "actCount": 3 },
+        { "name": "杜甫", "title": "诗圣", "years": "唐（盛唐—中唐）712—770", "intro": "字子美，号少陵野老，诗风沉郁顿挫，记录乱世苍生，世称“诗史”。", "status": "soon" },
+        { "name": "王维", "title": "诗佛", "years": "唐（盛唐）701—761", "intro": "字摩诘，山水田园诗与禅意相融，苏轼评其“诗中有画”。", "status": "soon" },
+        { "name": "白居易", "title": "诗魔", "years": "唐（中唐）772—846", "intro": "字乐天，号香山居士，主张“文章合为时而著”，语言平易近人。", "status": "soon" }
+      ]
+    },
+    {
+      "id": "songyuan",
+      "name": "宋元",
+      "years": "960—1368",
+      "mapPeriod": "songyuan",
+      "intro": "词体极盛，诗格议论化，豪放婉约并流；入元而散曲兴起。",
+      "poets": [
+        { "name": "苏轼", "title": "东坡居士", "years": "北宋 1037—1101", "intro": "诗词文书画皆精，词开豪放一派，《念奴娇》《水调歌头》传诵千古。", "status": "soon" },
+        { "name": "李清照", "title": "易安居士", "years": "两宋 1084—约1155", "intro": "婉约词宗，前期清丽、后期沉哀，《声声慢》《如梦令》脍炙人口。", "status": "soon" },
+        { "name": "辛弃疾", "title": "稼轩居士", "years": "南宋 1140—1207", "intro": "以豪气入词，志在恢复，《破阵子》《永遇乐》慷慨激越。", "status": "soon" }
+      ]
+    },
+    {
+      "id": "mingqing",
+      "name": "明清",
+      "years": "1368—1912",
+      "mapPeriod": "ming",
+      "intro": "拟古与性灵交迭，题画诗、竹枝词与近体唱和绵延不绝。",
+      "poets": [
+        { "name": "唐寅", "title": "江南第一风流才子", "years": "明 1470—1524", "intro": "字伯虎，诗画兼擅，《桃花庵歌》洒脱旷达。", "status": "soon" },
+        { "name": "纳兰性德", "title": "饮水词人", "years": "清 1655—1685", "intro": "字容若，词风清丽哀婉，《木兰花·拟古决绝词》广为传诵。", "status": "soon" },
+        { "name": "龚自珍", "title": "剑气箫心", "years": "清 1792—1841", "intro": "《己亥杂诗》三百一十五首，开近代诗风之先声。", "status": "soon" }
+      ]
+    }
+  ]
+}

@@ -1,2 +1,108 @@
-# poem
-一位诗人，一叶诗卷，次第读诗；循其行年，迹之舆图。
+# 诗云 · 诗人诗境舆图
+
+> 一位诗人，一叶诗卷，次第读诗；循其行年，迹之舆图。
+
+**在线试玩：<https://bandunrourou.github.io/poem/>**（GitHub Pages，纯静态托管，离线判分）
+
+《诗云》是一款**古诗文学习游戏**。以诗人（首期「李白」）为主线，按其创作时间顺序编排「幕」，每幕一首诗，定位到该诗创作朝代的真实历史地理舆图上；玩家逐幕**读诗（全文/背景/讲解）→ 背诵（语音或键盘）→ 阅读理解（选择/判断）→ 评分结业**。
+
+本作复用《寻姓：九州迁徙录》的**七时期水墨大地图资产**与**章节式卷轴**骨架，将「择姓经营」改造为「择诗人读诗」；前端采用原生 **JavaScript + CSS + HTML**（零构建、无打包），后端为**仓颉（Cangjie）**服务（源码不入本仓库，见「本地开发」）。
+
+进入游戏先呈现**三页独立卷首**（支持**鼠标滚轮上下切换**、页脚「上一页 / 下一页」及顶栏品牌返回卷首一）：
+
+- **卷首一 · 封面**：水墨封面（`assets/cover.svg`）、题字与「展卷启程 / 续卷 / 玩法介绍 / 玩法指南」。
+- **卷首二 · 玩法介绍**：一幕四境（读诗 → 背诵 → 阅读理解 → 评分结业）、特色说明与三步上手引导。
+- **卷首三 · 择诗人**：时代选择行（上古、商周、先秦、秦汉、魏晋、隋唐、宋元、明清），下方显示该时期的**诗人名片**（`data/eras.json`）；首期开放「隋唐 · 李白」。
+- **名作一览**：每张诗人名片提供「名作一览」弹窗，可切换「全部作品 / 仅看教材篇目」；作品集见 `data/poets/anthology.json`，覆盖 8 个时期 21 位诗人共 **136 首**（其中统编版中小学教材收录 **100 首**）。
+
+幕卷舆图按当前时期显示 `geo_data.json` 中的**各城邑名称**（避让排布、悬停可看今地名），并叠加诗境点位与游踪线；**每完成一首诗的挑战，即点亮对应城市**（朱砂实点 + 赭金光晕），亮灯状态随存档持久保留。
+
+全站采用**固定视口无滚动条布局**：字号与间距随视口高度自适应，幕卷诗文区以「背景 / 讲解 / 注释」分页切换，所有页面一屏呈现。
+
+## 首期内容
+
+- 诗人：**李白**（盛唐 701–762，映射「隋唐」底图）。
+- 诗幕 3 首（按年代升序）：《望庐山瀑布》(725，庐山) →《静夜思》(726，扬州) →《早发白帝城》(759，白帝城)。
+- 每幕含：诗全文、创作背景、赏析讲解、注释、创作地舆图定位；每幕 2 道阅读理解题（单选 + 判断）。
+
+## 技术栈
+
+| 层 | 选型 |
+|---|---|
+| 前端 | 原生 ES Module（无框架、无打包）+ 内联 SVG 舆图 + localStorage 存档 |
+| 后端 | 仓颉 Cangjie 1.0.6 + stdx 1.0.6.1（HTTP/JSON/文件），提供内容查询、背诵校验、阅读判分、评分结算 API ——**本地可选，源码不在本仓库** |
+| 数据 | 诗人参数包 JSON（`data/poets/libai.json`）+ 容错配置（`data/tolerance.json`）+ 时代诗人名录（`data/eras.json`）+ 各时期名作集（`data/poets/anthology.json`），前后端内容同源 |
+| 地图资产 | 七时期 `assets/maps/*_clean.svg` + 兰勃特等角圆锥投影 |
+| 应用化 | `manifest.json`（`display: standalone`）+ `sw.js`（离线兜底），可安装为桌面/主屏应用 |
+
+## 在线游玩与部署
+
+仓库根目录本身就是站点根：
+
+- 线上地址：<https://bandunrourou.github.io/poem/>（分支 `main`，目录 `/ (root)`，`.nojekyll` 跳过 Jekyll 处理）。
+- 全部引用均为相对路径（`./`），放在子路径下也可直接托管。
+- Pages 为 HTTPS，满足 PWA 安装与 Service Worker 的安全上下文要求：在页面里点地址栏右侧「安装」，或手机「添加到主屏幕」，启动即**无地址栏窗口**。
+
+## 本地开发
+
+前端零构建，任意静态服务器即可：
+
+```bash
+# 在仓库根目录
+python -m http.server 8080 --bind 127.0.0.1
+# 浏览器访问 http://127.0.0.1:8080/
+```
+
+Windows 下也可双击 `启动游戏.bat`：会自动拉起静态服务并以**应用模式**（`--app=`，无地址栏/工具栏）打开 Chrome 或 Edge。
+
+后端（仓颉）源码位于本地工程的 `server/` 目录，**不随本仓库发布**。启动后端后，从 `127.0.0.1`/`localhost` 打开页面会自动探测 `http://127.0.0.1:18080`：可达即**在线**（走后端判分），不可达即**离线模式**（`src/localverify.js` 本地判分，规则与后端同源，`tests/frontend_test.mjs` 验证一致性）。从 Pages 打开默认**不探测**本机后端（HTTPS 访问本机 HTTP 会被混合内容拦截），确有需要可用 `window.SHIYUN_API_BASE` 显式指定。
+
+成绩与点亮进度存于浏览器 localStorage，因此**本地存档与线上存档互不相通**。
+
+## 目录结构
+
+```
+poem/
+├─ index.html / package.json / styles/theme.css   # 站点入口与主题
+├─ manifest.json            # Web App Manifest（display: standalone，无地址栏的应用窗口）
+├─ sw.js                    # Service Worker（安装条件 + 离线兜底）
+├─ .nojekyll                # GitHub Pages 跳过 Jekyll 处理
+├─ src/                     # 前端 ES Module
+│  ├─ main.js               # 状态机与视图（卷首一→卷首二→卷首三→幕卷→背诵→答题→评分→总评）
+│  ├─ api.js                # API client + 在线/离线降级
+│  ├─ localverify.js        # 本地背诵校验/判分（与后端同源规则，离线兜底）
+│  ├─ mapview.js            # 舆图渲染（底图 + 投影 + 游踪线 + 点亮）
+│  └─ storage.js            # localStorage 存档 + 内存降级
+├─ assets/cover.svg         # 卷首页水墨封面插画
+├─ assets/icons/            # PWA 图标 32/180/192/512 + maskable（朱砂「诗」印）
+├─ assets/maps/             # 七时期底图 *_clean.svg + geo_data.json + era_places.json
+├─ data/                    # poets/libai.json、poets/anthology.json、tolerance.json、eras.json
+└─ tests/                   # 前端本地校验、启动冒烟、舆图标注与点亮、名作收录测试（node 直跑）
+```
+
+## 后端 API（概览，本地可选）
+
+| 方法 | 路径 | 说明 |
+|---|---|---|
+| GET | `/api/v1/health` | 健康检查 |
+| GET | `/api/v1/poets` | 诗人列表 |
+| GET | `/api/v1/poets/{poetId}/acts` | 诗幕序列 |
+| GET | `/api/v1/poets/{poetId}/acts/{actNo}` | 单幕详情（诗全文/背景/讲解） |
+| GET | `/api/v1/acts/{actId}/questions` | 本幕题目（作答前脱敏） |
+| POST | `/api/v1/recitations/verify` | 背诵校验（音近/多音/错 1~2 字容错） |
+| POST | `/api/v1/answers/grade` | 阅读判分 + 解析 |
+| POST | `/api/v1/acts/{actId}/score` | 单幕评分（背诵×权重 + 阅读×权重） |
+
+统一包络：`{code, message, data, requestId}`，`code="OK"` 成功，错误为 `E-*` 业务码。
+
+## 验证结果
+
+- 前端本地校验一致性 `tests/frontend_test.mjs`：5/5 通过（离线口径与后端一致）。
+- 启动流程冒烟 `tests/e2e_smoke.mjs`：24/24 通过（卷首页分页、滚轮切换、引导与名作弹窗、时代切换、离线降级）。
+- 舆图标注与点亮 `tests/mapview_test.mjs`：7/7 通过。
+- 名作收录 `tests/anthology_test.mjs`：7/7 通过（21 位诗人、136 首、100 首教材标注）。
+
+## 合规与版权
+
+- 诗原文据《全唐诗》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并**改写/自编**，来源已标注，见 `data/poets/libai.json` 各题 `source`/`sourceNote`。
+- 地图不绘行政/国界/历史疆界，仅自然地理与城邑点位。

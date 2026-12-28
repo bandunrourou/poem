@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>诗云 · 诗人诗境舆图</title>
+  <meta name="description" content="古诗文学习游戏：依诗人行年编排诗幕，读诗、背诵、阅读理解、评分结业，迹之舆图。">
+  <meta name="theme-color" content="#f6f1e7">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/icon-32.png">
+  <link rel="apple-touch-icon" href="./assets/icons/icon-180.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="诗云">
+  <link rel="stylesheet" href="./styles/theme.css">
+</head>
+<body>
+  <div id="app"><div class="boot">诗云载入中…</div></div>
+  <script type="module" src="./src/main.js"></script>
+  <script>
+    // 注册 Service Worker：使本页可被浏览器「安装为应用」，获得无地址栏的独立窗口
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./sw.js').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

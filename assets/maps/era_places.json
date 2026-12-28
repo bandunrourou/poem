@@ -1,0 +1,5337 @@
+{
+  "version": 1,
+  "title": "八姓族谱断代地名与域外重要古城名录",
+  "authority": [
+    "谭其骧主编《中国历史地图集》",
+    "《史记》《汉书·地理志》《后汉书》《晋书》《宋书·州郡志》",
+    "《隋书·地理志》《旧唐书》《新唐书·地理志》《新五代史》",
+    "《宋史·地理志》《元史·地理志》《明史·地理志》《舆地纪胜》",
+    "八姓参数包 data/surnames/*.json 的叙事、书证与出处表（谱载·待考如实标明）",
+    "《三国史记》《高丽史》《日本书纪》《续日本纪》《明史·外国传》《郑和航海图》"
+  ],
+  "compliance": "仅记录自然地理位置上的历史城邑点位、断代名称与文献出处；不绘制国界、行政边界、历史疆界、政权部族界与争议地区界线；中国台湾岛、澎湖列岛、钓鱼岛及其附属岛屿与南海诸岛按国家标准与真实比例汇入主图。",
+  "coordinateSystem": "WGS84 经纬度，与 assets/maps/geo_data.json 兰勃特等角圆锥投影同源",
+  "periods": [
+    "shanggu",
+    "shangzhou",
+    "qinhan",
+    "weijin",
+    "suitang",
+    "songyuan",
+    "ming"
+  ],
+  "periodYears": {
+    "shanggu": [
+      -3000,
+      -2071
+    ],
+    "shangzhou": [
+      -2070,
+      -222
+    ],
+    "qinhan": [
+      -221,
+      219
+    ],
+    "weijin": [
+      220,
+      588
+    ],
+    "suitang": [
+      589,
+      906
+    ],
+    "songyuan": [
+      907,
+      1367
+    ],
+    "ming": [
+      1368,
+      1662
+    ]
+  },
+  "periodLabels": {
+    "shanggu": "上古",
+    "shangzhou": "商周",
+    "qinhan": "秦汉",
+    "weijin": "魏晋",
+    "suitang": "隋唐",
+    "songyuan": "宋元",
+    "ming": "明朝"
+  },
+  "counts": {
+    "total": 127,
+    "genealogy": 93,
+    "silkroad": 4,
+    "foreign": 30
+  },
+  "sites": [
+    {
+      "id": "gp_dean",
+      "scope": "genealogy",
+      "lon": 115.9,
+      "lat": 29.33,
+      "modern": "江西九江德安县",
+      "kind": "county",
+      "clans": [
+        "chen"
+      ],
+      "mentions": [
+        "江州德安",
+        "德安"
+      ],
+      "names": [
+        {
+          "name": "柴桑",
+          "from": -221,
+          "to": 589,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang"
+          ],
+          "source": "《汉书·地理志》豫章郡柴桑县"
+        },
+        {
+          "name": "浔阳",
+          "from": 589,
+          "to": 939,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》江州浔阳县"
+        },
+        {
+          "name": "江州德安",
+          "from": 939,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·陈兢传》及南唐升元三年置德安县"
+        }
+      ],
+      "note": "义门陈氏本贯；嘉祐分庄后二支守祖居"
+    },
+    {
+      "id": "gp_jiangzhou",
+      "scope": "genealogy",
+      "lon": 116.0,
+      "lat": 29.71,
+      "modern": "江西九江市区",
+      "kind": "prefecture",
+      "clans": [
+        "chen"
+      ],
+      "mentions": [
+        "江州"
+      ],
+      "names": [
+        {
+          "name": "浔阳城",
+          "from": -221,
+          "to": 589,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang"
+          ],
+          "source": "《汉书·地理志》"
+        },
+        {
+          "name": "江州",
+          "from": 589,
+          "to": 1368,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "九江府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "唐宋江州州治，贷粟与勘断庄田案所系"
+    },
+    {
+      "id": "gp_hongzhou",
+      "scope": "genealogy",
+      "lon": 115.86,
+      "lat": 28.68,
+      "modern": "江西南昌市区",
+      "kind": "prefecture",
+      "clans": [
+        "chen"
+      ],
+      "mentions": [
+        "洪州"
+      ],
+      "names": [
+        {
+          "name": "南昌",
+          "from": -221,
+          "to": 589,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang"
+          ],
+          "source": "《汉书·地理志》豫章郡南昌县"
+        },
+        {
+          "name": "洪州",
+          "from": 589,
+          "to": 1164,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "隆兴府",
+          "from": 1164,
+          "to": 1279,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》南宋隆兴元年改"
+        },
+        {
+          "name": "南昌府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "陈氏「破法通商」贩茶米于江州、洪州之间"
+    },
+    {
+      "id": "gp_dongjia",
+      "scope": "genealogy",
+      "lon": 115.68,
+      "lat": 29.42,
+      "modern": "江西德安车桥镇东佳",
+      "kind": "academy",
+      "clans": [
+        "chen"
+      ],
+      "mentions": [
+        "东佳",
+        "东佳书堂",
+        "陈氏书堂"
+      ],
+      "names": [
+        {
+          "name": "东佳书堂",
+          "from": 969,
+          "to": 1062,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "徐锴《陈氏书堂记》（969）"
+        },
+        {
+          "name": "东佳书院",
+          "from": 1062,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "义门陈氏宗谱与后世方志"
+        }
+      ],
+      "note": "陈衮筑书楼、置田二十顷资助游学，在德安故里之左二十里"
+    },
+    {
+      "id": "gp_bianliang",
+      "scope": "genealogy",
+      "lon": 114.31,
+      "lat": 34.8,
+      "modern": "河南开封市区",
+      "kind": "capital",
+      "clans": [
+        "chen",
+        "wang",
+        "li"
+      ],
+      "mentions": [
+        "汴梁",
+        "汴京",
+        "汴"
+      ],
+      "names": [
+        {
+          "name": "大梁",
+          "from": -403,
+          "to": -222,
+          "periods": [
+            "shangzhou"
+          ],
+          "source": "《史记·魏世家》魏惠王都大梁"
+        },
+        {
+          "name": "浚仪",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》陈留郡浚仪"
+        },
+        {
+          "name": "汴州",
+          "from": 589,
+          "to": 906,
+          "periods": [
+            "suitang"
+          ],
+          "source": "《隋书·地理志》《旧唐书·地理志》"
+        },
+        {
+          "name": "东京开封府（汴梁）",
+          "from": 907,
+          "to": 1127,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》五代北宋东京"
+        },
+        {
+          "name": "南京开封府（汴京）",
+          "from": 1127,
+          "to": 1234,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《金史·地理志》金南京"
+        },
+        {
+          "name": "开封府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "陈氏入朝、王氏三槐应期与李纲靖康守城所在"
+    },
+    {
+      "id": "gp_rongzhou",
+      "scope": "genealogy",
+      "lon": 110.91,
+      "lat": 22.63,
+      "modern": "广西玉林容县",
+      "kind": "prefecture",
+      "clans": [
+        "chen"
+      ],
+      "mentions": [
+        "容州",
+        "南容州"
+      ],
+      "names": [
+        {
+          "name": "容州",
+          "from": 589,
+          "to": 1279,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》容管经略使、《宋史·地理志》"
+        },
+        {
+          "name": "梧州府容县",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "陈延赏「知南容州」赴任，便路过德安本家"
+    },
+    {
+      "id": "gp_xianxia",
+      "scope": "genealogy",
+      "lon": 118.6,
+      "lat": 28.08,
+      "modern": "浙江江山—福建浦城界",
+      "kind": "pass",
+      "clans": [
+        "chen"
+      ],
+      "mentions": [
+        "仙霞"
+      ],
+      "names": [
+        {
+          "name": "仙霞岭",
+          "from": 589,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《舆地纪胜》与闽浙驿道"
+        }
+      ],
+      "note": "入闽开基所越仙霞岭"
+    },
+    {
+      "id": "gp_shaowu",
+      "scope": "genealogy",
+      "lon": 117.49,
+      "lat": 27.34,
+      "modern": "福建邵武市区",
+      "kind": "prefecture",
+      "clans": [
+        "chen",
+        "huang",
+        "li"
+      ],
+      "mentions": [
+        "邵武"
+      ],
+      "names": [
+        {
+          "name": "昭武",
+          "from": -221,
+          "to": 279,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《后汉书·郡国志》建安郡昭武县"
+        },
+        {
+          "name": "邵武",
+          "from": 280,
+          "to": 979,
+          "periods": [
+            "weijin",
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《晋书·地理志》晋太康元年改昭武为邵武"
+        },
+        {
+          "name": "邵武军",
+          "from": 979,
+          "to": 1279,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》太平兴国四年置邵武军"
+        },
+        {
+          "name": "邵武府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "黄峭遣子与李纲籍贯所在"
+    },
+    {
+      "id": "gp_heping",
+      "scope": "genealogy",
+      "lon": 117.3,
+      "lat": 27.15,
+      "modern": "福建邵武和平镇",
+      "kind": "site",
+      "clans": [
+        "huang"
+      ],
+      "mentions": [
+        "和平",
+        "和平旧里"
+      ],
+      "names": [
+        {
+          "name": "和平里",
+          "from": 979,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《邵武和平黄氏谱牒》"
+        }
+      ],
+      "note": "峭山公故里，谱载·待考"
+    },
+    {
+      "id": "gp_putian",
+      "scope": "genealogy",
+      "lon": 119.01,
+      "lat": 25.43,
+      "modern": "福建莆田市区",
+      "kind": "prefecture",
+      "clans": [
+        "chen",
+        "huang",
+        "lin",
+        "zheng"
+      ],
+      "mentions": [
+        "兴化",
+        "莆田",
+        "莆阳",
+        "莆中",
+        "东里巷",
+        "兴化军"
+      ],
+      "names": [
+        {
+          "name": "南安郡地",
+          "from": 280,
+          "to": 621,
+          "periods": [
+            "weijin",
+            "suitang"
+          ],
+          "source": "《晋书·地理志》"
+        },
+        {
+          "name": "莆田县",
+          "from": 622,
+          "to": 979,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》武德五年复置莆田县"
+        },
+        {
+          "name": "兴化军（莆田）",
+          "from": 979,
+          "to": 1279,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》太平兴国四年置兴化军"
+        },
+        {
+          "name": "兴化府（莆田）",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "兴化军治莆田；九牧林、莆阳黄、南湖郑、妈祖与夹漈先生故里"
+    },
+    {
+      "id": "gp_quanzhou",
+      "scope": "genealogy",
+      "lon": 118.68,
+      "lat": 24.87,
+      "modern": "福建泉州市区",
+      "kind": "port",
+      "clans": [
+        "chen",
+        "huang",
+        "wang",
+        "zhang",
+        "lin",
+        "zheng"
+      ],
+      "mentions": [
+        "泉州",
+        "刺桐",
+        "泉南",
+        "泉山",
+        "温陵"
+      ],
+      "names": [
+        {
+          "name": "东冶",
+          "from": -221,
+          "to": 279,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》闽中郡冶县地"
+        },
+        {
+          "name": "南安郡",
+          "from": 280,
+          "to": 621,
+          "periods": [
+            "weijin",
+            "suitang"
+          ],
+          "source": "《晋书·地理志》"
+        },
+        {
+          "name": "泉州",
+          "from": 622,
+          "to": 959,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》武德五年置泉州"
+        },
+        {
+          "name": "刺桐城·泉州",
+          "from": 960,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》与泉州海丝申遗文本"
+        },
+        {
+          "name": "泉州府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "宋元海丝名港，刺桐城；陈氏入闽终点与黄、张、郑诸支开基"
+    },
+    {
+      "id": "gp_kaiyuansi",
+      "scope": "genealogy",
+      "lon": 118.6,
+      "lat": 24.91,
+      "modern": "福建泉州鲤城开元寺",
+      "kind": "temple",
+      "clans": [
+        "huang"
+      ],
+      "mentions": [
+        "开元寺",
+        "莲花道场"
+      ],
+      "names": [
+        {
+          "name": "莲花道场",
+          "from": 686,
+          "to": 689,
+          "periods": [
+            "suitang"
+          ],
+          "source": "黄滔《泉州开元寺佛殿碑记》"
+        },
+        {
+          "name": "兴教寺·龙兴寺",
+          "from": 689,
+          "to": 738,
+          "periods": [
+            "suitang"
+          ],
+          "source": "黄滔《泉州开元寺佛殿碑记》"
+        },
+        {
+          "name": "开元寺",
+          "from": 738,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《泉州开元寺佛殿碑记》唐开元二十六年改"
+        }
+      ],
+      "note": "黄守恭舍桑园为道场，后为泉州开元寺"
+    },
+    {
+      "id": "gp_nanan",
+      "scope": "genealogy",
+      "lon": 118.39,
+      "lat": 24.96,
+      "modern": "福建南安市",
+      "kind": "county",
+      "clans": [
+        "huang",
+        "zhang",
+        "zheng"
+      ],
+      "mentions": [
+        "南安"
+      ],
+      "names": [
+        {
+          "name": "南安郡",
+          "from": 280,
+          "to": 588,
+          "periods": [
+            "weijin"
+          ],
+          "source": "《晋书·地理志》"
+        },
+        {
+          "name": "南安县",
+          "from": 589,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        }
+      ],
+      "note": "黄氏五安、张延鲁徙居、郑芝龙故里"
+    },
+    {
+      "id": "gp_shijing",
+      "scope": "genealogy",
+      "lon": 118.39,
+      "lat": 24.62,
+      "modern": "福建南安石井镇",
+      "kind": "site",
+      "clans": [
+        "zheng"
+      ],
+      "mentions": [
+        "石井"
+      ],
+      "names": [
+        {
+          "name": "南安石井",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《石井郑氏族谱》"
+        }
+      ],
+      "note": "郑芝龙、郑成功故里，谱载与地方文献口径"
+    },
+    {
+      "id": "gp_anping",
+      "scope": "genealogy",
+      "lon": 118.52,
+      "lat": 24.72,
+      "modern": "福建晋江安海镇",
+      "kind": "port",
+      "clans": [
+        "zheng"
+      ],
+      "mentions": [
+        "安平"
+      ],
+      "names": [
+        {
+          "name": "安平镇",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《安平郑氏宗谱》与南安地方文献"
+        }
+      ],
+      "note": "郑芝龙受抚后开埠通洋之安平港"
+    },
+    {
+      "id": "gp_huian",
+      "scope": "genealogy",
+      "lon": 118.83,
+      "lat": 25.13,
+      "modern": "福建惠安县",
+      "kind": "county",
+      "clans": [
+        "huang",
+        "zhang",
+        "lin"
+      ],
+      "mentions": [
+        "惠安"
+      ],
+      "names": [
+        {
+          "name": "惠安县",
+          "from": 981,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·地理志》太平兴国六年置"
+        }
+      ],
+      "note": "黄氏五安之一、张氏分衍诸邑"
+    },
+    {
+      "id": "gp_tuling",
+      "scope": "genealogy",
+      "lon": 118.72,
+      "lat": 25.18,
+      "modern": "福建惠安涂岭九龙岗",
+      "kind": "site",
+      "clans": [
+        "lin"
+      ],
+      "mentions": [
+        "涂岭",
+        "九龙岗",
+        "惠安涂岭九龙岗"
+      ],
+      "names": [
+        {
+          "name": "涂岭九龙岗",
+          "from": 325,
+          "to": 1644,
+          "periods": [
+            "weijin",
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《西河林氏族谱》记林禄葬地（谱载·待考）"
+        }
+      ],
+      "note": "林禄葬地，当时惠安尚未置县，晋属晋安郡"
+    },
+    {
+      "id": "gp_anxi",
+      "scope": "genealogy",
+      "lon": 118.19,
+      "lat": 25.06,
+      "modern": "福建安溪县",
+      "kind": "county",
+      "clans": [
+        "huang"
+      ],
+      "mentions": [
+        "安溪"
+      ],
+      "names": [
+        {
+          "name": "安溪县",
+          "from": 955,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·地理志》南唐置"
+        }
+      ],
+      "note": "黄氏五安之一"
+    },
+    {
+      "id": "gp_tongan",
+      "scope": "genealogy",
+      "lon": 118.15,
+      "lat": 24.74,
+      "modern": "福建厦门同安区",
+      "kind": "county",
+      "clans": [
+        "huang"
+      ],
+      "mentions": [
+        "同安"
+      ],
+      "names": [
+        {
+          "name": "同安县",
+          "from": 933,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·地理志》五代后唐置"
+        }
+      ],
+      "note": "黄氏五安之一；明为金门料罗湾所隶"
+    },
+    {
+      "id": "gp_zhaoan",
+      "scope": "genealogy",
+      "lon": 117.18,
+      "lat": 23.71,
+      "modern": "福建诏安县",
+      "kind": "county",
+      "clans": [
+        "huang"
+      ],
+      "mentions": [
+        "诏安"
+      ],
+      "names": [
+        {
+          "name": "诏安县",
+          "from": 1530,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》嘉靖九年置"
+        }
+      ],
+      "note": "黄氏五安之一"
+    },
+    {
+      "id": "gp_jinjiang",
+      "scope": "genealogy",
+      "lon": 118.55,
+      "lat": 24.78,
+      "modern": "福建晋江市",
+      "kind": "county",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "晋江"
+      ],
+      "names": [
+        {
+          "name": "晋江县",
+          "from": 718,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《旧唐书·地理志》开元六年置"
+        }
+      ],
+      "note": "鉴湖张氏分衍晋江、南安、惠安"
+    },
+    {
+      "id": "gp_jianhu",
+      "scope": "genealogy",
+      "lon": 118.72,
+      "lat": 24.92,
+      "modern": "福建泉州鉴湖",
+      "kind": "site",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "鉴湖"
+      ],
+      "names": [
+        {
+          "name": "鉴湖",
+          "from": 885,
+          "to": 1279,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《鉴湖张氏宗谱·家庙记》"
+        }
+      ],
+      "note": "张裕建鉴湖张氏家庙处，谱载·待考"
+    },
+    {
+      "id": "gp_fuzhou",
+      "scope": "genealogy",
+      "lon": 119.3,
+      "lat": 26.08,
+      "modern": "福建福州市区",
+      "kind": "prefecture",
+      "clans": [
+        "wang",
+        "lin",
+        "zhang"
+      ],
+      "mentions": [
+        "福州",
+        "晋安",
+        "晋安郡",
+        "闽中"
+      ],
+      "names": [
+        {
+          "name": "冶县",
+          "from": -221,
+          "to": 279,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》闽中郡冶县"
+        },
+        {
+          "name": "晋安郡",
+          "from": 280,
+          "to": 588,
+          "periods": [
+            "weijin"
+          ],
+          "source": "《晋书·地理志》太康三年置晋安郡"
+        },
+        {
+          "name": "福州",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "福州府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "林禄晋安开闽、王审知克福州、张世杰从二王入福州"
+    },
+    {
+      "id": "gp_meizhou",
+      "scope": "genealogy",
+      "lon": 119.12,
+      "lat": 25.07,
+      "modern": "福建莆田湄洲岛",
+      "kind": "island",
+      "clans": [
+        "lin"
+      ],
+      "mentions": [
+        "湄洲屿",
+        "湄洲"
+      ],
+      "names": [
+        {
+          "name": "湄洲屿",
+          "from": 960,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "廖鹏飞《圣墩祖庙重建顺济庙记》"
+        }
+      ],
+      "note": "妈祖林默故里，宋宣和间赐「顺济」庙额"
+    },
+    {
+      "id": "gp_guanghuasi",
+      "scope": "genealogy",
+      "lon": 119.02,
+      "lat": 25.4,
+      "modern": "福建莆田广化寺（南山）",
+      "kind": "temple",
+      "clans": [
+        "lin",
+        "zheng"
+      ],
+      "mentions": [
+        "金仙院",
+        "广化寺",
+        "灵岩",
+        "南山",
+        "南湖"
+      ],
+      "names": [
+        {
+          "name": "金仙院",
+          "from": 558,
+          "to": 709,
+          "periods": [
+            "weijin",
+            "suitang"
+          ],
+          "source": "黄滔《莆山灵岩寺碑铭》陈永定二年郑露献居"
+        },
+        {
+          "name": "广化寺",
+          "from": 710,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《莆阳比事》与莆田地方志"
+        }
+      ],
+      "note": "郑露兄弟南湖三先生献居建院，唐末改广化寺"
+    },
+    {
+      "id": "gp_jiaji",
+      "scope": "genealogy",
+      "lon": 118.88,
+      "lat": 25.48,
+      "modern": "福建莆田夹漈山",
+      "kind": "site",
+      "clans": [
+        "zheng"
+      ],
+      "mentions": [
+        "夹漈山",
+        "夹漈"
+      ],
+      "names": [
+        {
+          "name": "夹漈山",
+          "from": 1104,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·郑樵传》"
+        }
+      ],
+      "note": "郑樵隐居著《通志》处"
+    },
+    {
+      "id": "gp_hongquan",
+      "scope": "genealogy",
+      "lon": 119.01,
+      "lat": 25.44,
+      "modern": "福建莆田红泉",
+      "kind": "academy",
+      "clans": [
+        "lin"
+      ],
+      "mentions": [
+        "红泉"
+      ],
+      "names": [
+        {
+          "name": "红泉讲舍",
+          "from": 1163,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·林光朝传》"
+        }
+      ],
+      "note": "林光朝倡伊洛之学讲席"
+    },
+    {
+      "id": "gp_changting",
+      "scope": "genealogy",
+      "lon": 116.36,
+      "lat": 25.84,
+      "modern": "福建长汀县城",
+      "kind": "prefecture",
+      "clans": [
+        "liu",
+        "zhang"
+      ],
+      "mentions": [
+        "汀州",
+        "长汀",
+        "龙首山"
+      ],
+      "names": [
+        {
+          "name": "长汀（汀州）",
+          "from": 733,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》开元二十四年置汀州"
+        },
+        {
+          "name": "汀州府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "刘参常淳化三年建汀州刘氏家庙"
+    },
+    {
+      "id": "gp_shibi",
+      "scope": "genealogy",
+      "lon": 116.66,
+      "lat": 26.26,
+      "modern": "福建宁化石壁村",
+      "kind": "site",
+      "clans": [
+        "li",
+        "liu",
+        "zhang"
+      ],
+      "mentions": [
+        "宁化石壁",
+        "宁化",
+        "石壁",
+        "石壁洞葛藤凹",
+        "葛藤凹",
+        "南田村"
+      ],
+      "names": [
+        {
+          "name": "黄连镇",
+          "from": 622,
+          "to": 724,
+          "periods": [
+            "suitang"
+          ],
+          "source": "《旧唐书·地理志》宁化本黄连镇"
+        },
+        {
+          "name": "宁化石壁",
+          "from": 725,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《李氏族谱》《刘氏族谱》《张氏族谱》谱载·待考"
+        }
+      ],
+      "note": "客家李、刘、张诸支南迁祖地，石壁洞葛藤凹见谱载"
+    },
+    {
+      "id": "gp_shanghang",
+      "scope": "genealogy",
+      "lon": 116.42,
+      "lat": 25.05,
+      "modern": "福建上杭县城",
+      "kind": "county",
+      "clans": [
+        "li",
+        "zhang"
+      ],
+      "mentions": [
+        "上杭"
+      ],
+      "names": [
+        {
+          "name": "上杭县",
+          "from": 993,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·地理志》淳化五年升上杭场为县"
+        }
+      ],
+      "note": "李火德、张化孙开基所在"
+    },
+    {
+      "id": "gp_fenglang",
+      "scope": "genealogy",
+      "lon": 116.55,
+      "lat": 24.85,
+      "modern": "福建上杭稔田丰朗",
+      "kind": "site",
+      "clans": [
+        "li"
+      ],
+      "mentions": [
+        "胜运里丰朗",
+        "丰朗"
+      ],
+      "names": [
+        {
+          "name": "上杭胜运里丰朗",
+          "from": 1226,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《李氏族谱·火德公房》谱载·待考"
+        }
+      ],
+      "note": "李火德宝庆二年迁居开基处"
+    },
+    {
+      "id": "gp_beihukou",
+      "scope": "genealogy",
+      "lon": 116.45,
+      "lat": 25.02,
+      "modern": "福建上杭北湖口",
+      "kind": "site",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "北湖口"
+      ],
+      "names": [
+        {
+          "name": "上杭北湖口",
+          "from": 1202,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《张氏族谱·化孙公房》谱载·待考"
+        }
+      ],
+      "note": "张化孙嘉泰二年迁居开基处"
+    },
+    {
+      "id": "gp_meizhou_gd",
+      "scope": "genealogy",
+      "lon": 116.12,
+      "lat": 24.29,
+      "modern": "广东梅县（程乡）",
+      "kind": "prefecture",
+      "clans": [
+        "liu"
+      ],
+      "mentions": [
+        "梅州",
+        "程乡"
+      ],
+      "names": [
+        {
+          "name": "程乡县",
+          "from": 945,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·地理志》南汉置程乡县，宋为梅州治"
+        },
+        {
+          "name": "梅州",
+          "from": 970,
+          "to": 1279,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》"
+        }
+      ],
+      "note": "刘开七入粤立业程乡"
+    },
+    {
+      "id": "gp_xingning",
+      "scope": "genealogy",
+      "lon": 115.73,
+      "lat": 24.15,
+      "modern": "广东兴宁市区",
+      "kind": "county",
+      "clans": [
+        "liu"
+      ],
+      "mentions": [
+        "兴宁"
+      ],
+      "names": [
+        {
+          "name": "兴宁县",
+          "from": 331,
+          "to": 1644,
+          "periods": [
+            "weijin",
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《晋书·地理志》东晋置兴宁县"
+        }
+      ],
+      "note": "刘开七殁于兴宁营中"
+    },
+    {
+      "id": "gp_huangfengzhang",
+      "scope": "genealogy",
+      "lon": 115.8,
+      "lat": 24.2,
+      "modern": "广东兴宁岗背黄蜂嶂",
+      "kind": "site",
+      "clans": [
+        "liu"
+      ],
+      "mentions": [
+        "黄蜂嶂"
+      ],
+      "names": [
+        {
+          "name": "兴宁岗背黄蜂嶂",
+          "from": 1215,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《刘氏族谱·开七公房》谱载·待考"
+        }
+      ],
+      "note": "谱载刘开七葬地"
+    },
+    {
+      "id": "gp_ruijin",
+      "scope": "genealogy",
+      "lon": 116.03,
+      "lat": 25.88,
+      "modern": "江西瑞金市区",
+      "kind": "county",
+      "clans": [
+        "liu"
+      ],
+      "mentions": [
+        "瑞金"
+      ],
+      "names": [
+        {
+          "name": "瑞金县",
+          "from": 954,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·地理志》南唐升瑞金监为县"
+        }
+      ],
+      "note": "谱载刘广传官瑞金知县"
+    },
+    {
+      "id": "gp_chaozhou",
+      "scope": "genealogy",
+      "lon": 116.62,
+      "lat": 23.66,
+      "modern": "广东潮州市区",
+      "kind": "prefecture",
+      "clans": [
+        "liu",
+        "zhang",
+        "huang",
+        "lin"
+      ],
+      "mentions": [
+        "潮州",
+        "潮"
+      ],
+      "names": [
+        {
+          "name": "潮州",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "潮州府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "刘开七官潮州都统制、黄林分房漳潮之间"
+    },
+    {
+      "id": "gp_zhangzhou",
+      "scope": "genealogy",
+      "lon": 117.65,
+      "lat": 24.51,
+      "modern": "福建漳州市区",
+      "kind": "prefecture",
+      "clans": [
+        "wang",
+        "lin",
+        "zhang",
+        "huang"
+      ],
+      "mentions": [
+        "漳州",
+        "漳"
+      ],
+      "names": [
+        {
+          "name": "漳州",
+          "from": 686,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》垂拱二年置"
+        },
+        {
+          "name": "漳州府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "王潮兄弟自汀漳北上、诸姓分房漳泉之间"
+    },
+    {
+      "id": "gp_yashan",
+      "scope": "genealogy",
+      "lon": 113.05,
+      "lat": 22.22,
+      "modern": "广东江门新会崖门",
+      "kind": "site",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "崖山",
+        "厓山"
+      ],
+      "names": [
+        {
+          "name": "崖山（厓山）",
+          "from": 1279,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·张世杰传》"
+        }
+      ],
+      "note": "祥兴二年张世杰奉宋帝昺拒元处"
+    },
+    {
+      "id": "gp_xinhui",
+      "scope": "genealogy",
+      "lon": 113.03,
+      "lat": 22.52,
+      "modern": "广东江门新会区",
+      "kind": "county",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "新会"
+      ],
+      "names": [
+        {
+          "name": "新会县",
+          "from": 220,
+          "to": 1644,
+          "periods": [
+            "weijin",
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《晋书·地理志》置新会郡，隋改县"
+        }
+      ],
+      "note": "崖山所属邑"
+    },
+    {
+      "id": "gp_pingzhangshan",
+      "scope": "genealogy",
+      "lon": 113.02,
+      "lat": 22.17,
+      "modern": "广东新会崖门平章山",
+      "kind": "site",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "平章山"
+      ],
+      "names": [
+        {
+          "name": "平章山",
+          "from": 1279,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·张世杰传》飓风坏舟溺死平章山下"
+        }
+      ],
+      "note": "张世杰溺死处"
+    },
+    {
+      "id": "gp_liaoluo",
+      "scope": "genealogy",
+      "lon": 118.42,
+      "lat": 24.42,
+      "modern": "福建金门料罗湾",
+      "kind": "port",
+      "clans": [
+        "zheng",
+        "huang"
+      ],
+      "mentions": [
+        "金门",
+        "料罗湾",
+        "金门料罗湾"
+      ],
+      "names": [
+        {
+          "name": "浯洲屿",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《福建通志》唐泉州同安县浯洲"
+        },
+        {
+          "name": "金门料罗湾",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《奉剿红夷报捷疏》《明史·和兰传》"
+        }
+      ],
+      "note": "崇祯六年郑芝龙破红夷、永历十五年郑成功进兵台湾出发地"
+    },
+    {
+      "id": "gp_penghu",
+      "scope": "genealogy",
+      "lon": 119.57,
+      "lat": 23.57,
+      "modern": "台湾澎湖县",
+      "kind": "island",
+      "clans": [
+        "huang",
+        "zheng"
+      ],
+      "mentions": [
+        "澎湖"
+      ],
+      "names": [
+        {
+          "name": "澎湖",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《诸蕃志》《岛夷志略》宋元澎湖巡检司"
+        },
+        {
+          "name": "澎湖（巡检司）",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "郑氏渡台与黄、郑迁徙线经过"
+    },
+    {
+      "id": "gp_taiwan",
+      "scope": "genealogy",
+      "lon": 120.96,
+      "lat": 23.7,
+      "modern": "中国台湾岛",
+      "kind": "island",
+      "clans": [
+        "huang",
+        "zheng",
+        "lin"
+      ],
+      "mentions": [
+        "台湾"
+      ],
+      "names": [
+        {
+          "name": "夷洲",
+          "from": 220,
+          "to": 588,
+          "periods": [
+            "weijin"
+          ],
+          "source": "《三国志·吴书》与《临海水土志》"
+        },
+        {
+          "name": "流求",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·流求传》《诸蕃志》瑠求"
+        },
+        {
+          "name": "东番·台湾",
+          "from": 1368,
+          "to": 1660,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·外国传》与明代闽南文献"
+        },
+        {
+          "name": "东都（台湾）",
+          "from": 1661,
+          "to": 1662,
+          "periods": [
+            "ming"
+          ],
+          "source": "杨英《从征实录》《清史稿·郑成功传》"
+        }
+      ],
+      "note": "1661 年郑成功克台改称东都；台湾属中国，汇入主图"
+    },
+    {
+      "id": "gp_tainan",
+      "scope": "genealogy",
+      "lon": 120.21,
+      "lat": 22.99,
+      "modern": "中国台湾台南市",
+      "kind": "capital",
+      "clans": [
+        "huang",
+        "zheng"
+      ],
+      "mentions": [
+        "台南"
+      ],
+      "names": [
+        {
+          "name": "赤崁",
+          "from": 1624,
+          "to": 1660,
+          "periods": [
+            "ming"
+          ],
+          "source": "荷兰殖民时期赤崁地方"
+        },
+        {
+          "name": "承天府（东都）",
+          "from": 1661,
+          "to": 1662,
+          "periods": [
+            "ming"
+          ],
+          "source": "《清史稿·郑成功传》郑成功置承天府"
+        }
+      ],
+      "note": "明郑东都承天府所在"
+    },
+    {
+      "id": "gp_therlan",
+      "scope": "genealogy",
+      "lon": 120.16,
+      "lat": 23.0,
+      "modern": "中国台湾台南安平古堡",
+      "kind": "fort",
+      "clans": [
+        "zheng",
+        "huang"
+      ],
+      "mentions": [
+        "热兰遮"
+      ],
+      "names": [
+        {
+          "name": "热兰遮城",
+          "from": 1624,
+          "to": 1662,
+          "periods": [
+            "ming"
+          ],
+          "source": "《清史稿·郑成功传》围热兰遮七阅月"
+        }
+      ],
+      "note": "1662 年荷兰人投降、郑成功复台处"
+    },
+    {
+      "id": "gp_luerhmen",
+      "scope": "genealogy",
+      "lon": 120.15,
+      "lat": 23.08,
+      "modern": "中国台湾台南鹿耳门",
+      "kind": "port",
+      "clans": [
+        "zheng",
+        "huang"
+      ],
+      "mentions": [
+        "鹿耳门"
+      ],
+      "names": [
+        {
+          "name": "鹿耳门",
+          "from": 1661,
+          "to": 1662,
+          "periods": [
+            "ming"
+          ],
+          "source": "杨英《从征实录》与郑成功进兵台湾航道"
+        }
+      ],
+      "note": "永历十五年郑成功舟师趁潮由鹿耳门登岸"
+    },
+    {
+      "id": "gp_zhuluo",
+      "scope": "genealogy",
+      "lon": 120.45,
+      "lat": 23.48,
+      "modern": "中国台湾嘉义市",
+      "kind": "county",
+      "clans": [
+        "huang",
+        "zheng"
+      ],
+      "mentions": [
+        "嘉义",
+        "诸罗"
+      ],
+      "names": [
+        {
+          "name": "天兴县（诸罗）",
+          "from": 1661,
+          "to": 1662,
+          "periods": [
+            "ming"
+          ],
+          "source": "郑成功置天兴县；清康熙改置诸罗县、乾隆改嘉义县"
+        }
+      ],
+      "note": "谱载黄、郑族人垦殖诸罗（嘉义）一带"
+    },
+    {
+      "id": "gp_jiangxia",
+      "scope": "genealogy",
+      "lon": 113.69,
+      "lat": 31.26,
+      "modern": "湖北安陆市",
+      "kind": "prefecture",
+      "clans": [
+        "huang"
+      ],
+      "mentions": [
+        "江夏安陆",
+        "江夏",
+        "安陆"
+      ],
+      "names": [
+        {
+          "name": "江夏郡安陆",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《后汉书·黄香传》江夏安陆人也"
+        },
+        {
+          "name": "安州安陆",
+          "from": 589,
+          "to": 1118,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《旧唐书·地理志》"
+        },
+        {
+          "name": "德安府安陆",
+          "from": 1119,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·地理志》宣和元年升德安府"
+        }
+      ],
+      "note": "黄香故里与江夏郡望"
+    },
+    {
+      "id": "gp_weijun",
+      "scope": "genealogy",
+      "lon": 114.39,
+      "lat": 36.13,
+      "modern": "河北临漳县邺城",
+      "kind": "prefecture",
+      "clans": [
+        "huang"
+      ],
+      "mentions": [
+        "魏郡"
+      ],
+      "names": [
+        {
+          "name": "魏郡·邺",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《后汉书·黄香传》延平元年迁魏郡太守"
+        },
+        {
+          "name": "相州",
+          "from": 589,
+          "to": 1127,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》"
+        },
+        {
+          "name": "彰德府",
+          "from": 1127,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·地理志》《明史·地理志》"
+        }
+      ],
+      "note": "黄香迁魏郡太守，悉以园田赋民"
+    },
+    {
+      "id": "gp_luoyang",
+      "scope": "genealogy",
+      "lon": 112.45,
+      "lat": 34.62,
+      "modern": "河南洛阳市",
+      "kind": "capital",
+      "clans": [
+        "huang",
+        "wang"
+      ],
+      "mentions": [
+        "京师",
+        "洛汭"
+      ],
+      "names": [
+        {
+          "name": "成周·王城",
+          "from": -1046,
+          "to": -222,
+          "periods": [
+            "shangzhou"
+          ],
+          "source": "《国语》卷三《周语下》谷洛斗将毁王宫、《史记》卷四《周本纪》成周"
+        },
+        {
+          "name": "洛阳",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》《后汉书·郡国志》"
+        },
+        {
+          "name": "东都洛阳",
+          "from": 589,
+          "to": 906,
+          "periods": [
+            "suitang"
+          ],
+          "source": "《旧唐书·地理志》"
+        },
+        {
+          "name": "西京河南府",
+          "from": 907,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》"
+        },
+        {
+          "name": "河南府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "「京师号曰天下无双江夏黄童」之京师"
+    },
+    {
+      "id": "gp_jiankang",
+      "scope": "genealogy",
+      "lon": 118.78,
+      "lat": 32.06,
+      "modern": "江苏南京市区",
+      "kind": "capital",
+      "clans": [
+        "wang",
+        "zheng",
+        "lin"
+      ],
+      "mentions": [
+        "建康",
+        "建康府",
+        "江宁"
+      ],
+      "names": [
+        {
+          "name": "秣陵",
+          "from": -221,
+          "to": 228,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》"
+        },
+        {
+          "name": "建业",
+          "from": 229,
+          "to": 279,
+          "periods": [
+            "weijin"
+          ],
+          "source": "《三国志·吴书》"
+        },
+        {
+          "name": "建康",
+          "from": 280,
+          "to": 588,
+          "periods": [
+            "weijin"
+          ],
+          "source": "《晋书·地理志》东晋南朝都建康"
+        },
+        {
+          "name": "江宁（上元）",
+          "from": 589,
+          "to": 1126,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》江宁府"
+        },
+        {
+          "name": "建康府",
+          "from": 1127,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》南宋建炎三年改"
+        },
+        {
+          "name": "应天府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "王导「王与马共天下」、郑樵《通志》进呈高宗幸建康"
+    },
+    {
+      "id": "gp_jingkou",
+      "scope": "genealogy",
+      "lon": 119.45,
+      "lat": 32.2,
+      "modern": "江苏镇江市区",
+      "kind": "port",
+      "clans": [
+        "wang"
+      ],
+      "mentions": [
+        "京口"
+      ],
+      "names": [
+        {
+          "name": "京口",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《晋书·地理志》南徐州治京口"
+        },
+        {
+          "name": "润州",
+          "from": 589,
+          "to": 1112,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《旧唐书·地理志》"
+        },
+        {
+          "name": "镇江府",
+          "from": 1113,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·地理志》政和三年改"
+        }
+      ],
+      "note": "王氏「渡江货殖」通盐米于京口、广陵之间"
+    },
+    {
+      "id": "gp_guangling",
+      "scope": "genealogy",
+      "lon": 119.42,
+      "lat": 32.39,
+      "modern": "江苏扬州市区",
+      "kind": "port",
+      "clans": [
+        "wang"
+      ],
+      "mentions": [
+        "广陵"
+      ],
+      "names": [
+        {
+          "name": "广陵",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》广陵国"
+        },
+        {
+          "name": "扬州·江都",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "扬州府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "京口、广陵商路"
+    },
+    {
+      "id": "gp_langya",
+      "scope": "genealogy",
+      "lon": 118.36,
+      "lat": 35.1,
+      "modern": "山东临沂市区",
+      "kind": "prefecture",
+      "clans": [
+        "wang"
+      ],
+      "mentions": [
+        "琅琊"
+      ],
+      "names": [
+        {
+          "name": "琅琊郡",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》《晋书·地理志》琅琊国"
+        },
+        {
+          "name": "沂州",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "沂州府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "琅琊王氏郡望"
+    },
+    {
+      "id": "gp_gushi",
+      "scope": "genealogy",
+      "lon": 115.65,
+      "lat": 32.17,
+      "modern": "河南固始县",
+      "kind": "county",
+      "clans": [
+        "wang",
+        "zhang"
+      ],
+      "mentions": [
+        "光州固始",
+        "固始",
+        "光州"
+      ],
+      "names": [
+        {
+          "name": "固始",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》汝南郡固始县"
+        },
+        {
+          "name": "光州固始",
+          "from": 589,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《旧唐书·地理志》《宋史·地理志》"
+        }
+      ],
+      "note": "王审知、张延鲁光州固始人，随王绪南下入闽"
+    },
+    {
+      "id": "gp_xinxian",
+      "scope": "genealogy",
+      "lon": 115.67,
+      "lat": 36.23,
+      "modern": "山东莘县",
+      "kind": "county",
+      "clans": [
+        "wang"
+      ],
+      "mentions": [
+        "大名莘",
+        "莘县",
+        "莘野",
+        "大名"
+      ],
+      "names": [
+        {
+          "name": "有莘",
+          "from": -2070,
+          "to": -222,
+          "periods": [
+            "shangzhou"
+          ],
+          "source": "《史记·殷本纪》伊尹耕于有莘之野（古国名）"
+        },
+        {
+          "name": "阳平·莘县",
+          "from": 220,
+          "to": 959,
+          "periods": [
+            "weijin",
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《晋书·地理志》《旧唐书·地理志》魏州莘县"
+        },
+        {
+          "name": "大名府莘县",
+          "from": 960,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》"
+        },
+        {
+          "name": "东昌府莘县",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "王旦「大名莘人」，三槐王氏旧庄"
+    },
+    {
+      "id": "gp_suzhou",
+      "scope": "genealogy",
+      "lon": 120.58,
+      "lat": 31.3,
+      "modern": "江苏苏州市区",
+      "kind": "prefecture",
+      "clans": [
+        "wang",
+        "li"
+      ],
+      "mentions": [
+        "苏州",
+        "吴县",
+        "吴中",
+        "吴会"
+      ],
+      "names": [
+        {
+          "name": "吴县",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》吴郡治吴县"
+        },
+        {
+          "name": "苏州",
+          "from": 589,
+          "to": 1112,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《旧唐书·地理志》"
+        },
+        {
+          "name": "平江府",
+          "from": 1113,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》政和三年改"
+        },
+        {
+          "name": "苏州府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "李元祥授苏州刺史；王皋卜居苏州荻扁"
+    },
+    {
+      "id": "gp_dibian",
+      "scope": "genealogy",
+      "lon": 120.7,
+      "lat": 31.44,
+      "modern": "江苏苏州相城太平街道",
+      "kind": "site",
+      "clans": [
+        "wang"
+      ],
+      "mentions": [
+        "荻扁"
+      ],
+      "names": [
+        {
+          "name": "荻扁",
+          "from": 1129,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "清《王氏宗谱·三槐王氏》谱载·待考"
+        }
+      ],
+      "note": "王皋建炎三年扈从孟太后南渡卜居处"
+    },
+    {
+      "id": "gp_kunshan",
+      "scope": "genealogy",
+      "lon": 120.98,
+      "lat": 31.39,
+      "modern": "江苏昆山市",
+      "kind": "county",
+      "clans": [
+        "wang"
+      ],
+      "mentions": [
+        "昆山"
+      ],
+      "names": [
+        {
+          "name": "昆山县",
+          "from": 280,
+          "to": 1367,
+          "periods": [
+            "weijin",
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《晋书·地理志》与《宋史·地理志》"
+        },
+        {
+          "name": "昆山县",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》苏州府昆山县"
+        }
+      ],
+      "note": "三沙王氏东沙分房"
+    },
+    {
+      "id": "gp_changan",
+      "scope": "genealogy",
+      "lon": 108.94,
+      "lat": 34.34,
+      "modern": "陕西西安市区",
+      "kind": "capital",
+      "clans": [
+        "li"
+      ],
+      "mentions": [
+        "长安"
+      ],
+      "names": [
+        {
+          "name": "长安",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》《后汉书·郡国志》"
+        },
+        {
+          "name": "大兴·长安",
+          "from": 589,
+          "to": 906,
+          "periods": [
+            "suitang"
+          ],
+          "source": "《隋书·地理志》隋大兴城、唐长安城"
+        },
+        {
+          "name": "京兆府",
+          "from": 907,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》"
+        },
+        {
+          "name": "西安府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "李元祥出藩长安，陇西李氏支派南移之端"
+    },
+    {
+      "id": "gp_xianling",
+      "scope": "genealogy",
+      "lon": 109.02,
+      "lat": 34.52,
+      "modern": "陕西三原献陵",
+      "kind": "site",
+      "clans": [
+        "li"
+      ],
+      "mentions": [
+        "献陵"
+      ],
+      "names": [
+        {
+          "name": "献陵",
+          "from": 635,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《旧唐书·江王元祥传》陪葬献陵"
+        }
+      ],
+      "note": "唐高祖李渊陵，江王元祥薨后陪葬"
+    },
+    {
+      "id": "gp_bingzhou",
+      "scope": "genealogy",
+      "lon": 112.55,
+      "lat": 37.87,
+      "modern": "山西太原市区",
+      "kind": "prefecture",
+      "clans": [
+        "li"
+      ],
+      "mentions": [
+        "并州"
+      ],
+      "names": [
+        {
+          "name": "晋阳·并州",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》并州治晋阳"
+        },
+        {
+          "name": "太原府",
+          "from": 589,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》《明史·地理志》"
+        }
+      ],
+      "note": "元祥赠并州大都督"
+    },
+    {
+      "id": "gp_xuzhou",
+      "scope": "genealogy",
+      "lon": 113.85,
+      "lat": 34.04,
+      "modern": "河南许昌市区",
+      "kind": "city",
+      "clans": [
+        "li"
+      ],
+      "mentions": [
+        "许王"
+      ],
+      "names": [
+        {
+          "name": "许县·许昌",
+          "from": -221,
+          "to": 279,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》"
+        },
+        {
+          "name": "许州",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "许州",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "李元祥贞观五年先封许王"
+    },
+    {
+      "id": "gp_wuxi",
+      "scope": "genealogy",
+      "lon": 120.3,
+      "lat": 31.57,
+      "modern": "江苏无锡市区",
+      "kind": "county",
+      "clans": [
+        "li"
+      ],
+      "mentions": [
+        "无锡"
+      ],
+      "names": [
+        {
+          "name": "无锡县",
+          "from": -221,
+          "to": 1644,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《汉书·地理志》《宋史·地理志》《明史·地理志》"
+        }
+      ],
+      "note": "李纲自其祖始居无锡"
+    },
+    {
+      "id": "gp_shaxian",
+      "scope": "genealogy",
+      "lon": 117.79,
+      "lat": 26.39,
+      "modern": "福建沙县",
+      "kind": "county",
+      "clans": [
+        "li"
+      ],
+      "mentions": [
+        "南剑州沙县",
+        "沙县"
+      ],
+      "names": [
+        {
+          "name": "沙县",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》《宋史·地理志》南剑州沙县"
+        },
+        {
+          "name": "沙县",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》延平府沙县"
+        }
+      ],
+      "note": "李纲宣和元年谪监南剑州沙县税务"
+    },
+    {
+      "id": "gp_heyang",
+      "scope": "genealogy",
+      "lon": 112.58,
+      "lat": 34.9,
+      "modern": "河南孟州市",
+      "kind": "city",
+      "clans": [
+        "li"
+      ],
+      "mentions": [
+        "河阳"
+      ],
+      "names": [
+        {
+          "name": "河阳",
+          "from": -221,
+          "to": 1367,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《汉书·地理志》河阳县、唐河阳三城、宋孟州河阳"
+        },
+        {
+          "name": "孟州",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "李纲后出知河阳"
+    },
+    {
+      "id": "gp_yingtianfu",
+      "scope": "genealogy",
+      "lon": 115.65,
+      "lat": 34.41,
+      "modern": "河南商丘市区",
+      "kind": "capital",
+      "clans": [
+        "li"
+      ],
+      "mentions": [
+        "应天府"
+      ],
+      "names": [
+        {
+          "name": "睢阳",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》梁国治睢阳"
+        },
+        {
+          "name": "宋州",
+          "from": 589,
+          "to": 1005,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》"
+        },
+        {
+          "name": "应天府（南京）",
+          "from": 1006,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》大中祥符七年建应天府"
+        },
+        {
+          "name": "归德府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "建炎元年高宗即位于应天府，拜李纲为相"
+    },
+    {
+      "id": "gp_ezhou",
+      "scope": "genealogy",
+      "lon": 114.31,
+      "lat": 30.4,
+      "modern": "湖北武汉武昌区",
+      "kind": "prefecture",
+      "clans": [
+        "li",
+        "lin"
+      ],
+      "mentions": [
+        "鄂州",
+        "武昌"
+      ],
+      "names": [
+        {
+          "name": "江夏·武昌",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》《晋书·地理志》"
+        },
+        {
+          "name": "鄂州",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "武昌府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "李纲落职居鄂州"
+    },
+    {
+      "id": "gp_shouzhang",
+      "scope": "genealogy",
+      "lon": 115.95,
+      "lat": 36.02,
+      "modern": "山东阳谷寿张镇",
+      "kind": "county",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "寿张",
+        "郓州寿张"
+      ],
+      "names": [
+        {
+          "name": "寿张县",
+          "from": -221,
+          "to": 1644,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《旧唐书·张公艺传》郓州寿张人"
+        }
+      ],
+      "note": "张公艺九代同居，高宗亲幸其宅书百余「忍」字"
+    },
+    {
+      "id": "gp_yunzhou",
+      "scope": "genealogy",
+      "lon": 116.1,
+      "lat": 35.9,
+      "modern": "山东东平县",
+      "kind": "prefecture",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "郓州"
+      ],
+      "names": [
+        {
+          "name": "东平国",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》"
+        },
+        {
+          "name": "郓州",
+          "from": 589,
+          "to": 1071,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "东平府",
+          "from": 1072,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》"
+        },
+        {
+          "name": "东平州",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "高宗有事泰山路过郓州"
+    },
+    {
+      "id": "gp_taishan",
+      "scope": "genealogy",
+      "lon": 117.1,
+      "lat": 36.25,
+      "modern": "山东泰山",
+      "kind": "mountain",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "泰山"
+      ],
+      "names": [
+        {
+          "name": "泰山",
+          "from": -3000,
+          "to": 1644,
+          "periods": [
+            "shanggu",
+            "shangzhou",
+            "qinhan",
+            "weijin",
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《史记·封禅书》《旧唐书·高宗纪》"
+        }
+      ],
+      "note": "麟德二年高宗有事泰山"
+    },
+    {
+      "id": "gp_qinghe",
+      "scope": "genealogy",
+      "lon": 115.67,
+      "lat": 37.06,
+      "modern": "河北清河县",
+      "kind": "prefecture",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "清河"
+      ],
+      "names": [
+        {
+          "name": "清河郡",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》清河郡、晋清河国"
+        },
+        {
+          "name": "贝州·清河",
+          "from": 589,
+          "to": 1046,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》"
+        },
+        {
+          "name": "恩州·清河",
+          "from": 1047,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》庆历七年改贝州为恩州"
+        },
+        {
+          "name": "广平府清河",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "清河张氏郡望，百忍堂与化孙认宗诗并称"
+    },
+    {
+      "id": "gp_fanyang",
+      "scope": "genealogy",
+      "lon": 115.98,
+      "lat": 39.28,
+      "modern": "河北涿州市",
+      "kind": "prefecture",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "范阳"
+      ],
+      "names": [
+        {
+          "name": "涿郡",
+          "from": -221,
+          "to": 279,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》"
+        },
+        {
+          "name": "范阳郡",
+          "from": 280,
+          "to": 588,
+          "periods": [
+            "weijin"
+          ],
+          "source": "《晋书·地理志》"
+        },
+        {
+          "name": "涿州·范阳",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "涿州",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》顺天府涿州"
+        }
+      ],
+      "note": "张世杰「范阳人」及《范阳张氏宗谱》郡望"
+    },
+    {
+      "id": "gp_qixian",
+      "scope": "genealogy",
+      "lon": 114.77,
+      "lat": 34.63,
+      "modern": "河南杞县",
+      "kind": "city",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "杞"
+      ],
+      "names": [
+        {
+          "name": "雍丘",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》"
+        },
+        {
+          "name": "杞州·雍丘",
+          "from": 589,
+          "to": 906,
+          "periods": [
+            "suitang"
+          ],
+          "source": "《隋书·地理志》"
+        },
+        {
+          "name": "拱州·杞县",
+          "from": 907,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》"
+        },
+        {
+          "name": "杞县",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "张世杰「少从张柔戍杞」"
+    },
+    {
+      "id": "gp_pengcheng",
+      "scope": "genealogy",
+      "lon": 117.18,
+      "lat": 34.26,
+      "modern": "江苏徐州市区",
+      "kind": "capital",
+      "clans": [
+        "liu",
+        "wang"
+      ],
+      "mentions": [
+        "彭城"
+      ],
+      "names": [
+        {
+          "name": "彭城（楚都）",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《史记·楚元王世家》都彭城"
+        },
+        {
+          "name": "徐州",
+          "from": 589,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》《明史·地理志》"
+        }
+      ],
+      "note": "刘交楚都，彭城刘氏郡望"
+    },
+    {
+      "id": "gp_chenhuaiyang",
+      "scope": "genealogy",
+      "lon": 114.88,
+      "lat": 33.73,
+      "modern": "河南淮阳区",
+      "kind": "city",
+      "clans": [
+        "liu",
+        "chen"
+      ],
+      "mentions": [
+        "陈",
+        "宛丘",
+        "淮阳"
+      ],
+      "names": [
+        {
+          "name": "宛丘",
+          "from": -1046,
+          "to": -222,
+          "periods": [
+            "shangzhou"
+          ],
+          "source": "《史记》卷三十六《陈杞世家》陈胡公都宛丘"
+        },
+        {
+          "name": "陈县·淮阳",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《史记·楚元王世家》禽楚王韩信于陈"
+        },
+        {
+          "name": "陈州",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "陈州府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "高祖六年擒韩信于陈，立刘交为楚王"
+    },
+    {
+      "id": "gp_jinhua",
+      "scope": "genealogy",
+      "lon": 119.65,
+      "lat": 29.08,
+      "modern": "浙江金华市区",
+      "kind": "prefecture",
+      "clans": [
+        "liu"
+      ],
+      "mentions": [
+        "婺州金华"
+      ],
+      "names": [
+        {
+          "name": "乌伤",
+          "from": -221,
+          "to": 279,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》"
+        },
+        {
+          "name": "东阳郡·金华",
+          "from": 280,
+          "to": 588,
+          "periods": [
+            "weijin"
+          ],
+          "source": "《晋书·地理志》"
+        },
+        {
+          "name": "婺州金华",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "金华府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "谱载刘祥「婺州金华人」，避黄巢乱入闽"
+    },
+    {
+      "id": "gp_ganzhou",
+      "scope": "genealogy",
+      "lon": 114.94,
+      "lat": 25.83,
+      "modern": "江西赣州市区",
+      "kind": "prefecture",
+      "clans": [
+        "liu"
+      ],
+      "mentions": [
+        "赣"
+      ],
+      "names": [
+        {
+          "name": "赣县",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》豫章郡赣县"
+        },
+        {
+          "name": "虔州",
+          "from": 589,
+          "to": 1152,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "赣州",
+          "from": 1153,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·地理志》绍兴二十三年改，明赣州府"
+        }
+      ],
+      "note": "刘氏十四子分迁闽粤赣之交"
+    },
+    {
+      "id": "gp_changsha",
+      "scope": "genealogy",
+      "lon": 112.94,
+      "lat": 28.23,
+      "modern": "湖南长沙市区",
+      "kind": "prefecture",
+      "clans": [
+        "liu",
+        "huang"
+      ],
+      "mentions": [
+        "湘"
+      ],
+      "names": [
+        {
+          "name": "长沙",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》长沙国"
+        },
+        {
+          "name": "潭州",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "长沙府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "谱载诸子分迁湘省"
+    },
+    {
+      "id": "gp_guilin",
+      "scope": "genealogy",
+      "lon": 110.29,
+      "lat": 25.27,
+      "modern": "广西桂林市区",
+      "kind": "prefecture",
+      "clans": [
+        "liu",
+        "huang"
+      ],
+      "mentions": [
+        "桂"
+      ],
+      "names": [
+        {
+          "name": "始安",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》始安县"
+        },
+        {
+          "name": "桂州",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》静江府"
+        },
+        {
+          "name": "桂林府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "谱载峭山诸子与广传诸子分迁桂省"
+    },
+    {
+      "id": "gp_qiongzhou",
+      "scope": "genealogy",
+      "lon": 110.35,
+      "lat": 20.04,
+      "modern": "海南海口琼山区",
+      "kind": "prefecture",
+      "clans": [
+        "liu",
+        "zhang"
+      ],
+      "mentions": [
+        "琼",
+        "琼雷"
+      ],
+      "names": [
+        {
+          "name": "珠崖",
+          "from": -221,
+          "to": 279,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》珠崖郡"
+        },
+        {
+          "name": "琼州",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "琼州府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "刘氏渡海分居潮汕、琼雷之间"
+    },
+    {
+      "id": "gp_yingyang",
+      "scope": "genealogy",
+      "lon": 113.38,
+      "lat": 34.79,
+      "modern": "河南荥阳市",
+      "kind": "prefecture",
+      "clans": [
+        "zheng"
+      ],
+      "mentions": [
+        "荥阳"
+      ],
+      "names": [
+        {
+          "name": "荥阳",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》河南郡荥阳县"
+        },
+        {
+          "name": "郑州荥阳",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "开封府荥阳",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "荥阳郑氏郡望，郑露兄弟自荥阳南徙"
+    },
+    {
+      "id": "gp_xihe",
+      "scope": "genealogy",
+      "lon": 111.14,
+      "lat": 37.43,
+      "modern": "山西汾阳市",
+      "kind": "prefecture",
+      "clans": [
+        "lin"
+      ],
+      "mentions": [
+        "西河"
+      ],
+      "names": [
+        {
+          "name": "西河郡",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》西河郡"
+        },
+        {
+          "name": "汾州西河",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "汾州府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "西河林氏郡望"
+    },
+    {
+      "id": "gp_longxi",
+      "scope": "genealogy",
+      "lon": 104.63,
+      "lat": 35.0,
+      "modern": "甘肃陇西县",
+      "kind": "prefecture",
+      "clans": [
+        "li"
+      ],
+      "mentions": [
+        "陇西"
+      ],
+      "names": [
+        {
+          "name": "陇西郡",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》陇西郡治狄道"
+        },
+        {
+          "name": "渭州陇西",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "巩昌府陇西",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "陇西李氏郡望"
+    },
+    {
+      "id": "gp_xianzhou",
+      "scope": "genealogy",
+      "lon": 121.8,
+      "lat": 41.6,
+      "modern": "辽宁北镇市",
+      "kind": "city",
+      "clans": [
+        "lin"
+      ],
+      "mentions": [
+        "显州"
+      ],
+      "names": [
+        {
+          "name": "显州",
+          "from": 907,
+          "to": 1234,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《辽史·地理志》《宋史·林冲之传》"
+        }
+      ],
+      "note": "《宋史·林冲之传》「置显州极北沍寒之地」"
+    },
+    {
+      "id": "gp_hepu",
+      "scope": "genealogy",
+      "lon": 109.2,
+      "lat": 21.66,
+      "modern": "广西合浦县",
+      "kind": "port",
+      "clans": [
+        "lin"
+      ],
+      "mentions": [
+        "合浦"
+      ],
+      "names": [
+        {
+          "name": "合浦郡",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》《晋书·地理志》"
+        },
+        {
+          "name": "廉州",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》"
+        },
+        {
+          "name": "廉州府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》"
+        }
+      ],
+      "note": "谱载林禄历任合浦太守"
+    },
+    {
+      "id": "gp_kuxian",
+      "scope": "genealogy",
+      "lon": 115.49,
+      "lat": 33.86,
+      "modern": "河南鹿邑县",
+      "kind": "county",
+      "clans": [
+        "li"
+      ],
+      "mentions": [
+        "苦县",
+        "厉乡曲仁里"
+      ],
+      "names": [
+        {
+          "name": "苦县·厉乡",
+          "from": -571,
+          "to": -222,
+          "periods": [
+            "shangzhou"
+          ],
+          "source": "《史记》卷六十三《老子韩非列传》楚苦县厉乡曲仁里"
+        },
+        {
+          "name": "谷阳",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》淮阳国苦县，晋改谷阳"
+        },
+        {
+          "name": "真源",
+          "from": 589,
+          "to": 906,
+          "periods": [
+            "suitang"
+          ],
+          "source": "《旧唐书·地理志》乾封元年改真源县"
+        },
+        {
+          "name": "卫真·鹿邑",
+          "from": 907,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·地理志》卫真县、《明史·地理志》鹿邑县"
+        }
+      ],
+      "note": "李耳（老子）故里，李姓早期祖源地"
+    },
+    {
+      "id": "gp_lushan",
+      "scope": "genealogy",
+      "lon": 112.91,
+      "lat": 33.74,
+      "modern": "河南鲁山县",
+      "kind": "county",
+      "clans": [
+        "liu"
+      ],
+      "mentions": [
+        "鲁县",
+        "鲁山"
+      ],
+      "names": [
+        {
+          "name": "鲁县",
+          "from": -2070,
+          "to": -222,
+          "periods": [
+            "shangzhou"
+          ],
+          "source": "《左传》昭公二十九年刘累迁于鲁县"
+        },
+        {
+          "name": "鲁阳",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》南阳郡鲁阳县"
+        },
+        {
+          "name": "鲁山",
+          "from": 589,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《旧唐书·地理志》《宋史·地理志》鲁山县"
+        }
+      ],
+      "note": "刘累迁鲁县，御龙氏受氏后所居"
+    },
+    {
+      "id": "gp_changlin",
+      "scope": "genealogy",
+      "lon": 114.06,
+      "lat": 35.3,
+      "modern": "河南卫辉市",
+      "kind": "county",
+      "clans": [
+        "lin"
+      ],
+      "mentions": [
+        "长林"
+      ],
+      "names": [
+        {
+          "name": "长林",
+          "from": -1046,
+          "to": -222,
+          "periods": [
+            "shangzhou"
+          ],
+          "source": "《元和姓纂》比干子坚避难于长林，因氏焉"
+        },
+        {
+          "name": "汲县",
+          "from": -221,
+          "to": 906,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang"
+          ],
+          "source": "《汉书·地理志》河内郡汲县"
+        },
+        {
+          "name": "卫州·汲县",
+          "from": 907,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·地理志》卫州汲县"
+        },
+        {
+          "name": "卫辉府",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》卫辉府"
+        }
+      ],
+      "note": "林坚避居长林受姓处（谱载·待考），西河林氏祖源"
+    },
+    {
+      "id": "gp_huaxian",
+      "scope": "genealogy",
+      "lon": 109.76,
+      "lat": 34.51,
+      "modern": "陕西渭南华州区",
+      "kind": "county",
+      "clans": [
+        "zheng"
+      ],
+      "mentions": [
+        "郑",
+        "棫林"
+      ],
+      "names": [
+        {
+          "name": "郑",
+          "from": -806,
+          "to": -687,
+          "periods": [
+            "shangzhou"
+          ],
+          "source": "《史记》卷四十二《郑世家》宣王二十二年友初封于郑"
+        },
+        {
+          "name": "郑县",
+          "from": -686,
+          "to": 588,
+          "periods": [
+            "shangzhou",
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》京兆尹郑县，秦武公十一年县之"
+        },
+        {
+          "name": "华州",
+          "from": 589,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》《明史·地理志》华州"
+        }
+      ],
+      "note": "郑桓公初封之郑（后称郑县、华州），荥阳郑氏远源"
+    },
+    {
+      "id": "gp_xianyang",
+      "scope": "genealogy",
+      "lon": 108.71,
+      "lat": 34.33,
+      "modern": "陕西咸阳市区",
+      "kind": "capital",
+      "clans": [
+        "zhang"
+      ],
+      "mentions": [
+        "咸阳"
+      ],
+      "names": [
+        {
+          "name": "咸阳",
+          "from": -350,
+          "to": -206,
+          "periods": [
+            "shangzhou",
+            "qinhan"
+          ],
+          "source": "《史记》卷五《秦本纪》秦孝公十二年徙都咸阳"
+        },
+        {
+          "name": "渭城",
+          "from": -205,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》右扶风渭城县，秦咸阳故地"
+        },
+        {
+          "name": "咸阳县",
+          "from": 589,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》《明史·地理志》京兆府咸阳县"
+        }
+      ],
+      "note": "张仪入秦为相、说连横之都"
+    },
+    {
+      "id": "gp_huangchuan",
+      "scope": "genealogy",
+      "lon": 115.05,
+      "lat": 32.13,
+      "modern": "河南潢川县",
+      "kind": "county",
+      "clans": [
+        "huang"
+      ],
+      "mentions": [
+        "潢川",
+        "黄国"
+      ],
+      "names": [
+        {
+          "name": "黄国",
+          "from": -1100,
+          "to": -648,
+          "periods": [
+            "shangzhou"
+          ],
+          "source": "《左传》僖公十二年楚灭黄；黄为嬴姓之国"
+        },
+        {
+          "name": "弋阳",
+          "from": -647,
+          "to": 588,
+          "periods": [
+            "shangzhou",
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》汝南郡弋阳县"
+        },
+        {
+          "name": "光州",
+          "from": 589,
+          "to": 1367,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·地理志》《宋史·地理志》光州"
+        },
+        {
+          "name": "光州·潢川",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·地理志》光州潢川县"
+        }
+      ],
+      "note": "黄国故地，江夏黄氏以国为氏之源"
+    },
+    {
+      "id": "sr_kashgar",
+      "scope": "silkroad",
+      "lon": 75.99,
+      "lat": 39.47,
+      "modern": "新疆喀什市",
+      "region": "西域",
+      "kind": "city",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "疏勒",
+          "from": -221,
+          "to": 906,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang"
+          ],
+          "source": "《汉书·西域传》疏勒国，唐安西四镇之一"
+        },
+        {
+          "name": "喀什噶尔",
+          "from": 907,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《元史·西北地附录》《明史·西域传》"
+        }
+      ],
+      "note": "中国西域丝路枢纽，按断代称谓标注"
+    },
+    {
+      "id": "sr_khotan",
+      "scope": "silkroad",
+      "lon": 79.92,
+      "lat": 37.11,
+      "modern": "新疆和田市",
+      "region": "西域",
+      "kind": "city",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "于阗",
+          "from": -221,
+          "to": 906,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang"
+          ],
+          "source": "《汉书·西域传》于阗国，唐安西四镇之一"
+        },
+        {
+          "name": "和田",
+          "from": 907,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·于阗传》《明史·西域传》"
+        }
+      ],
+      "note": "中国西域丝路枢纽，按断代称谓标注"
+    },
+    {
+      "id": "sr_kucha",
+      "scope": "silkroad",
+      "lon": 82.96,
+      "lat": 41.72,
+      "modern": "新疆库车市",
+      "region": "西域",
+      "kind": "city",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "龟兹",
+          "from": -221,
+          "to": 906,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang"
+          ],
+          "source": "《汉书·西域传》龟兹国，唐安西都护府治"
+        },
+        {
+          "name": "库车",
+          "from": 907,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《元史·西北地附录》《明史·西域传》"
+        }
+      ],
+      "note": "中国西域丝路枢纽，按断代称谓标注"
+    },
+    {
+      "id": "sr_turpan",
+      "scope": "silkroad",
+      "lon": 89.19,
+      "lat": 42.95,
+      "modern": "新疆吐鲁番市",
+      "region": "西域",
+      "kind": "city",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "车师前国·高昌壁",
+          "from": -221,
+          "to": 219,
+          "periods": [
+            "qinhan"
+          ],
+          "source": "《汉书·西域传》车师前国"
+        },
+        {
+          "name": "高昌",
+          "from": 220,
+          "to": 639,
+          "periods": [
+            "weijin",
+            "suitang"
+          ],
+          "source": "《晋书·西域传》高昌郡、高昌国"
+        },
+        {
+          "name": "西州·高昌",
+          "from": 640,
+          "to": 906,
+          "periods": [
+            "suitang"
+          ],
+          "source": "《旧唐书·地理志》唐置西州"
+        },
+        {
+          "name": "高昌回鹘",
+          "from": 907,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《宋史·高昌传》"
+        },
+        {
+          "name": "吐鲁番",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·西域传》吐鲁番汗国"
+        }
+      ],
+      "note": "中国西域丝路枢纽，按断代称谓标注"
+    },
+    {
+      "id": "fx_pyongyang",
+      "scope": "foreign",
+      "lon": 125.76,
+      "lat": 39.03,
+      "modern": "朝鲜平壤",
+      "region": "朝鲜半岛",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "乐浪郡·朝鲜",
+          "from": -221,
+          "to": 313,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》乐浪郡治朝鲜县"
+        },
+        {
+          "name": "高句丽平壤",
+          "from": 313,
+          "to": 667,
+          "periods": [
+            "weijin",
+            "suitang"
+          ],
+          "source": "《三国史记》与《旧唐书·高丽传》"
+        },
+        {
+          "name": "唐平壤都督府",
+          "from": 668,
+          "to": 676,
+          "periods": [
+            "suitang"
+          ],
+          "source": "《旧唐书·高宗纪》总章元年置"
+        },
+        {
+          "name": "高丽西京",
+          "from": 918,
+          "to": 1391,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《高丽史·地理志》"
+        },
+        {
+          "name": "朝鲜平壤府",
+          "from": 1392,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《朝鲜王朝实录》与《明史·朝鲜传》"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_kaesong",
+      "scope": "foreign",
+      "lon": 125.4,
+      "lat": 37.97,
+      "modern": "朝鲜开城",
+      "region": "朝鲜半岛",
+      "kind": "capital",
+      "clans": [
+        "lin"
+      ],
+      "mentions": [
+        "高丽"
+      ],
+      "names": [
+        {
+          "name": "松岳郡",
+          "from": 280,
+          "to": 917,
+          "periods": [
+            "weijin",
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《三国史记》高句丽/新罗松岳郡"
+        },
+        {
+          "name": "高丽开京（松都）",
+          "from": 918,
+          "to": 1391,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《高丽史·地理志》；林氏族谱「路允迪使高丽」所至"
+        },
+        {
+          "name": "朝鲜开城府",
+          "from": 1392,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·朝鲜传》"
+        }
+      ],
+      "note": "林氏妈祖赐额史事所涉「高丽」王都"
+    },
+    {
+      "id": "fx_gyeongju",
+      "scope": "foreign",
+      "lon": 129.22,
+      "lat": 35.85,
+      "modern": "韩国庆州",
+      "region": "朝鲜半岛",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "新罗金城",
+          "from": -57,
+          "to": 935,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《三国史记》新罗都金城"
+        },
+        {
+          "name": "高丽庆州",
+          "from": 936,
+          "to": 1391,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《高丽史·地理志》"
+        },
+        {
+          "name": "朝鲜庆州府",
+          "from": 1392,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《朝鲜王朝实录》"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_hanyang",
+      "scope": "foreign",
+      "lon": 126.98,
+      "lat": 37.57,
+      "modern": "韩国首尔",
+      "region": "朝鲜半岛",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "百济汉山",
+          "from": 220,
+          "to": 474,
+          "periods": [
+            "weijin"
+          ],
+          "source": "《三国史记》百济汉山州"
+        },
+        {
+          "name": "高丽南京",
+          "from": 918,
+          "to": 1391,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《高丽史·地理志》"
+        },
+        {
+          "name": "朝鲜汉城府",
+          "from": 1392,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·朝鲜传》王京汉阳"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_busan",
+      "scope": "foreign",
+      "lon": 129.07,
+      "lat": 35.18,
+      "modern": "韩国釜山",
+      "region": "朝鲜半岛",
+      "kind": "port",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "新罗釜山浦",
+          "from": 589,
+          "to": 935,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《三国史记》"
+        },
+        {
+          "name": "高丽釜山浦",
+          "from": 936,
+          "to": 1391,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《高丽史》"
+        },
+        {
+          "name": "朝鲜釜山浦",
+          "from": 1392,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·朝鲜传》对日通商行馆所在"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_nara",
+      "scope": "foreign",
+      "lon": 135.83,
+      "lat": 34.69,
+      "modern": "日本奈良",
+      "region": "日本列岛",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "大和（倭国）",
+          "from": -2070,
+          "to": 709,
+          "periods": [
+            "shangzhou",
+            "qinhan",
+            "weijin",
+            "suitang"
+          ],
+          "source": "《后汉书·东夷传》倭国大和；《日本书纪》飞鸟/藤原京"
+        },
+        {
+          "name": "平城京",
+          "from": 710,
+          "to": 793,
+          "periods": [
+            "suitang"
+          ],
+          "source": "《续日本纪》和铜三年迁都平城京"
+        },
+        {
+          "name": "大和奈良",
+          "from": 794,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《日本纪略》平安迁都后奈良为大和国都"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_kyoto",
+      "scope": "foreign",
+      "lon": 135.77,
+      "lat": 35.01,
+      "modern": "日本京都",
+      "region": "日本列岛",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "平安京",
+          "from": 794,
+          "to": 1332,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《日本纪略》延历十三年迁都平安京"
+        },
+        {
+          "name": "京都",
+          "from": 1333,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《日本中世史》室町、安土桃山时代帝都"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_kamakura",
+      "scope": "foreign",
+      "lon": 139.55,
+      "lat": 35.32,
+      "modern": "日本镰仓",
+      "region": "日本列岛",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "镰仓幕府",
+          "from": 1192,
+          "to": 1332,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《吾妻镜》源赖朝开府镰仓"
+        },
+        {
+          "name": "古都镰仓",
+          "from": 1333,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《日本史》幕府北迁后仍为东国重镇"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_edo",
+      "scope": "foreign",
+      "lon": 139.69,
+      "lat": 35.69,
+      "modern": "日本江户（东京）",
+      "region": "日本列岛",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "武藏江户乡",
+          "from": 589,
+          "to": 1602,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《日本书纪》与武藏国志"
+        },
+        {
+          "name": "江户",
+          "from": 1603,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "德川家康开府江户，江户幕府所在"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_hakata",
+      "scope": "foreign",
+      "lon": 130.44,
+      "lat": 33.54,
+      "modern": "日本太宰府·博多",
+      "region": "日本列岛",
+      "kind": "port",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "大宰府",
+          "from": 589,
+          "to": 1184,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《隋书·倭国传》《旧唐书·东夷传》遣隋遣唐使登陆"
+        },
+        {
+          "name": "博多",
+          "from": 1185,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《宋史·日本传》宋日贸易与元代征日之博多港"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_osaka",
+      "scope": "foreign",
+      "lon": 135.5,
+      "lat": 34.69,
+      "modern": "日本大阪（难波）",
+      "region": "日本列岛",
+      "kind": "port",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "难波津",
+          "from": 220,
+          "to": 793,
+          "periods": [
+            "weijin",
+            "suitang"
+          ],
+          "source": "《日本书纪》难波津，遣使渡海港"
+        },
+        {
+          "name": "大坂",
+          "from": 794,
+          "to": 1644,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《日本史》丰臣秀吉筑大坂城"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_shuri",
+      "scope": "foreign",
+      "lon": 127.72,
+      "lat": 26.21,
+      "modern": "琉球首里（冲绳）",
+      "region": "日本列岛",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "琉球（浦添）",
+          "from": 907,
+          "to": 1371,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《中山世谱》琉球三山时代"
+        },
+        {
+          "name": "首里（琉球王国）",
+          "from": 1372,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·琉球传》明洪武五年遣使册封，首里为王都"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_samarkand",
+      "scope": "foreign",
+      "lon": 66.96,
+      "lat": 39.65,
+      "modern": "乌兹别克斯坦撒马尔罕",
+      "region": "中亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "粟特撒马尔罕",
+          "from": -2070,
+          "to": -222,
+          "periods": [
+            "shangzhou"
+          ],
+          "source": "中亚粟特古城，阿姆河与锡尔河间"
+        },
+        {
+          "name": "康居·撒马尔罕",
+          "from": -221,
+          "to": 219,
+          "periods": [
+            "qinhan"
+          ],
+          "source": "《史记·大宛列传》康居/粟特城"
+        },
+        {
+          "name": "康国·萨末鞬",
+          "from": 220,
+          "to": 906,
+          "periods": [
+            "weijin",
+            "suitang"
+          ],
+          "source": "《旧唐书·西域传》昭武九姓康国，唐称萨末鞬"
+        },
+        {
+          "name": "撒马尔罕",
+          "from": 907,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《元史·西北地附录》西辽、花剌子模与察合台重镇"
+        },
+        {
+          "name": "撒马尔罕（帖木儿）",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·西域传》帖木儿帝国都城，明使往来"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_bukhara",
+      "scope": "foreign",
+      "lon": 64.42,
+      "lat": 39.77,
+      "modern": "乌兹别克斯坦布哈拉",
+      "region": "中亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "粟特布哈拉",
+          "from": -221,
+          "to": 219,
+          "periods": [
+            "qinhan"
+          ],
+          "source": "《史记·大宛列传》安息东境粟特城"
+        },
+        {
+          "name": "安国·布哈拉",
+          "from": 220,
+          "to": 906,
+          "periods": [
+            "weijin",
+            "suitang"
+          ],
+          "source": "《旧唐书·西域传》昭武九姓安国"
+        },
+        {
+          "name": "布哈拉",
+          "from": 907,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《元史·西北地附录》花剌子模、察合台汗国"
+        },
+        {
+          "name": "布哈拉",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·西域传》中亚商路要城"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_talas",
+      "scope": "foreign",
+      "lon": 72.24,
+      "lat": 42.9,
+      "modern": "哈萨克斯坦塔拉兹",
+      "region": "中亚",
+      "kind": "city",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "塔拉兹",
+          "from": 220,
+          "to": 588,
+          "periods": [
+            "weijin"
+          ],
+          "source": "《突厥语大词典》突厥与粟特边城"
+        },
+        {
+          "name": "怛罗斯",
+          "from": 589,
+          "to": 906,
+          "periods": [
+            "suitang"
+          ],
+          "source": "《旧唐书·高仙芝传》天宝十载怛罗斯之战"
+        },
+        {
+          "name": "塔拉兹",
+          "from": 907,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "喀喇汗与察合台汗国城邑"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_merv",
+      "scope": "foreign",
+      "lon": 62.19,
+      "lat": 37.66,
+      "modern": "土库曼斯坦梅尔夫",
+      "region": "西亚",
+      "kind": "city",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "木鹿",
+          "from": -221,
+          "to": 906,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang"
+          ],
+          "source": "《史记·大宛列传》《旧唐书·西域传》呼罗珊重镇"
+        },
+        {
+          "name": "梅尔夫",
+          "from": 907,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《元史·西北地附录》塞尔柱、蒙古与帖木儿城"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_baghdad",
+      "scope": "foreign",
+      "lon": 44.37,
+      "lat": 33.31,
+      "modern": "伊拉克巴格达",
+      "region": "西亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "巴格达（大食）",
+          "from": 762,
+          "to": 1257,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·西域传》大食阿拔斯王朝都城报达"
+        },
+        {
+          "name": "报达（伊儿汗）",
+          "from": 1258,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《元史·旭烈兀传》旭烈兀克报达"
+        },
+        {
+          "name": "巴格达",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "帖木儿与奥斯曼时期两河重镇"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_isfahan",
+      "scope": "foreign",
+      "lon": 51.68,
+      "lat": 32.65,
+      "modern": "伊朗伊斯法罕",
+      "region": "西亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "伊斯法罕",
+          "from": 907,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "塞尔柱与伊儿汗国重镇"
+        },
+        {
+          "name": "伊斯法罕",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "萨法维王朝都城"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_balkh",
+      "scope": "foreign",
+      "lon": 66.9,
+      "lat": 36.76,
+      "modern": "阿富汗巴尔赫",
+      "region": "西亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "巴克特拉（大夏）",
+          "from": -2070,
+          "to": -222,
+          "periods": [
+            "shangzhou"
+          ],
+          "source": "《史记·大宛列传》大夏都城"
+        },
+        {
+          "name": "巴里黑",
+          "from": 220,
+          "to": 906,
+          "periods": [
+            "weijin",
+            "suitang"
+          ],
+          "source": "《新唐书·西域传》吐火罗与大食呼罗珊"
+        },
+        {
+          "name": "巴尔赫",
+          "from": 907,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《元史·西北地附录》与帖木儿时期"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_delhi",
+      "scope": "foreign",
+      "lon": 77.21,
+      "lat": 28.61,
+      "modern": "印度德里",
+      "region": "南亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "德里",
+          "from": 1206,
+          "to": 1525,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "德里苏丹国都城"
+        },
+        {
+          "name": "德里（莫卧儿）",
+          "from": 1526,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "巴布尔建莫卧儿帝国，德里为都"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_nalanda",
+      "scope": "foreign",
+      "lon": 85.44,
+      "lat": 25.13,
+      "modern": "印度那烂陀",
+      "region": "南亚",
+      "kind": "temple",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "那烂陀",
+          "from": 220,
+          "to": 906,
+          "periods": [
+            "weijin",
+            "suitang"
+          ],
+          "source": "《大唐西域记》玄奘求法与那烂陀寺"
+        },
+        {
+          "name": "那烂陀",
+          "from": 907,
+          "to": 1199,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "波罗王朝佛教中心"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_srilanka",
+      "scope": "foreign",
+      "lon": 79.86,
+      "lat": 6.93,
+      "modern": "斯里兰卡科伦坡一带",
+      "region": "南亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "狮子国",
+          "from": 220,
+          "to": 906,
+          "periods": [
+            "weijin",
+            "suitang"
+          ],
+          "source": "《梁书·诸夷传》《大唐西域记》僧伽罗国"
+        },
+        {
+          "name": "锡兰山",
+          "from": 907,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《诸蕃志》《明史·外国传》郑和碑所在"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_karakorum",
+      "scope": "foreign",
+      "lon": 102.83,
+      "lat": 47.2,
+      "modern": "蒙古哈拉和林",
+      "region": "蒙古高原",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "漠北王庭",
+          "from": -221,
+          "to": 1205,
+          "periods": [
+            "qinhan",
+            "weijin",
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《史记·匈奴列传》单于庭、《旧唐书·突厥传》牙帐"
+        },
+        {
+          "name": "和林（哈拉和林）",
+          "from": 1206,
+          "to": 1367,
+          "periods": [
+            "songyuan"
+          ],
+          "source": "《元史·地理志》和林总管府，蒙古帝国都城"
+        },
+        {
+          "name": "和林（北元）",
+          "from": 1368,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·鞑靼传》北元与瓦剌重镇"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_hanoi",
+      "scope": "foreign",
+      "lon": 105.85,
+      "lat": 21.03,
+      "modern": "越南河内",
+      "region": "东南亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "交趾",
+          "from": -221,
+          "to": 588,
+          "periods": [
+            "qinhan",
+            "weijin"
+          ],
+          "source": "《汉书·地理志》交趾郡、交州治"
+        },
+        {
+          "name": "安南·宋平",
+          "from": 589,
+          "to": 1008,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "《旧唐书·地理志》安南都护府治宋平"
+        },
+        {
+          "name": "升龙",
+          "from": 1009,
+          "to": 1406,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "大越李朝、陈朝都城升龙"
+        },
+        {
+          "name": "交州府·升龙",
+          "from": 1407,
+          "to": 1427,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·安南传》明置交趾布政司"
+        },
+        {
+          "name": "东都·东京",
+          "from": 1428,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "后黎朝东都（东京）"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_champa",
+      "scope": "foreign",
+      "lon": 109.22,
+      "lat": 13.77,
+      "modern": "越南归仁（占城）",
+      "region": "东南亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "林邑",
+          "from": 220,
+          "to": 588,
+          "periods": [
+            "weijin"
+          ],
+          "source": "《后汉书·南蛮传》《晋书·南蛮传》林邑国"
+        },
+        {
+          "name": "占城·毗阇耶",
+          "from": 589,
+          "to": 1470,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "《旧唐书·南蛮传》《宋史·占城传》占城王都"
+        },
+        {
+          "name": "占城",
+          "from": 1471,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·外国传》占城国"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_angkor",
+      "scope": "foreign",
+      "lon": 103.87,
+      "lat": 13.41,
+      "modern": "柬埔寨暹粒吴哥",
+      "region": "东南亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "真腊",
+          "from": 589,
+          "to": 801,
+          "periods": [
+            "suitang"
+          ],
+          "source": "《隋书·南蛮传》真腊国"
+        },
+        {
+          "name": "吴哥（真腊）",
+          "from": 802,
+          "to": 1430,
+          "periods": [
+            "suitang",
+            "songyuan",
+            "ming"
+          ],
+          "source": "周达观《真腊风土记》吴哥王朝都城"
+        },
+        {
+          "name": "真腊",
+          "from": 1431,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·外国传》真腊国，吴哥渐废"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_sukhothai",
+      "scope": "foreign",
+      "lon": 99.7,
+      "lat": 17.01,
+      "modern": "泰国素可泰",
+      "region": "东南亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "素可泰",
+          "from": 1238,
+          "to": 1377,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "素可泰王朝都城，《岛夷志略》暹罗"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_ayutthaya",
+      "scope": "foreign",
+      "lon": 100.58,
+      "lat": 14.35,
+      "modern": "泰国大城（阿瑜陀耶）",
+      "region": "东南亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "阿瑜陀耶（暹罗）",
+          "from": 1350,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《明史·外国传》暹罗国都城大城"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_pagan",
+      "scope": "foreign",
+      "lon": 104.85,
+      "lat": 21.17,
+      "modern": "缅甸蒲甘",
+      "region": "东南亚",
+      "kind": "capital",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "骠国",
+          "from": 589,
+          "to": 848,
+          "periods": [
+            "suitang"
+          ],
+          "source": "《旧唐书·南蛮传》骠国"
+        },
+        {
+          "name": "蒲甘王朝",
+          "from": 849,
+          "to": 1296,
+          "periods": [
+            "suitang",
+            "songyuan"
+          ],
+          "source": "蒲甘王朝都城，佛塔之邦"
+        },
+        {
+          "name": "缅甸（阿瓦）",
+          "from": 1297,
+          "to": 1644,
+          "periods": [
+            "songyuan",
+            "ming"
+          ],
+          "source": "《明史·外国传》缅甸与阿瓦"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "fx_malacca",
+      "scope": "foreign",
+      "lon": 102.25,
+      "lat": 2.19,
+      "modern": "马来西亚马六甲",
+      "region": "东南亚",
+      "kind": "port",
+      "clans": [],
+      "mentions": [],
+      "names": [
+        {
+          "name": "满剌加",
+          "from": 1400,
+          "to": 1510,
+          "periods": [
+            "ming"
+          ],
+          "source": "《明史·外国传》满剌加国，郑和船队册封驻泊"
+        },
+        {
+          "name": "马六甲",
+          "from": 1511,
+          "to": 1644,
+          "periods": [
+            "ming"
+          ],
+          "source": "正德六年葡萄牙占满剌加后称马六甲"
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

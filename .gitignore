@@ -1,0 +1,16 @@
+# 本仓库仅收录前端静态站；以下为本地后端、SDK 与工具产物，不入库
+/server/
+/.stdx/
+/.codeartsdoer/
+/.arts/
+/.security/
+/.workbuddy/
+/docs/
+/启动游戏.bat
+/增加游戏卷首页引导.miora
+
+# 依赖与临时文件
+node_modules/
+*.log
+*.bak
+bat-log.txt
