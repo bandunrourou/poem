@@ -76,7 +76,6 @@ function litActNos() {
 
 function topbar(title, extraBtn) {
   return '<div class="topbar">'
-    + '<button class="brand brand-link" data-act="home" title="返回卷首页">诗云 · 诗人诗境舆图</button>'
     + '<div class="tb-mid">' + esc(title || '') + '</div>'
     + '<div class="tb-right"><button class="tb-guide" data-act="guide">玩法指南</button>'
     + (extraBtn || '') + '</div></div>';
