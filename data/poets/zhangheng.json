@@ -13,7 +13,12 @@
     "sourceNote": "诗赋据《文选》所录（公版）；背景与讲解为编者整理；题目编者编写。"
   },
   "eraMap": {
-    "qinhan": { "name": "秦汉", "yearStart": -221, "yearEnd": 220, "mapPeriod": "qinhan" }
+    "qinhan": {
+      "name": "秦汉",
+      "yearStart": -221,
+      "yearEnd": 220,
+      "mapPeriod": "qinhan"
+    }
   },
   "acts": [
     {
@@ -34,24 +39,64 @@
       "background": "张衡晚年出为河间相，见郡中豪强横行、政事难为，遂作《四愁诗》四章，分指太山、桂林、汉阳、雁门四地，托“美人”寄思，寓怀才不遇、欲往不能之慨。此为其一。",
       "appreciation": "“我所思兮在太山”立意高远，而“梁父艰”三字便阻住去路，思而不可即，是政治抱负受挫的隐喻。“美人赠我金错刀”转写投赠之厚，报以琼瑶而“路远莫致”，往复之间见情意难通。四章同一结构反复咏叹，七言句式已具雏形，为七言诗之源。",
       "glossary": [
-        { "word": "太山", "reading": "tài shān", "meaning": "泰山" },
-        { "word": "梁父", "reading": "liáng fǔ", "meaning": "泰山下的小山，此喻阻隔" },
-        { "word": "翰", "reading": "hàn", "meaning": "衣襟" },
-        { "word": "金错刀", "reading": "jīn cuò dāo", "meaning": "以黄金错饰的佩刀，贵重之物" },
-        { "word": "琼瑶", "reading": "qióng yáo", "meaning": "美玉" }
+        {
+          "word": "太山",
+          "reading": "tài shān",
+          "meaning": "泰山"
+        },
+        {
+          "word": "梁父",
+          "reading": "liáng fǔ",
+          "meaning": "泰山下的小山，此喻阻隔"
+        },
+        {
+          "word": "翰",
+          "reading": "hàn",
+          "meaning": "衣襟"
+        },
+        {
+          "word": "金错刀",
+          "reading": "jīn cuò dāo",
+          "meaning": "以黄金错饰的佩刀，贵重之物"
+        },
+        {
+          "word": "琼瑶",
+          "reading": "qióng yáo",
+          "meaning": "美玉"
+        }
       ],
-      "place": { "placeName": "河间（献县）", "lat": 38.44, "lon": 116.1, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "河间（献县）",
+        "lat": 38.44,
+        "lon": 116.1,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-zhangheng-01-1",
           "type": "single",
           "stem": "“美人赠我金错刀，何以报之英琼瑶”在诗中的用意是？",
           "options": [
-            { "key": "A", "text": "记录一次真实的赠答往来" },
-            { "key": "B", "text": "以赠报往复喻君臣知遇之难通" },
-            { "key": "C", "text": "夸耀自己收藏的珍宝" },
-            { "key": "D", "text": "写男女恋爱的欢会" }
+            {
+              "key": "A",
+              "text": "记录一次真实的赠答往来"
+            },
+            {
+              "key": "B",
+              "text": "以赠报往复喻君臣知遇之难通"
+            },
+            {
+              "key": "C",
+              "text": "夸耀自己收藏的珍宝"
+            },
+            {
+              "key": "D",
+              "text": "写男女恋爱的欢会"
+            }
           ],
           "answer": "B",
           "analysis": "“美人”承屈原香草美人之统，喻君或知遇者；厚赠而难报，正见情意阻隔。",
@@ -63,7 +108,16 @@
           "questionId": "q-zhangheng-01-2",
           "type": "judge",
           "stem": "《四愁诗》被视为七言诗发展过程中的重要作品。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "每句七字、四章往复，句法已近七言，被视为七言诗的先声。",
           "source": "自编",
@@ -91,24 +145,64 @@
       "background": "张衡晚年厌倦仕途，作《归田赋》寄归隐之思。全篇写田园之乐、弋钓之适，是汉赋由铺陈宫苑转向抒写个人情怀的转折之作，被视为抒情小赋的开端。此段为开篇。",
       "appreciation": "起手便自省“无明略以佐时”，不作高调；“临川羡鱼”用《淮南子》语，见有志难施；“俟河清乎未期”则是对时局的判语。末以“追渔父”“超埃尘”作结，归隐不是逃世，而是在世道不可为时保全自身的选择，语气平静而决绝。",
       "glossary": [
-        { "word": "都邑", "reading": "dū yì", "meaning": "京城" },
-        { "word": "临川羡鱼", "reading": "lín chuān xiàn yú", "meaning": "临水羡鱼，喻空有愿望而无凭借" },
-        { "word": "河清", "reading": "hé qīng", "meaning": "黄河水清，喻政治清明之时" },
-        { "word": "蔡子", "reading": "cài zǐ", "meaning": "蔡泽，战国时说客" },
-        { "word": "渔父", "reading": "yú fù", "meaning": "《楚辞·渔父》中劝屈原随世推移的隐者" }
+        {
+          "word": "都邑",
+          "reading": "dū yì",
+          "meaning": "京城"
+        },
+        {
+          "word": "临川羡鱼",
+          "reading": "lín chuān xiàn yú",
+          "meaning": "临水羡鱼，喻空有愿望而无凭借"
+        },
+        {
+          "word": "河清",
+          "reading": "hé qīng",
+          "meaning": "黄河水清，喻政治清明之时"
+        },
+        {
+          "word": "蔡子",
+          "reading": "cài zǐ",
+          "meaning": "蔡泽，战国时说客"
+        },
+        {
+          "word": "渔父",
+          "reading": "yú fù",
+          "meaning": "《楚辞·渔父》中劝屈原随世推移的隐者"
+        }
       ],
-      "place": { "placeName": "西鄂（南阳）", "lat": 33.2, "lon": 112.55, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "zhangheng-01" },
+      "place": {
+        "placeName": "西鄂（南阳）",
+        "lat": 33.2,
+        "lon": 112.55,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "zhangheng-01"
+      },
       "questions": [
         {
           "questionId": "q-zhangheng-02-1",
           "type": "single",
           "stem": "《归田赋》在赋体发展史上的意义是？",
           "options": [
-            { "key": "A", "text": "首创铺陈宫苑的大赋体制" },
-            { "key": "B", "text": "开抒情小赋之先，由铺陈转向写个人情怀" },
-            { "key": "C", "text": "确立了骈赋的对仗格律" },
-            { "key": "D", "text": "以对话体写祭祀之礼" }
+            {
+              "key": "A",
+              "text": "首创铺陈宫苑的大赋体制"
+            },
+            {
+              "key": "B",
+              "text": "开抒情小赋之先，由铺陈转向写个人情怀"
+            },
+            {
+              "key": "C",
+              "text": "确立了骈赋的对仗格律"
+            },
+            {
+              "key": "D",
+              "text": "以对话体写祭祀之礼"
+            }
           ],
           "answer": "B",
           "analysis": "全篇写归隐田园之乐，篇幅短小而情志为主，与汉大赋的铺张扬厉迥异，故为抒情小赋之先。",
@@ -120,9 +214,123 @@
           "questionId": "q-zhangheng-02-2",
           "type": "judge",
           "stem": "“俟河清乎未期”是说太平盛世不知何时到来。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "河清喻政治清明，句谓等待清明之世而无期，正承上文有志难施之意。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "zhangheng-03",
+      "title": "同声歌",
+      "author": "张衡",
+      "year": 120,
+      "yearLabel": "约永初年间",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "邂逅承际会，得充君后房。",
+        "情好新交接，恐懔若采薪。",
+        "不才勉自竭，贱妾职所当。",
+        "绸缪主中馈，奉礼助烝尝。"
+      ],
+      "background": "张衡拟乐府之作，以女子口吻自述侍奉君子之诚。张衡是东汉科学家、文学家，此诗喻以妇道事君之意。",
+      "appreciation": "起句写遇合：偶然相逢，得充后房。次句写心情：“恐懔若采薪”—— 惶恐戒惧，如同采薪（唯恐失手），把新妇的谨敬写得极真。后四句写自处：才虽不敏，也勉力自尽，这是贱妾职分所当为；殷勤操持家中饮食，奉礼相助祭祀。四句皆是家常语，而“勉自竭”“职所当”六字最见分寸：不夸才，不避责，只以尽职自守。汉乐府多写实事，此篇则以妇道喻臣节。",
+      "glossary": [
+        {
+          "word": "邂逅",
+          "reading": "xiè hòu",
+          "meaning": "偶然相遇"
+        },
+        {
+          "word": "后房",
+          "reading": "hòu fáng",
+          "meaning": "内室，指姬妾之位"
+        },
+        {
+          "word": "恐懔",
+          "reading": "kǒng lǐn",
+          "meaning": "惶恐戒惧"
+        },
+        {
+          "word": "中馈",
+          "reading": "zhōng kuì",
+          "meaning": "家中饮食之事"
+        },
+        {
+          "word": "烝尝",
+          "reading": "zhēng cháng",
+          "meaning": "冬祭与秋祭，泛指祭祀"
+        }
+      ],
+      "place": {
+        "placeName": "洛阳（今河南洛阳）",
+        "lat": 34.62,
+        "lon": 112.45,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "zhangheng-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-zhangheng-03-1",
+          "type": "single",
+          "stem": "“恐懔若采薪”以采薪为喻，所写的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "家中柴薪不足"
+            },
+            {
+              "key": "B",
+              "text": "新妇谨敬戒惧、唯恐有失的心情"
+            },
+            {
+              "key": "C",
+              "text": "劳作十分辛苦"
+            },
+            {
+              "key": "D",
+              "text": "山中砍柴的危险"
+            }
+          ],
+          "answer": "B",
+          "analysis": "采薪唯恐失手，正喻事人之慎。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhangheng-03-2",
+          "type": "judge",
+          "stem": "全诗以妇道自守为喻，寄托臣子事君以敬之意。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "汉魏乐府多以闺情寓君臣，此篇尤为典型。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

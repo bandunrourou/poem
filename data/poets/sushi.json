@@ -13,7 +13,12 @@
     "sourceNote": "原文据《东坡乐府》《苏轼诗集》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
   },
   "eraMap": {
-    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
   },
   "acts": [
     {
@@ -32,22 +37,54 @@
       "background": "熙宁五年（1072年），苏轼通判杭州。六月二十七日泛舟西湖，遇骤雨忽至忽止，醉中于望湖楼题壁，作诗五首，此为第一首。",
       "appreciation": "四句写一场骤雨的起、盛、散、晴：“翻墨”写云之黑，“跳珠”写雨之白且急，一黑一白、一动一乱；后二句以“忽吹散”一转，收于“水如天”的澄澈，节奏疾徐相生，如观短片。",
       "glossary": [
-        { "word": "望湖楼", "reading": "wàng hú lóu", "meaning": "杭州西湖畔楼名，又名看经楼" },
-        { "word": "翻墨", "reading": "fān mò", "meaning": "打翻的墨汁，形容黑云翻滚" },
-        { "word": "跳珠", "reading": "tiào zhū", "meaning": "跳动的珍珠，形容雨点大而急" }
+        {
+          "word": "望湖楼",
+          "reading": "wàng hú lóu",
+          "meaning": "杭州西湖畔楼名，又名看经楼"
+        },
+        {
+          "word": "翻墨",
+          "reading": "fān mò",
+          "meaning": "打翻的墨汁，形容黑云翻滚"
+        },
+        {
+          "word": "跳珠",
+          "reading": "tiào zhū",
+          "meaning": "跳动的珍珠，形容雨点大而急"
+        }
       ],
-      "place": { "placeName": "杭州（西湖）", "lat": 30.25, "lon": 120.16, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "杭州（西湖）",
+        "lat": 30.25,
+        "lon": 120.16,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-sushi-01-1",
           "type": "single",
           "stem": "“黑云翻墨未遮山，白雨跳珠乱入船”主要用了哪两种修辞？",
           "options": [
-            { "key": "A", "text": "比喻、拟人" },
-            { "key": "B", "text": "比喻、夸张" },
-            { "key": "C", "text": "对偶、用典" },
-            { "key": "D", "text": "反问、排比" }
+            {
+              "key": "A",
+              "text": "比喻、拟人"
+            },
+            {
+              "key": "B",
+              "text": "比喻、夸张"
+            },
+            {
+              "key": "C",
+              "text": "对偶、用典"
+            },
+            {
+              "key": "D",
+              "text": "反问、排比"
+            }
           ],
           "answer": "B",
           "analysis": "以“翻墨”喻黑云、以“跳珠”喻雨点，是比喻；云之浓、雨之急又带夸张，二字写尽骤雨声势。",
@@ -59,7 +96,16 @@
           "questionId": "q-sushi-01-2",
           "type": "judge",
           "stem": "此诗四句依次写云起、雨落、风吹、天晴。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "黑云翻墨—白雨跳珠—卷地风来—水如天，正是一场骤雨由起至霁的完整过程。",
           "source": "自编",
@@ -87,23 +133,59 @@
       "background": "熙宁八年（1075年），苏轼知密州，因旱赴常山祈雨得应，归途与同官会猎于铁沟，作此词。此时他因反对新法外任，报国之志无所施展。",
       "appreciation": "上片以“狂”字立骨：牵黄擎苍、千骑卷冈，写会猎之盛，“亲射虎，看孙郎”以孙权自比；下片由酒酣写到鬓霜，再以冯唐持节、天狼喻西夏，结于“会挽雕弓如满月”，豪气直贯，被视为宋词豪放派的开山之作。",
       "glossary": [
-        { "word": "黄", "reading": "huáng", "meaning": "黄犬，猎犬" },
-        { "word": "擎苍", "reading": "qíng cāng", "meaning": "臂上架着苍鹰" },
-        { "word": "持节云中", "reading": "chí jié yún zhōng", "meaning": "用汉文帝遣冯唐持节赦魏尚事，喻希望受重用" },
-        { "word": "天狼", "reading": "tiān láng", "meaning": "星名，古以为主侵掠，此处喻西夏" }
+        {
+          "word": "黄",
+          "reading": "huáng",
+          "meaning": "黄犬，猎犬"
+        },
+        {
+          "word": "擎苍",
+          "reading": "qíng cāng",
+          "meaning": "臂上架着苍鹰"
+        },
+        {
+          "word": "持节云中",
+          "reading": "chí jié yún zhōng",
+          "meaning": "用汉文帝遣冯唐持节赦魏尚事，喻希望受重用"
+        },
+        {
+          "word": "天狼",
+          "reading": "tiān láng",
+          "meaning": "星名，古以为主侵掠，此处喻西夏"
+        }
       ],
-      "place": { "placeName": "密州（诸城）", "lat": 35.99, "lon": 119.41, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "sushi-01" },
+      "place": {
+        "placeName": "密州（诸城）",
+        "lat": 35.99,
+        "lon": 119.41,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "sushi-01"
+      },
       "questions": [
         {
           "questionId": "q-sushi-02-1",
           "type": "single",
           "stem": "“会挽雕弓如满月，西北望，射天狼”中的“天狼”指？",
           "options": [
-            { "key": "A", "text": "天上的星宿，纯为写景" },
-            { "key": "B", "text": "喻指西北的西夏" },
-            { "key": "C", "text": "喻指朝中权臣" },
-            { "key": "D", "text": "猎场上的猛兽" }
+            {
+              "key": "A",
+              "text": "天上的星宿，纯为写景"
+            },
+            {
+              "key": "B",
+              "text": "喻指西北的西夏"
+            },
+            {
+              "key": "C",
+              "text": "喻指朝中权臣"
+            },
+            {
+              "key": "D",
+              "text": "猎场上的猛兽"
+            }
           ],
           "answer": "B",
           "analysis": "天狼星古以为主侵掠，宋代西北边患为西夏，故借以喻之，表达请缨杀敌之志。",
@@ -115,7 +197,16 @@
           "questionId": "q-sushi-02-2",
           "type": "judge",
           "stem": "此词被视为宋词豪放派的开山之作。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "苏轼以会猎入词、以军情国事入词，气象恢张，突破词为艳科的旧格，故有豪放开山之说。",
           "source": "自编",
@@ -146,23 +237,59 @@
       "background": "元丰五年（1082年），苏轼因乌台诗案贬黄州已三年，七月游黄州赤鼻矶，误以为即三国赤壁战场，作此词。时年四十七，功业未就而身已老大。",
       "appreciation": "起句“大江东去”以江水笼千古，气魄极大；“乱石穿空，惊涛拍岸”三句写景如刀刻。下片以周瑜之“雄姿英发”反照自身“早生华发”，豪壮中见苍凉，末以“人生如梦，一尊还酹江月”作旷达之解，为豪放词压卷之作。",
       "glossary": [
-        { "word": "公瑾", "reading": "gōng jǐn", "meaning": "周瑜的字" },
-        { "word": "纶巾", "reading": "guān jīn", "meaning": "青丝带头巾，儒将装束" },
-        { "word": "樯橹", "reading": "qiáng lǔ", "meaning": "桅杆与船桨，代指曹军战船" },
-        { "word": "酹", "reading": "lèi", "meaning": "把酒洒在地上以祭奠" }
+        {
+          "word": "公瑾",
+          "reading": "gōng jǐn",
+          "meaning": "周瑜的字"
+        },
+        {
+          "word": "纶巾",
+          "reading": "guān jīn",
+          "meaning": "青丝带头巾，儒将装束"
+        },
+        {
+          "word": "樯橹",
+          "reading": "qiáng lǔ",
+          "meaning": "桅杆与船桨，代指曹军战船"
+        },
+        {
+          "word": "酹",
+          "reading": "lèi",
+          "meaning": "把酒洒在地上以祭奠"
+        }
       ],
-      "place": { "placeName": "黄州（赤壁）", "lat": 30.45, "lon": 114.87, "approx": false },
-      "trajectory": { "order": 3, "prevActId": "sushi-02" },
+      "place": {
+        "placeName": "黄州（赤壁）",
+        "lat": 30.45,
+        "lon": 114.87,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "sushi-02"
+      },
       "questions": [
         {
           "questionId": "q-sushi-03-1",
           "type": "single",
           "stem": "词中写周瑜“雄姿英发”，其作用主要是？",
           "options": [
-            { "key": "A", "text": "单纯赞美历史人物" },
-            { "key": "B", "text": "以周瑜的少年功业反衬自己的失意" },
-            { "key": "C", "text": "讥讽周瑜徒有虚名" },
-            { "key": "D", "text": "交代赤壁之战的经过" }
+            {
+              "key": "A",
+              "text": "单纯赞美历史人物"
+            },
+            {
+              "key": "B",
+              "text": "以周瑜的少年功业反衬自己的失意"
+            },
+            {
+              "key": "C",
+              "text": "讥讽周瑜徒有虚名"
+            },
+            {
+              "key": "D",
+              "text": "交代赤壁之战的经过"
+            }
           ],
           "answer": "B",
           "analysis": "周瑜年少即建大功，而词人四十七岁贬居黄州、华发早生，两相对照，正见其“多情应笑我”的自伤。",
@@ -174,9 +301,910 @@
           "questionId": "q-sushi-03-2",
           "type": "judge",
           "stem": "苏轼所游的黄州赤壁，经考证并非三国赤壁之战的古战场。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "词中已用“人道是”三字存疑；黄州赤鼻矶并非赤壁之战旧址，苏轼借景抒情而已。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "sushi-04",
+      "title": "饮湖上初晴后雨",
+      "author": "苏轼",
+      "year": 1073,
+      "yearLabel": "熙宁六年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "水光潋滟晴方好，山色空蒙雨亦奇。",
+        "欲把西湖比西子，淡妆浓抹总相宜。"
+      ],
+      "background": "苏轼通判杭州时，陪客游西湖，初晴后雨，作二首，此其二。此诗一出，西湖遂有“西子湖”之名。",
+      "appreciation": "前两句写两种天气下的西湖：晴时水光潋滟，正好；雨时山色空蒙，也奇。一“好”一“奇”，晴雨并赏，不偏一端。后两句忽然一比：“欲把西湖比西子，淡妆浓抹总相宜。”西施无论淡妆浓抹都美，西湖无论晴雨都宜。这一比妙在不止比形，更比神 —— 天生丽质，不假修饰。从此西湖与西子，再分不开了。",
+      "glossary": [
+        {
+          "word": "潋滟",
+          "reading": "liàn yàn",
+          "meaning": "水波荡漾、光影闪动的样子"
+        },
+        {
+          "word": "空蒙",
+          "reading": "kōng méng",
+          "meaning": "细雨迷蒙"
+        },
+        {
+          "word": "西子",
+          "reading": "xī zǐ",
+          "meaning": "西施，春秋越国美女"
+        },
+        {
+          "word": "相宜",
+          "reading": "xiāng yí",
+          "meaning": "合适、适宜"
+        }
+      ],
+      "place": {
+        "placeName": "西湖（今浙江杭州）",
+        "lat": 30.24,
+        "lon": 120.15,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "sushi-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-sushi-04-1",
+          "type": "single",
+          "stem": "“欲把西湖比西子，淡妆浓抹总相宜”这一比喻的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "只是比较二者都很美"
+            },
+            {
+              "key": "B",
+              "text": "以美人之天生丽质比西湖晴雨皆宜，比出神韵而非形貌"
+            },
+            {
+              "key": "C",
+              "text": "说明西湖边多美女"
+            },
+            {
+              "key": "D",
+              "text": "写诗人思念西施"
+            }
+          ],
+          "answer": "B",
+          "analysis": "淡妆浓抹皆宜，正应前句晴好雨奇，比得空灵而贴切。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-04-2",
+          "type": "judge",
+          "stem": "前两句“晴方好”“雨亦奇”，已为后两句的比喻埋下伏笔。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "晴与雨皆好，故可比淡妆与浓抹；结构上前后相承。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "sushi-05",
+      "title": "水调歌头（明月几时有）",
+      "author": "苏轼",
+      "year": 1076,
+      "yearLabel": "熙宁九年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "明月几时有？把酒问青天。",
+        "不知天上宫阙，今夕是何年。",
+        "我欲乘风归去，又恐琼楼玉宇，高处不胜寒。",
+        "起舞弄清影，何似在人间。",
+        "转朱阁，低绮户，照无眠。",
+        "不应有恨，何事长向别时圆？",
+        "人有悲欢离合，月有阴晴圆缺，此事古难全。",
+        "但愿人长久，千里共婵娟。"
+      ],
+      "background": "熙宁九年中秋，苏轼在密州任上，与弟苏辙已七年未见，欢饮达旦，大醉而作。小序云：“丙辰中秋……作此篇，兼怀子由。”",
+      "appreciation": "上片写对月：起句“明月几时有？把酒问青天”，直追屈子《天问》的气魄。接着想上天，又怕高处太寒；不如起舞于人间月影之中 —— 一进一退，见其出世与入世的拉扯。下片写对月怀人：月光转过朱阁，低照绮户，照着不眠之人。于是发问：月不该有恨，为何偏在别离时圆？接着自己作答：“人有悲欢离合，月有阴晴圆缺，此事古难全。”把人事的缺憾安放在宇宙的常理中。末句“但愿人长久，千里共婵娟”，从此成为中国人最常说的祝愿。",
+      "glossary": [
+        {
+          "word": "宫阙",
+          "reading": "gōng què",
+          "meaning": "宫殿，此指月中仙宫"
+        },
+        {
+          "word": "琼楼玉宇",
+          "reading": "qióng lóu yù yǔ",
+          "meaning": "美玉造的楼宇，指月宫"
+        },
+        {
+          "word": "绮户",
+          "reading": "qǐ hù",
+          "meaning": "雕花的门窗"
+        },
+        {
+          "word": "婵娟",
+          "reading": "chán juān",
+          "meaning": "美好的姿态，此指明月"
+        }
+      ],
+      "place": {
+        "placeName": "密州（今山东诸城）",
+        "lat": 35.99,
+        "lon": 119.4,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "sushi-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-sushi-05-1",
+          "type": "single",
+          "stem": "“人有悲欢离合，月有阴晴圆缺，此事古难全”在词中的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "只是描写月的形状变化"
+            },
+            {
+              "key": "B",
+              "text": "以物理之常宽解人事之憾，由怨月转为自解"
+            },
+            {
+              "key": "C",
+              "text": "说明词人不再思念弟弟"
+            },
+            {
+              "key": "D",
+              "text": "批评月亮不近人情"
+            }
+          ],
+          "answer": "B",
+          "analysis": "把人事缺憾置于宇宙常理之中，故能由怨而达，末句乃有祝愿。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-05-2",
+          "type": "judge",
+          "stem": "“我欲乘风归去，又恐琼楼玉宇，高处不胜寒”写出世与入世之间的矛盾。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "欲去又恐，终以“何似在人间”作结，取舍分明。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 6,
+      "actId": "sushi-06",
+      "title": "定风波（莫听穿林打叶声）",
+      "author": "苏轼",
+      "year": 1082,
+      "yearLabel": "元丰五年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "莫听穿林打叶声，何妨吟啸且徐行。",
+        "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。",
+        "料峭春风吹酒醒，微冷，山头斜照却相迎。",
+        "回首向来萧瑟处，归去，也无风雨也无晴。"
+      ],
+      "background": "元丰五年三月七日，苏轼在黄州沙湖道中遇雨，同行皆狼狈，独他不觉，遂作此词。",
+      "appreciation": "上片写雨中：不要听那穿林打叶的雨声，何妨吟啸着慢慢走。竹杖芒鞋比骑马还轻快 —— 谁怕？“一蓑烟雨任平生”，一句把半生坎坷轻轻放过。下片写雨后：春风料峭，吹醒了酒，有点冷；山头斜阳却来相迎。末句最妙：“也无风雨也无晴。”风雨是外境，晴也是外境；心中若无晴雨之别，则一切皆可。“归去”二字，又暗含归隐之意。",
+      "glossary": [
+        {
+          "word": "吟啸",
+          "reading": "yín xiào",
+          "meaning": "吟咏长啸，从容自得"
+        },
+        {
+          "word": "芒鞋",
+          "reading": "máng xié",
+          "meaning": "草鞋"
+        },
+        {
+          "word": "蓑",
+          "reading": "suō",
+          "meaning": "蓑衣，雨具"
+        },
+        {
+          "word": "料峭",
+          "reading": "liào qiào",
+          "meaning": "形容春风微寒"
+        },
+        {
+          "word": "萧瑟",
+          "reading": "xiāo sè",
+          "meaning": "风雨吹打林木之声"
+        }
+      ],
+      "place": {
+        "placeName": "黄州沙湖道（今湖北黄冈）",
+        "lat": 30.45,
+        "lon": 114.87,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 6,
+        "prevActId": "sushi-05"
+      },
+      "questions": [
+        {
+          "questionId": "q-sushi-06-1",
+          "type": "single",
+          "stem": "“也无风雨也无晴”的含意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "天气一直阴晴不定"
+            },
+            {
+              "key": "B",
+              "text": "心中不以顺逆为意，超然于外境之外"
+            },
+            {
+              "key": "C",
+              "text": "雨后既无风也无太阳"
+            },
+            {
+              "key": "D",
+              "text": "抱怨天气变化太快"
+            }
+          ],
+          "answer": "B",
+          "analysis": "晴雨既已两忘，则得失荣辱亦可两忘，是全词主旨。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-06-2",
+          "type": "judge",
+          "stem": "“一蓑烟雨任平生”由眼前之雨推及一生，是词中的关键句。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“任平生”三字，把一场雨变成一生的态度。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 7,
+      "actId": "sushi-07",
+      "title": "浣溪沙（山下兰芽短浸溪）",
+      "author": "苏轼",
+      "year": 1082,
+      "yearLabel": "元丰五年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "山下兰芽短浸溪，松间沙路净无泥，萧萧暮雨子规啼。",
+        "谁道人生无再少？门前流水尚能西！休将白发唱黄鸡。"
+      ],
+      "background": "元丰五年春，苏轼病后游蕲水清泉寺，寺临兰溪，溪水西流，因作此词。此时他贬居黄州，处境最困。",
+      "appreciation": "上片三句写景：山下兰芽短短，浸在溪里；松间沙路，净得没有泥；傍晚一阵细雨，子规啼叫。三句由近及远、由静入声，清极也静极。下片忽然翻案：“谁道人生无再少？门前流水尚能西！”—— 水本东流，此处偏西流，遂借以自辩：谁说人不能再少年？末句劝人莫因年老而哀歌。贬谪之中作此乐观语，愈见其人之豁达。",
+      "glossary": [
+        {
+          "word": "蕲水",
+          "reading": "qí shuǐ",
+          "meaning": "今湖北浠水"
+        },
+        {
+          "word": "兰芽",
+          "reading": "lán yá",
+          "meaning": "兰草的嫩芽"
+        },
+        {
+          "word": "子规",
+          "reading": "zǐ guī",
+          "meaning": "杜鹃鸟"
+        },
+        {
+          "word": "黄鸡",
+          "reading": "huáng jī",
+          "meaning": "黄鸡报晓，喻时光催人老"
+        }
+      ],
+      "place": {
+        "placeName": "清泉寺（今湖北浠水）",
+        "lat": 30.45,
+        "lon": 115.26,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 7,
+        "prevActId": "sushi-06"
+      },
+      "questions": [
+        {
+          "questionId": "q-sushi-07-1",
+          "type": "single",
+          "stem": "“门前流水尚能西”在本词中的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "如实记录兰溪的流向"
+            },
+            {
+              "key": "B",
+              "text": "借溪水西流之反常，反证人生可以再少，翻出新意"
+            },
+            {
+              "key": "C",
+              "text": "说明当地水利失修"
+            },
+            {
+              "key": "D",
+              "text": "写诗人不识水性"
+            }
+          ],
+          "answer": "B",
+          "analysis": "以物理之变驳常理，故能由景生议，一反向来叹老之调。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-07-2",
+          "type": "judge",
+          "stem": "上片写景清幽，下片转为议论抒情，是此词的结构。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "兰芽、沙路、暮雨为景，流水西流为议，景后生情。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 8,
+      "actId": "sushi-08",
+      "title": "卜算子·黄州定慧院寓居作",
+      "author": "苏轼",
+      "year": 1083,
+      "yearLabel": "元丰六年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "缺月挂疏桐，漏断人初静。",
+        "谁见幽人独往来，缥缈孤鸿影。",
+        "惊起却回头，有恨无人省。",
+        "拣尽寒枝不肯栖，寂寞沙洲冷。"
+      ],
+      "background": "苏轼贬居黄州，寓定慧院，作此词。此时新经乌台诗案，交游断绝，词中孤鸿即自况。",
+      "appreciation": "上片写境：缺月挂在稀疏的桐枝上，漏声已断，人才静。这时谁见幽人独自往来？只见一个缥缈的孤鸿之影 —— 人与鸿已合成一体。下片写鸿：惊起回头，胸中有恨而无人能懂；拣尽寒枝都不肯栖，最后落在寂寞沙洲上。 “不肯栖”三字最重：宁可受冷，不肯苟合。",
+      "glossary": [
+        {
+          "word": "定慧院",
+          "reading": "dìng huì yuàn",
+          "meaning": "黄州寺院名"
+        },
+        {
+          "word": "漏断",
+          "reading": "lòu duàn",
+          "meaning": "漏壶水尽，指夜深"
+        },
+        {
+          "word": "幽人",
+          "reading": "yōu rén",
+          "meaning": "幽居之人，词人自指"
+        },
+        {
+          "word": "省",
+          "reading": "xǐng",
+          "meaning": "理解、明白"
+        }
+      ],
+      "place": {
+        "placeName": "定慧院（今湖北黄冈）",
+        "lat": 30.44,
+        "lon": 114.87,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 8,
+        "prevActId": "sushi-07"
+      },
+      "questions": [
+        {
+          "questionId": "q-sushi-08-1",
+          "type": "single",
+          "stem": "“拣尽寒枝不肯栖，寂寞沙洲冷”所写孤鸿的形象寄托了？",
+          "options": [
+            {
+              "key": "A",
+              "text": "对温暖巢穴的向往"
+            },
+            {
+              "key": "B",
+              "text": "宁守孤寂也不肯苟合的品格"
+            },
+            {
+              "key": "C",
+              "text": "对沙洲景色的欣赏"
+            },
+            {
+              "key": "D",
+              "text": "因年老而无力飞翔"
+            }
+          ],
+          "answer": "B",
+          "analysis": "不肯栖是有所不为，正词人贬谪中的自守。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-08-2",
+          "type": "judge",
+          "stem": "“谁见幽人独往来，缥缈孤鸿影”中人与鸿已浑然一体。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "幽人即鸿影，鸿影即幽人，物我相融。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 9,
+      "actId": "sushi-09",
+      "title": "题西林壁",
+      "author": "苏轼",
+      "year": 1084,
+      "yearLabel": "元丰七年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "横看成岭侧成峰，远近高低各不同。",
+        "不识庐山真面目，只缘身在此山中。"
+      ],
+      "background": "元丰七年，苏轼由黄州量移汝州，途经庐山，游西林寺，题此诗于壁。是宋诗理趣的代表作。",
+      "appreciation": "前两句写观察之变：横看成岭，侧看成峰，远近高低，处处不同。同一座山，视角一换，面貌全改。后两句翻出理来：“不识庐山真面目，只缘身在此山中。”为什么看不清？因为人在山里面。这一句可解为观物之理，也可解为观世之理 —— 身处局中，便难见全局。写景而不止于景，说理而不落言筌，正是宋诗本色。",
+      "glossary": [
+        {
+          "word": "西林",
+          "reading": "xī lín",
+          "meaning": "西林寺，在庐山"
+        },
+        {
+          "word": "岭",
+          "reading": "lǐng",
+          "meaning": "连绵的山脉"
+        },
+        {
+          "word": "真面目",
+          "reading": "zhēn miàn mù",
+          "meaning": "本来的全貌"
+        },
+        {
+          "word": "缘",
+          "reading": "yuán",
+          "meaning": "因为"
+        }
+      ],
+      "place": {
+        "placeName": "庐山（今江西九江）",
+        "lat": 29.55,
+        "lon": 115.98,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 9,
+        "prevActId": "sushi-08"
+      },
+      "questions": [
+        {
+          "questionId": "q-sushi-09-1",
+          "type": "single",
+          "stem": "“不识庐山真面目，只缘身在此山中”所含的哲理是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "庐山太大，无法看清"
+            },
+            {
+              "key": "B",
+              "text": "身处局中、视角受限，便难识全局"
+            },
+            {
+              "key": "C",
+              "text": "应当离开山林到平地居住"
+            },
+            {
+              "key": "D",
+              "text": "只有登高才能望远"
+            }
+          ],
+          "answer": "B",
+          "analysis": "由观山之限推广为观物观世之理，是宋诗理趣的典型。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-09-2",
+          "type": "judge",
+          "stem": "前两句写视角不同则所见不同，为后两句的说理作了铺垫。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "先立事实，再出议论，故理不空生。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 10,
+      "actId": "sushi-10",
+      "title": "惠崇春江晚景",
+      "author": "苏轼",
+      "year": 1085,
+      "yearLabel": "元丰八年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "竹外桃花三两枝，春江水暖鸭先知。",
+        "蒌蒿满地芦芽短，正是河豚欲上时。"
+      ],
+      "background": "这是苏轼为僧人惠崇所作《春江晚景》图写的题画诗。画中有竹、桃、江、鸭、蒌蒿、芦芽，诗中一一照应，更补出画外之意。",
+      "appreciation": "首句写画中：竹林外有三两枝桃花 —— “三两枝”最见早春。次句是千古名句：“春江水暖鸭先知。”画只能画鸭游水，不能画水温，诗人却从鸭的活泼里读出“暖”来，是题画诗的神来之笔。第三句仍写画中草木：蒌蒿满地，芦芽尚短。末句忽然宕开：“正是河豚欲上时。”河豚并未入画，是诗人由春水之暖推想而得。题画而能出画，故高。",
+      "glossary": [
+        {
+          "word": "惠崇",
+          "reading": "huì chóng",
+          "meaning": "北宋僧人，善画"
+        },
+        {
+          "word": "蒌蒿",
+          "reading": "lóu hāo",
+          "meaning": "一种水生野草，可食"
+        },
+        {
+          "word": "芦芽",
+          "reading": "lú yá",
+          "meaning": "芦苇的嫩芽"
+        },
+        {
+          "word": "河豚",
+          "reading": "hé tún",
+          "meaning": "一种鱼，春时溯江而上，味美"
+        }
+      ],
+      "place": {
+        "placeName": "汴京（今河南开封）",
+        "lat": 34.8,
+        "lon": 114.31,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 10,
+        "prevActId": "sushi-09"
+      },
+      "questions": [
+        {
+          "questionId": "q-sushi-10-1",
+          "type": "single",
+          "stem": "“春江水暖鸭先知”被称为名句，原因是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "准确写出了鸭子的习性"
+            },
+            {
+              "key": "B",
+              "text": "由鸭之戏水推知水暖，写出画所不能画的温度与生机"
+            },
+            {
+              "key": "C",
+              "text": "说明春天来得早"
+            },
+            {
+              "key": "D",
+              "text": "用了拟人的手法"
+            }
+          ],
+          "answer": "B",
+          "analysis": "画可见鸭，不可见暖；以鸭写暖，正是题画诗的补足之妙。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-10-2",
+          "type": "judge",
+          "stem": "末句“正是河豚欲上时”所写之物并未出现在画中，是诗人的推想。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "由春水之暖而及河豚之汛，是出画之笔，也是全诗余味所在。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 11,
+      "actId": "sushi-11",
+      "title": "赠刘景文",
+      "author": "苏轼",
+      "year": 1090,
+      "yearLabel": "元祐五年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "荷尽已无擎雨盖，菊残犹有傲霜枝。",
+        "一年好景君须记，最是橙黄橘绿时。"
+      ],
+      "background": "元祐五年，苏轼知杭州，赠此诗与好友刘景文。刘时年近六旬，仕途不遇，苏轼以初冬之景相勉。",
+      "appreciation": "前两句写残秋景象，却偏从“残”里见“骨”：荷花落尽，已没有那擎雨的圆叶；菊花残了，还剩几枝傲霜的枝。一“无”一“犹”，衰败之中立住一点不屈。后两句一转：“一年好景君须记，最是橙黄橘绿时。”别人叹秋尽，他说这才是最好的时候 —— 橙黄橘绿，正当收获，也正当 人生成熟之时。以景相勉，最见朋友之厚。",
+      "glossary": [
+        {
+          "word": "擎雨盖",
+          "reading": "qíng yǔ gài",
+          "meaning": "指荷叶，形如遮雨的伞盖"
+        },
+        {
+          "word": "傲霜枝",
+          "reading": "ào shuāng zhī",
+          "meaning": "菊枝挺立不凋，喻不屈之节"
+        },
+        {
+          "word": "橙黄橘绿",
+          "reading": "chéng huáng jú lǜ",
+          "meaning": "指初冬橙橘成熟之时"
+        }
+      ],
+      "place": {
+        "placeName": "杭州（今浙江杭州）",
+        "lat": 30.25,
+        "lon": 120.16,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 11,
+        "prevActId": "sushi-10"
+      },
+      "questions": [
+        {
+          "questionId": "q-sushi-11-1",
+          "type": "single",
+          "stem": "“最是橙黄橘绿时”所表达的态度是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "悲叹秋尽冬来，万物萧条"
+            },
+            {
+              "key": "B",
+              "text": "以初冬收获之景称美，暗寓人到晚年亦可有为"
+            },
+            {
+              "key": "C",
+              "text": "赞美水果颜色鲜艳"
+            },
+            {
+              "key": "D",
+              "text": "抱怨冬天没有花看"
+            }
+          ],
+          "answer": "B",
+          "analysis": "题赠之作，借景寓勉，是宋诗以理入景的典型。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-11-2",
+          "type": "judge",
+          "stem": "“菊残犹有傲霜枝”中的“傲”字，写菊之节，也寓人之节。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "花残而枝犹傲，正是赠友相勉之意。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 12,
+      "actId": "sushi-12",
+      "title": "惠州一绝",
+      "author": "苏轼",
+      "year": 1096,
+      "yearLabel": "绍圣三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "罗浮山下四时春，卢橘杨梅次第新。",
+        "日啖荔枝三百颗，不辞长作岭南人。"
+      ],
+      "background": "绍圣年间，苏轼再贬惠州（今广东惠阳）。岭南当时被视为瘴疠之地，他却在此安心度日，写下这首食荔枝之作。",
+      "appreciation": "首句写地：罗浮山下，四季如春。次句写物：卢橘、杨梅，一样接一样地新鲜。三四句最见性情：一天吃三百颗荔枝，便甘心一辈子做岭南人了。“不辞”二字最妙 —— 不是不得不留，而是愿意留下。贬谪之苦，被一颗荔枝轻轻化去。苏轼的旷达，往往就是在这种地方显出来。",
+      "glossary": [
+        {
+          "word": "罗浮山",
+          "reading": "luó fú shān",
+          "meaning": "在惠州博罗，岭南名山"
+        },
+        {
+          "word": "卢橘",
+          "reading": "lú jú",
+          "meaning": "一说金橘，一说枇杷"
+        },
+        {
+          "word": "次第",
+          "reading": "cì dì",
+          "meaning": "一个接一个"
+        },
+        {
+          "word": "啖",
+          "reading": "dàn",
+          "meaning": "吃"
+        }
+      ],
+      "place": {
+        "placeName": "惠州（今广东惠州）",
+        "lat": 23.11,
+        "lon": 114.42,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 12,
+        "prevActId": "sushi-11"
+      },
+      "questions": [
+        {
+          "questionId": "q-sushi-12-1",
+          "type": "single",
+          "stem": "“不辞长作岭南人”中的“不辞”表现了？",
+          "options": [
+            {
+              "key": "A",
+              "text": "无可奈何，只能留下"
+            },
+            {
+              "key": "B",
+              "text": "心甘情愿，以旷达化解贬谪之苦"
+            },
+            {
+              "key": "C",
+              "text": "害怕回北方"
+            },
+            {
+              "key": "D",
+              "text": "不认识回乡的路"
+            }
+          ],
+          "answer": "B",
+          "analysis": "贬谪之身而作甘心之语，正是苏轼的旷达处。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-12-2",
+          "type": "judge",
+          "stem": "“日啖荔枝三百颗”以夸张写荔枝之甘美与食兴之豪。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "三百颗非实数，夸张以见其乐，末句方有“不辞”之语。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

@@ -13,7 +13,12 @@
     "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -32,24 +37,64 @@
       "background": "《出塞》是王昌龄边塞诗的代表作，原有二首，此为第一首，明人推为唐人七绝的压卷之作。诗人早年出塞，亲见戍卒久戍不归、边关烽火不息，遂以极简的二十八字概括千年边患。",
       "appreciation": "首句“秦时明月汉时关”把明月与关塞推回秦汉，一句之中跨越千年——“互文”之法使时间和空间同时被拉长，边关的战事于是成了千年不绝的宿命。“万里长征人未还”承此而下，写尽征人白骨与思妇白头。后两句忽然一转，借“龙城飞将”李广之名，说出一个假设：只要有良将守边，胡马便不敢越阴山一步。前两句是沉痛的历史，后两句是激切的期盼，一抑一扬之间，讽刺之意自见——边患不息，正因良将难得。",
       "glossary": [
-        { "word": "龙城飞将", "reading": "lóng chéng fēi jiàng", "meaning": "指汉代名将李广，匈奴称其为“汉之飞将军”" },
-        { "word": "但使", "reading": "dàn shǐ", "meaning": "只要" },
-        { "word": "不教", "reading": "bù jiào", "meaning": "不让、不使" },
-        { "word": "胡马", "reading": "hú mǎ", "meaning": "指北方游牧民族的骑兵" },
-        { "word": "阴山", "reading": "yīn shān", "meaning": "今内蒙古中部山脉，汉时为北方屏障" }
+        {
+          "word": "龙城飞将",
+          "reading": "lóng chéng fēi jiàng",
+          "meaning": "指汉代名将李广，匈奴称其为“汉之飞将军”"
+        },
+        {
+          "word": "但使",
+          "reading": "dàn shǐ",
+          "meaning": "只要"
+        },
+        {
+          "word": "不教",
+          "reading": "bù jiào",
+          "meaning": "不让、不使"
+        },
+        {
+          "word": "胡马",
+          "reading": "hú mǎ",
+          "meaning": "指北方游牧民族的骑兵"
+        },
+        {
+          "word": "阴山",
+          "reading": "yīn shān",
+          "meaning": "今内蒙古中部山脉，汉时为北方屏障"
+        }
       ],
-      "place": { "placeName": "阴山（今内蒙古中部）", "lat": 41.3, "lon": 111.7, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "阴山（今内蒙古中部）",
+        "lat": 41.3,
+        "lon": 111.7,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-wangchangling-01-1",
           "type": "single",
           "stem": "“但使龙城飞将在”中的“飞将”指的是谁？",
           "options": [
-            { "key": "A", "text": "卫青" },
-            { "key": "B", "text": "李广" },
-            { "key": "C", "text": "霍去病" },
-            { "key": "D", "text": "班超" }
+            {
+              "key": "A",
+              "text": "卫青"
+            },
+            {
+              "key": "B",
+              "text": "李广"
+            },
+            {
+              "key": "C",
+              "text": "霍去病"
+            },
+            {
+              "key": "D",
+              "text": "班超"
+            }
           ],
           "answer": "B",
           "analysis": "李广为右北平太守，匈奴畏之，称“汉之飞将军”，避之数岁不敢入界，正与“不教胡马度阴山”相应。",
@@ -61,7 +106,16 @@
           "questionId": "q-wangchangling-01-2",
           "type": "judge",
           "stem": "首句“秦时明月汉时关”用了互文手法，意思是秦汉时的明月照临秦汉时的关塞。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "不能分读为“秦时明月”“汉时关”，而是明月与关塞同属秦汉，互文见义，才写出边关战事千年不断之意。",
           "source": "改编",
@@ -86,24 +140,64 @@
       "background": "王昌龄时任江宁丞，友人辛渐将取道扬州北上洛阳，诗人陪至润州芙蓉楼送别。此时他因谗言被贬，心中自有块垒，故末句以“冰心玉壶”自明。",
       "appreciation": "前两句全是景：寒雨连江、夜入吴地，是送别前夜的凄冷；平明送客、楚山孤立，是天明分手时的空落。“孤”字写山，其实写人——友人去后，只剩自己独立江边。后两句忽然撇开眼前，托友人带一句口信给洛阳亲友，却不说思念，只说“一片冰心在玉壶”。玉壶本已莹洁，冰心更在壶中，两层洁净相叠，把清白自守说得晶莹可鉴。以景起，以志结，二十八字中有雨、有山、有心，是唐人送别绝句中的绝唱。",
       "glossary": [
-        { "word": "芙蓉楼", "reading": "fú róng lóu", "meaning": "在唐润州（今江苏镇江），原名西北楼" },
-        { "word": "平明", "reading": "píng míng", "meaning": "天刚亮的时候" },
-        { "word": "楚山", "reading": "chǔ shān", "meaning": "润州一带的山，古属楚地" },
-        { "word": "冰心", "reading": "bīng xīn", "meaning": "像冰一样纯洁的心，喻清白自守" },
-        { "word": "玉壶", "reading": "yù hú", "meaning": "玉制的壶，喻高洁" }
+        {
+          "word": "芙蓉楼",
+          "reading": "fú róng lóu",
+          "meaning": "在唐润州（今江苏镇江），原名西北楼"
+        },
+        {
+          "word": "平明",
+          "reading": "píng míng",
+          "meaning": "天刚亮的时候"
+        },
+        {
+          "word": "楚山",
+          "reading": "chǔ shān",
+          "meaning": "润州一带的山，古属楚地"
+        },
+        {
+          "word": "冰心",
+          "reading": "bīng xīn",
+          "meaning": "像冰一样纯洁的心，喻清白自守"
+        },
+        {
+          "word": "玉壶",
+          "reading": "yù hú",
+          "meaning": "玉制的壶，喻高洁"
+        }
       ],
-      "place": { "placeName": "芙蓉楼（镇江）", "lat": 32.21, "lon": 119.44, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "wangchangling-01" },
+      "place": {
+        "placeName": "芙蓉楼（镇江）",
+        "lat": 32.21,
+        "lon": 119.44,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "wangchangling-01"
+      },
       "questions": [
         {
           "questionId": "q-wangchangling-02-1",
           "type": "single",
           "stem": "“一片冰心在玉壶”主要表达了什么？",
           "options": [
-            { "key": "A", "text": "对洛阳亲友的思念之情" },
-            { "key": "B", "text": "自己清白高洁、不因遭贬而改节的操守" },
-            { "key": "C", "text": "希望友人代为美言的用意" },
-            { "key": "D", "text": "送别时天气寒冷、身心俱凉" }
+            {
+              "key": "A",
+              "text": "对洛阳亲友的思念之情"
+            },
+            {
+              "key": "B",
+              "text": "自己清白高洁、不因遭贬而改节的操守"
+            },
+            {
+              "key": "C",
+              "text": "希望友人代为美言的用意"
+            },
+            {
+              "key": "D",
+              "text": "送别时天气寒冷、身心俱凉"
+            }
           ],
           "answer": "B",
           "analysis": "冰心玉壶是六朝以来形容高洁的熟语，诗人遭谗被贬，借此向亲友表明心迹，非关思念与请托。",
@@ -115,9 +209,121 @@
           "questionId": "q-wangchangling-02-2",
           "type": "judge",
           "stem": "“楚山孤”的“孤”字只是写山势孤单，与诗人心情无关。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "F",
           "analysis": "山本无所谓孤，孤的是送客之后的诗人。景中含情，是以景写情的移情之笔。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "wangchangling-03",
+      "title": "从军行（其四）",
+      "author": "王昌龄",
+      "year": 725,
+      "yearLabel": "约开元十三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "青海长云暗雪山，孤城遥望玉门关。",
+        "黄沙百战穿金甲，不破楼兰终不还。"
+      ],
+      "background": "王昌龄《从军行》七首之四，写戍边将士的艰苦与决心，是唐人边塞绝句中最有气势的一首。",
+      "appreciation": "前两句写景，境界极大：青海湖上长云弥漫，遮暗了雪山；孤城遥遥望着玉门关。一“暗”字使云压下来，一“遥”字使关推出去，边塞的辽阔与孤危同时写出。后两句写人：“黄沙百战穿金甲”—— 百战之后，金甲都磨穿了，可见战事之久之苦。而紧接着一句：“不破楼兰终不还。”—— 甲虽穿，志不改。前句极苦，后句极壮，一抑一扬，力量全出。",
+      "glossary": [
+        {
+          "word": "青海",
+          "reading": "qīng hǎi",
+          "meaning": "青海湖，唐与吐蕃交战之地"
+        },
+        {
+          "word": "雪山",
+          "reading": "xuě shān",
+          "meaning": "祁连山"
+        },
+        {
+          "word": "玉门关",
+          "reading": "yù mén guān",
+          "meaning": "在今甘肃敦煌西北，唐时西陲要塞"
+        },
+        {
+          "word": "穿金甲",
+          "reading": "chuān jīn jiǎ",
+          "meaning": "磨穿铁甲"
+        },
+        {
+          "word": "楼兰",
+          "reading": "lóu lán",
+          "meaning": "汉时西域国名，此借指侵扰之敌"
+        }
+      ],
+      "place": {
+        "placeName": "玉门关（今甘肃敦煌）",
+        "lat": 40.35,
+        "lon": 93.86,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "wangchangling-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangchangling-03-1",
+          "type": "single",
+          "stem": "“黄沙百战穿金甲，不破楼兰终不还”的表达效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "只写战争的残酷，不含壮志"
+            },
+            {
+              "key": "B",
+              "text": "上句写苦至极，下句写志不改，一抑一扬，气极雄健"
+            },
+            {
+              "key": "C",
+              "text": "说明士兵想回家"
+            },
+            {
+              "key": "D",
+              "text": "描写铠甲的制作"
+            }
+          ],
+          "answer": "B",
+          "analysis": "甲穿而志不穿，愈苦愈壮，是边塞诗的精神。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangchangling-03-2",
+          "type": "judge",
+          "stem": "“青海长云暗雪山”的“暗”字，写出云层低压、遮暗雪山之势。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "一字而使云天压下，境界顿觉沉重。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

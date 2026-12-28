@@ -13,7 +13,12 @@
     "sourceNote": "诗原文据《白氏长庆集》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -34,23 +39,59 @@
       "background": "贞元四年（788年），十六岁的白居易自江南入长安应试，以此诗投谒顾况。顾况见其名而戏之，读至“野火烧不尽”一句，改容相待。",
       "appreciation": "前四句写原草枯荣、焼之不尽，以草的生命力喻离情之不可断绝；后四句由草及人，“远芳”“晴翠”写送别时望去无际的青翠，末以“萋萋满别情”收束，物我合一。",
       "glossary": [
-        { "word": "离离", "reading": "lí lí", "meaning": "草木繁茂的样子" },
-        { "word": "远芳", "reading": "yuǎn fāng", "meaning": "远处草香，指蔓延的春草" },
-        { "word": "王孙", "reading": "wáng sūn", "meaning": "本指贵族子弟，此处指远行的友人" },
-        { "word": "萋萋", "reading": "qī qī", "meaning": "草茂盛的样子" }
+        {
+          "word": "离离",
+          "reading": "lí lí",
+          "meaning": "草木繁茂的样子"
+        },
+        {
+          "word": "远芳",
+          "reading": "yuǎn fāng",
+          "meaning": "远处草香，指蔓延的春草"
+        },
+        {
+          "word": "王孙",
+          "reading": "wáng sūn",
+          "meaning": "本指贵族子弟，此处指远行的友人"
+        },
+        {
+          "word": "萋萋",
+          "reading": "qī qī",
+          "meaning": "草茂盛的样子"
+        }
       ],
-      "place": { "placeName": "长安", "lat": 34.27, "lon": 108.94, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "长安",
+        "lat": 34.27,
+        "lon": 108.94,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-baijuyi-01-1",
           "type": "single",
           "stem": "“野火烧不尽，春风吹又生”常被用来比喻什么？",
           "options": [
-            { "key": "A", "text": "离别的痛苦" },
-            { "key": "B", "text": "顽强的生命力与不可磨灭的希望" },
-            { "key": "C", "text": "时光的流逝" },
-            { "key": "D", "text": "战争的残酷" }
+            {
+              "key": "A",
+              "text": "离别的痛苦"
+            },
+            {
+              "key": "B",
+              "text": "顽强的生命力与不可磨灭的希望"
+            },
+            {
+              "key": "C",
+              "text": "时光的流逝"
+            },
+            {
+              "key": "D",
+              "text": "战争的残酷"
+            }
           ],
           "answer": "B",
           "analysis": "野火虽烈而根在，春风一吹又生，写野草生命力的顽强，后世多借以喻坚韧不屈。",
@@ -62,7 +103,16 @@
           "questionId": "q-baijuyi-01-2",
           "type": "judge",
           "stem": "这是一首送别诗，末句“萋萋满别情”点明了题旨。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "题中“送别”已示旨，末句以萋萋春草写满目离情，正是全诗落脚处。",
           "source": "自编",
@@ -107,23 +157,59 @@
       "background": "元和十一年（816年），白居易因上书言事被贬江州司马。秋夜送客湓浦口，闻舟中琵琶声，知弹者为长安倡女、年老色衰嫁作商人妇，遂作《琵琶行》，以“同是天涯沦落人”自伤。",
       "appreciation": "全篇以琵琶声为骨：急雨、私语、珠落玉盘、莺语泉流、银瓶铁骑，一连串比喻把无形之声写得可触可感；“此时无声胜有声”更以留白写音乐的顿挫。声、情、事三线交织，终以“江州司马青衫湿”收，个人迁谪与倡女沦落合为一悲。",
       "glossary": [
-        { "word": "浔阳江", "reading": "xún yáng jiāng", "meaning": "长江流经江州（今九江）一段" },
-        { "word": "回灯", "reading": "huí dēng", "meaning": "重新掌灯、添灯" },
-        { "word": "间关", "reading": "jiān guān", "meaning": "形容鸟鸣声婉转" },
-        { "word": "青衫", "reading": "qīng shān", "meaning": "唐代八、九品文官服色，诗人时为司马，官阶低微" }
+        {
+          "word": "浔阳江",
+          "reading": "xún yáng jiāng",
+          "meaning": "长江流经江州（今九江）一段"
+        },
+        {
+          "word": "回灯",
+          "reading": "huí dēng",
+          "meaning": "重新掌灯、添灯"
+        },
+        {
+          "word": "间关",
+          "reading": "jiān guān",
+          "meaning": "形容鸟鸣声婉转"
+        },
+        {
+          "word": "青衫",
+          "reading": "qīng shān",
+          "meaning": "唐代八、九品文官服色，诗人时为司马，官阶低微"
+        }
       ],
-      "place": { "placeName": "江州（九江）", "lat": 29.71, "lon": 116.0, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "baijuyi-01" },
+      "place": {
+        "placeName": "江州（九江）",
+        "lat": 29.71,
+        "lon": 116,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "baijuyi-01"
+      },
       "questions": [
         {
           "questionId": "q-baijuyi-02-1",
           "type": "single",
           "stem": "“大弦嘈嘈如急雨，小弦切切如私语”主要运用了什么手法写音乐？",
           "options": [
-            { "key": "A", "text": "以形写声" },
-            { "key": "B", "text": "以声喻声、比喻" },
-            { "key": "C", "text": "用典" },
-            { "key": "D", "text": "夸张" }
+            {
+              "key": "A",
+              "text": "以形写声"
+            },
+            {
+              "key": "B",
+              "text": "以声喻声、比喻"
+            },
+            {
+              "key": "C",
+              "text": "用典"
+            },
+            {
+              "key": "D",
+              "text": "夸张"
+            }
           ],
           "answer": "B",
           "analysis": "以急雨写大弦之浊重、以私语写小弦之轻柔，用可感的声响作比，化抽象乐音为具体形象。",
@@ -135,7 +221,16 @@
           "questionId": "q-baijuyi-02-2",
           "type": "judge",
           "stem": "“同是天涯沦落人，相逢何必曾相识”写诗人与琵琶女的身世共鸣。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "诗人贬谪江州、琵琶女流落江湖，同有沦落之悲，故一见如故，此句正是全诗情感的交汇点。",
           "source": "自编",
@@ -162,22 +257,54 @@
       "background": "长庆二年（822年），白居易出任杭州刺史。次年春游西湖，自孤山寺、贾公亭一路行至白沙堤，写下此诗，为西湖早春的名篇。",
       "appreciation": "全诗紧扣“早春”：莺是“早莺”、燕是“新燕”、花“渐欲”迷人、草“才能”没马蹄，处处写初生之态而不着一个“春”字；结句“最爱湖东行不足”以流连忘返收束，情与景俱足。",
       "glossary": [
-        { "word": "贾亭", "reading": "jiǎ tíng", "meaning": "贾公亭，唐时西湖畔名胜" },
-        { "word": "云脚", "reading": "yún jiǎo", "meaning": "低垂接近水面的云气" },
-        { "word": "白沙堤", "reading": "bái shā dī", "meaning": "即今西湖白堤" }
+        {
+          "word": "贾亭",
+          "reading": "jiǎ tíng",
+          "meaning": "贾公亭，唐时西湖畔名胜"
+        },
+        {
+          "word": "云脚",
+          "reading": "yún jiǎo",
+          "meaning": "低垂接近水面的云气"
+        },
+        {
+          "word": "白沙堤",
+          "reading": "bái shā dī",
+          "meaning": "即今西湖白堤"
+        }
       ],
-      "place": { "placeName": "杭州（西湖）", "lat": 30.25, "lon": 120.16, "approx": false },
-      "trajectory": { "order": 3, "prevActId": "baijuyi-02" },
+      "place": {
+        "placeName": "杭州（西湖）",
+        "lat": 30.25,
+        "lon": 120.16,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "baijuyi-02"
+      },
       "questions": [
         {
           "questionId": "q-baijuyi-03-1",
           "type": "single",
           "stem": "下列最能体现本诗写“早春”的一组词语是？",
           "options": [
-            { "key": "A", "text": "早莺、新燕、渐欲、才能" },
-            { "key": "B", "text": "孤山、贾亭、湖东、白沙堤" },
-            { "key": "C", "text": "水面、云脚、绿杨、春泥" },
-            { "key": "D", "text": "乱花、浅草、马蹄、行不足" }
+            {
+              "key": "A",
+              "text": "早莺、新燕、渐欲、才能"
+            },
+            {
+              "key": "B",
+              "text": "孤山、贾亭、湖东、白沙堤"
+            },
+            {
+              "key": "C",
+              "text": "水面、云脚、绿杨、春泥"
+            },
+            {
+              "key": "D",
+              "text": "乱花、浅草、马蹄、行不足"
+            }
           ],
           "answer": "A",
           "analysis": "“早”“新”点时节之初，“渐欲”“才能”写方生未盛之态，四处落笔而处处扣“早春”。",
@@ -189,9 +316,719 @@
           "questionId": "q-baijuyi-03-2",
           "type": "judge",
           "stem": "此诗写于白居易任杭州刺史期间。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "长庆二年白居易出为杭州刺史，西湖春行之作，故有“最爱湖东行不足”的闲适。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "baijuyi-04",
+      "title": "观刈麦",
+      "author": "白居易",
+      "year": 806,
+      "yearLabel": "元和元年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "田家少闲月，五月人倍忙。",
+        "夜来南风起，小麦覆陇黄。",
+        "妇姑荷箪食，童稚携壶浆，",
+        "相随饷田去，丁壮在南冈。",
+        "足蒸暑土气，背灼炎天光，",
+        "力尽不知热，但惜夏日长。",
+        "复有贫妇人，抱子在其旁，",
+        "右手秉遗穗，左臂悬敝筐。",
+        "听其相顾言，闻者为悲伤。",
+        "家田输税尽，拾此充饥肠。",
+        "今我何功德，曾不事农桑。",
+        "吏禄三百石，岁晏有余粮。",
+        "念此私自愧，尽日不能忘。"
+      ],
+      "background": "元和元年，白居易任盩厔县尉，目睹五月麦收时农家的劳苦与贫妇拾穗的惨状，作此诗自愧。是他最早的讽谕诗之一。",
+      "appreciation": "开头写农忙：五月人倍忙，南风起，小麦黄。接着写全家上田：妇姑担食，童稚提浆，丁壮在南冈。“足蒸暑土气，背灼炎天光”两句最实 —— 脚下蒸着热气，背上烤着烈日；“力尽不知热，但惜夏日长”—— 力气用尽了也不觉得热，只盼白天再长些。此二句写尽农人的辛酸。中段转出贫妇：右手拾穗，左臂挂着破筐，因为“家田输税尽”，只能拾别人的落穗充饥。末段自省：我不耕不织，却有三百石俸禄，念此私自愧。由写人转到责己，是白居易讽谕诗的本色。",
+      "glossary": [
+        {
+          "word": "刈",
+          "reading": "yì",
+          "meaning": "割"
+        },
+        {
+          "word": "覆陇黄",
+          "reading": "fù lǒng huáng",
+          "meaning": "麦子熟黄，遮盖田垄"
+        },
+        {
+          "word": "饷田",
+          "reading": "xiǎng tián",
+          "meaning": "给田里干活的人送饭"
+        },
+        {
+          "word": "秉遗穗",
+          "reading": "bǐng yí suì",
+          "meaning": "拾取掉落的麦穗"
+        },
+        {
+          "word": "岁晏",
+          "reading": "suì yàn",
+          "meaning": "年底"
+        }
+      ],
+      "place": {
+        "placeName": "盩厔（今陕西周至）",
+        "lat": 34.16,
+        "lon": 108.22,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "baijuyi-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-baijuyi-04-1",
+          "type": "single",
+          "stem": "“力尽不知热，但惜夏日长”所表现的心理是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "农人不怕酷暑"
+            },
+            {
+              "key": "B",
+              "text": "劳累至极却只盼日长多干，见其苦况与无奈"
+            },
+            {
+              "key": "C",
+              "text": "希望夏天晚些过去"
+            },
+            {
+              "key": "D",
+              "text": "抱怨白天太长"
+            }
+          ],
+          "answer": "B",
+          "analysis": "不言苦而愈见苦，是白居易写民生的常用笔法。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-baijuyi-04-2",
+          "type": "judge",
+          "stem": "末段由写农人转为自己反省，是此诗思想上的深化。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“念此私自愧”把批判与自省合在一处，正见讽谕诗之旨。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "baijuyi-05",
+      "title": "卖炭翁",
+      "author": "白居易",
+      "year": 809,
+      "yearLabel": "元和四年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "卖炭翁，伐薪烧炭南山中。",
+        "满面尘灰烟火色，两鬓苍苍十指黑。",
+        "卖炭得钱何所营？身上衣裳口中食。",
+        "可怜身上衣正单，心忧炭贱愿天寒。",
+        "夜来城外一尺雪，晓驾炭车辗冰辙。",
+        "牛困人饥日已高，市南门外泥中歇。",
+        "翩翩两骑来是谁？黄衣使者白衫儿。",
+        "手把文书口称敕，回车叱牛牵向北。",
+        "一车炭，千余斤，宫使驱将惜不得。",
+        "半匹红纱一丈绫，系向牛头充炭直。"
+      ],
+      "background": "元和四年，白居易任左拾遗，作《新乐府》五十首，此为其三十二。序云“苦宫市也”，讽刺宦官以低价强买民物。",
+      "appreciation": "开头写人：满面尘灰，两鬓苍苍，十指皆黑 —— 三笔画出烧炭翁。接着写他的生计：卖炭的钱只为穿衣吃饭。“可怜身上衣正单，心忧炭贱愿天寒”是全诗最痛的两句：身上衣薄，却盼天更冷，因为天冷炭才卖得贵。这种反常的心理，正是穷人的逻辑。中段写他雪天驾车进城，牛困人饥，在泥中歇息。末段写宫使：两个骑马的黄衣白衫人来了，拿文书、称敕令，把牛车牵向北；一车千余斤炭，只给半匹红纱一丈绫，系在牛头上作价。全诗不着一句议论，而宫市之恶自见。",
+      "glossary": [
+        {
+          "word": "何所营",
+          "reading": "hé suǒ yíng",
+          "meaning": "用来做什么"
+        },
+        {
+          "word": "辗冰辙",
+          "reading": "niǎn bīng zhé",
+          "meaning": "车轮碾过结冰的车辙"
+        },
+        {
+          "word": "黄衣使者",
+          "reading": "huáng yī shǐ zhě",
+          "meaning": "宦官，唐制宦官着黄衣"
+        },
+        {
+          "word": "敕",
+          "reading": "chì",
+          "meaning": "皇帝的诏令"
+        },
+        {
+          "word": "炭直",
+          "reading": "tàn zhí",
+          "meaning": "炭的价钱，直同“值”"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "baijuyi-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-baijuyi-05-1",
+          "type": "single",
+          "stem": "“可怜身上衣正单，心忧炭贱愿天寒”的深刻之处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写老人不怕冷"
+            },
+            {
+              "key": "B",
+              "text": "揭示穷人在饥寒交迫中的反常心理，愈见其苦"
+            },
+            {
+              "key": "C",
+              "text": "说明天气变化无常"
+            },
+            {
+              "key": "D",
+              "text": "写老人希望下雪好看"
+            }
+          ],
+          "answer": "B",
+          "analysis": "衣单而愿天寒，是生计逼出的矛盾心理，最见民生之艰。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-baijuyi-05-2",
+          "type": "judge",
+          "stem": "结尾以“半匹红纱一丈绫”充一车炭之值，不著议论而讽意自明。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "价与物相悬，事实本身就是控诉。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 6,
+      "actId": "baijuyi-06",
+      "title": "大林寺桃花",
+      "author": "白居易",
+      "year": 817,
+      "yearLabel": "元和十二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "人间四月芳菲尽，山寺桃花始盛开。",
+        "长恨春归无觅处，不知转入此中来。"
+      ],
+      "background": "元和十二年四月，白居易游庐山大林寺，见山下花已落尽而寺中桃花初开，因作此诗。",
+      "appreciation": "前两句是一组对照：山下四月，芳菲已尽；山寺之中，桃花才盛。同一时节，因地势高下而花事不同 —— 这是观察，也是惊喜。后两句一转成趣：“长恨春归无觅处，不知转入此中来。”常恨春天走了找不到，原来它躲到这山里来了。把“春”写成会躲藏的人，一句便把惜春之情化为会心一笑。",
+      "glossary": [
+        {
+          "word": "芳菲",
+          "reading": "fāng fēi",
+          "meaning": "花草的芳香，代指春花"
+        },
+        {
+          "word": "长恨",
+          "reading": "cháng hèn",
+          "meaning": "常常遗憾"
+        },
+        {
+          "word": "觅",
+          "reading": "mì",
+          "meaning": "寻找"
+        }
+      ],
+      "place": {
+        "placeName": "庐山大林寺（今江西庐山）",
+        "lat": 29.55,
+        "lon": 115.98,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 6,
+        "prevActId": "baijuyi-05"
+      },
+      "questions": [
+        {
+          "questionId": "q-baijuyi-06-1",
+          "type": "single",
+          "stem": "“长恨春归无觅处，不知转入此中来”的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "说明山寺的桃花品种特殊"
+            },
+            {
+              "key": "B",
+              "text": "把春天拟作会躲藏之人，化惜春为惊喜"
+            },
+            {
+              "key": "C",
+              "text": "抱怨春天走得太快"
+            },
+            {
+              "key": "D",
+              "text": "记录山中气候寒冷"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“转入”二字使春有了行迹，故能于山寺重逢，趣味顿生。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-baijuyi-06-2",
+          "type": "judge",
+          "stem": "前两句的对照，源于山地与平地气候高下不同。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "山高气寒，花开较迟，是实景，也是全诗的根据。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 7,
+      "actId": "baijuyi-07",
+      "title": "问刘十九",
+      "author": "白居易",
+      "year": 817,
+      "yearLabel": "元和十二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "绿蚁新醅酒，红泥小火炉。",
+        "晚来天欲雪，能饮一杯无？"
+      ],
+      "background": "白居易贬居江州时作，寄给友人刘十九。天将雪，酒初熟，炉火正红，遂邀友共饮。",
+      "appreciation": "前两句只是摆出两样东西：新酿的酒，浮着绿沫；红泥的小火炉，正烧着。绿与红，一冷一暖，小屋里的气氛便出来了。后两句是一句问话：天要下雪了，能来喝一杯吗？不写思念，不说道理，只以酒、炉、雪、一句相邀，把冬夜的温厚写得极暖。二十字，是唐诗中最亲切的请柬。",
+      "glossary": [
+        {
+          "word": "绿蚁",
+          "reading": "lǜ yǐ",
+          "meaning": "新酿酒上浮的绿色泡沫，形如蚁"
+        },
+        {
+          "word": "醅",
+          "reading": "pēi",
+          "meaning": "未滤的酒"
+        },
+        {
+          "word": "无",
+          "reading": "wú",
+          "meaning": "句末疑问词，相当于“吗”"
+        }
+      ],
+      "place": {
+        "placeName": "江州（今江西九江）",
+        "lat": 29.7,
+        "lon": 116,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 7,
+        "prevActId": "baijuyi-06"
+      },
+      "questions": [
+        {
+          "questionId": "q-baijuyi-07-1",
+          "type": "single",
+          "stem": "“晚来天欲雪，能饮一杯无”的表达效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写诗人担心大雪封路"
+            },
+            {
+              "key": "B",
+              "text": "以口语相邀，见冬夜温厚亲切之情"
+            },
+            {
+              "key": "C",
+              "text": "说明诗人酒量很大"
+            },
+            {
+              "key": "D",
+              "text": "描写雪景之美"
+            }
+          ],
+          "answer": "B",
+          "analysis": "一问之轻，情之厚；不写思念而邀饮即思念。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-baijuyi-07-2",
+          "type": "judge",
+          "stem": "“绿蚁”“红泥”以色彩相对，写小屋中的暖意。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "绿酒红炉，色暖而境温，为末句相邀作衬。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 8,
+      "actId": "baijuyi-08",
+      "title": "暮江吟",
+      "author": "白居易",
+      "year": 822,
+      "yearLabel": "长庆二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "一道残阳铺水中，半江瑟瑟半江红。",
+        "可怜九月初三夜，露似真珠月似弓。"
+      ],
+      "background": "长庆二年，白居易赴杭州刺史任，途中作此诗。写日落至夜临的江上景色，两句一景，昼夜相接。",
+      "appreciation": "首句“铺”字极妙：残阳不是照在水上，而是铺在水上 —— 一道光平铺开来，见江面之阔。次句写色：一半江水碧（瑟瑟），一半江水红，是光与水的交界。后两句转入夜：九月初三之夜最可爱，露如珍珠，月如弯弓。两个比喻都取形，一圆一弯，一润一冷，把初夜的清丽写绝了。全诗前写黄昏，后写夜，时间在四句里悄悄走过。",
+      "glossary": [
+        {
+          "word": "铺",
+          "reading": "pū",
+          "meaning": "平铺，写残阳斜照水面"
+        },
+        {
+          "word": "瑟瑟",
+          "reading": "sè sè",
+          "meaning": "碧绿色"
+        },
+        {
+          "word": "可怜",
+          "reading": "kě lián",
+          "meaning": "可爱"
+        },
+        {
+          "word": "真珠",
+          "reading": "zhēn zhū",
+          "meaning": "珍珠"
+        }
+      ],
+      "place": {
+        "placeName": "钱塘江畔（今浙江杭州）",
+        "lat": 30.2,
+        "lon": 120.2,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 8,
+        "prevActId": "baijuyi-07"
+      },
+      "questions": [
+        {
+          "questionId": "q-baijuyi-08-1",
+          "type": "single",
+          "stem": "“半江瑟瑟半江红”所写的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "江水一半清一半浑"
+            },
+            {
+              "key": "B",
+              "text": "残阳映水，受光处红、背光处碧，一江两色"
+            },
+            {
+              "key": "C",
+              "text": "江边有红花绿草"
+            },
+            {
+              "key": "D",
+              "text": "两条江汇合处"
+            }
+          ],
+          "answer": "B",
+          "analysis": "光与水相界，故一江而两色，写景极细。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-baijuyi-08-2",
+          "type": "judge",
+          "stem": "全诗由黄昏写到入夜，时间在四句之中推移。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "前两句残阳，后两句月初升，正是日落至夜的过渡。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 9,
+      "actId": "baijuyi-09",
+      "title": "池上",
+      "author": "白居易",
+      "year": 829,
+      "yearLabel": "大和三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "小娃撑小艇，偷采白莲回。",
+        "不解藏踪迹，浮萍一道开。"
+      ],
+      "background": "白居易晚年居洛阳，写小儿女的顽皮情态。二十字如一幅小品，是白诗“老妪能解”的典范。",
+      "appreciation": "前两句写事：小孩撑着小船，偷偷采了白莲回来。一个“偷”字，写出孩子的淘气。“不解藏踪迹”—— 不懂掩盖行迹。末句是诗眼：“浮萍一道开。”小艇划过，浮萍分开，留下一道水路，把“偷”全暴露了。诗人不责备，只把这痕迹写出来，孩子的天真便成了画。",
+      "glossary": [
+        {
+          "word": "小艇",
+          "reading": "xiǎo tǐng",
+          "meaning": "小船"
+        },
+        {
+          "word": "不解",
+          "reading": "bù jiě",
+          "meaning": "不懂得"
+        },
+        {
+          "word": "踪迹",
+          "reading": "zōng jì",
+          "meaning": "行迹"
+        },
+        {
+          "word": "浮萍",
+          "reading": "fú píng",
+          "meaning": "浮生水面的水草"
+        }
+      ],
+      "place": {
+        "placeName": "洛阳（今河南洛阳）",
+        "lat": 34.62,
+        "lon": 112.45,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 9,
+        "prevActId": "baijuyi-08"
+      },
+      "questions": [
+        {
+          "questionId": "q-baijuyi-09-1",
+          "type": "single",
+          "stem": "“不解藏踪迹，浮萍一道开”的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "批评孩子偷东西"
+            },
+            {
+              "key": "B",
+              "text": "以浮萍分开的痕迹点破“偷采”，写尽童趣"
+            },
+            {
+              "key": "C",
+              "text": "描写池塘的景色"
+            },
+            {
+              "key": "D",
+              "text": "说明浮萍长得茂盛"
+            }
+          ],
+          "answer": "B",
+          "analysis": "孩子以为无人知，而水路自陈；不责而趣生。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-baijuyi-09-2",
+          "type": "judge",
+          "stem": "诗中“偷”字含喜爱之意，非贬斥。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "小儿偷采白莲，是顽皮，诗人写来满含笑意。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 10,
+      "actId": "baijuyi-10",
+      "title": "忆江南",
+      "author": "白居易",
+      "year": 838,
+      "yearLabel": "开成三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "江南好，风景旧曾谙。",
+        "日出江花红胜火，春来江水绿如蓝。",
+        "能不忆江南？"
+      ],
+      "background": "白居易曾任杭州、苏州刺史，晚年居洛阳，追忆江南春色，作《忆江南》三首，此其一。",
+      "appreciation": "起句三字直断：“江南好。”次句补一句：那风景我从前是熟悉的 —— “旧曾谙”三字，把回忆的分量压住了。中间两句是全篇的色：日出时江边的花红得胜过火，春天里江水的绿如同蓝草染成。“红胜火”“绿如蓝”，两个比喻都取极浓的颜色，且一“日出”一“春来”，把时间也写进去了。末句一问：“能不忆江南？”问得不必答，因为答案已在前面两句里。",
+      "glossary": [
+        {
+          "word": "谙",
+          "reading": "ān",
+          "meaning": "熟悉"
+        },
+        {
+          "word": "江花",
+          "reading": "jiāng huā",
+          "meaning": "江边的花"
+        },
+        {
+          "word": "蓝",
+          "reading": "lán",
+          "meaning": "蓝草，可制青碧染料"
+        }
+      ],
+      "place": {
+        "placeName": "洛阳（今河南洛阳）",
+        "lat": 34.62,
+        "lon": 112.45,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 10,
+        "prevActId": "baijuyi-09"
+      },
+      "questions": [
+        {
+          "questionId": "q-baijuyi-10-1",
+          "type": "single",
+          "stem": "“日出江花红胜火，春来江水绿如蓝”的表达特点是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "以淡雅之笔写江南"
+            },
+            {
+              "key": "B",
+              "text": "以浓烈的色彩对比写江南春景，鲜明如画"
+            },
+            {
+              "key": "C",
+              "text": "只写水而不写花"
+            },
+            {
+              "key": "D",
+              "text": "以议论代替描写"
+            }
+          ],
+          "answer": "B",
+          "analysis": "红绿两极，火蓝两喻，色浓而景活。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-baijuyi-10-2",
+          "type": "judge",
+          "stem": "“风景旧曾谙”说明所写之景出自亲身经历与回忆。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“旧曾谙”是回忆之词，故末句“忆”字有着落。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

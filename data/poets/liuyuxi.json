@@ -13,7 +13,12 @@
     "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -32,24 +37,64 @@
       "background": "刘禹锡任夔州刺史时，依当地民歌“竹枝”的曲调写了多首诗，此为第一首。诗中写一位江边少女听见情郎歌声时的心事。",
       "appreciation": "前两句写景写声：杨柳青青，江水平静，忽然听见江上传来熟悉的情歌声——景是明的，心却是乱的。后两句是全诗的机关：“东边日出西边雨”，一边有日一边有雨，天气本身就成了双关的底子；“道是无晴却有晴”，“晴”谐“情”，说天气是无晴，实则说那人无情之中还有情。妙在少女并不直说，只借天气猜测对方的心意，一半欢喜一半忐忑。民歌的活泼与文人的巧思在这里合成一体，二十八字写得又俏皮又贴心。",
       "glossary": [
-        { "word": "竹枝词", "reading": "zhú zhī cí", "meaning": "巴渝一带民歌，刘禹锡仿其调作诗" },
-        { "word": "江水平", "reading": "jiāng shuǐ píng", "meaning": "江水涨平，水面平稳" },
-        { "word": "闻郎", "reading": "wén láng", "meaning": "听到情郎的歌声。郎，对青年男子的称呼" },
-        { "word": "道是", "reading": "dào shì", "meaning": "说是、只说" },
-        { "word": "晴", "reading": "qíng", "meaning": "此处谐音“情”，双关" }
+        {
+          "word": "竹枝词",
+          "reading": "zhú zhī cí",
+          "meaning": "巴渝一带民歌，刘禹锡仿其调作诗"
+        },
+        {
+          "word": "江水平",
+          "reading": "jiāng shuǐ píng",
+          "meaning": "江水涨平，水面平稳"
+        },
+        {
+          "word": "闻郎",
+          "reading": "wén láng",
+          "meaning": "听到情郎的歌声。郎，对青年男子的称呼"
+        },
+        {
+          "word": "道是",
+          "reading": "dào shì",
+          "meaning": "说是、只说"
+        },
+        {
+          "word": "晴",
+          "reading": "qíng",
+          "meaning": "此处谐音“情”，双关"
+        }
       ],
-      "place": { "placeName": "夔州（今重庆奉节）", "lat": 31.02, "lon": 109.47, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "夔州（今重庆奉节）",
+        "lat": 31.02,
+        "lon": 109.47,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-liuyuxi-01-1",
           "type": "single",
           "stem": "“道是无晴却有晴”中的“晴”用法是？",
           "options": [
-            { "key": "A", "text": "单纯写天气，与情感无关" },
-            { "key": "B", "text": "谐音双关，既指天晴，又指情意" },
-            { "key": "C", "text": "借代，以晴代指太阳" },
-            { "key": "D", "text": "夸张，强调天气变化之快" }
+            {
+              "key": "A",
+              "text": "单纯写天气，与情感无关"
+            },
+            {
+              "key": "B",
+              "text": "谐音双关，既指天晴，又指情意"
+            },
+            {
+              "key": "C",
+              "text": "借代，以晴代指太阳"
+            },
+            {
+              "key": "D",
+              "text": "夸张，强调天气变化之快"
+            }
           ],
           "answer": "B",
           "analysis": "“晴”谐“情”，上句日出雨落为双关蓄势，下句一语两意，是民歌常用的谐音手法。",
@@ -61,7 +106,16 @@
           "questionId": "q-liuyuxi-01-2",
           "type": "judge",
           "stem": "全诗以少女口吻写成，写她听歌时猜测对方心意的微妙心理。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "“闻郎”“道是”皆是少女心中语，借天气揣度情意，故有娇羞与期待并存的意味。",
           "source": "自编",
@@ -86,24 +140,64 @@
       "background": "此为《金陵五题》之二。乌衣巷在今南京秦淮河畔，东晋时王导、谢安等大族聚居于此，到中唐已成寻常街巷。诗人借一只燕子写出六百年盛衰。",
       "appreciation": "前两句只写景：朱雀桥边开着野草闲花，乌衣巷口斜着夕阳。草是“野”的，说明无人打理；阳是“斜”的，说明日已向晚——两处都透着荒凉，而诗人一个感慨的字也没写。后两句忽然有了活物：旧时在王谢高堂前筑巢的燕子，如今飞进的却是寻常百姓的家。燕子不识兴亡，仍按老地方归巢；正因它不识，才最见兴亡。诗人不评说，只把燕子当作见证者，把六百年繁华与眼前的荒草夕阳缝在一起。这是唐人怀古诗中最为含蓄的一首。",
       "glossary": [
-        { "word": "朱雀桥", "reading": "zhū què qiáo", "meaning": "金陵秦淮河上的浮桥，正对朱雀门" },
-        { "word": "乌衣巷", "reading": "wū yī xiàng", "meaning": "金陵巷名，东晋王导、谢安等大族居此" },
-        { "word": "花", "reading": "huā", "meaning": "此处作动词，开花" },
-        { "word": "王谢", "reading": "wáng xiè", "meaning": "东晋两大望族王导与谢安家族" },
-        { "word": "寻常", "reading": "xún cháng", "meaning": "普通、平常" }
+        {
+          "word": "朱雀桥",
+          "reading": "zhū què qiáo",
+          "meaning": "金陵秦淮河上的浮桥，正对朱雀门"
+        },
+        {
+          "word": "乌衣巷",
+          "reading": "wū yī xiàng",
+          "meaning": "金陵巷名，东晋王导、谢安等大族居此"
+        },
+        {
+          "word": "花",
+          "reading": "huā",
+          "meaning": "此处作动词，开花"
+        },
+        {
+          "word": "王谢",
+          "reading": "wáng xiè",
+          "meaning": "东晋两大望族王导与谢安家族"
+        },
+        {
+          "word": "寻常",
+          "reading": "xún cháng",
+          "meaning": "普通、平常"
+        }
       ],
-      "place": { "placeName": "乌衣巷（今江苏南京）", "lat": 32.02, "lon": 118.78, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "liuyuxi-01" },
+      "place": {
+        "placeName": "乌衣巷（今江苏南京）",
+        "lat": 32.02,
+        "lon": 118.78,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "liuyuxi-01"
+      },
       "questions": [
         {
           "questionId": "q-liuyuxi-02-1",
           "type": "single",
           "stem": "“旧时王谢堂前燕，飞入寻常百姓家”抒发的是？",
           "options": [
-            { "key": "A", "text": "对燕子归巢习性的观察" },
-            { "key": "B", "text": "世家大族衰落、世事盛衰无常的感慨" },
-            { "key": "C", "text": "对百姓生活安乐的赞美" },
-            { "key": "D", "text": "对王导、谢安功业的追慕" }
+            {
+              "key": "A",
+              "text": "对燕子归巢习性的观察"
+            },
+            {
+              "key": "B",
+              "text": "世家大族衰落、世事盛衰无常的感慨"
+            },
+            {
+              "key": "C",
+              "text": "对百姓生活安乐的赞美"
+            },
+            {
+              "key": "D",
+              "text": "对王导、谢安功业的追慕"
+            }
           ],
           "answer": "B",
           "analysis": "燕仍归旧巢而巢已换主，不着一字议论，兴亡之感全由物象托出。",
@@ -115,9 +209,116 @@
           "questionId": "q-liuyuxi-02-2",
           "type": "judge",
           "stem": "“朱雀桥边野草花”的“花”字用作动词，意为开花，暗示此地已荒芜无人。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "野草自开自落，正因久无人迹；一字之用，荒凉之感已出。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "liuyuxi-03",
+      "title": "秋词（其一）",
+      "author": "刘禹锡",
+      "year": 808,
+      "yearLabel": "约元和三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "自古逢秋悲寂寥，我言秋日胜春朝。",
+        "晴空一鹤排云上，便引诗情到碧霄。"
+      ],
+      "background": "刘禹锡贬居朗州时作。历来悲秋之作甚多，此诗偏说秋胜于春，是翻案之作。",
+      "appreciation": "首句先立靶子：自古逢秋便悲寂寥。次句立刻翻案：“我言秋日胜春朝。”—— 一个“我言”，语气极硬。后两句替他作证：晴空里一只鹤排云直上，把我的诗情也带到碧霄去了。不写秋之萧瑟，只写秋之高爽；不写愁，只写兴。一鹤冲天，是景，也是人。二十八字，把千年的悲秋之调一举翻过。",
+      "glossary": [
+        {
+          "word": "寂寥",
+          "reading": "jì liáo",
+          "meaning": "冷落空旷"
+        },
+        {
+          "word": "春朝",
+          "reading": "chūn zhāo",
+          "meaning": "春天的早晨，指春日"
+        },
+        {
+          "word": "排云",
+          "reading": "pái yún",
+          "meaning": "推开云层"
+        },
+        {
+          "word": "碧霄",
+          "reading": "bì xiāo",
+          "meaning": "碧蓝的天空"
+        }
+      ],
+      "place": {
+        "placeName": "朗州（今湖南常德）",
+        "lat": 29.03,
+        "lon": 111.7,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "liuyuxi-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-liuyuxi-03-1",
+          "type": "single",
+          "stem": "“晴空一鹤排云上，便引诗情到碧霄”所写的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "秋天的寂寥与凄凉"
+            },
+            {
+              "key": "B",
+              "text": "以一鹤冲天的景象写秋之高爽，寄托昂扬之志"
+            },
+            {
+              "key": "C",
+              "text": "描写鹤的飞行习性"
+            },
+            {
+              "key": "D",
+              "text": "说明秋天天高云淡"
+            }
+          ],
+          "answer": "B",
+          "analysis": "鹤即诗人自况，排云而上，正是翻案之证。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-liuyuxi-03-2",
+          "type": "judge",
+          "stem": "“我言秋日胜春朝”以“我言”二字见出翻案立论的自信。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "先立旧说再出己见，语气斩截，是此诗得力处。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

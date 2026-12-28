@@ -13,7 +13,12 @@
     "sourceNote": "原文据《漱玉词》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
   },
   "eraMap": {
-    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
   },
   "acts": [
     {
@@ -33,22 +38,54 @@
       "background": "李清照少年时居齐州章丘，常与女伴泛舟郊游。此词追记一次溪亭饮宴、日暮泛舟的旧游，是她早期词中最为灵动的一首。",
       "appreciation": "全篇三十三字，以“常记”起，如追述一件趣事：日暮、沉醉、误入藕花，层层写忘情；“争渡，争渡”两声急促，末以“惊起一滩鸥鹭”收束，动感忽起，画面在句外。",
       "glossary": [
-        { "word": "溪亭", "reading": "xī tíng", "meaning": "溪边的亭子，或为地名" },
-        { "word": "藕花", "reading": "ǒu huā", "meaning": "荷花" },
-        { "word": "争渡", "reading": "zhēng dù", "meaning": "抢着划船、争相渡水" }
+        {
+          "word": "溪亭",
+          "reading": "xī tíng",
+          "meaning": "溪边的亭子，或为地名"
+        },
+        {
+          "word": "藕花",
+          "reading": "ǒu huā",
+          "meaning": "荷花"
+        },
+        {
+          "word": "争渡",
+          "reading": "zhēng dù",
+          "meaning": "抢着划船、争相渡水"
+        }
       ],
-      "place": { "placeName": "齐州（章丘）", "lat": 36.65, "lon": 117.02, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "齐州（章丘）",
+        "lat": 36.65,
+        "lon": 117.02,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-liqingzhao-01-1",
           "type": "single",
           "stem": "“争渡，争渡，惊起一滩鸥鹭”写出了什么？",
           "options": [
-            { "key": "A", "text": "渡口的繁忙景象" },
-            { "key": "B", "text": "少女们抢渡的急切与鸥鹭惊飞之趣" },
-            { "key": "C", "text": "渔人夜归的辛苦" },
-            { "key": "D", "text": "对故园的思念" }
+            {
+              "key": "A",
+              "text": "渡口的繁忙景象"
+            },
+            {
+              "key": "B",
+              "text": "少女们抢渡的急切与鸥鹭惊飞之趣"
+            },
+            {
+              "key": "C",
+              "text": "渔人夜归的辛苦"
+            },
+            {
+              "key": "D",
+              "text": "对故园的思念"
+            }
           ],
           "answer": "B",
           "analysis": "两叠“争渡”写划桨急促、笑语喧哗，鸥鹭惊飞正是这一片欢闹的余波，动感十足。",
@@ -60,7 +97,16 @@
           "questionId": "q-liqingzhao-01-2",
           "type": "judge",
           "stem": "此词是李清照晚年追忆旧游、寄寓身世之悲的作品。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "F",
           "analysis": "此词写少女时代泛舟之乐，笔调轻快明丽，与其南渡后的沉哀之作迥然不同。",
           "source": "自编",
@@ -87,23 +133,59 @@
       "background": "李清照与赵明诚婚后情深，然明诚或仕或游，常两地分居。此词写重阳独处、思念远人之情。相传明诚得此词，闭门三日作五十阕，杂以此词请友人评，友人独赏“人比黄花瘦”三句。",
       "appreciation": "上片写永昼之愁：雾浓云薄、瑞脑渐销，以炉香之尽写时光之慢；下片写黄昏把酒、暗香盈袖，末以“帘卷西风，人比黄花瘦”作结，以菊之瘦影比人之憔悴，不着一“思”字而思情透纸。",
       "glossary": [
-        { "word": "瑞脑", "reading": "ruì nǎo", "meaning": "龙脑香，一种名贵香料" },
-        { "word": "金兽", "reading": "jīn shòu", "meaning": "兽形的铜香炉" },
-        { "word": "纱厨", "reading": "shā chú", "meaning": "纱帐" },
-        { "word": "黄花", "reading": "huáng huā", "meaning": "菊花" }
+        {
+          "word": "瑞脑",
+          "reading": "ruì nǎo",
+          "meaning": "龙脑香，一种名贵香料"
+        },
+        {
+          "word": "金兽",
+          "reading": "jīn shòu",
+          "meaning": "兽形的铜香炉"
+        },
+        {
+          "word": "纱厨",
+          "reading": "shā chú",
+          "meaning": "纱帐"
+        },
+        {
+          "word": "黄花",
+          "reading": "huáng huā",
+          "meaning": "菊花"
+        }
       ],
-      "place": { "placeName": "青州", "lat": 36.68, "lon": 118.48, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "liqingzhao-01" },
+      "place": {
+        "placeName": "青州",
+        "lat": 36.68,
+        "lon": 118.48,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "liqingzhao-01"
+      },
       "questions": [
         {
           "questionId": "q-liqingzhao-02-1",
           "type": "single",
           "stem": "“人比黄花瘦”中的“黄花”指？",
           "options": [
-            { "key": "A", "text": "菊花" },
-            { "key": "B", "text": "菜花" },
-            { "key": "C", "text": "槐花" },
-            { "key": "D", "text": "梅花" }
+            {
+              "key": "A",
+              "text": "菊花"
+            },
+            {
+              "key": "B",
+              "text": "菜花"
+            },
+            {
+              "key": "C",
+              "text": "槐花"
+            },
+            {
+              "key": "D",
+              "text": "梅花"
+            }
           ],
           "answer": "A",
           "analysis": "重阳赏菊，黄花即菊花；以菊瓣之细瘦比人之憔悴，是此词最著名的一笔。",
@@ -115,7 +197,16 @@
           "questionId": "q-liqingzhao-02-2",
           "type": "judge",
           "stem": "此词写重阳佳节独处思亲之情。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "“佳节又重阳”“半夜凉初透”写独处之夜，“人比黄花瘦”写思人憔悴，通篇皆为怀人之作。",
           "source": "自编",
@@ -146,23 +237,59 @@
       "background": "靖康之变后，李清照南渡，丈夫赵明诚病逝，所藏金石书画散佚殆尽。晚年寓居临安，孤苦无依，遂作此词，写尽国破家亡、夫死流离之痛。",
       "appreciation": "开篇十四叠字，由动作之“寻寻觅觅”到环境之“冷冷清清”再到心境之“凄凄惨惨戚戚”，层层深入，为词史创格。后以淡酒、晚风、过雁、黄花、梧桐细雨层层铺写，结句“怎一个愁字了得”以问作收，愁到无法言说。",
       "glossary": [
-        { "word": "将息", "reading": "jiāng xī", "meaning": "调养、休息" },
-        { "word": "堪摘", "reading": "kān zhāi", "meaning": "可摘取" },
-        { "word": "怎生", "reading": "zěn shēng", "meaning": "怎样、如何" },
-        { "word": "次第", "reading": "cì dì", "meaning": "情形、光景" }
+        {
+          "word": "将息",
+          "reading": "jiāng xī",
+          "meaning": "调养、休息"
+        },
+        {
+          "word": "堪摘",
+          "reading": "kān zhāi",
+          "meaning": "可摘取"
+        },
+        {
+          "word": "怎生",
+          "reading": "zěn shēng",
+          "meaning": "怎样、如何"
+        },
+        {
+          "word": "次第",
+          "reading": "cì dì",
+          "meaning": "情形、光景"
+        }
       ],
-      "place": { "placeName": "临安（杭州）", "lat": 30.25, "lon": 120.16, "approx": false },
-      "trajectory": { "order": 3, "prevActId": "liqingzhao-02" },
+      "place": {
+        "placeName": "临安（杭州）",
+        "lat": 30.25,
+        "lon": 120.16,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "liqingzhao-02"
+      },
       "questions": [
         {
           "questionId": "q-liqingzhao-03-1",
           "type": "single",
           "stem": "“寻寻觅觅，冷冷清清，凄凄惨惨戚戚”十四叠字的作用是？",
           "options": [
-            { "key": "A", "text": "仅为音律回环之美" },
-            { "key": "B", "text": "由动作、环境到心境，层层写出孤苦无依" },
-            { "key": "C", "text": "描写秋日天气变化" },
-            { "key": "D", "text": "追忆往昔欢乐" }
+            {
+              "key": "A",
+              "text": "仅为音律回环之美"
+            },
+            {
+              "key": "B",
+              "text": "由动作、环境到心境，层层写出孤苦无依"
+            },
+            {
+              "key": "C",
+              "text": "描写秋日天气变化"
+            },
+            {
+              "key": "D",
+              "text": "追忆往昔欢乐"
+            }
           ],
           "answer": "B",
           "analysis": "先写无所依傍的寻找动作，再写周遭冷清，最后落到心境凄惨，十四字三层递进，是词史上有名的创格。",
@@ -174,9 +301,216 @@
           "questionId": "q-liqingzhao-03-2",
           "type": "judge",
           "stem": "“雁过也，正伤心，却是旧时相识”借过雁写故国之思与怀人之痛。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "北雁南来，似曾相识，而中原已失、丈夫已亡，见雁而生“旧时”之感，正是双重的伤心。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "liqingzhao-04",
+      "title": "夏日绝句",
+      "author": "李清照",
+      "year": 1129,
+      "yearLabel": "建炎三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "生当作人杰，死亦为鬼雄。",
+        "至今思项羽，不肯过江东。"
+      ],
+      "background": "建炎三年，李清照随夫赵明诚南渡，途经乌江项羽自刎处。时宋室南逃，她借项羽之事讽刺朝廷苟安。",
+      "appreciation": "前两句以生死并举，斩钉截铁：活着要做人中豪杰，死了也要做鬼中英雄。“作”“为”两字都是主动语，把气节说成自己的选择而非他人的评定。后两句一转落到项羽：至今还想起他，宁死也不肯回江东。“不肯”二字最有力 —— 不是不能，是不肯。写项羽之烈，正刺南渡诸臣之怯。二十字，如同一记重锤。",
+      "glossary": [
+        {
+          "word": "人杰",
+          "reading": "rén jié",
+          "meaning": "人中豪杰"
+        },
+        {
+          "word": "鬼雄",
+          "reading": "guǐ xióng",
+          "meaning": "鬼中的英雄"
+        },
+        {
+          "word": "江东",
+          "reading": "jiāng dōng",
+          "meaning": "长江下游南岸地区，项羽起兵之地"
+        }
+      ],
+      "place": {
+        "placeName": "乌江（今安徽和县）",
+        "lat": 31.72,
+        "lon": 118.36,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "liqingzhao-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-liqingzhao-04-1",
+          "type": "single",
+          "stem": "诗中借项羽“不肯过江东”之事，所讽刺的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "项羽有勇无谋"
+            },
+            {
+              "key": "B",
+              "text": "南宋朝廷一味南逃、不思恢复的怯懦"
+            },
+            {
+              "key": "C",
+              "text": "江东百姓不肯接纳项羽"
+            },
+            {
+              "key": "D",
+              "text": "战争带来的灾难"
+            }
+          ],
+          "answer": "B",
+          "analysis": "赞项羽之烈，正所以刺南渡之怯，是借古讽今。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-liqingzhao-04-2",
+          "type": "judge",
+          "stem": "“生当作人杰，死亦为鬼雄”两句以生死并举，语气斩截。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "生与死两面俱到，故气魄极大，非寻常闺阁之音。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "liqingzhao-05",
+      "title": "渔家傲（天接云涛连晓雾）",
+      "author": "李清照",
+      "year": 1130,
+      "yearLabel": "建炎四年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "天接云涛连晓雾，星河欲转千帆舞。",
+        "仿佛梦魂归帝所，闻天语，殷勤问我归何处。",
+        "我报路长嗟日暮，学诗谩有惊人句。",
+        "九万里风鹏正举。风休住，蓬舟吹取三山去！"
+      ],
+      "background": "建炎四年，李清照避乱海上，舟中作此词。以一梦写胸中块垒，是她词中少见的豪放之作。",
+      "appreciation": "起句气象极大：天与云涛相接，晨雾弥漫，星河将转，千帆起舞 —— 是海上舟行的实景，也是梦境的入口。接着入梦：魂归天帝之所，天帝殷勤问她归向何处。下片是她的答话：“路长嗟日暮，学诗谩有惊人句。”—— 前路漫长而日已暮，纵有惊人诗句也是徒然。这是半生漂泊的自白。末句忽然振起：“九万里风鹏正举。风休住，蓬舟吹取三山去！”借庄子大鹏之势，愿风不要停，把这一叶蓬舟吹到仙山去。悲慨之中自有奇气。",
+      "glossary": [
+        {
+          "word": "云涛",
+          "reading": "yún tāo",
+          "meaning": "如波涛翻滚的云"
+        },
+        {
+          "word": "帝所",
+          "reading": "dì suǒ",
+          "meaning": "天帝的居所"
+        },
+        {
+          "word": "谩有",
+          "reading": "màn yǒu",
+          "meaning": "徒有、空有"
+        },
+        {
+          "word": "蓬舟",
+          "reading": "péng zhōu",
+          "meaning": "如飞蓬般轻小的船"
+        },
+        {
+          "word": "三山",
+          "reading": "sān shān",
+          "meaning": "传说海上三座仙山"
+        }
+      ],
+      "place": {
+        "placeName": "明州海上（今浙江宁波外海）",
+        "lat": 29.9,
+        "lon": 122.1,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "liqingzhao-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-liqingzhao-05-1",
+          "type": "single",
+          "stem": "“学诗谩有惊人句”所表达的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "自夸诗艺高超"
+            },
+            {
+              "key": "B",
+              "text": "纵有惊人之句也无用于世，是自伤之语"
+            },
+            {
+              "key": "C",
+              "text": "抱怨无人教她作诗"
+            },
+            {
+              "key": "D",
+              "text": "说明写诗很难"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“谩有”即徒有，才高而无用，正是词人的沉痛处。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-liqingzhao-05-2",
+          "type": "judge",
+          "stem": "“九万里风鹏正举”借《庄子》大鹏之典，写乘风远举的奇想。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "以大鹏自况，故能以小舟写出极大的气魄。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

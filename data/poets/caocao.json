@@ -13,7 +13,12 @@
     "sourceNote": "诗原文据《乐府诗集》通行本（公版）；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
   },
   "eraMap": {
-    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+    "weijin": {
+      "name": "魏晋",
+      "yearStart": 220,
+      "yearEnd": 589,
+      "mapPeriod": "weijin"
+    }
   },
   "acts": [
     {
@@ -38,23 +43,59 @@
       "background": "初平元年（190年），关东诸侯起兵讨董卓，会于盟津而各怀异心，未战先争，相互攻杀。曹操目击丧乱，借乐府旧题《蒿里行》记其实事。",
       "appreciation": "前八句以史笔写诸侯“军合力不齐”“嗣还自相戕”，后四句转写民生：“铠甲生虮虱，万姓以死亡。白骨露于野，千里无鸡鸣”，被后人称为“汉末实录”，开建安风骨的写实一路。",
       "glossary": [
-        { "word": "群凶", "reading": "qún xiōng", "meaning": "指董卓及其党羽" },
-        { "word": "盟津", "reading": "méng jīn", "meaning": "即孟津，古黄河渡口" },
-        { "word": "虮虱", "reading": "jǐ shī", "meaning": "虱子和虱卵" },
-        { "word": "嗣还", "reading": "sì xuán", "meaning": "随即、接着" }
+        {
+          "word": "群凶",
+          "reading": "qún xiōng",
+          "meaning": "指董卓及其党羽"
+        },
+        {
+          "word": "盟津",
+          "reading": "méng jīn",
+          "meaning": "即孟津，古黄河渡口"
+        },
+        {
+          "word": "虮虱",
+          "reading": "jǐ shī",
+          "meaning": "虱子和虱卵"
+        },
+        {
+          "word": "嗣还",
+          "reading": "sì xuán",
+          "meaning": "随即、接着"
+        }
       ],
-      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "洛阳",
+        "lat": 34.62,
+        "lon": 112.45,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-caocao-01-1",
           "type": "single",
           "stem": "“白骨露于野，千里无鸡鸣”主要写了什么？",
           "options": [
-            { "key": "A", "text": "边塞的荒寒" },
-            { "key": "B", "text": "战乱后民生凋敝" },
-            { "key": "C", "text": "田园的萧疏" },
-            { "key": "D", "text": "军营的艰苦" }
+            {
+              "key": "A",
+              "text": "边塞的荒寒"
+            },
+            {
+              "key": "B",
+              "text": "战乱后民生凋敝"
+            },
+            {
+              "key": "C",
+              "text": "田园的萧疏"
+            },
+            {
+              "key": "D",
+              "text": "军营的艰苦"
+            }
           ],
           "answer": "B",
           "analysis": "白骨遍野、鸡鸣断绝，极写战乱造成的人口锐减与生产破坏，故后人称此篇为“汉末实录”。",
@@ -66,7 +107,16 @@
           "questionId": "q-caocao-01-2",
           "type": "judge",
           "stem": "《蒿里行》被后人称为“汉末实录”。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "诗中直书关东诸侯相攻、百姓死亡之状，钟惺等评其为“汉末实录，真诗史也”。",
           "source": "自编",
@@ -96,23 +146,59 @@
       "background": "建安十二年（207年），曹操北征乌桓大胜，九月班师，途经碣石山，登高望海，写下此篇，为《步出夏门行》的首章。",
       "appreciation": "全诗以“东临碣石，以观沧海”总起，实写水、岛、树、草、风、波，虚写日月星汉“若出其中”，以吞吐宇宙的气象写胸襟，是我国现存最早的完整写景诗之一。",
       "glossary": [
-        { "word": "碣石", "reading": "jié shí", "meaning": "山名，在今河北昌黎一带" },
-        { "word": "澹澹", "reading": "dàn dàn", "meaning": "水波荡漾的样子" },
-        { "word": "竦峙", "reading": "sǒng zhì", "meaning": "高耸挺立" },
-        { "word": "星汉", "reading": "xīng hàn", "meaning": "银河" }
+        {
+          "word": "碣石",
+          "reading": "jié shí",
+          "meaning": "山名，在今河北昌黎一带"
+        },
+        {
+          "word": "澹澹",
+          "reading": "dàn dàn",
+          "meaning": "水波荡漾的样子"
+        },
+        {
+          "word": "竦峙",
+          "reading": "sǒng zhì",
+          "meaning": "高耸挺立"
+        },
+        {
+          "word": "星汉",
+          "reading": "xīng hàn",
+          "meaning": "银河"
+        }
       ],
-      "place": { "placeName": "碣石（昌黎）", "lat": 39.72, "lon": 119.16, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "caocao-01" },
+      "place": {
+        "placeName": "碣石（昌黎）",
+        "lat": 39.72,
+        "lon": 119.16,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "caocao-01"
+      },
       "questions": [
         {
           "questionId": "q-caocao-02-1",
           "type": "single",
           "stem": "“日月之行，若出其中；星汉灿烂，若出其里”运用了什么手法？",
           "options": [
-            { "key": "A", "text": "白描" },
-            { "key": "B", "text": "想象与夸张" },
-            { "key": "C", "text": "对比" },
-            { "key": "D", "text": "用典" }
+            {
+              "key": "A",
+              "text": "白描"
+            },
+            {
+              "key": "B",
+              "text": "想象与夸张"
+            },
+            {
+              "key": "C",
+              "text": "对比"
+            },
+            {
+              "key": "D",
+              "text": "用典"
+            }
           ],
           "answer": "B",
           "analysis": "以沧海吞吐日月星汉的想象夸张之笔，写大海的浩渺与诗人的胸襟，是虚写之笔。",
@@ -124,7 +210,16 @@
           "questionId": "q-caocao-02-2",
           "type": "judge",
           "stem": "《观沧海》写于曹操北征乌桓班师途中。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "建安十二年北征乌桓凯旋，归途登碣石观海而作，故诗中有“秋风萧瑟”之景。",
           "source": "自编",
@@ -163,23 +258,59 @@
       "background": "建安十三年（208年），曹操平定北方后于邺城宴飨宾朋，感年华易逝、功业未就，作《短歌行》，以“周公吐哺”自期，广求贤才。",
       "appreciation": "全篇以“对酒当歌”发端，忧思与求贤两线交织：借《诗经》“青青子衿”“呦呦鹿鸣”写渴慕，“月明星稀，乌鹊南飞”喻贤者无所依托，末以周公自比，气象阔大而情思沉郁。",
       "glossary": [
-        { "word": "杜康", "reading": "dù kāng", "meaning": "相传为始造酒者，此处代指酒" },
-        { "word": "子衿", "reading": "zǐ jīn", "meaning": "《诗经》语，指贤才的衣领，代指贤才" },
-        { "word": "掇", "reading": "duō", "meaning": "拾取" },
-        { "word": "吐哺", "reading": "tǔ bǔ", "meaning": "吐出口中食物，形容礼贤下士" }
+        {
+          "word": "杜康",
+          "reading": "dù kāng",
+          "meaning": "相传为始造酒者，此处代指酒"
+        },
+        {
+          "word": "子衿",
+          "reading": "zǐ jīn",
+          "meaning": "《诗经》语，指贤才的衣领，代指贤才"
+        },
+        {
+          "word": "掇",
+          "reading": "duō",
+          "meaning": "拾取"
+        },
+        {
+          "word": "吐哺",
+          "reading": "tǔ bǔ",
+          "meaning": "吐出口中食物，形容礼贤下士"
+        }
       ],
-      "place": { "placeName": "邺城（临漳）", "lat": 36.33, "lon": 114.35, "approx": false },
-      "trajectory": { "order": 3, "prevActId": "caocao-02" },
+      "place": {
+        "placeName": "邺城（临漳）",
+        "lat": 36.33,
+        "lon": 114.35,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "caocao-02"
+      },
       "questions": [
         {
           "questionId": "q-caocao-03-1",
           "type": "single",
           "stem": "“周公吐哺，天下归心”表达了什么？",
           "options": [
-            { "key": "A", "text": "对隐居生活的向往" },
-            { "key": "B", "text": "招纳贤才、一统天下的愿望" },
-            { "key": "C", "text": "对周朝的追慕" },
-            { "key": "D", "text": "对人生短暂的无奈" }
+            {
+              "key": "A",
+              "text": "对隐居生活的向往"
+            },
+            {
+              "key": "B",
+              "text": "招纳贤才、一统天下的愿望"
+            },
+            {
+              "key": "C",
+              "text": "对周朝的追慕"
+            },
+            {
+              "key": "D",
+              "text": "对人生短暂的无奈"
+            }
           ],
           "answer": "B",
           "analysis": "以周公礼贤下士自比，表明自己渴求贤才、期于四海归心的抱负，是全诗的落脚点。",
@@ -191,9 +322,232 @@
           "questionId": "q-caocao-03-2",
           "type": "judge",
           "stem": "“何以解忧？唯有杜康”中的“杜康”指酒。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "杜康相传为始造酒之人，诗中借为酒的代称。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "caocao-04",
+      "title": "苦寒行（节选）",
+      "author": "曹操",
+      "year": 206,
+      "yearLabel": "建安十一年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "北上太行山，艰哉何巍巍！",
+        "羊肠坂诘屈，车轮为之摧。",
+        "树木何萧瑟，北风声正悲。",
+        "熊罴对我蹲，虎豹夹路啼。",
+        "溪谷少人民，雪落何霏霏。"
+      ],
+      "background": "建安十一年，曹操北征高干，行军太行山，苦于严寒险路而作《苦寒行》，此选前段。是汉末军旅诗的名篇。",
+      "appreciation": "起句直书行军：“北上太行山，艰哉何巍巍！”一个“艰哉”出声长叹，山势便压下来了。接着写路：羊肠坂曲折盘绕，车轮都被摧折；写声：树木萧瑟，北风悲鸣；写兽：熊罴当路蹲踞，虎豹夹道而啼；写人：溪谷里几无人烟，雪落纷纷。五组景象，皆从“苦寒”二字生出，不加议论而艰难自见。曹操的诗以气胜，此篇却是以实景胜。",
+      "glossary": [
+        {
+          "word": "巍巍",
+          "reading": "wēi wēi",
+          "meaning": "高峻的样子"
+        },
+        {
+          "word": "羊肠坂",
+          "reading": "yáng cháng bǎn",
+          "meaning": "太行山中曲折如羊肠的山道"
+        },
+        {
+          "word": "诘屈",
+          "reading": "jí qū",
+          "meaning": "曲折"
+        },
+        {
+          "word": "熊罴",
+          "reading": "xióng pí",
+          "meaning": "熊与棕熊，泛指猛兽"
+        },
+        {
+          "word": "霏霏",
+          "reading": "fēi fēi",
+          "meaning": "雪纷飞的样子"
+        }
+      ],
+      "place": {
+        "placeName": "太行山（今河南沁阳北）",
+        "lat": 35.4,
+        "lon": 113.1,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "caocao-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-caocao-04-1",
+          "type": "single",
+          "stem": "诗中写羊肠坂、北风、熊罴、虎豹、大雪，其共同作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "铺陈太行山物产丰富"
+            },
+            {
+              "key": "B",
+              "text": "从路、声、兽、人、雪多方写出行军之苦寒"
+            },
+            {
+              "key": "C",
+              "text": "描写山中狩猎之乐"
+            },
+            {
+              "key": "D",
+              "text": "说明行军路线"
+            }
+          ],
+          "answer": "B",
+          "analysis": "五组景象皆围绕“苦寒”展开，故不议而苦自见。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-caocao-04-2",
+          "type": "judge",
+          "stem": "“溪谷少人民”一句以人烟稀少，衬出战乱之后山川的荒凉。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "写景之中含世乱之实，正是建安诗风的写实一面。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "caocao-05",
+      "title": "龟虽寿",
+      "author": "曹操",
+      "year": 207,
+      "yearLabel": "建安十二年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "神龟虽寿，犹有竟时；",
+        "腾蛇乘雾，终为土灰。",
+        "老骥伏枥，志在千里；",
+        "烈士暮年，壮心不已。",
+        "盈缩之期，不但在天；",
+        "养怡之福，可得永年。",
+        "幸甚至哉，歌以咏志。"
+      ],
+      "background": "建安十二年，曹操北征乌桓凯旋，年五十三，作《步出夏门行》，此其末章。写人寿有限而壮志不老。",
+      "appreciation": "开头四句先破：神龟虽寿也有死时，腾蛇乘雾终成土灰 —— 连神物都不能长久，人更可知。接着一转，是全诗最著名的四句：“老骥伏枥，志在千里；烈士暮年，壮心不已。”老马伏在马槽边，心还在千里之外；有志之士到了晚年，雄心也不曾止息。前四句是“天”的限制，这四句是“人”的不屈，一反一正，力量极大。后四句更进一层：寿夭之数不全由天，善自保养便可得寿 —— 把命数也夺回一半。",
+      "glossary": [
+        {
+          "word": "竟",
+          "reading": "jìng",
+          "meaning": "终了、完结"
+        },
+        {
+          "word": "腾蛇",
+          "reading": "téng shé",
+          "meaning": "传说能乘雾飞行的神蛇"
+        },
+        {
+          "word": "骥",
+          "reading": "jì",
+          "meaning": "良马"
+        },
+        {
+          "word": "枥",
+          "reading": "lì",
+          "meaning": "马槽"
+        },
+        {
+          "word": "盈缩",
+          "reading": "yíng suō",
+          "meaning": "寿命的长短"
+        }
+      ],
+      "place": {
+        "placeName": "碣石（今河北昌黎）",
+        "lat": 39.3,
+        "lon": 119.2,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "caocao-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-caocao-05-1",
+          "type": "single",
+          "stem": "“老骥伏枥，志在千里；烈士暮年，壮心不已”的表达效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "以老马比人，说明年老无用"
+            },
+            {
+              "key": "B",
+              "text": "以老马伏枥而志在千里，比烈士暮年而壮心不减，气极雄健"
+            },
+            {
+              "key": "C",
+              "text": "写诗人想要一匹好马"
+            },
+            {
+              "key": "D",
+              "text": "感叹马老了跑不动"
+            }
+          ],
+          "answer": "B",
+          "analysis": "形已衰而志不衰，物与人相映，是全诗的精神所在。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-caocao-05-2",
+          "type": "judge",
+          "stem": "“盈缩之期，不但在天”否定了寿夭全由天定的说法，强调人力。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“不但在天”留出人力余地，故下文有“养怡之福”。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

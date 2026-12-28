@@ -13,7 +13,12 @@
     "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -32,24 +37,64 @@
       "background": "诗人秋日行于山道，见枫林晚景而停车观赏。此诗为唐诗中最著名的秋景之作，四句写一路所见的层次与心情。",
       "appreciation": "首句“远上寒山石径斜”，一条石径向山上斜伸而去，视线随路而上；次句“白云生处有人家”，把视线推到云生之处，忽然有烟火气，山便不荒了。前两句是行，是远望。后两句是停，是近看：停下车来，只因爱这一林晚枫；而那经霜的枫叶，比二月的春花还红。末句是全诗的胆：通常以春花比美，他却说霜叶胜花——胜在它经过风霜。这一比，把秋天的萧瑟翻成了热烈，也把人生的迟暮翻成了风骨。诗中没有一句抒情，只一个“爱”字，就够。",
       "glossary": [
-        { "word": "山行", "reading": "shān xíng", "meaning": "在山中行走" },
-        { "word": "寒山", "reading": "hán shān", "meaning": "深秋时节的山" },
-        { "word": "石径斜", "reading": "shí jìng xiá", "meaning": "石头小路曲折倾斜" },
-        { "word": "坐", "reading": "zuò", "meaning": "因为" },
-        { "word": "霜叶", "reading": "shuāng yè", "meaning": "经霜的枫叶" }
+        {
+          "word": "山行",
+          "reading": "shān xíng",
+          "meaning": "在山中行走"
+        },
+        {
+          "word": "寒山",
+          "reading": "hán shān",
+          "meaning": "深秋时节的山"
+        },
+        {
+          "word": "石径斜",
+          "reading": "shí jìng xiá",
+          "meaning": "石头小路曲折倾斜"
+        },
+        {
+          "word": "坐",
+          "reading": "zuò",
+          "meaning": "因为"
+        },
+        {
+          "word": "霜叶",
+          "reading": "shuāng yè",
+          "meaning": "经霜的枫叶"
+        }
       ],
-      "place": { "placeName": "池州（今安徽池州）", "lat": 30.66, "lon": 117.49, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "池州（今安徽池州）",
+        "lat": 30.66,
+        "lon": 117.49,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-dumu-01-1",
           "type": "single",
           "stem": "“霜叶红于二月花”所表达的情思是？",
           "options": [
-            { "key": "A", "text": "惋惜秋景不如春光" },
-            { "key": "B", "text": "赞美经霜的枫叶比春花更红、更有风骨" },
-            { "key": "C", "text": "说明二月花期已过" },
-            { "key": "D", "text": "感叹时光流逝、人生易老" }
+            {
+              "key": "A",
+              "text": "惋惜秋景不如春光"
+            },
+            {
+              "key": "B",
+              "text": "赞美经霜的枫叶比春花更红、更有风骨"
+            },
+            {
+              "key": "C",
+              "text": "说明二月花期已过"
+            },
+            {
+              "key": "D",
+              "text": "感叹时光流逝、人生易老"
+            }
           ],
           "answer": "B",
           "analysis": "“红于”是胜过而非近似；经霜而红，艳中有骨，故能翻秋景为热烈。",
@@ -61,7 +106,16 @@
           "questionId": "q-dumu-01-2",
           "type": "judge",
           "stem": "“停车坐爱枫林晚”中的“坐”意为“因为”。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "“坐”作“因为”解，句意为停下车来是因为喜爱这傍晚的枫林。",
           "source": "改编",
@@ -86,25 +140,69 @@
       "background": "杜牧任黄州刺史时，于赤壁古战场江边得一枝折断的铁戟，磨洗之后认出是前朝遗物，遂作此诗。赤壁之战在此地一说，实际战场在今湖北赤壁市。",
       "appreciation": "前两句从一件小物入手：沉沙的断戟，铁还未锈尽；磨洗之后，认出是六百年前的东西。由一枚残铁叩开历史，是极聪明的起法。后两句忽然翻案：假如当年东风不给周瑜方便，那么二乔就要被锁进铜雀台了。诗人不说“曹操胜则天下如何”，只说两位美人的去向，以小见大，以艳语写兴亡；而“东风”被当作胜负的关键，又把历史的必然说成偶然，语气里有几分调侃，也有几分自负——若我杜牧生在当年，未必不如周郎。二十八字里，有实物、有考据、有假设、有感慨，是咏史诗中最见才气的一首。",
       "glossary": [
-        { "word": "折戟", "reading": "zhé jǐ", "meaning": "折断的戟，古代兵器" },
-        { "word": "销", "reading": "xiāo", "meaning": "锈蚀、消损" },
-        { "word": "将", "reading": "jiāng", "meaning": "拿来" },
-        { "word": "周郎", "reading": "zhōu láng", "meaning": "周瑜，赤壁之战吴军统帅" },
-        { "word": "铜雀", "reading": "tóng què", "meaning": "铜雀台，曹操建于邺城，蓄歌伎之所" },
-        { "word": "二乔", "reading": "èr qiáo", "meaning": "乔公二女，大乔嫁孙策，小乔嫁周瑜" }
+        {
+          "word": "折戟",
+          "reading": "zhé jǐ",
+          "meaning": "折断的戟，古代兵器"
+        },
+        {
+          "word": "销",
+          "reading": "xiāo",
+          "meaning": "锈蚀、消损"
+        },
+        {
+          "word": "将",
+          "reading": "jiāng",
+          "meaning": "拿来"
+        },
+        {
+          "word": "周郎",
+          "reading": "zhōu láng",
+          "meaning": "周瑜，赤壁之战吴军统帅"
+        },
+        {
+          "word": "铜雀",
+          "reading": "tóng què",
+          "meaning": "铜雀台，曹操建于邺城，蓄歌伎之所"
+        },
+        {
+          "word": "二乔",
+          "reading": "èr qiáo",
+          "meaning": "乔公二女，大乔嫁孙策，小乔嫁周瑜"
+        }
       ],
-      "place": { "placeName": "赤壁（今湖北黄冈一带江边）", "lat": 30.45, "lon": 114.87, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "dumu-01" },
+      "place": {
+        "placeName": "赤壁（今湖北黄冈一带江边）",
+        "lat": 30.45,
+        "lon": 114.87,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "dumu-01"
+      },
       "questions": [
         {
           "questionId": "q-dumu-02-1",
           "type": "single",
           "stem": "“东风不与周郎便，铜雀春深锁二乔”的写法特点是？",
           "options": [
-            { "key": "A", "text": "直述史实，毫无假设" },
-            { "key": "B", "text": "以假设之笔翻案，用二乔的去向写国运之危" },
-            { "key": "C", "text": "描写二乔的美貌与爱情" },
-            { "key": "D", "text": "批评周瑜用兵不当" }
+            {
+              "key": "A",
+              "text": "直述史实，毫无假设"
+            },
+            {
+              "key": "B",
+              "text": "以假设之笔翻案，用二乔的去向写国运之危"
+            },
+            {
+              "key": "C",
+              "text": "描写二乔的美貌与爱情"
+            },
+            {
+              "key": "D",
+              "text": "批评周瑜用兵不当"
+            }
           ],
           "answer": "B",
           "analysis": "以“不与”设想反面结局，以小乔二乔之被掳见东吴之亡，以小见大，含蓄而有锋。",
@@ -116,9 +214,116 @@
           "questionId": "q-dumu-02-2",
           "type": "judge",
           "stem": "诗由一枝沉沙折戟起笔，由实物引出对前朝的辨认与感慨。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "断戟是历史的遗物，磨洗辨认之间，六百年一下被拉到眼前，起法极巧。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "dumu-03",
+      "title": "江南春",
+      "author": "杜牧",
+      "year": 833,
+      "yearLabel": "约大和七年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "千里莺啼绿映红，水村山郭酒旗风。",
+        "南朝四百八十寺，多少楼台烟雨中。"
+      ],
+      "background": "杜牧游江南时作。前两句写江南春色的明丽，后两句转入历史与烟雨，是晚唐七绝的名篇。",
+      "appreciation": "首句七个字容纳极多：千里、莺啼、绿映红 —— 空间、声音、色彩齐备。次句再添两样：水村山郭，酒旗招风。前两句是一片明丽热闹。后两句忽然一转：“南朝四百八十寺，多少楼台烟雨中。” —— 南朝所建的众多佛寺，如今多少楼台隐在烟雨里。前之明丽与后之迷蒙相对，繁华与沧桑便一同出来了。二十八字，写景而含兴亡之感。",
+      "glossary": [
+        {
+          "word": "山郭",
+          "reading": "shān guō",
+          "meaning": "山边的城镇"
+        },
+        {
+          "word": "酒旗",
+          "reading": "jiǔ qí",
+          "meaning": "酒家的招帘"
+        },
+        {
+          "word": "南朝",
+          "reading": "nán cháo",
+          "meaning": "宋齐梁陈四朝，皆都建康，佛教极盛"
+        },
+        {
+          "word": "四百八十寺",
+          "reading": "sì bǎi bā shí sì",
+          "meaning": "极言佛寺之多"
+        }
+      ],
+      "place": {
+        "placeName": "宣城（今安徽宣城）",
+        "lat": 30.95,
+        "lon": 118.76,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "dumu-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-dumu-03-1",
+          "type": "single",
+          "stem": "“南朝四百八十寺，多少楼台烟雨中”所寄之意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "赞美南朝佛寺建筑精美"
+            },
+            {
+              "key": "B",
+              "text": "以烟雨中的楼台写繁华已逝，含兴亡之感"
+            },
+            {
+              "key": "C",
+              "text": "说明江南多雨"
+            },
+            {
+              "key": "D",
+              "text": "劝人信奉佛教"
+            }
+          ],
+          "answer": "B",
+          "analysis": "前写明丽，后写迷蒙；景之变即世之变。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dumu-03-2",
+          "type": "judge",
+          "stem": "“千里莺啼绿映红”一句兼写空间、声音与色彩。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "千里是空间，莺啼是声，绿映红是色，七字而三事备。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

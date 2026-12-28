@@ -13,7 +13,12 @@
     "sourceNote": "诗原文据《文选》卷二十九所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "qinhan": { "name": "秦汉", "yearStart": -221, "yearEnd": 220, "mapPeriod": "qinhan" }
+    "qinhan": {
+      "name": "秦汉",
+      "yearStart": -221,
+      "yearEnd": 220,
+      "mapPeriod": "qinhan"
+    }
   },
   "acts": [
     {
@@ -38,24 +43,64 @@
       "background": "此为《古诗十九首》首篇，写思妇怀念远行的丈夫。东汉末年士人游学求仕、行役远方，久别不归成为普遍的情境，此诗即由此生。",
       "appreciation": "起句“行行重行行”五字叠用，行程愈远而别意愈深；“相去万余里，各在天一涯”以空间之隔写生离之痛。“胡马依北风，越鸟巢南枝”以物之恋故土反衬人之不归，含蓄有力。“衣带日已缓”不说消瘦而消瘦自见。“浮云蔽白日”暗喻谗蔽，怨而不怒。末二句强作宽解，愈见悲凉。",
       "glossary": [
-        { "word": "重行行", "reading": "chóng xíng xíng", "meaning": "行了又行，越走越远" },
-        { "word": "生别离", "reading": "shēng bié lí", "meaning": "生离，与死别相对" },
-        { "word": "胡马依北风", "reading": "hú mǎ yī běi fēng", "meaning": "北方之马依恋北风，喻眷恋故土" },
-        { "word": "越鸟巢南枝", "reading": "yuè niǎo cháo nán zhī", "meaning": "南方之鸟筑巢于南枝，同喻思乡" },
-        { "word": "衣带日已缓", "reading": "yī dài rì yǐ huǎn", "meaning": "衣带一天天宽松，指人日渐消瘦" }
+        {
+          "word": "重行行",
+          "reading": "chóng xíng xíng",
+          "meaning": "行了又行，越走越远"
+        },
+        {
+          "word": "生别离",
+          "reading": "shēng bié lí",
+          "meaning": "生离，与死别相对"
+        },
+        {
+          "word": "胡马依北风",
+          "reading": "hú mǎ yī běi fēng",
+          "meaning": "北方之马依恋北风，喻眷恋故土"
+        },
+        {
+          "word": "越鸟巢南枝",
+          "reading": "yuè niǎo cháo nán zhī",
+          "meaning": "南方之鸟筑巢于南枝，同喻思乡"
+        },
+        {
+          "word": "衣带日已缓",
+          "reading": "yī dài rì yǐ huǎn",
+          "meaning": "衣带一天天宽松，指人日渐消瘦"
+        }
       ],
-      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "洛阳",
+        "lat": 34.62,
+        "lon": 112.45,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-gushi-01-1",
           "type": "single",
           "stem": "“胡马依北风，越鸟巢南枝”两句的作用是？",
           "options": [
-            { "key": "A", "text": "实写北地与南方的景物" },
-            { "key": "B", "text": "以鸟兽恋故土反衬游子不归" },
-            { "key": "C", "text": "说明丈夫远行的路线" },
-            { "key": "D", "text": "比喻夫妻性情不同" }
+            {
+              "key": "A",
+              "text": "实写北地与南方的景物"
+            },
+            {
+              "key": "B",
+              "text": "以鸟兽恋故土反衬游子不归"
+            },
+            {
+              "key": "C",
+              "text": "说明丈夫远行的路线"
+            },
+            {
+              "key": "D",
+              "text": "比喻夫妻性情不同"
+            }
           ],
           "answer": "B",
           "analysis": "马恋北风、鸟巢南枝皆为故土之思，物犹如此而人不归，反衬最有力。",
@@ -67,7 +112,16 @@
           "questionId": "q-gushi-01-2",
           "type": "judge",
           "stem": "“衣带日已缓”是以衣带宽松写人因相思而日渐消瘦。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "不说消瘦而说衣带缓，是古诗中典型的以物见人的写法，后世“衣带渐宽”即本此。",
           "source": "自编",
@@ -95,24 +149,64 @@
       "background": "此诗借牛郎织女隔河相望的神话，写人间男女相思而不得相见的苦情。东汉末年游宦之风盛行，夫妻久别，遂以此寄慨。",
       "appreciation": "十句之中六用叠字——迢迢、皎皎、纤纤、札札、盈盈、脉脉，音节清婉而情致缠绵。“终日不成章”化用《诗经》“跂彼织女，终日七襄”，写因思而停机；“河汉清且浅，相去复几许”以极近之隔反衬极难之会，末句“脉脉不得语”更是无声之痛，尽在目成之间。",
       "glossary": [
-        { "word": "迢迢", "reading": "tiáo tiáo", "meaning": "遥远的样子" },
-        { "word": "河汉女", "reading": "hé hàn nǚ", "meaning": "银河边的织女" },
-        { "word": "擢", "reading": "zhuó", "meaning": "摆动、伸出" },
-        { "word": "机杼", "reading": "jī zhù", "meaning": "织布机的梭子，代指织布" },
-        { "word": "不成章", "reading": "bù chéng zhāng", "meaning": "织不成布匹的纹理" }
+        {
+          "word": "迢迢",
+          "reading": "tiáo tiáo",
+          "meaning": "遥远的样子"
+        },
+        {
+          "word": "河汉女",
+          "reading": "hé hàn nǚ",
+          "meaning": "银河边的织女"
+        },
+        {
+          "word": "擢",
+          "reading": "zhuó",
+          "meaning": "摆动、伸出"
+        },
+        {
+          "word": "机杼",
+          "reading": "jī zhù",
+          "meaning": "织布机的梭子，代指织布"
+        },
+        {
+          "word": "不成章",
+          "reading": "bù chéng zhāng",
+          "meaning": "织不成布匹的纹理"
+        }
       ],
-      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "gushi-01" },
+      "place": {
+        "placeName": "洛阳",
+        "lat": 34.62,
+        "lon": 112.45,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "gushi-01"
+      },
       "questions": [
         {
           "questionId": "q-gushi-02-1",
           "type": "single",
           "stem": "“盈盈一水间，脉脉不得语”表达的是？",
           "options": [
-            { "key": "A", "text": "水势浩大难以渡过的惊惧" },
-            { "key": "B", "text": "相隔极近却不得相见的无言深情" },
-            { "key": "C", "text": "织女对织布技艺的自得" },
-            { "key": "D", "text": "对银河天象的观测记录" }
+            {
+              "key": "A",
+              "text": "水势浩大难以渡过的惊惧"
+            },
+            {
+              "key": "B",
+              "text": "相隔极近却不得相见的无言深情"
+            },
+            {
+              "key": "C",
+              "text": "织女对织布技艺的自得"
+            },
+            {
+              "key": "D",
+              "text": "对银河天象的观测记录"
+            }
           ],
           "answer": "B",
           "analysis": "“一水”极言其近，“不得语”极言其难，近而不可亲，情更深痛。",
@@ -124,7 +218,16 @@
           "questionId": "q-gushi-02-2",
           "type": "judge",
           "stem": "本诗十句连用六组叠字，增强了音韵与情致。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "迢迢、皎皎、纤纤、札札、盈盈、脉脉连缀而下，声情相生，为叠字运用之典范。",
           "source": "自编",
@@ -151,24 +254,64 @@
       "background": "此为《古诗十九首》之一，写漂泊江南的游子采芙蓉欲赠远人而不可得，回望故乡唯见长路漫漫，遂有“同心离居”之叹。",
       "appreciation": "起手采芳本为赠人，一句“采之欲遗谁”陡然转空，乐事顿成悲端。“还顾望旧乡”是游子回望，“长路漫浩浩”则归途无望，空间愈阔而情愈迫。末句“同心而离居，忧伤以终老”直下断语，不作回旋，是汉末古诗特有的沉痛。",
       "glossary": [
-        { "word": "芙蓉", "reading": "fú róng", "meaning": "荷花" },
-        { "word": "兰泽", "reading": "lán zé", "meaning": "生有兰草的水泽" },
-        { "word": "遗", "reading": "wèi", "meaning": "赠送" },
-        { "word": "还顾", "reading": "huán gù", "meaning": "回头望" },
-        { "word": "漫浩浩", "reading": "màn hào hào", "meaning": "广阔无边、遥远的样子" }
+        {
+          "word": "芙蓉",
+          "reading": "fú róng",
+          "meaning": "荷花"
+        },
+        {
+          "word": "兰泽",
+          "reading": "lán zé",
+          "meaning": "生有兰草的水泽"
+        },
+        {
+          "word": "遗",
+          "reading": "wèi",
+          "meaning": "赠送"
+        },
+        {
+          "word": "还顾",
+          "reading": "huán gù",
+          "meaning": "回头望"
+        },
+        {
+          "word": "漫浩浩",
+          "reading": "màn hào hào",
+          "meaning": "广阔无边、遥远的样子"
+        }
       ],
-      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
-      "trajectory": { "order": 3, "prevActId": "gushi-02" },
+      "place": {
+        "placeName": "洛阳",
+        "lat": 34.62,
+        "lon": 112.45,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "gushi-02"
+      },
       "questions": [
         {
           "questionId": "q-gushi-03-1",
           "type": "single",
           "stem": "“采之欲遗谁？所思在远道”在诗中的作用是？",
           "options": [
-            { "key": "A", "text": "交代采莲的收获" },
-            { "key": "B", "text": "由采芳欲赠转到所思远隔，情调陡转" },
-            { "key": "C", "text": "写江南水乡的风俗" },
-            { "key": "D", "text": "夸示芙蓉之美" }
+            {
+              "key": "A",
+              "text": "交代采莲的收获"
+            },
+            {
+              "key": "B",
+              "text": "由采芳欲赠转到所思远隔，情调陡转"
+            },
+            {
+              "key": "C",
+              "text": "写江南水乡的风俗"
+            },
+            {
+              "key": "D",
+              "text": "夸示芙蓉之美"
+            }
           ],
           "answer": "B",
           "analysis": "采芳本为赠人，而所思在远道，欲赠无从，乐事遂化为惆怅，是全诗的转折。",
@@ -180,9 +323,124 @@
           "questionId": "q-gushi-03-2",
           "type": "judge",
           "stem": "“同心而离居”是说彼此心意相通却分隔两地。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "同心指情意相契，离居指异地分处，愈见“忧伤以终老”之无可如何。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "gushi-04",
+      "title": "青青河畔草",
+      "author": "古诗十九首",
+      "year": 140,
+      "yearLabel": "东汉",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "青青河畔草，郁郁园中柳。",
+        "盈盈楼上女，皎皎当窗牖。",
+        "娥娥红粉妆，纤纤出素手。",
+        "昔为倡家女，今为荡子妇。",
+        "荡子行不归，空床难独守。"
+      ],
+      "background": "《古诗十九首》之二。写一位女子春日当窗、思念远行丈夫的情景。开篇六句连用叠字，是汉末文人五言诗的名例。",
+      "appreciation": "前六句六组叠字：青青、郁郁、盈盈、皎皎、娥娥、纤纤 —— 由草及柳，由柳及楼，由楼及人，由人及妆，由妆及手，一层层推近，镜头愈收愈细，最后停在“纤纤出素手”上。这六句只写景与人，不写情。后四句忽然交代身世：昔为倡家女，今为荡子妇；荡子行不归，空床难独守。至此才知道前面那一身明艳，全无人看。以盛妆写寂寞，是最狠的写法。",
+      "glossary": [
+        {
+          "word": "郁郁",
+          "reading": "yù yù",
+          "meaning": "茂盛的样子"
+        },
+        {
+          "word": "盈盈",
+          "reading": "yíng yíng",
+          "meaning": "仪态美好的样子"
+        },
+        {
+          "word": "窗牖",
+          "reading": "chuāng yǒu",
+          "meaning": "窗户"
+        },
+        {
+          "word": "娥娥",
+          "reading": "é é",
+          "meaning": "容貌美好的样子"
+        },
+        {
+          "word": "荡子",
+          "reading": "dàng zǐ",
+          "meaning": "远行在外的人"
+        }
+      ],
+      "place": {
+        "placeName": "洛阳（今河南洛阳）",
+        "lat": 34.62,
+        "lon": 112.45,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "gushi-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-gushi-04-1",
+          "type": "single",
+          "stem": "前六句连用叠字，其表达效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "追求音律，与内容无关"
+            },
+            {
+              "key": "B",
+              "text": "由景及人层层推近，最后停在素手，为下文寂寞作反衬"
+            },
+            {
+              "key": "C",
+              "text": "说明园中草木茂盛"
+            },
+            {
+              "key": "D",
+              "text": "写女子的妆扮过程"
+            }
+          ],
+          "answer": "B",
+          "analysis": "镜头愈收愈细，而所写愈盛，则后文之空床愈冷。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-gushi-04-2",
+          "type": "judge",
+          "stem": "全诗以盛妆明艳之景，反衬“空床难独守”的寂寞。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "妆愈盛而无人看，愈见其孤。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

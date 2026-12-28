@@ -13,7 +13,12 @@
     "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -32,24 +37,64 @@
       "background": "《凉州词》依凉州乐调而作，多写边塞军旅。此篇写军中宴饮：美酒、玉杯、琵琶，正欲痛饮而马上催行，于是有“醉卧沙场”之语。历来或解为豪迈，或解为悲凉，其实二者相生。",
       "appreciation": "首句“葡萄美酒夜光杯”一连排出三样华贵之物，边塞的荒寒中忽现一片浓艳，色彩与酒香都扑到脸上。次句“欲饮琵琶马上催”，酒还没喝，琵琶已经催人上马——宴与战挤在同一刻，欢乐被军情打断，紧张感骤起。后两句是醉话，也是豪语：就算醉倒在沙场上，你也不要笑；“古来征战几人回”，一句话把生死说破。看似旷达，其实是最深的悲凉：正因为回去的人少，才要在此刻尽情一醉。以豪语写哀情，把无可奈何说得慷慨淋漓，是盛唐边塞诗特有的气度。",
       "glossary": [
-        { "word": "凉州词", "reading": "liáng zhōu cí", "meaning": "唐代乐府曲名，依凉州一带曲调填词" },
-        { "word": "夜光杯", "reading": "yè guāng bēi", "meaning": "传说中夜间能发光的玉杯，此指精美的酒杯" },
-        { "word": "琵琶马上催", "reading": "pí pá mǎ shàng cuī", "meaning": "马上弹起琵琶，催人出征或劝人痛饮" },
-        { "word": "沙场", "reading": "shā chǎng", "meaning": "战场" },
-        { "word": "君", "reading": "jūn", "meaning": "你，此泛指旁人" }
+        {
+          "word": "凉州词",
+          "reading": "liáng zhōu cí",
+          "meaning": "唐代乐府曲名，依凉州一带曲调填词"
+        },
+        {
+          "word": "夜光杯",
+          "reading": "yè guāng bēi",
+          "meaning": "传说中夜间能发光的玉杯，此指精美的酒杯"
+        },
+        {
+          "word": "琵琶马上催",
+          "reading": "pí pá mǎ shàng cuī",
+          "meaning": "马上弹起琵琶，催人出征或劝人痛饮"
+        },
+        {
+          "word": "沙场",
+          "reading": "shā chǎng",
+          "meaning": "战场"
+        },
+        {
+          "word": "君",
+          "reading": "jūn",
+          "meaning": "你，此泛指旁人"
+        }
       ],
-      "place": { "placeName": "凉州（今甘肃武威）", "lat": 37.93, "lon": 102.63, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "凉州（今甘肃武威）",
+        "lat": 37.93,
+        "lon": 102.63,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-wanghan-01-1",
           "type": "single",
           "stem": "“醉卧沙场君莫笑，古来征战几人回”的情感基调是？",
           "options": [
-            { "key": "A", "text": "单纯的及时行乐" },
-            { "key": "B", "text": "以豪迈旷达之语写出生死难料的悲凉" },
-            { "key": "C", "text": "对战争的强烈反对与控诉" },
-            { "key": "D", "text": "对军中饮酒风气的批评" }
+            {
+              "key": "A",
+              "text": "单纯的及时行乐"
+            },
+            {
+              "key": "B",
+              "text": "以豪迈旷达之语写出生死难料的悲凉"
+            },
+            {
+              "key": "C",
+              "text": "对战争的强烈反对与控诉"
+            },
+            {
+              "key": "D",
+              "text": "对军中饮酒风气的批评"
+            }
           ],
           "answer": "B",
           "analysis": "“几人回”已把生死说破，醉卧的旷达正由这层悲凉托起，豪语与哀情相生。",
@@ -61,9 +106,111 @@
           "questionId": "q-wanghan-01-2",
           "type": "judge",
           "stem": "首句连用“葡萄美酒”“夜光杯”等华美意象，与边塞的荒寒形成鲜明反差。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "边地本苦寒，而酒器如此精美，愈见这一场痛饮的难得与决绝，色彩的反差正是情感的反差。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "wanghan-02",
+      "title": "春日思归",
+      "author": "王翰",
+      "year": 720,
+      "yearLabel": "约开元八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "杨柳青青杏发花，年光误客转思家。",
+        "不知湖上菱歌女，几个春舟在若耶。"
+      ],
+      "background": "王翰客游江南时作。前两句写春光而思归，后两句忽然想到若耶溪上的采菱女子。",
+      "appreciation": "首句写春：杨柳青青，杏花开放 —— 一派明媚。次句一转：“年光误客转思家。”—— 大好年光反误了客子，思念家乡更切。一“误”字是怨春，也是自怨。后两句忽然宕开，不写自己，而问湖上：“不知湖上菱歌女，几个春舟在若耶。”—— 不知那唱菱歌的女子，有几只春船在若耶溪上。这一问看似闲逸，实则把归思托在别人的春水上：我回不去，便想那能自在往来的人。",
+      "glossary": [
+        {
+          "word": "年光",
+          "reading": "nián guāng",
+          "meaning": "春光、时光"
+        },
+        {
+          "word": "菱歌",
+          "reading": "líng gē",
+          "meaning": "采菱时唱的歌"
+        },
+        {
+          "word": "若耶",
+          "reading": "ruò yé",
+          "meaning": "若耶溪，在今浙江绍兴"
+        }
+      ],
+      "place": {
+        "placeName": "若耶溪（今浙江绍兴）",
+        "lat": 29.9,
+        "lon": 120.6,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "wanghan-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-wanghan-02-1",
+          "type": "single",
+          "stem": "“年光误客转思家”中“误”字的含意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "春光延误了行程"
+            },
+            {
+              "key": "B",
+              "text": "美好春光反使客子更觉漂泊，怨春亦自怨"
+            },
+            {
+              "key": "C",
+              "text": "诗人记错了日子"
+            },
+            {
+              "key": "D",
+              "text": "春天来得太晚"
+            }
+          ],
+          "answer": "B",
+          "analysis": "春愈美则客愈孤，一“误”字兼含怨与叹。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wanghan-02-2",
+          "type": "judge",
+          "stem": "末二句由己及人，以问菱歌女寄托自己的归思。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "不直说归不得，而羡他人之自在，是曲写之法。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

@@ -13,7 +13,12 @@
     "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -34,25 +39,69 @@
       "background": "此诗作于张九龄被贬荆州长史之后。远离朝堂，望月而思远人，所怀者或为亲友，或为君国，历来解说不一，而诗中所写的相思之情则清澈可感。",
       "appreciation": "“海上生明月，天涯共此时”一联最为后人称道：一个“生”字，把明月写成从海里生长出来的，有呼吸、有重量；而“天涯共此时”把空间抹平，使相隔万里的人共享一轮月光。次联转写自己：怨长夜漫漫，整夜相思。三联写动作：熄灯而怜月光满室，披衣而觉露水沾衣——两处都是不睡的痕迹，写得极细。末联想得最妙：这满手的月光，无法捧去赠你，只好回去睡，在梦里约个会期。把无形的月光当作可以赠人的物事，又把不能赠的遗憾转为梦中的期待，深情而不黏滞，是盛唐五律中格调最高的一首。",
       "glossary": [
-        { "word": "生", "reading": "shēng", "meaning": "升起、生长，比“升”更有生命力" },
-        { "word": "情人", "reading": "qíng rén", "meaning": "多情的人，此指怀人的自己" },
-        { "word": "竟夕", "reading": "jìng xī", "meaning": "整夜" },
-        { "word": "怜", "reading": "lián", "meaning": "爱惜" },
-        { "word": "滋", "reading": "zī", "meaning": "沾湿、浸润" },
-        { "word": "盈手", "reading": "yíng shǒu", "meaning": "满手" }
+        {
+          "word": "生",
+          "reading": "shēng",
+          "meaning": "升起、生长，比“升”更有生命力"
+        },
+        {
+          "word": "情人",
+          "reading": "qíng rén",
+          "meaning": "多情的人，此指怀人的自己"
+        },
+        {
+          "word": "竟夕",
+          "reading": "jìng xī",
+          "meaning": "整夜"
+        },
+        {
+          "word": "怜",
+          "reading": "lián",
+          "meaning": "爱惜"
+        },
+        {
+          "word": "滋",
+          "reading": "zī",
+          "meaning": "沾湿、浸润"
+        },
+        {
+          "word": "盈手",
+          "reading": "yíng shǒu",
+          "meaning": "满手"
+        }
       ],
-      "place": { "placeName": "荆州（今湖北荆州）", "lat": 30.33, "lon": 112.2, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "荆州（今湖北荆州）",
+        "lat": 30.33,
+        "lon": 112.2,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-zhangjiuling-01-1",
           "type": "single",
           "stem": "“海上生明月”用“生”而不用“升”，好处是？",
           "options": [
-            { "key": "A", "text": "押韵的需要" },
-            { "key": "B", "text": "使明月如从海中生长而出，富有生机与动感" },
-            { "key": "C", "text": "说明月出之地在海上" },
-            { "key": "D", "text": "与下句“天涯”对仗更工整" }
+            {
+              "key": "A",
+              "text": "押韵的需要"
+            },
+            {
+              "key": "B",
+              "text": "使明月如从海中生长而出，富有生机与动感"
+            },
+            {
+              "key": "C",
+              "text": "说明月出之地在海上"
+            },
+            {
+              "key": "D",
+              "text": "与下句“天涯”对仗更工整"
+            }
           ],
           "answer": "B",
           "analysis": "“生”字使月与海有了孕育关系，月光如新生之物，气象与情味皆胜于“升”。",
@@ -64,7 +113,16 @@
           "questionId": "q-zhangjiuling-01-2",
           "type": "judge",
           "stem": "“不堪盈手赠，还寝梦佳期”写想把月光捧赠远人而不能，只好寄希望于梦中相会。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "月光可感而不可持，赠不得便退一步入梦，痴语而深情，是全诗最见巧思处。",
           "source": "自编",
@@ -91,26 +149,74 @@
       "background": "张九龄罢相后作《感遇》十二首，此为第一首。以春兰、秋桂自喻：各有其美，各当其节，不因无人赏识而失其芬芳。",
       "appreciation": "前四句写兰与桂：兰在春天枝叶繁茂，桂在秋天花朵皎洁，一春一秋，各占一时之胜。“欣欣此生意，自尔为佳节”点出关键——它们的美好是自足的，不待外人称许，本身就是佳节。后四句转到人：山中隐者闻其香而心生喜悦，本是知音，但诗人随即说“草木有本心，何求美人折”——草木自有其本性和芬芳，何须等人来攀折赏识？这句话说得极有骨力。它把“遇”与“不遇”的焦虑一举放下：我的芳洁是我的本心，不是待价而沽的资本。“不求”二字，是盛唐士人最从容的尊严，也是张九龄“曲江风度”的自画像。",
       "glossary": [
-        { "word": "葳蕤", "reading": "wēi ruí", "meaning": "枝叶繁盛下垂的样子" },
-        { "word": "皎洁", "reading": "jiǎo jié", "meaning": "明亮洁净" },
-        { "word": "生意", "reading": "shēng yì", "meaning": "生机、生命力" },
-        { "word": "自尔", "reading": "zì ěr", "meaning": "自然如此、本来就" },
-        { "word": "林栖者", "reading": "lín qī zhě", "meaning": "隐居山林的人" },
-        { "word": "闻风", "reading": "wén fēng", "meaning": "闻其香气、仰其风范" },
-        { "word": "本心", "reading": "běn xīn", "meaning": "固有的本性" }
+        {
+          "word": "葳蕤",
+          "reading": "wēi ruí",
+          "meaning": "枝叶繁盛下垂的样子"
+        },
+        {
+          "word": "皎洁",
+          "reading": "jiǎo jié",
+          "meaning": "明亮洁净"
+        },
+        {
+          "word": "生意",
+          "reading": "shēng yì",
+          "meaning": "生机、生命力"
+        },
+        {
+          "word": "自尔",
+          "reading": "zì ěr",
+          "meaning": "自然如此、本来就"
+        },
+        {
+          "word": "林栖者",
+          "reading": "lín qī zhě",
+          "meaning": "隐居山林的人"
+        },
+        {
+          "word": "闻风",
+          "reading": "wén fēng",
+          "meaning": "闻其香气、仰其风范"
+        },
+        {
+          "word": "本心",
+          "reading": "běn xīn",
+          "meaning": "固有的本性"
+        }
       ],
-      "place": { "placeName": "荆州（今湖北荆州）", "lat": 30.33, "lon": 112.2, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "zhangjiuling-01" },
+      "place": {
+        "placeName": "荆州（今湖北荆州）",
+        "lat": 30.33,
+        "lon": 112.2,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "zhangjiuling-01"
+      },
       "questions": [
         {
           "questionId": "q-zhangjiuling-02-1",
           "type": "single",
           "stem": "“草木有本心，何求美人折”表达的人生态度是？",
           "options": [
-            { "key": "A", "text": "希望得到赏识，只是耻于主动求荐" },
-            { "key": "B", "text": "坚守本性与操守，不因不遇而改其芳洁" },
-            { "key": "C", "text": "看破世事，决意隐居不仕" },
-            { "key": "D", "text": "埋怨无人赏识自己的才华" }
+            {
+              "key": "A",
+              "text": "希望得到赏识，只是耻于主动求荐"
+            },
+            {
+              "key": "B",
+              "text": "坚守本性与操守，不因不遇而改其芳洁"
+            },
+            {
+              "key": "C",
+              "text": "看破世事，决意隐居不仕"
+            },
+            {
+              "key": "D",
+              "text": "埋怨无人赏识自己的才华"
+            }
           ],
           "answer": "B",
           "analysis": "“本心”即固有之性，“何求”即不待外求。芳洁自守，正是张九龄罢相后的自处之道。",
@@ -122,9 +228,123 @@
           "questionId": "q-zhangjiuling-02-2",
           "type": "judge",
           "stem": "诗以春兰、秋桂对举，说明美好的事物各有其时，不必相强。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "兰盛于春、桂皎于秋，“自尔为佳节”正言各当其节、各自成全。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "zhangjiuling-03",
+      "title": "湖口望庐山瀑布泉",
+      "author": "张九龄",
+      "year": 733,
+      "yearLabel": "约开元二十一年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "万丈洪泉落，迢迢半紫氛。",
+        "奔飞下杂树，洒落出重云。",
+        "日照虹霓似，天清风雨闻。",
+        "灵山多秀色，空水共氤氲。"
+      ],
+      "background": "张九龄任洪州都督时，于湖口望庐山瀑布而作。写远望之景，气象阔大，是唐人选本中的名篇。",
+      "appreciation": "首联先出体量：万丈洪泉落下，远远地在半空紫气之中。一“万丈”一“迢迢”，一近一远，瀑与望同时写定。颔联写势：奔飞而下，穿过杂树；洒落而出，越过重云 —— “下”“出”二字把水流写得有径有向。颈联换到光与声：日照之下如虹霓，天色清朗却似闻风雨。一视一听，虚实并用。尾联收在整体：灵山秀色多，空与水共成一片氤氲。全篇不着一“望”字，而句句是远望。",
+      "glossary": [
+        {
+          "word": "湖口",
+          "reading": "hú kǒu",
+          "meaning": "在今江西湖口，鄱阳湖入长江处"
+        },
+        {
+          "word": "紫氛",
+          "reading": "zǐ fēn",
+          "meaning": "紫色的水气云雾"
+        },
+        {
+          "word": "虹霓",
+          "reading": "hóng ní",
+          "meaning": "彩虹"
+        },
+        {
+          "word": "灵山",
+          "reading": "líng shān",
+          "meaning": "指庐山"
+        },
+        {
+          "word": "氤氲",
+          "reading": "yīn yūn",
+          "meaning": "云气弥漫交融的样子"
+        }
+      ],
+      "place": {
+        "placeName": "湖口（今江西湖口）",
+        "lat": 29.73,
+        "lon": 116.22,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "zhangjiuling-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-zhangjiuling-03-1",
+          "type": "single",
+          "stem": "“日照虹霓似，天清风雨闻”两句的特点及效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "两句都写雨后天晴的实景"
+            },
+            {
+              "key": "B",
+              "text": "一写目见之光、一写耳闻之声，视听并用，虚实相生"
+            },
+            {
+              "key": "C",
+              "text": "以议论写瀑布"
+            },
+            {
+              "key": "D",
+              "text": "写山中天气变化无常"
+            }
+          ],
+          "answer": "B",
+          "analysis": "日光似虹是视，天清闻风雨是听；一虚一实，瀑之势乃足。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhangjiuling-03-2",
+          "type": "judge",
+          "stem": "全诗题为“望”，故句句写远观之景，不着一个“望”字。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“迢迢”“半紫氛”“出重云”皆远景，正合题中之“望”。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

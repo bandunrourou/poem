@@ -13,7 +13,12 @@
     "sourceNote": "诗原文据《楚辞》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
   },
   "eraMap": {
-    "preqin": { "name": "先秦", "yearStart": -770, "yearEnd": -221, "mapPeriod": "shangzhou" }
+    "preqin": {
+      "name": "先秦",
+      "yearStart": -770,
+      "yearEnd": -221,
+      "mapPeriod": "shangzhou"
+    }
   },
   "acts": [
     {
@@ -48,23 +53,59 @@
       "background": "屈原生于楚国秭归，少年时见橘树生于南国、不迁本土，遂作《橘颂》以橘自况。此篇是他现存最早的作品之一，借咏物寄托守志不移的品格。",
       "appreciation": "全篇以四言为主，句式整饬，是咏物言志的开山之作。诗人写橘“受命不迁”“深固难徙”，实写自己“苏世独立，横而不流”的人格；末以“行比伯夷，置以为像兮”将物与人合一，为后世咏物诗立下范式。",
       "glossary": [
-        { "word": "后皇", "reading": "hòu huáng", "meaning": "后土与皇天，指天地" },
-        { "word": "徕服", "reading": "lái fú", "meaning": "橘树适宜南国水土，如同遵从天性" },
-        { "word": "剡棘", "reading": "yǎn jí", "meaning": "尖利的枝刺" },
-        { "word": "姱", "reading": "kuā", "meaning": "美好" }
+        {
+          "word": "后皇",
+          "reading": "hòu huáng",
+          "meaning": "后土与皇天，指天地"
+        },
+        {
+          "word": "徕服",
+          "reading": "lái fú",
+          "meaning": "橘树适宜南国水土，如同遵从天性"
+        },
+        {
+          "word": "剡棘",
+          "reading": "yǎn jí",
+          "meaning": "尖利的枝刺"
+        },
+        {
+          "word": "姱",
+          "reading": "kuā",
+          "meaning": "美好"
+        }
       ],
-      "place": { "placeName": "秭归", "lat": 30.83, "lon": 110.98, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "秭归",
+        "lat": 30.83,
+        "lon": 110.98,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-quyuan-01-1",
           "type": "single",
           "stem": "《橘颂》通篇咏橘，主要寄托了什么？",
           "options": [
-            { "key": "A", "text": "对南国物产的赞美" },
-            { "key": "B", "text": "以橘自况、坚守志节的品格" },
-            { "key": "C", "text": "对故乡风土的思念" },
-            { "key": "D", "text": "对楚王不辨贤愚的怨愤" }
+            {
+              "key": "A",
+              "text": "对南国物产的赞美"
+            },
+            {
+              "key": "B",
+              "text": "以橘自况、坚守志节的品格"
+            },
+            {
+              "key": "C",
+              "text": "对故乡风土的思念"
+            },
+            {
+              "key": "D",
+              "text": "对楚王不辨贤愚的怨愤"
+            }
           ],
           "answer": "B",
           "analysis": "全篇以橘树“受命不迁”“苏世独立”为喻，实写诗人独立不流、秉德无私的人格，是咏物言志之作。",
@@ -76,7 +117,16 @@
           "questionId": "q-quyuan-01-2",
           "type": "judge",
           "stem": "《橘颂》被视为中国咏物诗的开山之作。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "《橘颂》以物寄志、物我合一，体制完整，历来被视为咏物一体之祖。",
           "source": "自编",
@@ -108,23 +158,59 @@
       "background": "楚怀王十七年（前312年），楚军先后败于丹阳、蓝田，士卒死者无数。屈原痛悼阵亡将士，作《国殇》以祭，写其操戈披甲、捐躯原野的壮烈。",
       "appreciation": "前段写战场之惨烈：车错毂、矢交坠、骖殪轮陷；后段转写将士死而不悔的气概。“身既死兮神以灵，魂魄毅兮为鬼雄”以颂扬收束，悲壮而不衰，是古代悼亡国殇的第一等文字。",
       "glossary": [
-        { "word": "吴戈", "reading": "wú gē", "meaning": "吴地所产的戈，泛指精良兵器" },
-        { "word": "殪", "reading": "yì", "meaning": "死" },
-        { "word": "玉枹", "reading": "yù fú", "meaning": "玉饰的鼓槌" },
-        { "word": "鬼雄", "reading": "guǐ xióng", "meaning": "鬼中的英雄" }
+        {
+          "word": "吴戈",
+          "reading": "wú gē",
+          "meaning": "吴地所产的戈，泛指精良兵器"
+        },
+        {
+          "word": "殪",
+          "reading": "yì",
+          "meaning": "死"
+        },
+        {
+          "word": "玉枹",
+          "reading": "yù fú",
+          "meaning": "玉饰的鼓槌"
+        },
+        {
+          "word": "鬼雄",
+          "reading": "guǐ xióng",
+          "meaning": "鬼中的英雄"
+        }
       ],
-      "place": { "placeName": "郢都（荆州）", "lat": 30.35, "lon": 112.19, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "quyuan-01" },
+      "place": {
+        "placeName": "郢都（荆州）",
+        "lat": 30.35,
+        "lon": 112.19,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "quyuan-01"
+      },
       "questions": [
         {
           "questionId": "q-quyuan-02-1",
           "type": "single",
           "stem": "“首身离兮心不惩”中的“惩”意思是？",
           "options": [
-            { "key": "A", "text": "惩罚" },
-            { "key": "B", "text": "悔恨、改变" },
-            { "key": "C", "text": "警戒" },
-            { "key": "D", "text": "整治" }
+            {
+              "key": "A",
+              "text": "惩罚"
+            },
+            {
+              "key": "B",
+              "text": "悔恨、改变"
+            },
+            {
+              "key": "C",
+              "text": "警戒"
+            },
+            {
+              "key": "D",
+              "text": "整治"
+            }
           ],
           "answer": "B",
           "analysis": "“心不惩”即心志不因身首分离而悔改动摇，写出将士至死不屈的气节。",
@@ -136,7 +222,16 @@
           "questionId": "q-quyuan-02-2",
           "type": "judge",
           "stem": "《国殇》所祭悼的是楚国阵亡的将士。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "“国殇”指为国捐躯者，全篇写楚军将士血战覆没、魂魄为鬼雄，是一首祭悼阵亡将士的挽歌。",
           "source": "自编",
@@ -172,23 +267,59 @@
       "background": "屈原被疏后放于汉北，行吟泽畔，回顾身世与抱负，写下《离骚》。此篇自叙高阳之裔、庚寅降生，继而以香草自饰，抒“恐美人之迟暮”的忧思与“上下而求索”的执着。",
       "appreciation": "节选先立身世之高贵，再写修能之勤勉，最后以“哀民生之多艰”“虽九死其犹未悔”“路漫漫其修远兮，吾将上下而求索”三层递进，把个人遭际与家国命运熔为一体，奠定楚辞“香草美人”的象征体系。",
       "glossary": [
-        { "word": "苗裔", "reading": "miáo yì", "meaning": "后代子孙" },
-        { "word": "摄提", "reading": "shè tí", "meaning": "摄提格，古以纪年的寅年" },
-        { "word": "扈", "reading": "hù", "meaning": "披、佩带" },
-        { "word": "宿莽", "reading": "sù mǎng", "meaning": "经冬不死的草" }
+        {
+          "word": "苗裔",
+          "reading": "miáo yì",
+          "meaning": "后代子孙"
+        },
+        {
+          "word": "摄提",
+          "reading": "shè tí",
+          "meaning": "摄提格，古以纪年的寅年"
+        },
+        {
+          "word": "扈",
+          "reading": "hù",
+          "meaning": "披、佩带"
+        },
+        {
+          "word": "宿莽",
+          "reading": "sù mǎng",
+          "meaning": "经冬不死的草"
+        }
       ],
-      "place": { "placeName": "汉北（襄阳）", "lat": 32.03, "lon": 112.14, "approx": true },
-      "trajectory": { "order": 3, "prevActId": "quyuan-02" },
+      "place": {
+        "placeName": "汉北（襄阳）",
+        "lat": 32.03,
+        "lon": 112.14,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "quyuan-02"
+      },
       "questions": [
         {
           "questionId": "q-quyuan-03-1",
           "type": "single",
           "stem": "“路漫漫其修远兮，吾将上下而求索”表达了什么？",
           "options": [
-            { "key": "A", "text": "对归隐田园的向往" },
-            { "key": "B", "text": "对道路艰险的畏惧" },
-            { "key": "C", "text": "追求理想百折不挠的精神" },
-            { "key": "D", "text": "对故都的思念" }
+            {
+              "key": "A",
+              "text": "对归隐田园的向往"
+            },
+            {
+              "key": "B",
+              "text": "对道路艰险的畏惧"
+            },
+            {
+              "key": "C",
+              "text": "追求理想百折不挠的精神"
+            },
+            {
+              "key": "D",
+              "text": "对故都的思念"
+            }
           ],
           "answer": "C",
           "analysis": "“修远”言路之长，“上下而求索”言求之不止，写出诗人为理想不懈追寻的执着。",
@@ -200,9 +331,243 @@
           "questionId": "q-quyuan-03-2",
           "type": "judge",
           "stem": "《离骚》是中国古代最长的抒情诗。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "《离骚》三百七十余句、二千四百余字，自叙生平与理想，历来被视为我国古代最长的抒情诗。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "quyuan-04",
+      "title": "九歌·湘夫人（节选）",
+      "author": "屈原",
+      "year": -312,
+      "yearLabel": "约楚怀王十七年",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "帝子降兮北渚，目眇眇兮愁予。",
+        "袅袅兮秋风，洞庭波兮木叶下。",
+        "登白薠兮骋望，与佳期兮夕张。",
+        "鸟何萃兮蘋中，罾何为兮木上？",
+        "沅有芷兮澧有兰，思公子兮未敢言。",
+        "荒忽兮远望，观流水兮潺湲。"
+      ],
+      "background": "《九歌》为屈原据楚地祭神乐歌改写，共十一篇。《湘夫人》祭湘水女神，写其降临而不得相见的怅望。此选开篇六句。",
+      "appreciation": "起句即见神：帝子（湘夫人）降在北渚，望而不见，使人愁。“袅袅兮秋风，洞庭波兮木叶下”—— 两句千古：秋风细细，洞庭起波，树叶飘落。三样景物一层层铺开，秋意便满了天地，而人尚未至。接着登白薠而远望，为黄昏的约会作准备。“鸟何萃兮蘋中，罾何为兮木上？”—— 鸟为何聚在水草中，网为何挂在树上？这是颠倒失常之象，暗示所求不得。末二句最动人：“沅有芷兮澧有兰，思公子兮未敢言。”—— 沅水有芷，澧水有兰，思念你却不敢说。以香草起兴，把一腔深情压在“未敢言”三字里。",
+      "glossary": [
+        {
+          "word": "帝子",
+          "reading": "dì zǐ",
+          "meaning": "湘夫人，传说为尧女"
+        },
+        {
+          "word": "眇眇",
+          "reading": "miǎo miǎo",
+          "meaning": "远望而看不清的样子"
+        },
+        {
+          "word": "袅袅",
+          "reading": "niǎo niǎo",
+          "meaning": "微风细长的样子"
+        },
+        {
+          "word": "白薠",
+          "reading": "bái fán",
+          "meaning": "水边生的草"
+        },
+        {
+          "word": "罾",
+          "reading": "zēng",
+          "meaning": "鱼网"
+        },
+        {
+          "word": "潺湲",
+          "reading": "chán yuán",
+          "meaning": "水缓缓流动"
+        }
+      ],
+      "place": {
+        "placeName": "洞庭湖（今湖南岳阳）",
+        "lat": 29.3,
+        "lon": 112.9,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "quyuan-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-quyuan-04-1",
+          "type": "single",
+          "stem": "“袅袅兮秋风，洞庭波兮木叶下”的表达效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "只写秋景，与情感无关"
+            },
+            {
+              "key": "B",
+              "text": "以秋风、水波、落叶三层景铺出满纸秋意，为望而不见作衬"
+            },
+            {
+              "key": "C",
+              "text": "说明洞庭湖风浪很大"
+            },
+            {
+              "key": "D",
+              "text": "交代季节与地点"
+            }
+          ],
+          "answer": "B",
+          "analysis": "景语即情语，秋意愈满则怅望愈深，是《九歌》的名句。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-quyuan-04-2",
+          "type": "judge",
+          "stem": "“鸟何萃兮蘋中，罾何为兮木上”以颠倒失常之象，暗示所求不得。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "鸟不入林、网不落水，正是事与愿违的象征。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "quyuan-05",
+      "title": "九歌·东皇太一",
+      "author": "屈原",
+      "year": -310,
+      "yearLabel": "约楚怀王十九年",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "吉日兮辰良，穆将愉兮上皇。",
+        "抚长剑兮玉珥，璆锵鸣兮琳琅。",
+        "瑶席兮玉瑱，盍将把兮琼芳。",
+        "蕙肴蒸兮兰藉，奠桂酒兮椒浆。",
+        "扬枹兮拊鼓，疏缓节兮安歌，陈竽瑟兮浩倡。",
+        "灵偃蹇兮姣服，芳菲菲兮满堂。",
+        "五音纷兮繁会，君欣欣兮乐康。"
+      ],
+      "background": "《九歌》第一篇，祭楚地最高神东皇太一。全篇写祭典的隆重与神灵的欢愉，是《九歌》的序曲。",
+      "appreciation": "开篇择时说祭：吉日良辰，敬谨地娱悦上皇。“抚长剑兮玉珥，璆锵鸣兮琳琅”—— 巫者按剑，玉佩铿锵，声先于形。接着陈设：瑶席玉瑱，琼芳满把；蕙蒸兰藉，桂酒椒浆 —— 香草香酒，层层铺排，是楚地祭祀的特色。中段写乐：扬槌击鼓，缓节安歌，陈竽设瑟，浩唱齐起。末段写神降：巫者舞姿婉转，华服翩翩，香气满堂；五音繁会，神欣然安乐。全篇无一句叙事，只以物、声、香、舞铺出一场盛典，是《九歌》中最见楚风的一篇。",
+      "glossary": [
+        {
+          "word": "东皇太一",
+          "reading": "dōng huáng tài yī",
+          "meaning": "楚人所祀的最高天神"
+        },
+        {
+          "word": "穆",
+          "reading": "mù",
+          "meaning": "恭敬"
+        },
+        {
+          "word": "玉瑱",
+          "reading": "yù zhèn",
+          "meaning": "压席的玉器"
+        },
+        {
+          "word": "蕙肴蒸",
+          "reading": "huì yáo zhēng",
+          "meaning": "以蕙草蒸制的祭肉"
+        },
+        {
+          "word": "枹",
+          "reading": "fú",
+          "meaning": "鼓槌"
+        },
+        {
+          "word": "偃蹇",
+          "reading": "yǎn jiǎn",
+          "meaning": "舞姿婉转起伏的样子"
+        }
+      ],
+      "place": {
+        "placeName": "郢都（今湖北荆州）",
+        "lat": 30.42,
+        "lon": 112.15,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "quyuan-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-quyuan-05-1",
+          "type": "single",
+          "stem": "全篇写祭祀，主要借助什么来铺陈？",
+          "options": [
+            {
+              "key": "A",
+              "text": "叙事与对话"
+            },
+            {
+              "key": "B",
+              "text": "祭品、乐器、舞姿与香气等具体物象与声态"
+            },
+            {
+              "key": "C",
+              "text": "议论与说理"
+            },
+            {
+              "key": "D",
+              "text": "人物传记式描写"
+            }
+          ],
+          "answer": "B",
+          "analysis": "无叙事而纯以物象声态铺排，是《九歌》祭歌的特点。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-quyuan-05-2",
+          "type": "judge",
+          "stem": "“芳菲菲兮满堂”以香气弥漫写神灵降临的氛围。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "楚辞多以香草写神，香气即神之近。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

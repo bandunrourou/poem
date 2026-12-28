@@ -13,7 +13,12 @@
     "sourceNote": "诗原文据《孟浩然集》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -34,23 +39,59 @@
       "background": "孟浩然隐居鹿门山时，应友人之邀至其田庄做客。全篇写一次寻常的农家小聚，语淡而情真，是盛唐田园诗的名作。",
       "appreciation": "首联以“具鸡黍”写主人之朴厚，一“邀”一“至”见情谊之自然；颔联“绿树村边合，青山郭外斜”一近一远，把村庄写得如在目前；颈联开窗对场圃、把酒说桑麻，全是农家语；尾联预约重阳再来，不说惜别而情自长。",
       "glossary": [
-        { "word": "具", "reading": "jù", "meaning": "备办" },
-        { "word": "鸡黍", "reading": "jī shǔ", "meaning": "杀鸡做饭，指农家待客的朴素饭菜" },
-        { "word": "郭", "reading": "guō", "meaning": "外城，此指村庄外围" },
-        { "word": "就菊花", "reading": "jiù jú huā", "meaning": "靠近菊花，指重阳赏菊" }
+        {
+          "word": "具",
+          "reading": "jù",
+          "meaning": "备办"
+        },
+        {
+          "word": "鸡黍",
+          "reading": "jī shǔ",
+          "meaning": "杀鸡做饭，指农家待客的朴素饭菜"
+        },
+        {
+          "word": "郭",
+          "reading": "guō",
+          "meaning": "外城，此指村庄外围"
+        },
+        {
+          "word": "就菊花",
+          "reading": "jiù jú huā",
+          "meaning": "靠近菊花，指重阳赏菊"
+        }
       ],
-      "place": { "placeName": "襄阳", "lat": 32.03, "lon": 112.14, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "襄阳",
+        "lat": 32.03,
+        "lon": 112.14,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-menghaoran-01-1",
           "type": "single",
           "stem": "“绿树村边合，青山郭外斜”中“合”与“斜”的表达效果是？",
           "options": [
-            { "key": "A", "text": "写出树木与山势的形态，一聚一远，层次分明" },
-            { "key": "B", "text": "写天气由阴转晴" },
-            { "key": "C", "text": "写村中道路的曲折" },
-            { "key": "D", "text": "写友人来访的方位" }
+            {
+              "key": "A",
+              "text": "写出树木与山势的形态，一聚一远，层次分明"
+            },
+            {
+              "key": "B",
+              "text": "写天气由阴转晴"
+            },
+            {
+              "key": "C",
+              "text": "写村中道路的曲折"
+            },
+            {
+              "key": "D",
+              "text": "写友人来访的方位"
+            }
           ],
           "answer": "A",
           "analysis": "“合”写绿树环绕村庄、近景团聚，“斜”写青山斜出城外、远景舒展，一近一远，画面顿开。",
@@ -62,7 +103,16 @@
           "questionId": "q-menghaoran-01-2",
           "type": "judge",
           "stem": "尾联“待到重阳日，还来就菊花”以预约再会作结，含依依不舍之情。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "不说留连，而说重阳再来，把惜别之情化作再聚之约，更见情谊之笃。",
           "source": "自编",
@@ -87,22 +137,54 @@
       "background": "开元十八年（730年），孟浩然离乡赴越，舟行至建德江（今浙江建德境内新安江段），日暮泊舟，客中作此诗。",
       "appreciation": "二十字写尽羁旅之愁：首句“移舟泊烟渚”是动作，次句“日暮客愁新”点出心绪，愁因日暮而新；后两句以景写情——“野旷”故觉天低于树，“江清”故觉月近于人，天地空阔而人独孤，愁在景外。",
       "glossary": [
-        { "word": "建德江", "reading": "jiàn dé jiāng", "meaning": "新安江流经建德的一段" },
-        { "word": "烟渚", "reading": "yān zhǔ", "meaning": "暮霭笼罩的水中小洲" },
-        { "word": "野旷", "reading": "yě kuàng", "meaning": "原野空阔" }
+        {
+          "word": "建德江",
+          "reading": "jiàn dé jiāng",
+          "meaning": "新安江流经建德的一段"
+        },
+        {
+          "word": "烟渚",
+          "reading": "yān zhǔ",
+          "meaning": "暮霭笼罩的水中小洲"
+        },
+        {
+          "word": "野旷",
+          "reading": "yě kuàng",
+          "meaning": "原野空阔"
+        }
       ],
-      "place": { "placeName": "建德江（建德）", "lat": 29.47, "lon": 119.28, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "menghaoran-01" },
+      "place": {
+        "placeName": "建德江（建德）",
+        "lat": 29.47,
+        "lon": 119.28,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "menghaoran-01"
+      },
       "questions": [
         {
           "questionId": "q-menghaoran-02-1",
           "type": "single",
           "stem": "“野旷天低树，江清月近人”所写之景传达的心境是？",
           "options": [
-            { "key": "A", "text": "游赏山水的欣喜" },
-            { "key": "B", "text": "天地空阔而客身孤独的愁绪" },
-            { "key": "C", "text": "归隐田园的闲适" },
-            { "key": "D", "text": "思念故国的悲愤" }
+            {
+              "key": "A",
+              "text": "游赏山水的欣喜"
+            },
+            {
+              "key": "B",
+              "text": "天地空阔而客身孤独的愁绪"
+            },
+            {
+              "key": "C",
+              "text": "归隐田园的闲适"
+            },
+            {
+              "key": "D",
+              "text": "思念故国的悲愤"
+            }
           ],
           "answer": "B",
           "analysis": "旷野使天显得低于树，清江使月显得近于人，景愈空阔，愈见孤舟客子之单，愁自在言外。",
@@ -114,7 +196,16 @@
           "questionId": "q-menghaoran-02-2",
           "type": "judge",
           "stem": "“日暮客愁新”的“新”字，写愁因日暮而重新涌起。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "客愁本在，日暮泊舟时又添一层，故曰“新”，一字见情之层叠。",
           "source": "自编",
@@ -139,22 +230,54 @@
       "background": "孟浩然晚年隐居鹿门山，春日酣睡至天明，闻鸟声而醒，追想夜来风雨，遂有此作。全诗二十字，是唐诗中流传最广的篇章之一。",
       "appreciation": "四句全从“听”着笔：不觉晓而闻鸟，是醒后之听；夜来风雨，是忆中之听；花落多少，是由声而生的悬想。不写春景而春意盎然，不写惜春而惜春自见，冲淡自然，正是孟诗本色。",
       "glossary": [
-        { "word": "不觉晓", "reading": "bù jué xiǎo", "meaning": "不知不觉天已亮" },
-        { "word": "啼鸟", "reading": "tí niǎo", "meaning": "鸟鸣声" },
-        { "word": "知多少", "reading": "zhī duō shǎo", "meaning": "不知有多少" }
+        {
+          "word": "不觉晓",
+          "reading": "bù jué xiǎo",
+          "meaning": "不知不觉天已亮"
+        },
+        {
+          "word": "啼鸟",
+          "reading": "tí niǎo",
+          "meaning": "鸟鸣声"
+        },
+        {
+          "word": "知多少",
+          "reading": "zhī duō shǎo",
+          "meaning": "不知有多少"
+        }
       ],
-      "place": { "placeName": "鹿门山（襄阳）", "lat": 31.87, "lon": 112.15, "approx": false },
-      "trajectory": { "order": 3, "prevActId": "menghaoran-02" },
+      "place": {
+        "placeName": "鹿门山（襄阳）",
+        "lat": 31.87,
+        "lon": 112.15,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "menghaoran-02"
+      },
       "questions": [
         {
           "questionId": "q-menghaoran-03-1",
           "type": "single",
           "stem": "《春晓》四句主要从哪个角度写春？",
           "options": [
-            { "key": "A", "text": "视觉，细写花木" },
-            { "key": "B", "text": "听觉，由鸟声、风雨声写春" },
-            { "key": "C", "text": "嗅觉，写花香" },
-            { "key": "D", "text": "触觉，写春寒" }
+            {
+              "key": "A",
+              "text": "视觉，细写花木"
+            },
+            {
+              "key": "B",
+              "text": "听觉，由鸟声、风雨声写春"
+            },
+            {
+              "key": "C",
+              "text": "嗅觉，写花香"
+            },
+            {
+              "key": "D",
+              "text": "触觉，写春寒"
+            }
           ],
           "answer": "B",
           "analysis": "闻啼鸟、忆风雨，全凭听觉；花落多少亦由雨声推想，故是不写景而春意自出。",
@@ -166,9 +289,228 @@
           "questionId": "q-menghaoran-03-2",
           "type": "judge",
           "stem": "“花落知多少”一句含惜春之情。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "夜来风雨，晨起悬想落花几何，惋惜之意不言而喻，正是此诗余味所在。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "menghaoran-04",
+      "title": "望洞庭湖赠张丞相",
+      "author": "孟浩然",
+      "year": 733,
+      "yearLabel": "开元二十一年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "八月湖水平，涵虚混太清。",
+        "气蒸云梦泽，波撼岳阳城。",
+        "欲济无舟楫，端居耻圣明。",
+        "坐观垂钓者，徒有羡鱼情。"
+      ],
+      "background": "孟浩然游洞庭，以此诗呈宰相张九龄，求引荐而不失身份。前四句写湖，后四句言志，是唐人干谒诗中的上品。",
+      "appreciation": "前四句写洞庭之阔：八月水涨，湖面与天光相混；水气蒸腾笼罩云梦二泽，波涛摇撼岳阳城。“蒸”“撼”两个动词极重 —— 一个向上弥漫，一个横向冲击，湖的体量便撑开了。后四句转写求荐：想渡湖却没有船桨，闲居又愧对盛世。“欲济无舟楫”既是实景，也是自喻：无由仕进。末句用“临渊羡鱼”之语，说只见人垂钓而空有羡鱼之情 —— 求荐之意说得含蓄，不卑不亢，正是孟浩然的本色。",
+      "glossary": [
+        {
+          "word": "涵虚",
+          "reading": "hán xū",
+          "meaning": "水映天空，水天相涵"
+        },
+        {
+          "word": "太清",
+          "reading": "tài qīng",
+          "meaning": "天空"
+        },
+        {
+          "word": "云梦泽",
+          "reading": "yún mèng zé",
+          "meaning": "古代江汉平原的大湖群"
+        },
+        {
+          "word": "端居",
+          "reading": "duān jū",
+          "meaning": "闲居"
+        },
+        {
+          "word": "羡鱼情",
+          "reading": "xiàn yú qíng",
+          "meaning": "临渊羡鱼，喻空有愿望"
+        }
+      ],
+      "place": {
+        "placeName": "岳阳（今湖南岳阳）",
+        "lat": 29.37,
+        "lon": 113.1,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "menghaoran-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-menghaoran-04-1",
+          "type": "single",
+          "stem": "“欲济无舟楫”在本诗中的双重含意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "既指无船渡湖，又喻无人引荐入仕"
+            },
+            {
+              "key": "B",
+              "text": "只指湖上风浪太大"
+            },
+            {
+              "key": "C",
+              "text": "只表示诗人不愿做官"
+            },
+            {
+              "key": "D",
+              "text": "写洞庭湖没有渡口"
+            }
+          ],
+          "answer": "A",
+          "analysis": "干谒诗多以景为喻，此句最见含蓄。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-menghaoran-04-2",
+          "type": "judge",
+          "stem": "“气蒸云梦泽，波撼岳阳城”以“蒸”“撼”二字写洞庭的磅礴气势。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "一向上弥漫，一横向冲激，湖之大乃见。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "menghaoran-05",
+      "title": "夜归鹿门歌",
+      "author": "孟浩然",
+      "year": 740,
+      "yearLabel": "开元二十八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "山寺钟鸣昼已昏，渔梁渡头争渡喧。",
+        "人随沙岸向江村，余亦乘舟归鹿门。",
+        "鹿门月照开烟树，忽到庞公栖隐处。",
+        "岩扉松径长寂寥，惟有幽人自来去。"
+      ],
+      "background": "孟浩然隐居襄阳鹿门山，此诗写夜归鹿门的情景。庞公即东汉隐士庞德公，曾携妻子隐居鹿门。",
+      "appreciation": "前四句写动：山寺钟鸣，天色已昏；渔梁渡头，人争渡而喧闹。众人沿沙岸回江村，我却乘舟归鹿门 —— 一“人”一“余”，两条路分开，正是隐者与世人的分野。后四句写静：月光照着鹿门，烟树渐开；不知不觉到了庞公隐居之处。岩扉松径，长久寂寥，只有幽人独来独往。“开”字极妙 —— 烟散树现，是月使之然。以喧起，以寂收，是全诗的结构。",
+      "glossary": [
+        {
+          "word": "渔梁",
+          "reading": "yú liáng",
+          "meaning": "襄阳汉江边的渡口名"
+        },
+        {
+          "word": "鹿门",
+          "reading": "lù mén",
+          "meaning": "鹿门山，在襄阳，孟浩然隐居处"
+        },
+        {
+          "word": "庞公",
+          "reading": "páng gōng",
+          "meaning": "庞德公，东汉隐士"
+        },
+        {
+          "word": "岩扉",
+          "reading": "yán fēi",
+          "meaning": "山岩间的门"
+        },
+        {
+          "word": "幽人",
+          "reading": "yōu rén",
+          "meaning": "隐者，此指诗人自己"
+        }
+      ],
+      "place": {
+        "placeName": "鹿门山（今湖北襄阳）",
+        "lat": 32,
+        "lon": 112.2,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "menghaoran-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-menghaoran-05-1",
+          "type": "single",
+          "stem": "“人随沙岸向江村，余亦乘舟归鹿门”两句的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "交代两条不同的归路，见隐者与世人的分野"
+            },
+            {
+              "key": "B",
+              "text": "说明江村比鹿门山热闹"
+            },
+            {
+              "key": "C",
+              "text": "写诗人不知该往何处"
+            },
+            {
+              "key": "D",
+              "text": "表现渡口拥挤"
+            }
+          ],
+          "answer": "A",
+          "analysis": "一“人”一“余”相对，归处不同，志趣亦不同。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-menghaoran-05-2",
+          "type": "judge",
+          "stem": "“鹿门月照开烟树”的“开”字写月光下烟霭散去、树木渐显。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "一“开”字使静景有动作，是炼字之妙。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

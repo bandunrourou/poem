@@ -13,7 +13,12 @@
     "sourceNote": "诗原文据《毛诗》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "shangzhou": { "name": "商周", "yearStart": -1600, "yearEnd": -771, "mapPeriod": "shangzhou" }
+    "shangzhou": {
+      "name": "商周",
+      "yearStart": -1600,
+      "yearEnd": -771,
+      "mapPeriod": "shangzhou"
+    }
   },
   "acts": [
     {
@@ -36,24 +41,64 @@
       "background": "《鹿鸣》为《小雅》首篇，是西周宴飨宾客的乐歌。周人重礼，国君或贵族宴请群臣嘉宾，以瑟笙侑酒、以筐篚赠币，宾主赋诗言志，此诗即宴席间所歌。",
       "appreciation": "三章皆以“呦呦鹿鸣，食野之苹”起兴——鹿得美草而呼其群，正如主人有酒而召其宾，兴象温厚。首章写迎宾之乐与求教之诚，次章称美嘉宾德音可法，末章归于“和乐且湛”，宴饮之欢与礼敬之意交融，后世“鹿鸣宴”即本于此。",
       "glossary": [
-        { "word": "苹", "reading": "píng", "meaning": "藾蒿，一种野草" },
-        { "word": "承筐是将", "reading": "chéng kuāng shì jiāng", "meaning": "奉上盛币帛的竹筐相赠" },
-        { "word": "周行", "reading": "zhōu háng", "meaning": "大道，喻指至善之道" },
-        { "word": "恌", "reading": "tiāo", "meaning": "轻薄、轻佻" },
-        { "word": "湛", "reading": "dān", "meaning": "深厚、尽兴" }
+        {
+          "word": "苹",
+          "reading": "píng",
+          "meaning": "藾蒿，一种野草"
+        },
+        {
+          "word": "承筐是将",
+          "reading": "chéng kuāng shì jiāng",
+          "meaning": "奉上盛币帛的竹筐相赠"
+        },
+        {
+          "word": "周行",
+          "reading": "zhōu háng",
+          "meaning": "大道，喻指至善之道"
+        },
+        {
+          "word": "恌",
+          "reading": "tiāo",
+          "meaning": "轻薄、轻佻"
+        },
+        {
+          "word": "湛",
+          "reading": "dān",
+          "meaning": "深厚、尽兴"
+        }
       ],
-      "place": { "placeName": "镐京（西安）", "lat": 34.24, "lon": 108.75, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "镐京（西安）",
+        "lat": 34.24,
+        "lon": 108.75,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-shiya-01-1",
           "type": "single",
           "stem": "“呦呦鹿鸣，食野之苹”在诗中的作用是？",
           "options": [
-            { "key": "A", "text": "实写野外鹿群，与宴饮无关" },
-            { "key": "B", "text": "起兴，以鹿得草呼群引出主人宴宾" },
-            { "key": "C", "text": "比喻嘉宾如鹿般驯顺" },
-            { "key": "D", "text": "交代宴饮的季节" }
+            {
+              "key": "A",
+              "text": "实写野外鹿群，与宴饮无关"
+            },
+            {
+              "key": "B",
+              "text": "起兴，以鹿得草呼群引出主人宴宾"
+            },
+            {
+              "key": "C",
+              "text": "比喻嘉宾如鹿般驯顺"
+            },
+            {
+              "key": "D",
+              "text": "交代宴饮的季节"
+            }
           ],
           "answer": "B",
           "analysis": "鹿得美草而鸣呼同伴，与主人有旨酒而召嘉宾情致相通，故为起兴，兴中兼有比意。",
@@ -65,7 +110,16 @@
           "questionId": "q-shiya-01-2",
           "type": "judge",
           "stem": "《鹿鸣》是《小雅》的首篇，为宴飨宾客所用的乐歌。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "《毛诗序》列《鹿鸣》为《小雅》之首，诗写宴宾，后世乡饮酒礼、鹿鸣宴皆奏此篇。",
           "source": "自编",
@@ -92,24 +146,64 @@
       "background": "《采薇》写戍卒随军征伐猃狁（北方部族），历岁经年而后归。周宣王时北方边患频仍，诗中“靡室靡家”正见久戍之苦。此处节选首末两章。",
       "appreciation": "前三句以采薇起兴，薇菜由“作”而“柔”而“刚”，时序推移即戍期之久；“曰归曰归”叠语，见盼归之切而不得。末章“昔我往矣，杨柳依依；今我来思，雨雪霏霏”以景候之异写心境之变，春柳冬雪，乐景哀景互为映照，被推为《诗经》中最美的句子。",
       "glossary": [
-        { "word": "薇", "reading": "wēi", "meaning": "野豌豆，可食" },
-        { "word": "猃狁", "reading": "xiǎn yǔn", "meaning": "古代北方部族名，即秦汉之匈奴" },
-        { "word": "不遑启居", "reading": "bù huáng qǐ jū", "meaning": "无暇安坐休息" },
-        { "word": "依依", "reading": "yī yī", "meaning": "柳枝柔弱随风摇曳的样子" },
-        { "word": "霏霏", "reading": "fēi fēi", "meaning": "雪花纷飞的样子" }
+        {
+          "word": "薇",
+          "reading": "wēi",
+          "meaning": "野豌豆，可食"
+        },
+        {
+          "word": "猃狁",
+          "reading": "xiǎn yǔn",
+          "meaning": "古代北方部族名，即秦汉之匈奴"
+        },
+        {
+          "word": "不遑启居",
+          "reading": "bù huáng qǐ jū",
+          "meaning": "无暇安坐休息"
+        },
+        {
+          "word": "依依",
+          "reading": "yī yī",
+          "meaning": "柳枝柔弱随风摇曳的样子"
+        },
+        {
+          "word": "霏霏",
+          "reading": "fēi fēi",
+          "meaning": "雪花纷飞的样子"
+        }
       ],
-      "place": { "placeName": "岐周（岐山）", "lat": 34.44, "lon": 107.62, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "shiya-01" },
+      "place": {
+        "placeName": "岐周（岐山）",
+        "lat": 34.44,
+        "lon": 107.62,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "shiya-01"
+      },
       "questions": [
         {
           "questionId": "q-shiya-02-1",
           "type": "single",
           "stem": "“昔我往矣，杨柳依依。今我来思，雨雪霏霏”主要运用的手法是？",
           "options": [
-            { "key": "A", "text": "直抒胸臆" },
-            { "key": "B", "text": "以乐景写哀、以哀景写乐，借景候变化映衬心境" },
-            { "key": "C", "text": "夸张铺排" },
-            { "key": "D", "text": "对话问答" }
+            {
+              "key": "A",
+              "text": "直抒胸臆"
+            },
+            {
+              "key": "B",
+              "text": "以乐景写哀、以哀景写乐，借景候变化映衬心境"
+            },
+            {
+              "key": "C",
+              "text": "夸张铺排"
+            },
+            {
+              "key": "D",
+              "text": "对话问答"
+            }
           ],
           "answer": "B",
           "analysis": "往时春柳依依而心悲，归时雨雪霏霏而身疲，景与情交错相形，故为《诗经》写景抒情之极致。",
@@ -121,7 +215,16 @@
           "questionId": "q-shiya-02-2",
           "type": "judge",
           "stem": "诗中“靡室靡家”是说戍卒因征战而长期不得安家。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "“靡室靡家，猃狁之故”明言无室无家皆因征伐猃狁，久戍之苦由此见。",
           "source": "自编",
@@ -146,24 +249,64 @@
       "background": "《丰年》是周天子秋冬报祭祖先的乐歌，属《周颂》。丰收之后，以新谷酿酒，献于先祖，遍行百礼，祈请福泽普降。全篇仅七句，为《诗经》中最短的篇章之一。",
       "appreciation": "先报收成——“多黍多稌”“万亿及秭”，数字层递见仓廪之实；再叙用途——酿酒以祭祖妣；末以“降福孔皆”收束，由丰年推及普天之福。语质而气厚，正是庙堂祭歌的本色，也留下西周农业丰饶的实录。",
       "glossary": [
-        { "word": "稌", "reading": "tú", "meaning": "稻" },
-        { "word": "廪", "reading": "lǐn", "meaning": "粮仓" },
-        { "word": "秭", "reading": "zǐ", "meaning": "古代数目名，一说亿亿" },
-        { "word": "醴", "reading": "lǐ", "meaning": "甜酒" },
-        { "word": "烝畀祖妣", "reading": "zhēng bì zǔ bǐ", "meaning": "进献给男女祖先" }
+        {
+          "word": "稌",
+          "reading": "tú",
+          "meaning": "稻"
+        },
+        {
+          "word": "廪",
+          "reading": "lǐn",
+          "meaning": "粮仓"
+        },
+        {
+          "word": "秭",
+          "reading": "zǐ",
+          "meaning": "古代数目名，一说亿亿"
+        },
+        {
+          "word": "醴",
+          "reading": "lǐ",
+          "meaning": "甜酒"
+        },
+        {
+          "word": "烝畀祖妣",
+          "reading": "zhēng bì zǔ bǐ",
+          "meaning": "进献给男女祖先"
+        }
       ],
-      "place": { "placeName": "镐京（西安）", "lat": 34.24, "lon": 108.75, "approx": false },
-      "trajectory": { "order": 3, "prevActId": "shiya-02" },
+      "place": {
+        "placeName": "镐京（西安）",
+        "lat": 34.24,
+        "lon": 108.75,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "shiya-02"
+      },
       "questions": [
         {
           "questionId": "q-shiya-03-1",
           "type": "single",
           "stem": "《丰年》一诗的性质是？",
           "options": [
-            { "key": "A", "text": "民间恋歌" },
-            { "key": "B", "text": "秋冬报祭祖先的庙堂乐歌" },
-            { "key": "C", "text": "戍卒思归的征戍诗" },
-            { "key": "D", "text": "宴饮嘉宾的燕飨诗" }
+            {
+              "key": "A",
+              "text": "民间恋歌"
+            },
+            {
+              "key": "B",
+              "text": "秋冬报祭祖先的庙堂乐歌"
+            },
+            {
+              "key": "C",
+              "text": "戍卒思归的征戍诗"
+            },
+            {
+              "key": "D",
+              "text": "宴饮嘉宾的燕飨诗"
+            }
           ],
           "answer": "B",
           "analysis": "诗以丰收之谷酿酒献祖、遍行百礼为内容，属《周颂》祭歌，非民歌。",
@@ -175,9 +318,226 @@
           "questionId": "q-shiya-03-2",
           "type": "judge",
           "stem": "“万亿及秭”以数目层递形容粮食囤积之多。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "亿、秭皆古代大数之名，层层递进，极言丰年仓储之实。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "shiya-04",
+      "title": "大雅·文王（节选）",
+      "author": "诗经·雅颂",
+      "year": -1050,
+      "yearLabel": "西周初",
+      "era": "shangzhou",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "文王在上，于昭于天。周虽旧邦，其命维新。",
+        "有周不显，帝命不时。文王陟降，在帝左右。",
+        "亹亹文王，令闻不已。陈锡哉周，侯文王孙子。"
+      ],
+      "background": "《诗经·大雅》首篇，西周初年祭祀文王之诗。写文王德配于天、天命归周，并勉后世子孙承其福泽。",
+      "appreciation": "起句便把文王置于天上：“文王在上，于昭于天。”—— 文王的神灵在上，昭明于天。接着一句最有名：“周虽旧邦，其命维新。”—— 周虽是旧国，承受的天命却是新的。八字之内，既有历史的厚重，又有革新的气魄，后世常用此语。中段言天命显然，文王升降都在上帝左右。末段赞其勤勉：“亹亹文王，令闻不已。”美名传扬不尽，福泽延及子孙。全篇以“天命”为骨，而以“德”为凭 —— 天命之所以归周，因文王之德。",
+      "glossary": [
+        {
+          "word": "于昭",
+          "reading": "wū zhāo",
+          "meaning": "叹美其昭明，于为叹词"
+        },
+        {
+          "word": "旧邦",
+          "reading": "jiù bāng",
+          "meaning": "历史悠久的国家"
+        },
+        {
+          "word": "陟降",
+          "reading": "zhì jiàng",
+          "meaning": "上升与下降，指神灵往来"
+        },
+        {
+          "word": "亹亹",
+          "reading": "wěi wěi",
+          "meaning": "勤勉不倦的样子"
+        },
+        {
+          "word": "陈锡",
+          "reading": "chén xī",
+          "meaning": "施予恩赐，锡同“赐”"
+        }
+      ],
+      "place": {
+        "placeName": "岐周（今陕西岐山）",
+        "lat": 34.3,
+        "lon": 107.6,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "shiya-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-shiya-04-1",
+          "type": "single",
+          "stem": "“周虽旧邦，其命维新”一句的含意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "周朝历史悠久而国势衰败"
+            },
+            {
+              "key": "B",
+              "text": "周虽是旧国，所承天命却是新的，见革故鼎新之气"
+            },
+            {
+              "key": "C",
+              "text": "周朝刚刚建立，没有历史"
+            },
+            {
+              "key": "D",
+              "text": "文王改建了都城"
+            }
+          ],
+          "answer": "B",
+          "analysis": "旧邦与新命相对，八字之内含历史与革新两重意思。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shiya-04-2",
+          "type": "judge",
+          "stem": "诗中以文王“在帝左右”写其德配于天，是天命归周的依据。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "周人以德言天命，故祭文王而勉子孙，是全篇大旨。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "shiya-05",
+      "title": "小雅·常棣（节选）",
+      "author": "诗经·雅颂",
+      "year": -1000,
+      "yearLabel": "西周初",
+      "era": "shangzhou",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "常棣之华，鄂不韡韡。凡今之人，莫如兄弟。",
+        "死丧之威，兄弟孔怀。原隰裒矣，兄弟求矣。",
+        "脊令在原，兄弟急难。每有良朋，况也永叹。"
+      ],
+      "background": "《诗经·小雅》篇，宴饮兄弟之诗。以常棣花萼相依起兴，写兄弟之情重于朋友。",
+      "appreciation": "起兴极美：“常棣之华，鄂不韡韡。”—— 常棣花开，花萼相承而明艳。花萼相依，正如兄弟相亲，故紧接一句断语：“凡今之人，莫如兄弟。”—— 如今世上的人，没有比兄弟更亲的。中段以死丧相证：遇到死丧之祸，兄弟最为关切；原野之上尸骨堆积，兄弟还去寻觅。后段以鹡鸰相证：鹡鸰失群在原，兄弟便急赴其难；而纵有良友，也不过长叹而已。“况也永叹”四字最冷 —— 朋友之情，到此为止。",
+      "glossary": [
+        {
+          "word": "常棣",
+          "reading": "cháng dì",
+          "meaning": "棠梨树，花萼相依，喻兄弟"
+        },
+        {
+          "word": "鄂不",
+          "reading": "è fū",
+          "meaning": "花萼与花托"
+        },
+        {
+          "word": "韡韡",
+          "reading": "wěi wěi",
+          "meaning": "光明茂盛的样子"
+        },
+        {
+          "word": "孔怀",
+          "reading": "kǒng huái",
+          "meaning": "非常思念关切"
+        },
+        {
+          "word": "脊令",
+          "reading": "jí líng",
+          "meaning": "鹡鸰鸟，失群则鸣，喻急难"
+        }
+      ],
+      "place": {
+        "placeName": "镐京（今陕西西安）",
+        "lat": 34.2,
+        "lon": 108.75,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "shiya-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-shiya-05-1",
+          "type": "single",
+          "stem": "“常棣之华，鄂不韡韡”在诗中的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "单纯描写花卉之美"
+            },
+            {
+              "key": "B",
+              "text": "以花萼相依起兴，喻兄弟相亲"
+            },
+            {
+              "key": "C",
+              "text": "交代宴饮的时令"
+            },
+            {
+              "key": "D",
+              "text": "比喻朋友众多"
+            }
+          ],
+          "answer": "B",
+          "analysis": "花萼相承而不离，正是兄弟之象，兴中有比。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shiya-05-2",
+          "type": "judge",
+          "stem": "“每有良朋，况也永叹”以朋友的旁观反衬兄弟的急难相救。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "良朋只能长叹，兄弟则赴难，两相对照，旨意自明。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

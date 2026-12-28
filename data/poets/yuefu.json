@@ -13,7 +13,12 @@
     "sourceNote": "原文据《乐府诗集》通行本（公版）；背景与讲解为编者整理；作者均标为无名氏；题目取材公开中小学语文试题并改写。"
   },
   "eraMap": {
-    "qinhan": { "name": "秦汉", "yearStart": -221, "yearEnd": 220, "mapPeriod": "qinhan" }
+    "qinhan": {
+      "name": "秦汉",
+      "yearStart": -221,
+      "yearEnd": 220,
+      "mapPeriod": "qinhan"
+    }
   },
   "acts": [
     {
@@ -35,23 +40,59 @@
       "background": "此篇为汉乐府古辞，属相和歌辞。汉武帝立乐府采诗夜诵，此类歌诗多由民间入乐。全篇以园葵起兴，由草木荣枯推及人生盛年。",
       "appreciation": "前四句写春阳布泽、万物光辉，一派生机；五六句陡转“常恐秋节至”，荣枯之变已在其中；七八句以百川东流不复西归喻时光一去不返；末二句直揭题旨，“少壮不努力，老大徒伤悲”遂成千古劝学之语。由物及理，层层递进而不觉其说教。",
       "glossary": [
-        { "word": "葵", "reading": "kuí", "meaning": "葵菜，古时常见蔬菜" },
-        { "word": "晞", "reading": "xī", "meaning": "晒干" },
-        { "word": "焜黄", "reading": "kūn huáng", "meaning": "色衰枯黄的样子" },
-        { "word": "徒", "reading": "tú", "meaning": "白白地" }
+        {
+          "word": "葵",
+          "reading": "kuí",
+          "meaning": "葵菜，古时常见蔬菜"
+        },
+        {
+          "word": "晞",
+          "reading": "xī",
+          "meaning": "晒干"
+        },
+        {
+          "word": "焜黄",
+          "reading": "kūn huáng",
+          "meaning": "色衰枯黄的样子"
+        },
+        {
+          "word": "徒",
+          "reading": "tú",
+          "meaning": "白白地"
+        }
       ],
-      "place": { "placeName": "长安", "lat": 34.27, "lon": 108.94, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "长安",
+        "lat": 34.27,
+        "lon": 108.94,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-yuefu-01-1",
           "type": "single",
           "stem": "“百川东到海，何时复西归”在诗中的作用是？",
           "options": [
-            { "key": "A", "text": "描写江河壮景" },
-            { "key": "B", "text": "以水不复西归喻时光一去不返" },
-            { "key": "C", "text": "说明东海之远" },
-            { "key": "D", "text": "寄托思乡之情" }
+            {
+              "key": "A",
+              "text": "描写江河壮景"
+            },
+            {
+              "key": "B",
+              "text": "以水不复西归喻时光一去不返"
+            },
+            {
+              "key": "C",
+              "text": "说明东海之远"
+            },
+            {
+              "key": "D",
+              "text": "寄托思乡之情"
+            }
           ],
           "answer": "B",
           "analysis": "百川东流不可逆，正如年华逝去不可回，是引出末句劝勉的比喻。",
@@ -63,7 +104,16 @@
           "questionId": "q-yuefu-01-2",
           "type": "judge",
           "stem": "《长歌行》由园葵荣枯写起，最终归结为惜时奋进。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "由春阳生机到秋节枯衰，再以川流喻时，末以“少壮不努力”点题，正是由物及理的结构。",
           "source": "自编",
@@ -91,23 +141,59 @@
       "background": "《陌上桑》为汉乐府相和歌辞，写采桑女罗敷严拒太守调戏之事。此为开篇，先以浓墨写罗敷之美，为下文拒婚张本。",
       "appreciation": "写美人不写其面目，只写器物、衣饰与旁人的失态：行者下担、少年脱帽、耕者忘犁、锄者忘锄，归家互相怨怒，只因看了罗敷。以侧笔写正意，虚实相生，是古代侧面描写的典范。",
       "glossary": [
-        { "word": "倭堕髻", "reading": "wō duò jì", "meaning": "汉代流行的一种偏垂发髻" },
-        { "word": "缃绮", "reading": "xiāng qǐ", "meaning": "浅黄色的丝织品" },
-        { "word": "帩头", "reading": "qiào tóu", "meaning": "古代男子束发的头巾" },
-        { "word": "但坐", "reading": "dàn zuò", "meaning": "只因" }
+        {
+          "word": "倭堕髻",
+          "reading": "wō duò jì",
+          "meaning": "汉代流行的一种偏垂发髻"
+        },
+        {
+          "word": "缃绮",
+          "reading": "xiāng qǐ",
+          "meaning": "浅黄色的丝织品"
+        },
+        {
+          "word": "帩头",
+          "reading": "qiào tóu",
+          "meaning": "古代男子束发的头巾"
+        },
+        {
+          "word": "但坐",
+          "reading": "dàn zuò",
+          "meaning": "只因"
+        }
       ],
-      "place": { "placeName": "邯郸（赵地）", "lat": 36.63, "lon": 114.54, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "yuefu-01" },
+      "place": {
+        "placeName": "邯郸（赵地）",
+        "lat": 36.63,
+        "lon": 114.54,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "yuefu-01"
+      },
       "questions": [
         {
           "questionId": "q-yuefu-02-1",
           "type": "single",
           "stem": "节选部分写罗敷之美，主要用了什么手法？",
           "options": [
-            { "key": "A", "text": "正面细写五官容貌" },
-            { "key": "B", "text": "侧面烘托，写旁人失态" },
-            { "key": "C", "text": "用典比喻" },
-            { "key": "D", "text": "夸张的数字铺排" }
+            {
+              "key": "A",
+              "text": "正面细写五官容貌"
+            },
+            {
+              "key": "B",
+              "text": "侧面烘托，写旁人失态"
+            },
+            {
+              "key": "C",
+              "text": "用典比喻"
+            },
+            {
+              "key": "D",
+              "text": "夸张的数字铺排"
+            }
           ],
           "answer": "B",
           "analysis": "全不写罗敷面目，只写行者、少年、耕者、锄者的反应，以旁观者的失态烘托其美，是侧面描写。",
@@ -119,7 +205,16 @@
           "questionId": "q-yuefu-02-2",
           "type": "judge",
           "stem": "《陌上桑》全篇写罗敷采桑时严拒太守调戏，节选为其开篇。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "诗先写罗敷之美，再写太守求共载、罗敷盛夸其夫以拒之，节选正当开篇写美之处。",
           "source": "自编",
@@ -146,23 +241,59 @@
       "background": "《孔雀东南飞》为汉末建安年间庐江府小吏焦仲卿妻刘氏所作，后人传写增饰。全诗三百五十余句，写刘兰芝被婆母驱逐、与夫殉情之事，是现存最长的汉乐府叙事诗。此为其开篇。",
       "appreciation": "起句“孔雀东南飞，五里一徘徊”以鸟飞徘徊起兴，笼罩全篇的悲怆气氛；以下以女子自述口吻历数十三至十七的教养与为妇之苦，“三日断五匹，大人故嫌迟”一句写婆母之苛与己之委屈，不着一“怨”字而怨自见。",
       "glossary": [
-        { "word": "箜篌", "reading": "kōng hóu", "meaning": "古代拨弦乐器" },
-        { "word": "守节", "reading": "shǒu jié", "meaning": "坚守节操，此指忠于职守" },
-        { "word": "断", "reading": "duàn", "meaning": "织成、截下（布匹）" },
-        { "word": "大人", "reading": "dà rén", "meaning": "此处指婆母" }
+        {
+          "word": "箜篌",
+          "reading": "kōng hóu",
+          "meaning": "古代拨弦乐器"
+        },
+        {
+          "word": "守节",
+          "reading": "shǒu jié",
+          "meaning": "坚守节操，此指忠于职守"
+        },
+        {
+          "word": "断",
+          "reading": "duàn",
+          "meaning": "织成、截下（布匹）"
+        },
+        {
+          "word": "大人",
+          "reading": "dà rén",
+          "meaning": "此处指婆母"
+        }
       ],
-      "place": { "placeName": "庐江（潜山）", "lat": 31.25, "lon": 117.29, "approx": true },
-      "trajectory": { "order": 3, "prevActId": "yuefu-02" },
+      "place": {
+        "placeName": "庐江（潜山）",
+        "lat": 31.25,
+        "lon": 117.29,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "yuefu-02"
+      },
       "questions": [
         {
           "questionId": "q-yuefu-03-1",
           "type": "single",
           "stem": "“十三能织素……十六诵诗书”一连数句的作用是？",
           "options": [
-            { "key": "A", "text": "炫耀家世富有" },
-            { "key": "B", "text": "写刘兰芝自幼教养完备，反衬其被弃之冤" },
-            { "key": "C", "text": "说明汉代女子必修的功课" },
-            { "key": "D", "text": "交代时间跨度之长" }
+            {
+              "key": "A",
+              "text": "炫耀家世富有"
+            },
+            {
+              "key": "B",
+              "text": "写刘兰芝自幼教养完备，反衬其被弃之冤"
+            },
+            {
+              "key": "C",
+              "text": "说明汉代女子必修的功课"
+            },
+            {
+              "key": "D",
+              "text": "交代时间跨度之长"
+            }
           ],
           "answer": "B",
           "analysis": "越写其能，则越见“大人故嫌迟”之无理，是欲抑先扬、以美衬冤的写法。",
@@ -174,9 +305,222 @@
           "questionId": "q-yuefu-03-2",
           "type": "judge",
           "stem": "《孔雀东南飞》是现存最长的汉乐府叙事诗。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "全诗三百五十余句、一千七百余字，与《木兰诗》并称“乐府双璧”，是汉乐府中最长的叙事诗。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "yuefu-04",
+      "title": "江南",
+      "author": "汉乐府",
+      "year": 100,
+      "yearLabel": "东汉",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "江南可采莲，莲叶何田田。",
+        "鱼戏莲叶间。",
+        "鱼戏莲叶东，鱼戏莲叶西，",
+        "鱼戏莲叶南，鱼戏莲叶北。"
+      ],
+      "background": "汉乐府《相和歌辞》名篇，写江南采莲时的欢乐。全诗只七句，后四句几乎全同，是乐府民歌复沓之体的典型。",
+      "appreciation": "开头两句点出时地与景象：江南可采莲，莲叶多么茂盛（田田）。接着一句“鱼戏莲叶间”，把镜头交给鱼。后面四句只说鱼在莲叶东、西、南、北 —— 四个方向，四句几乎一样。看似单调，实则是歌者轮流唱和：东唱一句，西应一句，四方皆应，鱼之活泼与人之欢欣便一齐出来了。不用一个“乐”字，而满纸是乐。",
+      "glossary": [
+        {
+          "word": "田田",
+          "reading": "tián tián",
+          "meaning": "莲叶茂密相连的样子"
+        },
+        {
+          "word": "戏",
+          "reading": "xì",
+          "meaning": "嬉戏游动"
+        },
+        {
+          "word": "何",
+          "reading": "hé",
+          "meaning": "多么"
+        }
+      ],
+      "place": {
+        "placeName": "江南水乡（今江苏南部）",
+        "lat": 31,
+        "lon": 120.4,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "yuefu-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-yuefu-04-1",
+          "type": "single",
+          "stem": "后四句只写鱼在莲叶东南西北戏耍，其艺术效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "重复啰嗦，内容空疏"
+            },
+            {
+              "key": "B",
+              "text": "如四方轮唱，鱼之活泼与采莲之乐俱见"
+            },
+            {
+              "key": "C",
+              "text": "说明池塘面积很大"
+            },
+            {
+              "key": "D",
+              "text": "记录鱼的游动路线"
+            }
+          ],
+          "answer": "B",
+          "analysis": "乐府民歌本为歌唱，复沓正是和声，不嫌其复。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuefu-04-2",
+          "type": "judge",
+          "stem": "全诗不出现“乐”字，而欢快之意洋溢。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "莲叶田田、鱼戏四方，乐在景中，不必言说。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "yuefu-05",
+      "title": "十五从军征",
+      "author": "汉乐府",
+      "year": 150,
+      "yearLabel": "约东汉末年",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "十五从军征，八十始得归。",
+        "道逢乡里人：「家中有阿谁？」",
+        "「遥望是君家，松柏冢累累。」",
+        "兔从狗窦入，雉从梁上飞。",
+        "中庭生旅谷，井上生旅葵。",
+        "舂谷持作饭，采葵持作羹。",
+        "羹饭一时熟，不知贻阿谁。",
+        "出门东向看，泪落沾我衣。"
+      ],
+      "background": "汉乐府《横吹曲辞》篇。写老兵十五从军、八十还乡，家中已成坟冢的惨状，是汉乐府最沉痛的作品之一。",
+      "appreciation": "开头十字便是一生：“十五从军征，八十始得归。”—— 六十五年的兵役，数字对照，惨状自明。接着是问答：路上问乡人，家中还有谁？答曰：望去便是你家，松柏下坟堆累累。这一答最狠，不写哭，只写坟。中段写家园：兔从狗洞进出，野鸡从梁上飞过；庭中生野谷，井边长野葵。四句皆“野”，家已非家。老兵舂谷作饭，采葵作羹，饭熟却不知送给谁 —— “不知贻阿谁”五字，是全诗最痛处。末句出门东望，泪落沾衣，收得极静。",
+      "glossary": [
+        {
+          "word": "阿谁",
+          "reading": "ā shuí",
+          "meaning": "谁"
+        },
+        {
+          "word": "冢累累",
+          "reading": "zhǒng léi léi",
+          "meaning": "坟堆一个接一个"
+        },
+        {
+          "word": "狗窦",
+          "reading": "gǒu dòu",
+          "meaning": "供狗进出的墙洞"
+        },
+        {
+          "word": "旅谷",
+          "reading": "lǚ gǔ",
+          "meaning": "野生的谷子"
+        },
+        {
+          "word": "贻",
+          "reading": "yí",
+          "meaning": "送给"
+        }
+      ],
+      "place": {
+        "placeName": "洛阳一带（今河南洛阳）",
+        "lat": 34.6,
+        "lon": 112.4,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "yuefu-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-yuefu-05-1",
+          "type": "single",
+          "stem": "“羹饭一时熟，不知贻阿谁”所表达的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "老人不擅长做饭"
+            },
+            {
+              "key": "B",
+              "text": "饭熟而无人可送，见家中已无亲人，极沉痛"
+            },
+            {
+              "key": "C",
+              "text": "说明食物不够吃"
+            },
+            {
+              "key": "D",
+              "text": "老人想送给邻居"
+            }
+          ],
+          "answer": "B",
+          "analysis": "一个日常动作，落在此处便成绝大悲哀。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuefu-05-2",
+          "type": "judge",
+          "stem": "“兔从狗窦入，雉从梁上飞”以野生动物入宅，写家园之荒废。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "不写人亡而写兽入，愈见其荒。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

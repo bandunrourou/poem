@@ -13,7 +13,12 @@
     "sourceNote": "诗原文据《王右丞集》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -32,22 +37,54 @@
       "background": "开元五年（717年），十七岁的王维客游长安、洛阳一带，重阳佳节独处异乡，遥想蒲州家中兄弟登高插茱萸之景，写下此诗。",
       "appreciation": "前两句以“独”“异”二字重叠，直写客中佳节之思，“每逢佳节倍思亲”遂成千古共情之语；后两句不写自己思乡，反向设想兄弟登高时“少一人”的缺憾，以彼之缺写己之思，转折愈深。",
       "glossary": [
-        { "word": "山东", "reading": "shān dōng", "meaning": "华山以东，指诗人故乡蒲州一带" },
-        { "word": "茱萸", "reading": "zhū yú", "meaning": "重阳节所佩的香草，古人以为可辟邪" },
-        { "word": "登高", "reading": "dēng gāo", "meaning": "重阳登高的旧俗" }
+        {
+          "word": "山东",
+          "reading": "shān dōng",
+          "meaning": "华山以东，指诗人故乡蒲州一带"
+        },
+        {
+          "word": "茱萸",
+          "reading": "zhū yú",
+          "meaning": "重阳节所佩的香草，古人以为可辟邪"
+        },
+        {
+          "word": "登高",
+          "reading": "dēng gāo",
+          "meaning": "重阳登高的旧俗"
+        }
       ],
-      "place": { "placeName": "长安", "lat": 34.27, "lon": 108.94, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "长安",
+        "lat": 34.27,
+        "lon": 108.94,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-wangwei-01-1",
           "type": "single",
           "stem": "“遥知兄弟登高处，遍插茱萸少一人”运用的手法是？",
           "options": [
-            { "key": "A", "text": "直抒胸臆" },
-            { "key": "B", "text": "对面设想，以彼写己" },
-            { "key": "C", "text": "借古讽今" },
-            { "key": "D", "text": "比兴寄托" }
+            {
+              "key": "A",
+              "text": "直抒胸臆"
+            },
+            {
+              "key": "B",
+              "text": "对面设想，以彼写己"
+            },
+            {
+              "key": "C",
+              "text": "借古讽今"
+            },
+            {
+              "key": "D",
+              "text": "比兴寄托"
+            }
           ],
           "answer": "B",
           "analysis": "诗人不写自己如何思亲，而设想兄弟登高时发觉少了自己，从对方落笔，思情更深一层。",
@@ -59,7 +96,16 @@
           "questionId": "q-wangwei-01-2",
           "type": "judge",
           "stem": "诗中“山东”指今天的山东省。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "F",
           "analysis": "题中“山东”指华山以东，即诗人故乡蒲州（今山西永济）一带，并非今山东省。",
           "source": "自编",
@@ -86,23 +132,59 @@
       "background": "开元二十五年（737年），河西节度使崔希逸大破吐蕃，王维奉使赴凉州宣慰，出塞途中作此诗。此时他因张九龄罢相而心绪落寞。",
       "appreciation": "首联轻车问边，次联以“征蓬”“归雁”自比，写飘零之感；第三联“大漠孤烟直，长河落日圆”以直线与圆景勾勒塞外，极简而极阔，被王国维誉为“千古壮观”；尾联以候骑、燕然收束，气象顿开。",
       "glossary": [
-        { "word": "属国", "reading": "shǔ guó", "meaning": "典属国，此处为使者自称" },
-        { "word": "居延", "reading": "jū yán", "meaning": "汉塞名，在今内蒙古额济纳一带" },
-        { "word": "征蓬", "reading": "zhēng péng", "meaning": "随风飘飞的蓬草，喻行踪飘泊" },
-        { "word": "候骑", "reading": "hòu jì", "meaning": "担任侦察、巡逻的骑兵" }
+        {
+          "word": "属国",
+          "reading": "shǔ guó",
+          "meaning": "典属国，此处为使者自称"
+        },
+        {
+          "word": "居延",
+          "reading": "jū yán",
+          "meaning": "汉塞名，在今内蒙古额济纳一带"
+        },
+        {
+          "word": "征蓬",
+          "reading": "zhēng péng",
+          "meaning": "随风飘飞的蓬草，喻行踪飘泊"
+        },
+        {
+          "word": "候骑",
+          "reading": "hòu jì",
+          "meaning": "担任侦察、巡逻的骑兵"
+        }
       ],
-      "place": { "placeName": "凉州（武威）", "lat": 37.93, "lon": 102.63, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "wangwei-01" },
+      "place": {
+        "placeName": "凉州（武威）",
+        "lat": 37.93,
+        "lon": 102.63,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "wangwei-01"
+      },
       "questions": [
         {
           "questionId": "q-wangwei-02-1",
           "type": "single",
           "stem": "“大漠孤烟直，长河落日圆”被称为“千古壮观”，主要因为？",
           "options": [
-            { "key": "A", "text": "色彩浓艳、辞藻华丽" },
-            { "key": "B", "text": "以极简的线条与圆景写出塞外的辽阔雄浑" },
-            { "key": "C", "text": "用了大量典故" },
-            { "key": "D", "text": "抒发了强烈的思乡之情" }
+            {
+              "key": "A",
+              "text": "色彩浓艳、辞藻华丽"
+            },
+            {
+              "key": "B",
+              "text": "以极简的线条与圆景写出塞外的辽阔雄浑"
+            },
+            {
+              "key": "C",
+              "text": "用了大量典故"
+            },
+            {
+              "key": "D",
+              "text": "抒发了强烈的思乡之情"
+            }
           ],
           "answer": "B",
           "analysis": "“直”写孤烟之劲拔，“圆”写落日之浑茫，一竖一圆、一苍凉一温润，构图极简而境界极阔。",
@@ -114,7 +196,16 @@
           "questionId": "q-wangwei-02-2",
           "type": "judge",
           "stem": "诗中“征蓬出汉塞，归雁入胡天”以蓬草、归雁自比，含飘零之感。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "诗人奉使离京，如蓬草飘出汉塞、如归雁飞入胡天，身不由己的落寞正在其中。",
           "source": "自编",
@@ -139,22 +230,54 @@
       "background": "开元二十八年（740年）前后，友人元二奉命出使安西都护府，王维于渭城客舍置酒送行，作此诗。后谱入琴曲，成为送别名篇《阳关三叠》。",
       "appreciation": "前两句以朝雨、轻尘、青青柳色写送别之晨，清新明净，不见悲色；后两句以“更尽一杯”的劝酒动作与“西出阳关无故人”的设想收束，深情尽在言外，故千载传唱。",
       "glossary": [
-        { "word": "渭城", "reading": "wèi chéng", "meaning": "秦咸阳故城，在长安西北渭水北岸" },
-        { "word": "浥", "reading": "yì", "meaning": "润湿" },
-        { "word": "阳关", "reading": "yáng guān", "meaning": "汉置关隘，在今甘肃敦煌西南，出关即西域" }
+        {
+          "word": "渭城",
+          "reading": "wèi chéng",
+          "meaning": "秦咸阳故城，在长安西北渭水北岸"
+        },
+        {
+          "word": "浥",
+          "reading": "yì",
+          "meaning": "润湿"
+        },
+        {
+          "word": "阳关",
+          "reading": "yáng guān",
+          "meaning": "汉置关隘，在今甘肃敦煌西南，出关即西域"
+        }
       ],
-      "place": { "placeName": "渭城（咸阳）", "lat": 34.33, "lon": 108.71, "approx": false },
-      "trajectory": { "order": 3, "prevActId": "wangwei-02" },
+      "place": {
+        "placeName": "渭城（咸阳）",
+        "lat": 34.33,
+        "lon": 108.71,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "wangwei-02"
+      },
       "questions": [
         {
           "questionId": "q-wangwei-03-1",
           "type": "single",
           "stem": "“劝君更尽一杯酒，西出阳关无故人”表达的情感是？",
           "options": [
-            { "key": "A", "text": "对边塞风光的向往" },
-            { "key": "B", "text": "依依惜别与对友人远行的关切" },
-            { "key": "C", "text": "对朝廷的不满" },
-            { "key": "D", "text": "对故乡的思念" }
+            {
+              "key": "A",
+              "text": "对边塞风光的向往"
+            },
+            {
+              "key": "B",
+              "text": "依依惜别与对友人远行的关切"
+            },
+            {
+              "key": "C",
+              "text": "对朝廷的不满"
+            },
+            {
+              "key": "D",
+              "text": "对故乡的思念"
+            }
           ],
           "answer": "B",
           "analysis": "“更尽一杯”是临别劝酒，“无故人”设想出关后的孤寂，惜别之情全在这两句中。",
@@ -166,9 +289,786 @@
           "questionId": "q-wangwei-03-2",
           "type": "judge",
           "stem": "此诗后谱为琴曲《阳关三叠》，成为古代送别诗的绝唱。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "此诗入乐后以三叠咏唱，故称《阳关三叠》，历代送别多歌之。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "wangwei-04",
+      "title": "画",
+      "author": "王维",
+      "year": 725,
+      "yearLabel": "约开元十三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "远看山有色，近听水无声。",
+        "春去花还在，人来鸟不惊。"
+      ],
+      "background": "旧题王维所作，是一首咏画诗。四句写画中之景，处处点出“画”与“真”的不同。",
+      "appreciation": "四句都在写“像真而非真”：远看山有色 —— 山该有色，可远看才见；近听水无声 —— 水该有声，可近听却静。春去了花还在 —— 花该谢，可它不谢；人来了鸟不惊 —— 鸟该飞，可它不飞。四句两两相对，每句都藏着一个“不合常理”的地方，而这些不合常理之处，正是画的特点。全诗不着一个“画”字，而画意自明。",
+      "glossary": [
+        {
+          "word": "色",
+          "reading": "sè",
+          "meaning": "颜色、景色"
+        },
+        {
+          "word": "无声",
+          "reading": "wú shēng",
+          "meaning": "没有流水之声"
+        },
+        {
+          "word": "惊",
+          "reading": "jīng",
+          "meaning": "受惊飞走"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "wangwei-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwei-04-1",
+          "type": "single",
+          "stem": "这首诗四句所写的共同特点是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "描写真实的山水花鸟"
+            },
+            {
+              "key": "B",
+              "text": "句句写“似真而非真”，暗点所咏为画"
+            },
+            {
+              "key": "C",
+              "text": "写诗人游山所见"
+            },
+            {
+              "key": "D",
+              "text": "写四季的变化"
+            }
+          ],
+          "answer": "B",
+          "analysis": "水无声、花不谢、鸟不惊，皆是画之特点，故不着一“画”字而画自见。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-04-2",
+          "type": "judge",
+          "stem": "全诗没有出现“画”字，却处处在写画。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "以画境之异于真境来暗示所咏之物，是咏画诗的巧构。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "wangwei-05",
+      "title": "少年行（其一）",
+      "author": "王维",
+      "year": 730,
+      "yearLabel": "约开元十八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "新丰美酒斗十千，咸阳游侠多少年。",
+        "相逢意气为君饮，系马高楼垂柳边。"
+      ],
+      "background": "《少年行》四首写长安游侠少年。此其一，写相逢痛饮的豪气，是盛唐气象的一个侧影。",
+      "appreciation": "首句写酒：新丰美酒，一斗值十千 —— 酒贵，见人之不吝。次句写人：咸阳游侠，多是少年 —— 少年，见气之盛。三四句写相逢：意气相投，便为你痛饮；马系在高楼垂柳边。不写姓名，不问来处，只凭意气便可共醉，这正是盛唐游侠的风神。二十八字，豪宕而不粗率。",
+      "glossary": [
+        {
+          "word": "新丰",
+          "reading": "xīn fēng",
+          "meaning": "今陕西临潼，唐时以美酒著称"
+        },
+        {
+          "word": "斗十千",
+          "reading": "dǒu shí qiān",
+          "meaning": "一斗酒值万钱，极言酒贵"
+        },
+        {
+          "word": "游侠",
+          "reading": "yóu xiá",
+          "meaning": "重义气、好交游的少年"
+        },
+        {
+          "word": "意气",
+          "reading": "yì qì",
+          "meaning": "志趣性情"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "wangwei-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwei-05-1",
+          "type": "single",
+          "stem": "“相逢意气为君饮”所表现的盛唐精神是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "精打细算的处世之道"
+            },
+            {
+              "key": "B",
+              "text": "重意气、轻财物，一见相投便可痛饮的豪爽"
+            },
+            {
+              "key": "C",
+              "text": "借酒消愁的颓唐"
+            },
+            {
+              "key": "D",
+              "text": "严守礼法的拘谨"
+            }
+          ],
+          "answer": "B",
+          "analysis": "酒贵而人不惜，相逢不问姓名，正是盛唐少年的气概。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-05-2",
+          "type": "judge",
+          "stem": "“系马高楼垂柳边”以一个小小的动作收束，画面感极强。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "系马、高楼、垂柳，三样物象构成一幅游侠图。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 6,
+      "actId": "wangwei-06",
+      "title": "相思",
+      "author": "王维",
+      "year": 730,
+      "yearLabel": "约开元十八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "红豆生南国，春来发几枝。",
+        "愿君多采撷，此物最相思。"
+      ],
+      "background": "红豆又名相思子，产于岭南。此诗以物寄情，是唐诗中最短小也最流传的相思之作。",
+      "appreciation": "首句点物：红豆生在南方。次句一问：春来发了几枝？问得轻，却含着关切的遥望。后两句转为嘱托：希望你多多采撷，因为这东西最相思。全诗不写自己如何相思，只托对方采红豆 —— 采得越多，念得越深。二十字明白如话，而情味隽永，故唐人谱入乐章，传唱不衰。",
+      "glossary": [
+        {
+          "word": "红豆",
+          "reading": "hóng dòu",
+          "meaning": "相思子，产于岭南，色红如豆"
+        },
+        {
+          "word": "南国",
+          "reading": "nán guó",
+          "meaning": "南方"
+        },
+        {
+          "word": "采撷",
+          "reading": "cǎi xié",
+          "meaning": "采摘"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 6,
+        "prevActId": "wangwei-05"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwei-06-1",
+          "type": "single",
+          "stem": "“愿君多采撷，此物最相思”的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "劝人多吃红豆养生"
+            },
+            {
+              "key": "B",
+              "text": "以嘱人采撷托寄相思，不说己思而思在其中"
+            },
+            {
+              "key": "C",
+              "text": "描写南国的物产"
+            },
+            {
+              "key": "D",
+              "text": "说明红豆可以出售"
+            }
+          ],
+          "answer": "B",
+          "analysis": "托物寄情，愈不说破，愈见深婉。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-06-2",
+          "type": "judge",
+          "stem": "“春来发几枝”以问句写出遥想南国的心情。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "一问之中已含遥望与关切，非闲笔。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 7,
+      "actId": "wangwei-07",
+      "title": "鸟鸣涧",
+      "author": "王维",
+      "year": 735,
+      "yearLabel": "约开元二十三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "人闲桂花落，夜静春山空。",
+        "月出惊山鸟，时鸣春涧中。"
+      ],
+      "background": "王维游若耶溪时作，为《皇甫岳云溪杂题》五首之一。写春山夜静，以动写静，是王维山水小诗的极致。",
+      "appreciation": "首句“人闲桂花落”—— 人闲才觉花落，是极细的感知。次句“夜静春山空”—— 夜静才觉山空。两句都在写“静”，却都用了“落”与“空”这样的字。后两句更妙：月出而惊了山鸟，鸟鸣声在春涧里时时响起。一鸟之鸣，反衬得山更静 —— 这便是“以动写静”。二十字，写的是一个“静”字，却句句有声音。",
+      "glossary": [
+        {
+          "word": "闲",
+          "reading": "xián",
+          "meaning": "安静闲适，心无挂碍"
+        },
+        {
+          "word": "桂花",
+          "reading": "guì huā",
+          "meaning": "此指春桂"
+        },
+        {
+          "word": "涧",
+          "reading": "jiàn",
+          "meaning": "山间溪流"
+        }
+      ],
+      "place": {
+        "placeName": "若耶溪（今浙江绍兴）",
+        "lat": 29.9,
+        "lon": 120.6,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 7,
+        "prevActId": "wangwei-06"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwei-07-1",
+          "type": "single",
+          "stem": "“月出惊山鸟，时鸣春涧中”所用的手法是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "以动写静，以鸟鸣反衬山中之静"
+            },
+            {
+              "key": "B",
+              "text": "以静写动，突出鸟鸣"
+            },
+            {
+              "key": "C",
+              "text": "直抒胸臆"
+            },
+            {
+              "key": "D",
+              "text": "借典故抒情"
+            }
+          ],
+          "answer": "A",
+          "analysis": "一鸟时鸣，愈显山空夜静，是王维写静的常用手段。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-07-2",
+          "type": "judge",
+          "stem": "“人闲桂花落”写人能察觉到桂花飘落，见其心境之静。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "花落极轻，唯闲静之人能觉，是静中之静。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 8,
+      "actId": "wangwei-08",
+      "title": "鹿柴",
+      "author": "王维",
+      "year": 750,
+      "yearLabel": "约天宝九载",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "空山不见人，但闻人语响。",
+        "返景入深林，复照青苔上。"
+      ],
+      "background": "《辋川集》二十首之一。鹿柴是辋川别业中的一处景点，围栏养鹿，山深林密。",
+      "appreciation": "首句写“空”：空山不见人。次句一转：却听见人语之声 —— 有声而无人，山愈显空。后两句写光：夕阳返照射入深林，又落在青苔上。一缕斜光，照着一片青苔，是极静极幽的境界。全诗二十字，一写声，一写光，都不写“静”字，而静得可以听见呼吸。",
+      "glossary": [
+        {
+          "word": "鹿柴",
+          "reading": "lù zhài",
+          "meaning": "辋川景点名，柴同“寨”，栅栏"
+        },
+        {
+          "word": "但",
+          "reading": "dàn",
+          "meaning": "只"
+        },
+        {
+          "word": "返景",
+          "reading": "fǎn yǐng",
+          "meaning": "夕阳返照的光"
+        },
+        {
+          "word": "青苔",
+          "reading": "qīng tái",
+          "meaning": "阴湿处生的苔藓"
+        }
+      ],
+      "place": {
+        "placeName": "辋川鹿柴（今陕西蓝田）",
+        "lat": 34.15,
+        "lon": 109.32,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 8,
+        "prevActId": "wangwei-07"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwei-08-1",
+          "type": "single",
+          "stem": "“空山不见人，但闻人语响”的艺术效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写山中有很多人"
+            },
+            {
+              "key": "B",
+              "text": "以有声反衬无人，愈见山之空寂"
+            },
+            {
+              "key": "C",
+              "text": "说明诗人耳朵很好"
+            },
+            {
+              "key": "D",
+              "text": "写山中的回音"
+            }
+          ],
+          "answer": "B",
+          "analysis": "闻声而不见人，正见其空；以声写静，是王维常用之笔。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-08-2",
+          "type": "judge",
+          "stem": "“返景入深林，复照青苔上”以一抹夕照写幽暗，冷暖相形。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "深林本暗，一缕返照落在青苔上，愈显其幽。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 9,
+      "actId": "wangwei-09",
+      "title": "山居秋暝",
+      "author": "王维",
+      "year": 750,
+      "yearLabel": "约天宝九载",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "空山新雨后，天气晚来秋。",
+        "明月松间照，清泉石上流。",
+        "竹喧归浣女，莲动下渔舟。",
+        "随意春芳歇，王孙自可留。"
+      ],
+      "background": "王维隐居辋川时作。写秋日傍晚山居所见，是“诗中有画”的代表作。",
+      "appreciation": "首联点出时地：空山、新雨之后，天气到傍晚已有秋意。颔联写静景：明月照在松间，清泉流于石上 —— 一在上，一在下；一静，一动，声色俱清。颈联写动景：竹林里一阵喧笑，是洗衣的女子归来；莲叶摇动，是渔舟顺流而下。由景到人，山居便活了。尾联一转：任凭春芳消歇吧，王孙自可留在山中。以“留”字作结，见其甘于隐居之心。",
+      "glossary": [
+        {
+          "word": "暝",
+          "reading": "míng",
+          "meaning": "天黑、傍晚"
+        },
+        {
+          "word": "浣女",
+          "reading": "huàn nǚ",
+          "meaning": "洗衣的女子"
+        },
+        {
+          "word": "春芳",
+          "reading": "chūn fāng",
+          "meaning": "春天的芳草香花"
+        },
+        {
+          "word": "王孙",
+          "reading": "wáng sūn",
+          "meaning": "贵族子弟，此指隐居之人"
+        }
+      ],
+      "place": {
+        "placeName": "辋川（今陕西蓝田）",
+        "lat": 34.15,
+        "lon": 109.32,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 9,
+        "prevActId": "wangwei-08"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwei-09-1",
+          "type": "single",
+          "stem": "“竹喧归浣女，莲动下渔舟”的写法特点是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "先见人而后闻声"
+            },
+            {
+              "key": "B",
+              "text": "先写声与动，后出人与舟，笔致灵动"
+            },
+            {
+              "key": "C",
+              "text": "纯写静景，不涉人事"
+            },
+            {
+              "key": "D",
+              "text": "以议论作结"
+            }
+          ],
+          "answer": "B",
+          "analysis": "闻竹喧而知浣女归，见莲动而知渔舟下，因果倒置，最见诗心。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-09-2",
+          "type": "judge",
+          "stem": "尾联“王孙自可留”反用《楚辞》语，表明诗人甘于山居。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "《招隐士》说“王孙兮归来”，此偏说可留，是反用。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 10,
+      "actId": "wangwei-10",
+      "title": "终南别业",
+      "author": "王维",
+      "year": 750,
+      "yearLabel": "约天宝九载",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "中岁颇好道，晚家南山陲。",
+        "兴来每独往，胜事空自知。",
+        "行到水穷处，坐看云起时。",
+        "偶然值林叟，谈笑无还期。"
+      ],
+      "background": "王维中年以后好佛，得宋之问蓝田别墅，在终南山下辋川隐居，作此诗自述其闲适。",
+      "appreciation": "首联自述：中年好道，晚年安家在终南山边。颔联写独游之趣：兴来独往，胜事自知 —— “空自知”三字，见其不求人知。颈联最有名：“行到水穷处，坐看云起时。”水到尽头，便坐下看云起 —— 不执于行，不困于穷，是极从容的态度，也是禅意。尾联写偶然遇林中老人，谈笑而忘归。全诗无一句雕饰，而境界自在。",
+      "glossary": [
+        {
+          "word": "中岁",
+          "reading": "zhōng suì",
+          "meaning": "中年"
+        },
+        {
+          "word": "南山陲",
+          "reading": "nán shān chuí",
+          "meaning": "终南山脚下"
+        },
+        {
+          "word": "胜事",
+          "reading": "shèng shì",
+          "meaning": "美好的事"
+        },
+        {
+          "word": "值",
+          "reading": "zhí",
+          "meaning": "遇到"
+        }
+      ],
+      "place": {
+        "placeName": "辋川（今陕西蓝田）",
+        "lat": 34.15,
+        "lon": 109.32,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 10,
+        "prevActId": "wangwei-09"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwei-10-1",
+          "type": "single",
+          "stem": "“行到水穷处，坐看云起时”所体现的人生态度是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "遇阻即返，消极退避"
+            },
+            {
+              "key": "B",
+              "text": "随遇而安，于绝处另见生机，从容自在"
+            },
+            {
+              "key": "C",
+              "text": "执意前行，绝不回头"
+            },
+            {
+              "key": "D",
+              "text": "抱怨山路难行"
+            }
+          ],
+          "answer": "B",
+          "analysis": "水穷而云起，行尽而坐看，是禅意也是人生态度。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-10-2",
+          "type": "judge",
+          "stem": "“胜事空自知”中的“空”意为“只、仅”，谓此乐唯自己知道。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "此处非“徒然”之空，而是独享其乐之意。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 11,
+      "actId": "wangwei-11",
+      "title": "竹里馆",
+      "author": "王维",
+      "year": 750,
+      "yearLabel": "约天宝九载",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "独坐幽篁里，弹琴复长啸。",
+        "深林人不知，明月来相照。"
+      ],
+      "background": "《辋川集》二十首之一，写辋川别业竹里馆的夜静。王维晚年隐居，此诗为其心境的写照。",
+      "appreciation": "首句写境：独坐幽深的竹林里。次句写事：弹琴，又长啸 —— 都是自娱，不求人听。第三句一转：“深林人不知”—— 无人知道，也不求人知。末句最美：“明月来相照。”人不知而月知，故月自来照。一个“来”字，把明月写得如友人不期而至。二十字，写尽了孤独中的自足。",
+      "glossary": [
+        {
+          "word": "幽篁",
+          "reading": "yōu huáng",
+          "meaning": "幽深的竹林"
+        },
+        {
+          "word": "长啸",
+          "reading": "cháng xiào",
+          "meaning": "撮口发出悠长的声音，古人常以此抒怀"
+        },
+        {
+          "word": "相照",
+          "reading": "xiāng zhào",
+          "meaning": "照着我"
+        }
+      ],
+      "place": {
+        "placeName": "辋川竹里馆（今陕西蓝田）",
+        "lat": 34.15,
+        "lon": 109.32,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 11,
+        "prevActId": "wangwei-10"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwei-11-1",
+          "type": "single",
+          "stem": "“深林人不知，明月来相照”所表达的心境是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "因无人相伴而怨叹"
+            },
+            {
+              "key": "B",
+              "text": "不求人知的自适，以明月为伴而自足"
+            },
+            {
+              "key": "C",
+              "text": "怕黑而盼望天亮"
+            },
+            {
+              "key": "D",
+              "text": "希望有人来听琴"
+            }
+          ],
+          "answer": "B",
+          "analysis": "人不知而月相照，孤独之中自有清欢。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-11-2",
+          "type": "judge",
+          "stem": "“明月来相照”的“来”字把月亮写得如友人自来，含亲切之意。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "月本无情，一“来”字便有相访之意。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

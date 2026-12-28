@@ -13,7 +13,12 @@
     "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -34,25 +39,69 @@
       "background": "王勃在长安送友人杜某一同姓少府赴蜀州任职。唐人多以“少府”称县尉，蜀州即今四川崇州。此时王勃亦在仕途漂泊中，故有“同是宦游人”之叹。",
       "appreciation": "首联从长安写起：三秦拱卫着城阙，遥望蜀地五津只见风烟。一近一远，送别的地理已铺开。颔联点出两人的共同身份——都是为官漂泊的人，于是离别之悲里多了一层同病相怜。颈联陡然翻起：“海内存知己，天涯若比邻。”距离被友情消解，天涯成了隔壁。这两句化用曹植“丈夫志四海，万里犹比邻”，而更凝练、更开阔，成为后世送别诗的最高境界。尾联反劝友人：不必在岔路口像小儿女一样哭湿了手巾。全诗一洗送别诗的酸楚，是初唐气象的先声。",
       "glossary": [
-        { "word": "城阙", "reading": "chéng què", "meaning": "城楼，此指长安城" },
-        { "word": "三秦", "reading": "sān qín", "meaning": "项羽分关中为雍、塞、翟三国，故称三秦，泛指长安一带" },
-        { "word": "五津", "reading": "wǔ jīn", "meaning": "岷江五个渡口，代指蜀地" },
-        { "word": "宦游人", "reading": "huàn yóu rén", "meaning": "为求官而漂泊在外的人" },
-        { "word": "比邻", "reading": "bǐ lín", "meaning": "近邻" },
-        { "word": "无为", "reading": "wú wéi", "meaning": "不要" }
+        {
+          "word": "城阙",
+          "reading": "chéng què",
+          "meaning": "城楼，此指长安城"
+        },
+        {
+          "word": "三秦",
+          "reading": "sān qín",
+          "meaning": "项羽分关中为雍、塞、翟三国，故称三秦，泛指长安一带"
+        },
+        {
+          "word": "五津",
+          "reading": "wǔ jīn",
+          "meaning": "岷江五个渡口，代指蜀地"
+        },
+        {
+          "word": "宦游人",
+          "reading": "huàn yóu rén",
+          "meaning": "为求官而漂泊在外的人"
+        },
+        {
+          "word": "比邻",
+          "reading": "bǐ lín",
+          "meaning": "近邻"
+        },
+        {
+          "word": "无为",
+          "reading": "wú wéi",
+          "meaning": "不要"
+        }
       ],
-      "place": { "placeName": "长安（今陕西西安）", "lat": 34.27, "lon": 108.95, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-wangbo-01-1",
           "type": "single",
           "stem": "“海内存知己，天涯若比邻”表达的情感是？",
           "options": [
-            { "key": "A", "text": "对友人远行的埋怨" },
-            { "key": "B", "text": "真正的知己不受空间阻隔，离别不必悲伤" },
-            { "key": "C", "text": "自己将随友人一同远行" },
-            { "key": "D", "text": "感叹天涯辽阔、相见无期" }
+            {
+              "key": "A",
+              "text": "对友人远行的埋怨"
+            },
+            {
+              "key": "B",
+              "text": "真正的知己不受空间阻隔，离别不必悲伤"
+            },
+            {
+              "key": "C",
+              "text": "自己将随友人一同远行"
+            },
+            {
+              "key": "D",
+              "text": "感叹天涯辽阔、相见无期"
+            }
           ],
           "answer": "B",
           "analysis": "“存知己”则心相近，“若比邻”则地不远，以豪迈语写别情，是此诗高出常调处。",
@@ -64,7 +113,16 @@
           "questionId": "q-wangbo-01-2",
           "type": "judge",
           "stem": "“同是宦游人”一句使离别之情更深一层，因为两人都是漂泊为官之人。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "同病相怜则别情更重，也为后文的宽解蓄势：既然都是宦游，就不必作儿女之悲。",
           "source": "自编",
@@ -91,25 +149,69 @@
       "background": "上元二年，王勃往交趾省父，路过洪州，适逢都督阎公重修滕王阁，宴会上请他作序，即《滕王阁序》。序末附此诗，一诗一序，同为千古名作。滕王阁为唐高祖之子李元婴任洪州都督时所建。",
       "appreciation": "首联写阁与人的盛衰：高阁依旧临江，而当年佩玉鸣鸾的歌舞早已停歇。颔联写阁上朝夕之景，画栋上飘过南浦的云，珠帘里卷进西山的雨——“飞”“卷”二字使静止的建筑有了呼吸，华丽中已透出空寂。颈联由景入时：闲云潭影，日日悠悠；物换星移，已过几秋。尾联一问一叹：建阁的帝子如今何在？只有槛外长江，空自东流。诗以“空”字收束，把繁华、人物、时间一并放下，只剩江水。这与《滕王阁序》中“阁中帝子今何在”以下的感慨互为表里，是初唐人对盛衰最清醒的一次凝视。",
       "glossary": [
-        { "word": "滕王阁", "reading": "téng wáng gé", "meaning": "唐滕王李元婴建于洪州（今南昌）的楼阁" },
-        { "word": "江渚", "reading": "jiāng zhǔ", "meaning": "江中的小洲、水边" },
-        { "word": "佩玉鸣鸾", "reading": "pèi yù míng luán", "meaning": "身上佩玉、车上鸣鸾，指贵族宴游的盛况" },
-        { "word": "南浦", "reading": "nán pǔ", "meaning": "南面的水边，泛指送别之地" },
-        { "word": "帝子", "reading": "dì zǐ", "meaning": "帝王之子，此指滕王李元婴" },
-        { "word": "槛", "reading": "jiàn", "meaning": "栏杆" }
+        {
+          "word": "滕王阁",
+          "reading": "téng wáng gé",
+          "meaning": "唐滕王李元婴建于洪州（今南昌）的楼阁"
+        },
+        {
+          "word": "江渚",
+          "reading": "jiāng zhǔ",
+          "meaning": "江中的小洲、水边"
+        },
+        {
+          "word": "佩玉鸣鸾",
+          "reading": "pèi yù míng luán",
+          "meaning": "身上佩玉、车上鸣鸾，指贵族宴游的盛况"
+        },
+        {
+          "word": "南浦",
+          "reading": "nán pǔ",
+          "meaning": "南面的水边，泛指送别之地"
+        },
+        {
+          "word": "帝子",
+          "reading": "dì zǐ",
+          "meaning": "帝王之子，此指滕王李元婴"
+        },
+        {
+          "word": "槛",
+          "reading": "jiàn",
+          "meaning": "栏杆"
+        }
       ],
-      "place": { "placeName": "滕王阁（今江西南昌）", "lat": 28.68, "lon": 115.88, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "wangbo-01" },
+      "place": {
+        "placeName": "滕王阁（今江西南昌）",
+        "lat": 28.68,
+        "lon": 115.88,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "wangbo-01"
+      },
       "questions": [
         {
           "questionId": "q-wangbo-02-1",
           "type": "single",
           "stem": "“阁中帝子今何在？槛外长江空自流”抒发的是？",
           "options": [
-            { "key": "A", "text": "对滕王李元婴的怀念与颂美" },
-            { "key": "B", "text": "人事无常、盛衰有时而江山永恒的感慨" },
-            { "key": "C", "text": "对长江水势浩大的赞叹" },
-            { "key": "D", "text": "希望自己也能建阁留名" }
+            {
+              "key": "A",
+              "text": "对滕王李元婴的怀念与颂美"
+            },
+            {
+              "key": "B",
+              "text": "人事无常、盛衰有时而江山永恒的感慨"
+            },
+            {
+              "key": "C",
+              "text": "对长江水势浩大的赞叹"
+            },
+            {
+              "key": "D",
+              "text": "希望自己也能建阁留名"
+            }
           ],
           "answer": "B",
           "analysis": "一问“今何在”，一答“空自流”，人物尽去而江水长存，“空”字最见苍茫。",
@@ -121,9 +223,111 @@
           "questionId": "q-wangbo-02-2",
           "type": "judge",
           "stem": "“画栋朝飞南浦云，珠帘暮卷西山雨”以“飞”“卷”二字写云雨往来，使楼阁有了动感。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "云从画栋间飞过，雨自珠帘外卷来，静物因两个动词而活，也暗示阁中人事已空。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "wangbo-03",
+      "title": "山中",
+      "author": "王勃",
+      "year": 669,
+      "yearLabel": "约总章二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "长江悲已滞，万里念将归。",
+        "况属高风晚，山山黄叶飞。"
+      ],
+      "background": "王勃客游蜀中时作。写久客思归之情，以长江、秋风、黄叶层层加重。",
+      "appreciation": "首句写江：长江东去不息，而我滞留已久，故觉江水也为我悲。“悲已滞”三字，把江写成了同病之物。次句点出原因：万里之外，念着归去。后两句以景加浓：“况属高风晚，山山黄叶飞。”—— 何况正当秋风晚起，满山黄叶纷飞。一“况”字是递进，一“山山”是叠加，愁绪便从江上扩到满山。二十字，前二句写情，后二句写景，景又助情，是最简省的写法。",
+      "glossary": [
+        {
+          "word": "滞",
+          "reading": "zhì",
+          "meaning": "停留不进"
+        },
+        {
+          "word": "况属",
+          "reading": "kuàng zhǔ",
+          "meaning": "何况正当"
+        },
+        {
+          "word": "高风",
+          "reading": "gāo fēng",
+          "meaning": "秋风"
+        }
+      ],
+      "place": {
+        "placeName": "成都（今四川成都）",
+        "lat": 30.66,
+        "lon": 104.06,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "wangbo-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangbo-03-1",
+          "type": "single",
+          "stem": "“长江悲已滞”中“悲”“滞”二字的用法是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写长江水势缓慢"
+            },
+            {
+              "key": "B",
+              "text": "以己之情加于江水，物我同悲，见久客之苦"
+            },
+            {
+              "key": "C",
+              "text": "说明江中有礁石"
+            },
+            {
+              "key": "D",
+              "text": "写诗人身体不适"
+            }
+          ],
+          "answer": "B",
+          "analysis": "移情于物，故江亦为我悲；滞者实是人，非江。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangbo-03-2",
+          "type": "judge",
+          "stem": "“况属高风晚，山山黄叶飞”以“况”字递进，以“山山”叠加，加重愁绪。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "虚字与叠字并用，二十字而有层层压下的力量。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

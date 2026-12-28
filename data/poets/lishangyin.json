@@ -13,7 +13,12 @@
     "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -34,27 +39,79 @@
       "background": "此诗为李商隐名作，作年与命意历来众说纷纭：有说是悼亡，有说是自伤身世，有说是编集自序。诗中四句各出一典，不着实事，只以意象相生，故千百年来解人无数而确解难得。",
       "appreciation": "首联由锦瑟起兴：瑟本二十五弦，此说“无端五十弦”，一开口便有怨意；一弦一柱都在追想华年，于是乐器成了岁月的账簿。中间四句连用四典，如四幅画并置：庄周梦蝶，是梦与真的难分；望帝化鹃，是怨与春的不绝；沧海月明，珠有泪，是美与悲的相生；蓝田日暖，玉生烟，是美到不可把握的朦胧。四句之间没有逻辑，只有情绪的共振，这正是李商隐的独门手法。尾联收得极冷静：这样的情，本可以等到日后追忆，只是当时就已经惘然了——连“当时”都没弄明白，何况今日。诗的妙处正在不给出答案：它把一个人无法命名的怅惘，写成了人人可代入的形状。",
       "glossary": [
-        { "word": "锦瑟", "reading": "jǐn sè", "meaning": "装饰华美的瑟，古拨弦乐器" },
-        { "word": "无端", "reading": "wú duān", "meaning": "没来由、平白无故" },
-        { "word": "柱", "reading": "zhù", "meaning": "瑟上系弦的小柱" },
-        { "word": "庄生晓梦", "reading": "zhuāng shēng xiǎo mèng", "meaning": "庄周梦为蝴蝶，醒后不知是庄周梦蝶还是蝶梦庄周" },
-        { "word": "望帝", "reading": "wàng dì", "meaning": "蜀王杜宇，死后魂化杜鹃，啼血悲鸣" },
-        { "word": "珠有泪", "reading": "zhū yǒu lèi", "meaning": "传说南海鲛人泣泪成珠" },
-        { "word": "蓝田", "reading": "lán tián", "meaning": "山名，在今陕西蓝田，以产美玉著名" },
-        { "word": "惘然", "reading": "wǎng rán", "meaning": "失意、迷惘、若有所失的样子" }
+        {
+          "word": "锦瑟",
+          "reading": "jǐn sè",
+          "meaning": "装饰华美的瑟，古拨弦乐器"
+        },
+        {
+          "word": "无端",
+          "reading": "wú duān",
+          "meaning": "没来由、平白无故"
+        },
+        {
+          "word": "柱",
+          "reading": "zhù",
+          "meaning": "瑟上系弦的小柱"
+        },
+        {
+          "word": "庄生晓梦",
+          "reading": "zhuāng shēng xiǎo mèng",
+          "meaning": "庄周梦为蝴蝶，醒后不知是庄周梦蝶还是蝶梦庄周"
+        },
+        {
+          "word": "望帝",
+          "reading": "wàng dì",
+          "meaning": "蜀王杜宇，死后魂化杜鹃，啼血悲鸣"
+        },
+        {
+          "word": "珠有泪",
+          "reading": "zhū yǒu lèi",
+          "meaning": "传说南海鲛人泣泪成珠"
+        },
+        {
+          "word": "蓝田",
+          "reading": "lán tián",
+          "meaning": "山名，在今陕西蓝田，以产美玉著名"
+        },
+        {
+          "word": "惘然",
+          "reading": "wǎng rán",
+          "meaning": "失意、迷惘、若有所失的样子"
+        }
       ],
-      "place": { "placeName": "长安（今陕西西安）", "lat": 34.27, "lon": 108.95, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-lishangyin-01-1",
           "type": "single",
           "stem": "“沧海月明珠有泪，蓝田日暖玉生烟”两句在诗中的作用是？",
           "options": [
-            { "key": "A", "text": "实写自己游历沧海、蓝田的见闻" },
-            { "key": "B", "text": "以两个美丽而朦胧的意象，写可望而不可即的怅惘" },
-            { "key": "C", "text": "交代诗人的籍贯与家世" },
-            { "key": "D", "text": "说明珠玉之贵，暗讽世人重利" }
+            {
+              "key": "A",
+              "text": "实写自己游历沧海、蓝田的见闻"
+            },
+            {
+              "key": "B",
+              "text": "以两个美丽而朦胧的意象，写可望而不可即的怅惘"
+            },
+            {
+              "key": "C",
+              "text": "交代诗人的籍贯与家世"
+            },
+            {
+              "key": "D",
+              "text": "说明珠玉之贵，暗讽世人重利"
+            }
           ],
           "answer": "B",
           "analysis": "鲛泪成珠、玉暖生烟，皆是美而不可把握之象，与全诗迷离的情调相合。",
@@ -66,7 +123,16 @@
           "questionId": "q-lishangyin-01-2",
           "type": "judge",
           "stem": "“此情可待成追忆，只是当时已惘然”意为这份情感在当时就已迷惘难明，不必等到追忆时才觉怅然。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "“只是”作“就是”解，意谓当时已然惘然；今昔两层怅惘叠合，愈见其深。",
           "source": "改编",
@@ -91,25 +157,69 @@
       "background": "李商隐滞留巴蜀，妻子（一说友人）来信问归期，他于夜雨中作答。诗中“巴山夜雨”两见，一实一虚，是全诗的结构机关。",
       "appreciation": "第一句直答来信：你问归期，我还没有归期。七个字里两个“期”，一个是你问的，一个是我答不出的，往复之间已见窘迫。第二句不接着说，只说巴山夜雨涨满了秋池——涨的是池水，也是心事。后两句忽然跳到未来：什么时候能一起在西窗下剪烛，那时再回头说今晚巴山夜雨的情景。“何当”是设想，“却话”是回望，时间被折了一下：此刻的苦，成了将来灯下的谈资。这一折，把孤独写得温柔，也把希望写得渺茫。四句诗中“巴山夜雨”重复出现，一在眼前，一在想象中的将来，是唐诗里最精巧的一处回环。",
       "glossary": [
-        { "word": "寄北", "reading": "jì běi", "meaning": "寄给北方的人（长安在巴蜀之北）" },
-        { "word": "巴山", "reading": "bā shān", "meaning": "泛指巴蜀一带的山" },
-        { "word": "秋池", "reading": "qiū chí", "meaning": "秋日的池塘" },
-        { "word": "何当", "reading": "hé dāng", "meaning": "何时能够" },
-        { "word": "共剪西窗烛", "reading": "gòng jiǎn xī chuāng zhú", "meaning": "同在西窗下剪烛夜谈，形容亲密长谈" },
-        { "word": "却话", "reading": "què huà", "meaning": "回过头来说、再说起" }
+        {
+          "word": "寄北",
+          "reading": "jì běi",
+          "meaning": "寄给北方的人（长安在巴蜀之北）"
+        },
+        {
+          "word": "巴山",
+          "reading": "bā shān",
+          "meaning": "泛指巴蜀一带的山"
+        },
+        {
+          "word": "秋池",
+          "reading": "qiū chí",
+          "meaning": "秋日的池塘"
+        },
+        {
+          "word": "何当",
+          "reading": "hé dāng",
+          "meaning": "何时能够"
+        },
+        {
+          "word": "共剪西窗烛",
+          "reading": "gòng jiǎn xī chuāng zhú",
+          "meaning": "同在西窗下剪烛夜谈，形容亲密长谈"
+        },
+        {
+          "word": "却话",
+          "reading": "què huà",
+          "meaning": "回过头来说、再说起"
+        }
       ],
-      "place": { "placeName": "巴山（今四川东北部）", "lat": 31.87, "lon": 106.75, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "lishangyin-01" },
+      "place": {
+        "placeName": "巴山（今四川东北部）",
+        "lat": 31.87,
+        "lon": 106.75,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "lishangyin-01"
+      },
       "questions": [
         {
           "questionId": "q-lishangyin-02-1",
           "type": "single",
           "stem": "“巴山夜雨”在诗中两次出现，其作用是？",
           "options": [
-            { "key": "A", "text": "重复以凑足音节" },
-            { "key": "B", "text": "一写眼前实景，一写想象中重逢时的追述，形成回环" },
-            { "key": "C", "text": "强调当地多雨的气候" },
-            { "key": "D", "text": "分别指两个不同的地方" }
+            {
+              "key": "A",
+              "text": "重复以凑足音节"
+            },
+            {
+              "key": "B",
+              "text": "一写眼前实景，一写想象中重逢时的追述，形成回环"
+            },
+            {
+              "key": "C",
+              "text": "强调当地多雨的气候"
+            },
+            {
+              "key": "D",
+              "text": "分别指两个不同的地方"
+            }
           ],
           "answer": "B",
           "analysis": "前一处是此刻的孤寂，后一处是将来灯下的谈资；同一景语两用，时间被折叠，情味倍增。",
@@ -121,9 +231,123 @@
           "questionId": "q-lishangyin-02-2",
           "type": "judge",
           "stem": "“何当共剪西窗烛”是实写眼前与亲人团聚的情景。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "F",
           "analysis": "“何当”意为“何时能够”，全句是设想未来的虚拟之景，非眼前实况。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "lishangyin-03",
+      "title": "无题（相见时难别亦难）",
+      "author": "李商隐",
+      "year": 851,
+      "yearLabel": "约大中五年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "相见时难别亦难，东风无力百花残。",
+        "春蚕到死丝方尽，蜡炬成灰泪始干。",
+        "晓镜但愁云鬓改，夜吟应觉月光寒。",
+        "蓬山此去无多路，青鸟殷勤为探看。"
+      ],
+      "background": "李商隐《无题》中最著名的一首，写离别相思之苦。本事一说为爱情，一说寓身世与求荐，历来众说纷纭。",
+      "appreciation": "首句两个“难”字：相见难，别也难 —— 一进一退，都是难。次句以景衬情：东风无力，百花凋残，春已将尽。颔联是千古名句：“春蚕到死丝方尽，蜡炬成灰泪始干。”蚕丝尽而死，烛泪干而灰 —— 以物之耗尽写情之不已，“丝”又谐“思”，一语双关。颈联设想对方：晨起对镜只愁鬓发变白，夜里吟诗应觉月光凄寒 —— 从对面写来，情更曲折。尾联寄一线希望：蓬山不远，青鸟殷勤，替我探看。绝望之中留一痴望。",
+      "glossary": [
+        {
+          "word": "丝",
+          "reading": "sī",
+          "meaning": "蚕丝，谐音“思”"
+        },
+        {
+          "word": "蜡炬",
+          "reading": "là jù",
+          "meaning": "蜡烛"
+        },
+        {
+          "word": "云鬓",
+          "reading": "yún bìn",
+          "meaning": "女子浓密的鬓发"
+        },
+        {
+          "word": "蓬山",
+          "reading": "péng shān",
+          "meaning": "蓬莱仙山，喻所思之人所居"
+        },
+        {
+          "word": "青鸟",
+          "reading": "qīng niǎo",
+          "meaning": "神话中西王母的信使"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "lishangyin-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-lishangyin-03-1",
+          "type": "single",
+          "stem": "“春蚕到死丝方尽，蜡炬成灰泪始干”的表达特点是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "直说思念不止，不用比喻"
+            },
+            {
+              "key": "B",
+              "text": "以蚕丝、烛泪两个物象写至死不已之情，“丝”兼谐“思”"
+            },
+            {
+              "key": "C",
+              "text": "描写养蚕与点烛的生活"
+            },
+            {
+              "key": "D",
+              "text": "以夸张写时间之长"
+            }
+          ],
+          "answer": "B",
+          "analysis": "物尽而情不尽，双关而意更深，故为千古名句。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-lishangyin-03-2",
+          "type": "judge",
+          "stem": "“晓镜但愁云鬓改，夜吟应觉月光寒”从对方着笔，设想其晨夜情状。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "由己之思转写彼之愁，是所谓“对面着笔”，情更深曲。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

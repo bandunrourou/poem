@@ -13,7 +13,12 @@
     "sourceNote": "原文据《吴越春秋》《尚书大传》等所载（公版）；背景与讲解为编者整理；因属追记传说，年代与地点皆标为约略。"
   },
   "eraMap": {
-    "shanggu": { "name": "上古", "yearStart": -2070, "yearEnd": -1600, "mapPeriod": "shanggu" }
+    "shanggu": {
+      "name": "上古",
+      "yearStart": -2070,
+      "yearEnd": -1600,
+      "mapPeriod": "shanggu"
+    }
   },
   "acts": [
     {
@@ -32,22 +37,54 @@
       "background": "此歌见《吴越春秋》，记善射者陈音答越王问，谓为“古之孝子”所作之歌。八字四句，写砍竹制弓、弹射土丸以逐猎物，是现存最简古的猎歌之一。",
       "appreciation": "全篇只八个动词性的短句：断、续、飞、逐，四道工序一气呵成，无一句形容而动作宛然。二言体的节拍短促急劲，恰如狩猎时的紧张，故被视为中国诗歌的原始形态。",
       "glossary": [
-        { "word": "续竹", "reading": "xù zhú", "meaning": "把断竹接续起来制成弹弓" },
-        { "word": "飞土", "reading": "fēi tǔ", "meaning": "弹出土制的弹丸" },
-        { "word": "宍", "reading": "ròu", "meaning": "古“肉”字，指猎物" }
+        {
+          "word": "续竹",
+          "reading": "xù zhú",
+          "meaning": "把断竹接续起来制成弹弓"
+        },
+        {
+          "word": "飞土",
+          "reading": "fēi tǔ",
+          "meaning": "弹出土制的弹丸"
+        },
+        {
+          "word": "宍",
+          "reading": "ròu",
+          "meaning": "古“肉”字，指猎物"
+        }
       ],
-      "place": { "placeName": "中原（传说之地）", "lat": 34.6, "lon": 113.4, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "中原（传说之地）",
+        "lat": 34.6,
+        "lon": 113.4,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-shangguyao-01-1",
           "type": "single",
           "stem": "《弹歌》八字四句，主要写了什么过程？",
           "options": [
-            { "key": "A", "text": "砍竹制弓、弹丸逐猎" },
-            { "key": "B", "text": "春耕播种" },
-            { "key": "C", "text": "祭祀天地" },
-            { "key": "D", "text": "筑屋而居" }
+            {
+              "key": "A",
+              "text": "砍竹制弓、弹丸逐猎"
+            },
+            {
+              "key": "B",
+              "text": "春耕播种"
+            },
+            {
+              "key": "C",
+              "text": "祭祀天地"
+            },
+            {
+              "key": "D",
+              "text": "筑屋而居"
+            }
           ],
           "answer": "A",
           "analysis": "“断竹、续竹”是制弹弓，“飞土、逐宍”是弹射猎物，四句写完整的狩猎过程。",
@@ -59,7 +96,16 @@
           "questionId": "q-shangguyao-01-2",
           "type": "judge",
           "stem": "《弹歌》以二言为主，句式短促，被视为中国最早的诗歌之一。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "全篇八字、两字一顿，节奏急劲如狩猎，历来被视为汉语诗歌的原始形态。",
           "source": "自编",
@@ -85,22 +131,54 @@
       "background": "据《帝王世纪》等所载，尧时有老人击壤于道，观者叹帝之德，老人作此歌以对。所谓“击壤”，是古代一种抛击木块的游戏。",
       "appreciation": "前四句以“日出”“日入”“凿井”“耕田”四个日常动作，写先民自耕自食、与时消息的生活；末句“帝力于我何有哉”一语陡转，把安居乐业的自足写成对权力的淡然，是中国诗歌中最早的隐逸之音。",
       "glossary": [
-        { "word": "击壤", "reading": "jī rǎng", "meaning": "古代抛击木块的游戏" },
-        { "word": "作", "reading": "zuò", "meaning": "起身劳作" },
-        { "word": "帝力", "reading": "dì lì", "meaning": "帝王的力量、政令" }
+        {
+          "word": "击壤",
+          "reading": "jī rǎng",
+          "meaning": "古代抛击木块的游戏"
+        },
+        {
+          "word": "作",
+          "reading": "zuò",
+          "meaning": "起身劳作"
+        },
+        {
+          "word": "帝力",
+          "reading": "dì lì",
+          "meaning": "帝王的力量、政令"
+        }
       ],
-      "place": { "placeName": "平阳（临汾）", "lat": 36.09, "lon": 111.52, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "shangguyao-01" },
+      "place": {
+        "placeName": "平阳（临汾）",
+        "lat": 36.09,
+        "lon": 111.52,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "shangguyao-01"
+      },
       "questions": [
         {
           "questionId": "q-shangguyao-02-1",
           "type": "single",
           "stem": "“帝力于我何有哉”表达了怎样的态度？",
           "options": [
-            { "key": "A", "text": "对帝王的怨愤" },
-            { "key": "B", "text": "自耕自食、不仰赖权力的自足" },
-            { "key": "C", "text": "对帝德的颂扬" },
-            { "key": "D", "text": "对耕作辛苦的抱怨" }
+            {
+              "key": "A",
+              "text": "对帝王的怨愤"
+            },
+            {
+              "key": "B",
+              "text": "自耕自食、不仰赖权力的自足"
+            },
+            {
+              "key": "C",
+              "text": "对帝德的颂扬"
+            },
+            {
+              "key": "D",
+              "text": "对耕作辛苦的抱怨"
+            }
           ],
           "answer": "B",
           "analysis": "前四句已写足自给自足的生活，末句以反问作结，正见不与权力相干的自在。",
@@ -112,7 +190,16 @@
           "questionId": "q-shangguyao-02-2",
           "type": "judge",
           "stem": "《击壤歌》写先民日出而作、自耕自食的生活。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "全篇四句皆写日常劳作与饮食，末以“帝力于我何有哉”点出安居自足之意。",
           "source": "自编",
@@ -137,23 +224,59 @@
       "background": "此歌见《尚书大传》，相传舜将禅位于禹，与群臣相和而歌。“卿云”即庆云，古人以为祥瑞之气。民国初年曾采此句意制为国歌。",
       "appreciation": "四句两韵，先写卿云灿烂、纠缦盘旋之状，再以日月的光华喻德政相继，“旦复旦兮”两字重叠，把一日复一日的恒久光明唱出，气象雍容，是上古歌谣中最具仪式感的一首。",
       "glossary": [
-        { "word": "卿云", "reading": "qīng yún", "meaning": "即庆云，古人以为祥瑞" },
-        { "word": "烂", "reading": "làn", "meaning": "光明灿烂" },
-        { "word": "纠缦缦", "reading": "jiū màn màn", "meaning": "萦回缭绕的样子" },
-        { "word": "旦复旦", "reading": "dàn fù dàn", "meaning": "一天又一天，光明相继不绝" }
+        {
+          "word": "卿云",
+          "reading": "qīng yún",
+          "meaning": "即庆云，古人以为祥瑞"
+        },
+        {
+          "word": "烂",
+          "reading": "làn",
+          "meaning": "光明灿烂"
+        },
+        {
+          "word": "纠缦缦",
+          "reading": "jiū màn màn",
+          "meaning": "萦回缭绕的样子"
+        },
+        {
+          "word": "旦复旦",
+          "reading": "dàn fù dàn",
+          "meaning": "一天又一天，光明相继不绝"
+        }
       ],
-      "place": { "placeName": "蒲坂（永济）", "lat": 34.87, "lon": 110.45, "approx": true },
-      "trajectory": { "order": 3, "prevActId": "shangguyao-02" },
+      "place": {
+        "placeName": "蒲坂（永济）",
+        "lat": 34.87,
+        "lon": 110.45,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "shangguyao-02"
+      },
       "questions": [
         {
           "questionId": "q-shangguyao-03-1",
           "type": "single",
           "stem": "“日月光华，旦复旦兮”的寓意是？",
           "options": [
-            { "key": "A", "text": "昼夜交替的自然规律" },
-            { "key": "B", "text": "光明相继、德政不绝" },
-            { "key": "C", "text": "对日食月食的恐惧" },
-            { "key": "D", "text": "劝人珍惜时光" }
+            {
+              "key": "A",
+              "text": "昼夜交替的自然规律"
+            },
+            {
+              "key": "B",
+              "text": "光明相继、德政不绝"
+            },
+            {
+              "key": "C",
+              "text": "对日食月食的恐惧"
+            },
+            {
+              "key": "D",
+              "text": "劝人珍惜时光"
+            }
           ],
           "answer": "B",
           "analysis": "以日月之光日日相续，喻舜禹禅让、德政承续不断，是上古歌谣中典型的颂体比喻。",
@@ -165,9 +288,214 @@
           "questionId": "q-shangguyao-03-2",
           "type": "judge",
           "stem": "《卿云歌》相传作于舜禅位于禹之时。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "《尚书大传》载舜将禅禹，与群臣相和而歌卿云，故后世多系于此一时事。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "shangguyao-04",
+      "title": "康衢谣",
+      "author": "上古歌谣",
+      "year": -2200,
+      "yearLabel": "相传尧时",
+      "era": "shanggu",
+      "mapPeriod": "shanggu",
+      "poemText": [
+        "立我烝民，莫匪尔极。",
+        "不识不知，顺帝之则。"
+      ],
+      "background": "相传尧治天下五十年，微服游于康衢，闻儿童唱此谣。见《列子·仲尼》。是上古歌谣中最简的古朴之作。",
+      "appreciation": "四句十六字，全是颂语而无一句虚辞。“立我烝民，莫匪尔极”—— 使我众民得以安立，无不是靠你的准则。“不识不知，顺帝之则”—— 百姓不识不知，自然顺从上天的法则。前两句归功于上，后两句归之于自然：不是百姓聪明，而是风俗淳厚到不必聪明。以极简之语写极盛之世，正是上古歌谣的气象。",
+      "glossary": [
+        {
+          "word": "烝民",
+          "reading": "zhēng mín",
+          "meaning": "众民、百姓"
+        },
+        {
+          "word": "莫匪",
+          "reading": "mò fěi",
+          "meaning": "无不是"
+        },
+        {
+          "word": "尔极",
+          "reading": "ěr jí",
+          "meaning": "你的准则、中正之道"
+        },
+        {
+          "word": "帝则",
+          "reading": "dì zé",
+          "meaning": "上天的法则"
+        }
+      ],
+      "place": {
+        "placeName": "平阳（今山西临汾）",
+        "lat": 36.08,
+        "lon": 111.5,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "shangguyao-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-shangguyao-04-1",
+          "type": "single",
+          "stem": "“不识不知，顺帝之则”所赞美的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "百姓愚昧无知"
+            },
+            {
+              "key": "B",
+              "text": "风俗淳厚，百姓自然而然合于天道"
+            },
+            {
+              "key": "C",
+              "text": "百姓不识字"
+            },
+            {
+              "key": "D",
+              "text": "上天降下灾祸"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“不识不知”是赞辞，谓无须智巧而自合于则。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shangguyao-04-2",
+          "type": "judge",
+          "stem": "此谣以四言十六字写成，句句为颂而无铺陈。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "极简之体，正合上古歌谣古朴之风。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "shangguyao-05",
+      "title": "南风歌",
+      "author": "上古歌谣",
+      "year": -2200,
+      "yearLabel": "相传舜时",
+      "era": "shanggu",
+      "mapPeriod": "shanggu",
+      "poemText": [
+        "南风之薰兮，可以解吾民之愠兮。",
+        "南风之时兮，可以阜吾民之财兮。"
+      ],
+      "background": "相传舜弹五弦琴，歌《南风》，见《孔子家语》《史记》。写南风应时而来，可解民之怨、增民之财，是上古圣王恤民之歌。",
+      "appreciation": "两句各是一因一果，句法完全对称。前句：南风温润（薰），可以解我百姓的怨怒（愠）。后句：南风应时（时），可以增多我百姓的财货（阜）。风本自然之物，而一“解”一“阜”，把它写成了德政的化身。两个“兮”字前后呼应，语气舒缓，正是上古歌谣的节律。二十八字，只有风与民，而圣王之心已见。",
+      "glossary": [
+        {
+          "word": "薰",
+          "reading": "xūn",
+          "meaning": "温和、和暖"
+        },
+        {
+          "word": "愠",
+          "reading": "yùn",
+          "meaning": "怨怒"
+        },
+        {
+          "word": "时",
+          "reading": "shí",
+          "meaning": "合乎时令"
+        },
+        {
+          "word": "阜",
+          "reading": "fù",
+          "meaning": "增多、丰盛"
+        }
+      ],
+      "place": {
+        "placeName": "蒲坂（今山西永济）",
+        "lat": 34.85,
+        "lon": 110.32,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "shangguyao-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-shangguyao-05-1",
+          "type": "single",
+          "stem": "“可以解吾民之愠”“可以阜吾民之财”两句的共同点是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "都以南风为因，以民生为果，见恤民之心"
+            },
+            {
+              "key": "B",
+              "text": "都描写南风的具体形态"
+            },
+            {
+              "key": "C",
+              "text": "都写天气变化"
+            },
+            {
+              "key": "D",
+              "text": "都在议论政事得失"
+            }
+          ],
+          "answer": "A",
+          "analysis": "风之德化为民之福，故曰圣王之歌。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shangguyao-05-2",
+          "type": "judge",
+          "stem": "“南风之薰兮”“南风之时兮”中的“薰”“时”皆写南风之善。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "薰言其温，时言其应节，二者皆善，故能利民。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

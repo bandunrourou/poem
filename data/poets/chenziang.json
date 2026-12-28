@@ -13,7 +13,12 @@
     "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -32,24 +37,64 @@
       "background": "万岁通天元年，契丹反叛，武后遣武攸宜率军征讨，陈子昂随军参谋。他屡献奇计不被采纳，反被降为军曹，郁郁不得志，登蓟北楼（即幽州台，燕昭王招贤故址）而作此歌。",
       "appreciation": "全诗只四句，二十二个字，却写出了中国诗歌里最辽阔的一次孤独。“前不见古人”是向过去望——燕昭王那样礼贤下士的君主已不可见；“后不见来者”是向未来望——后来能识才的人也无从等待。两句把时间的两端都封死，人便被悬在无边的“此刻”。“念天地之悠悠”再推开空间，天地的广大与个人的渺小相对；“独怆然而涕下”，一个“独”字落下，所有的辽阔都压在这个人身上。它不是哀怨，而是一种极清醒的悲怆：有才而不遇，有志而无路。前无古人、后无来者的句式，也成了后世表达孤独的经典语法。",
       "glossary": [
-        { "word": "幽州台", "reading": "yōu zhōu tái", "meaning": "即蓟北楼，在今北京一带，燕昭王为招贤所筑" },
-        { "word": "古人", "reading": "gǔ rén", "meaning": "指燕昭王一类礼贤下士的古代君主" },
-        { "word": "来者", "reading": "lái zhě", "meaning": "后世能识才用才的人" },
-        { "word": "悠悠", "reading": "yōu yōu", "meaning": "辽阔无尽的样子" },
-        { "word": "怆然", "reading": "chuàng rán", "meaning": "悲伤的样子" }
+        {
+          "word": "幽州台",
+          "reading": "yōu zhōu tái",
+          "meaning": "即蓟北楼，在今北京一带，燕昭王为招贤所筑"
+        },
+        {
+          "word": "古人",
+          "reading": "gǔ rén",
+          "meaning": "指燕昭王一类礼贤下士的古代君主"
+        },
+        {
+          "word": "来者",
+          "reading": "lái zhě",
+          "meaning": "后世能识才用才的人"
+        },
+        {
+          "word": "悠悠",
+          "reading": "yōu yōu",
+          "meaning": "辽阔无尽的样子"
+        },
+        {
+          "word": "怆然",
+          "reading": "chuàng rán",
+          "meaning": "悲伤的样子"
+        }
       ],
-      "place": { "placeName": "幽州台（今北京）", "lat": 39.9, "lon": 116.4, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "幽州台（今北京）",
+        "lat": 39.9,
+        "lon": 116.4,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-chenziang-01-1",
           "type": "single",
           "stem": "“前不见古人，后不见来者”中的“古人”“来者”指的是？",
           "options": [
-            { "key": "A", "text": "所有已死与未生的人" },
-            { "key": "B", "text": "古代与后世能礼贤下士、识才用才的君主" },
-            { "key": "C", "text": "与自己同游幽州台的友人" },
-            { "key": "D", "text": "燕昭王与武攸宜" }
+            {
+              "key": "A",
+              "text": "所有已死与未生的人"
+            },
+            {
+              "key": "B",
+              "text": "古代与后世能礼贤下士、识才用才的君主"
+            },
+            {
+              "key": "C",
+              "text": "与自己同游幽州台的友人"
+            },
+            {
+              "key": "D",
+              "text": "燕昭王与武攸宜"
+            }
           ],
           "answer": "B",
           "analysis": "幽州台为燕昭王招贤故址，诗人所不见者正是昭王式的明主，此为全诗悲慨的根由。",
@@ -61,7 +106,16 @@
           "questionId": "q-chenziang-01-2",
           "type": "judge",
           "stem": "此诗不写具体景物，而全以时间与空间的巨大空白来抒写怀才不遇的孤独。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "全篇无一句写景，只有“前”“后”“天地”构成的时空框架与一个“独”字，苍茫之感由此而生。",
           "source": "自编",
@@ -88,25 +142,69 @@
       "background": "《感遇》是陈子昂的组诗，共三十八首，多托物寄慨。此首以香草兰若自比：生于空林，色冠群芳，而秋风一起，终于摇落无成——正是才高而不遇的写照。",
       "appreciation": "前四句写兰若之盛：生在春夏，枝叶芊蔚青青；独处空林而色压众芳；“朱蕤冒紫茎”，红花从紫茎上挺出，一“冒”字见其精神。这四句愈写其美，愈显其孤——“幽独”二字已埋下伏笔。后四句忽然转景：白日渐晚，秋风渐起，岁华摇落，芳意无成。前面越是鲜妍，后面越是萧索，两截之间的落差就是全诗的力道。诗人不直说怀才不遇，只说一朵花开在无人的林子里，开得再好，也等不到人来。以香草写君子，是《楚辞》以来的老手法，而陈子昂用它写出了初唐士人特有的沉痛。",
       "glossary": [
-        { "word": "兰若", "reading": "lán ruò", "meaning": "兰草与杜若，皆香草" },
-        { "word": "芊蔚", "reading": "qiān wèi", "meaning": "草木茂盛的样子" },
-        { "word": "朱蕤", "reading": "zhū ruí", "meaning": "红色的花。蕤，下垂的花" },
-        { "word": "冒", "reading": "mào", "meaning": "向上挺出、覆盖" },
-        { "word": "岁华", "reading": "suì huá", "meaning": "一年的光景，此指花草的芳华" },
-        { "word": "芳意", "reading": "fāng yì", "meaning": "芬芳之美，喻人的才志" }
+        {
+          "word": "兰若",
+          "reading": "lán ruò",
+          "meaning": "兰草与杜若，皆香草"
+        },
+        {
+          "word": "芊蔚",
+          "reading": "qiān wèi",
+          "meaning": "草木茂盛的样子"
+        },
+        {
+          "word": "朱蕤",
+          "reading": "zhū ruí",
+          "meaning": "红色的花。蕤，下垂的花"
+        },
+        {
+          "word": "冒",
+          "reading": "mào",
+          "meaning": "向上挺出、覆盖"
+        },
+        {
+          "word": "岁华",
+          "reading": "suì huá",
+          "meaning": "一年的光景，此指花草的芳华"
+        },
+        {
+          "word": "芳意",
+          "reading": "fāng yì",
+          "meaning": "芬芳之美，喻人的才志"
+        }
       ],
-      "place": { "placeName": "梓州射洪（今四川射洪）", "lat": 30.87, "lon": 105.39, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "chenziang-01" },
+      "place": {
+        "placeName": "梓州射洪（今四川射洪）",
+        "lat": 30.87,
+        "lon": 105.39,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "chenziang-01"
+      },
       "questions": [
         {
           "questionId": "q-chenziang-02-1",
           "type": "single",
           "stem": "“岁华尽摇落，芳意竟何成”寄托的是？",
           "options": [
-            { "key": "A", "text": "对秋天草木凋零的惋惜" },
-            { "key": "B", "text": "才志虽美而终无所成，怀才不遇的悲慨" },
-            { "key": "C", "text": "劝人及时采撷香草" },
-            { "key": "D", "text": "感叹时光流逝，应及时行乐" }
+            {
+              "key": "A",
+              "text": "对秋天草木凋零的惋惜"
+            },
+            {
+              "key": "B",
+              "text": "才志虽美而终无所成，怀才不遇的悲慨"
+            },
+            {
+              "key": "C",
+              "text": "劝人及时采撷香草"
+            },
+            {
+              "key": "D",
+              "text": "感叹时光流逝，应及时行乐"
+            }
           ],
           "answer": "B",
           "analysis": "兰若即诗人自况，芳意无成即才志不展，托物言志，怨而不露。",
@@ -118,9 +216,118 @@
           "questionId": "q-chenziang-02-2",
           "type": "judge",
           "stem": "诗中先极写兰若之美，再写秋风摇落，前后对比正是为了突出“幽独”之悲。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "愈美愈孤，愈盛愈衰；前半的鲜妍全为后半的零落蓄势。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "chenziang-03",
+      "title": "送东莱王学士无竞",
+      "author": "陈子昂",
+      "year": 684,
+      "yearLabel": "约光宅元年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "宝剑千金买，平生未许人。",
+        "怀君万里别，持赠结交亲。",
+        "孤松宜晚岁，众木爱芳春。",
+        "已矣将何道，无令白发新。"
+      ],
+      "background": "陈子昂送友人王无竞远赴东莱之作。以宝剑相赠，兼寓劝勉。陈子昂诗以气骨著称，此篇可见其重然诺的性情。",
+      "appreciation": "前四句以剑起兴：千金买来的宝剑，平生不曾许人；如今念你万里远别，才持赠与你，结为交亲。剑是信物，也是志节 —— 平生未许人，可见其重。后四句转出议论兼劝勉：“孤松宜晚岁，众木爱芳春。”孤松经冬不凋，宜于晚岁；众木争荣，只爱芳春。这一比对极见风骨：愿你作孤松，不作众木。末二句一叹：罢了，还有什么可说，只愿你别让白发新添。语淡而情长。",
+      "glossary": [
+        {
+          "word": "许人",
+          "reading": "xǔ rén",
+          "meaning": "许给别人、赠予他人"
+        },
+        {
+          "word": "结交亲",
+          "reading": "jié jiāo qīn",
+          "meaning": "结为亲密的朋友"
+        },
+        {
+          "word": "晚岁",
+          "reading": "wǎn suì",
+          "meaning": "岁末寒冬，亦喻晚年"
+        },
+        {
+          "word": "已矣",
+          "reading": "yǐ yǐ",
+          "meaning": "罢了"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "chenziang-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-chenziang-03-1",
+          "type": "single",
+          "stem": "“孤松宜晚岁，众木爱芳春”的用意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "比较松树与其他树木的生长习性"
+            },
+            {
+              "key": "B",
+              "text": "以孤松耐寒喻守节之士，劝友人自持风骨"
+            },
+            {
+              "key": "C",
+              "text": "赞美春天的景色"
+            },
+            {
+              "key": "D",
+              "text": "惋惜松树长得慢"
+            }
+          ],
+          "answer": "B",
+          "analysis": "比体而含劝勉，正是陈子昂重气骨之处。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-chenziang-03-2",
+          "type": "judge",
+          "stem": "“宝剑千金买，平生未许人”以剑之重写情之重。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "剑不轻许，今乃赠君，则情谊可知。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

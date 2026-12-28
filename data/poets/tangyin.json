@@ -13,7 +13,12 @@
     "sourceNote": "原文据《六如居士集》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
   },
   "eraMap": {
-    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
   },
   "acts": [
     {
@@ -40,23 +45,59 @@
       "background": "唐寅二十九岁中乡试第一，次年赴京会试，因科场舞弊案牵连下狱，从此绝意仕进。归吴后筑桃花庵于桃花坞，以卖画自给，作此歌自道其志。",
       "appreciation": "全篇以“桃花”二字回环复沓，六句连用桃花，音节流走如歌；中段以“车尘马足”与“酒盏花枝”对举，明写贫富之辨，实写仕隐之择；末以“五陵豪杰墓，无酒无花锄作田”作结，把功名看得比花酒更空，旷达中带一股傲气。",
       "glossary": [
-        { "word": "桃花坞", "reading": "táo huā wù", "meaning": "苏州城北地名，唐寅在此筑桃花庵" },
-        { "word": "鞠躬", "reading": "jū gōng", "meaning": "弯腰行礼，此指奔走于权贵门下" },
-        { "word": "车尘马足", "reading": "chē chén mǎ zú", "meaning": "车马扬尘，喻富贵者奔波应酬" },
-        { "word": "五陵", "reading": "wǔ líng", "meaning": "汉代五个皇帝的陵墓，代指豪门贵戚" }
+        {
+          "word": "桃花坞",
+          "reading": "táo huā wù",
+          "meaning": "苏州城北地名，唐寅在此筑桃花庵"
+        },
+        {
+          "word": "鞠躬",
+          "reading": "jū gōng",
+          "meaning": "弯腰行礼，此指奔走于权贵门下"
+        },
+        {
+          "word": "车尘马足",
+          "reading": "chē chén mǎ zú",
+          "meaning": "车马扬尘，喻富贵者奔波应酬"
+        },
+        {
+          "word": "五陵",
+          "reading": "wǔ líng",
+          "meaning": "汉代五个皇帝的陵墓，代指豪门贵戚"
+        }
       ],
-      "place": { "placeName": "苏州（桃花坞）", "lat": 31.32, "lon": 120.62, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "苏州（桃花坞）",
+        "lat": 31.32,
+        "lon": 120.62,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-tangyin-01-1",
           "type": "single",
           "stem": "“若将贫贱比车马，他得驱驰我得闲”表现了作者怎样的态度？",
           "options": [
-            { "key": "A", "text": "羡慕富贵者的权势" },
-            { "key": "B", "text": "以闲适自傲、甘于淡泊" },
-            { "key": "C", "text": "抱怨命运不公" },
-            { "key": "D", "text": "劝人及时行乐" }
+            {
+              "key": "A",
+              "text": "羡慕富贵者的权势"
+            },
+            {
+              "key": "B",
+              "text": "以闲适自傲、甘于淡泊"
+            },
+            {
+              "key": "C",
+              "text": "抱怨命运不公"
+            },
+            {
+              "key": "D",
+              "text": "劝人及时行乐"
+            }
           ],
           "answer": "B",
           "analysis": "以“驱驰”与“闲”对举，看似自嘲贫贱，实则以清闲自在傲视奔竞之徒。",
@@ -68,7 +109,16 @@
           "questionId": "q-tangyin-01-2",
           "type": "judge",
           "stem": "《桃花庵歌》作于唐寅科场失意、归隐苏州桃花坞之后。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "唐寅因科场案绝意仕进，筑桃花庵卖画为生，此歌正是他此后生活的自述。",
           "source": "自编",
@@ -93,22 +143,54 @@
       "background": "此为唐寅题画之作。画中一只白羽公鸡昂然行来，诗人就画题诗，二十八字写尽其形与神，为明清题画诗中流传最广的一首。",
       "appreciation": "前两句写形：“红冠不用裁”言其天成，“满身雪白”言其洁净，一红一白，色彩鲜明；后两句写神：“不敢轻言语”蓄势，“一叫千门万户开”陡然放开，以报晓之功写雄鸡之威，小诗而有大气。",
       "glossary": [
-        { "word": "裁", "reading": "cái", "meaning": "剪裁，此指人工修饰" },
-        { "word": "将", "reading": "jiāng", "meaning": "助词，用于动词后，无实义" },
-        { "word": "千门万户", "reading": "qiān mén wàn hù", "meaning": "形容人家众多" }
+        {
+          "word": "裁",
+          "reading": "cái",
+          "meaning": "剪裁，此指人工修饰"
+        },
+        {
+          "word": "将",
+          "reading": "jiāng",
+          "meaning": "助词，用于动词后，无实义"
+        },
+        {
+          "word": "千门万户",
+          "reading": "qiān mén wàn hù",
+          "meaning": "形容人家众多"
+        }
       ],
-      "place": { "placeName": "苏州（吴趋坊）", "lat": 31.3, "lon": 120.6, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "tangyin-01" },
+      "place": {
+        "placeName": "苏州（吴趋坊）",
+        "lat": 31.3,
+        "lon": 120.6,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "tangyin-01"
+      },
       "questions": [
         {
           "questionId": "q-tangyin-02-1",
           "type": "single",
           "stem": "“平生不敢轻言语，一叫千门万户开”主要运用了什么手法？",
           "options": [
-            { "key": "A", "text": "先抑后扬" },
-            { "key": "B", "text": "直抒胸臆" },
-            { "key": "C", "text": "借古讽今" },
-            { "key": "D", "text": "托物言志" }
+            {
+              "key": "A",
+              "text": "先抑后扬"
+            },
+            {
+              "key": "B",
+              "text": "直抒胸臆"
+            },
+            {
+              "key": "C",
+              "text": "借古讽今"
+            },
+            {
+              "key": "D",
+              "text": "托物言志"
+            }
           ],
           "answer": "A",
           "analysis": "前句写其“不敢轻言语”作抑，后句写一鸣而万户开门作扬，抑扬之间见雄鸡之威。",
@@ -120,9 +202,216 @@
           "questionId": "q-tangyin-02-2",
           "type": "judge",
           "stem": "这是一首题画诗，写画中雄鸡的形貌与报晓之能。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "诗就画上雄鸡而作，先写红冠白羽之形，再写一鸣报晓之神，是题画诗的名篇。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "tangyin-03",
+      "title": "一剪梅·雨打梨花深闭门",
+      "author": "唐寅",
+      "year": 1505,
+      "yearLabel": "约弘治十八年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "雨打梨花深闭门，孤负青春，虚负青春。",
+        "赏心乐事共谁论？花下销魂，月下销魂。",
+        "愁聚眉峰尽日颦，千点啼痕，万点啼痕。",
+        "晓看天色暮看云，行也思君，坐也思君。"
+      ],
+      "background": "唐寅所作闺怨词，写女子深闭门中思念远人的情状。全词四组叠句，是明词中格律最整、情味最苦的一首。",
+      "appreciation": "上片写境与情：雨打梨花，深闭门户；“孤负青春，虚负青春”—— 一“孤”一“虚”，同义相叠，把辜负之意说了两遍，愈说愈空。赏心乐事无人可论，故花下销魂，月下销魂。下片写形与思：愁聚眉峰，终日蹙额；千点万点，皆是啼痕。末三句最直白也最动人：“晓看天色暮看云，行也思君，坐也思君。”从早到晚，行坐皆思。全词用叠句成章，一唱三叹，把一份痴情磨得极细。",
+      "glossary": [
+        {
+          "word": "孤负",
+          "reading": "gū fù",
+          "meaning": "同“辜负”"
+        },
+        {
+          "word": "赏心乐事",
+          "reading": "shǎng xīn lè shì",
+          "meaning": "使心情愉悦的美事"
+        },
+        {
+          "word": "销魂",
+          "reading": "xiāo hún",
+          "meaning": "极度的伤感"
+        },
+        {
+          "word": "颦",
+          "reading": "pín",
+          "meaning": "皱眉"
+        }
+      ],
+      "place": {
+        "placeName": "苏州（今江苏苏州）",
+        "lat": 31.3,
+        "lon": 120.6,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "tangyin-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-tangyin-03-1",
+          "type": "single",
+          "stem": "全词多组叠句（如“孤负青春，虚负青春”），其效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "便于凑足格律，与情感无关"
+            },
+            {
+              "key": "B",
+              "text": "一唱三叹，反复咏叹，把痴情写得极细极苦"
+            },
+            {
+              "key": "C",
+              "text": "说明女子说话重复"
+            },
+            {
+              "key": "D",
+              "text": "形成欢快的节奏"
+            }
+          ],
+          "answer": "B",
+          "analysis": "叠句是本词的形式特征，也是情感层层加深的手段。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-tangyin-03-2",
+          "type": "judge",
+          "stem": "“行也思君，坐也思君”以行坐两个动作写思念之无时或已。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "行与坐尽括日常，故曰无时不思。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "tangyin-04",
+      "title": "言志",
+      "author": "唐寅",
+      "year": 1509,
+      "yearLabel": "约正德四年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "不炼金丹不坐禅，不为商贾不耕田。",
+        "闲来写就青山卖，不使人间造孽钱。"
+      ],
+      "background": "唐寅晚年卖画为生，生活困顿而自守。此诗自述其生活方式，是他一生志节的告白。",
+      "appreciation": "前两句连用四个“不”：不炼丹，不参禅，不经商，不种田 —— 一路排除，把自己的路逼到最窄处。后两句才亮出答案：闲来画青山去卖，不用人世间的造孽钱。“造孽钱”三字极重，是骂那些以不正当手段得来的钱。全诗近乎口语，四个“不”排比而下，语气斩截，一个不肯俯仰由人的落拓文人便立在了纸上。",
+      "glossary": [
+        {
+          "word": "炼金丹",
+          "reading": "liàn jīn dān",
+          "meaning": "道士烧炼丹药求长生"
+        },
+        {
+          "word": "坐禅",
+          "reading": "zuò chán",
+          "meaning": "佛家静坐修行"
+        },
+        {
+          "word": "商贾",
+          "reading": "shāng gǔ",
+          "meaning": "商人，行商为商，坐商为贾"
+        },
+        {
+          "word": "造孽钱",
+          "reading": "zào niè qián",
+          "meaning": "作恶得来的钱"
+        }
+      ],
+      "place": {
+        "placeName": "苏州（今江苏苏州）",
+        "lat": 31.3,
+        "lon": 120.6,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "tangyin-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-tangyin-04-1",
+          "type": "single",
+          "stem": "前两句连用四个“不”，其作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "说明诗人什么都不会"
+            },
+            {
+              "key": "B",
+              "text": "逐一排除世俗谋生之路，为末句的自守作势"
+            },
+            {
+              "key": "C",
+              "text": "列举各种职业的辛苦"
+            },
+            {
+              "key": "D",
+              "text": "表示诗人懒惰"
+            }
+          ],
+          "answer": "B",
+          "analysis": "四“不”排比而下，路愈逼愈窄，末句才更见孤高。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-tangyin-04-2",
+          "type": "judge",
+          "stem": "“不使人间造孽钱”以卖画所得为洁，见其自守之志。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "画为自写青山，钱为自食其力，故曰不使造孽钱。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

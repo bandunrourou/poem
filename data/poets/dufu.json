@@ -13,7 +13,12 @@
     "sourceNote": "诗原文据《杜诗详注》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -34,23 +39,59 @@
       "background": "开元二十四年（736年），二十四岁的杜甫漫游齐赵，望泰山而作此诗。此时他科场未第，却意气方盛，诗中没有一丝暮气。",
       "appreciation": "起句以问领起，“齐鲁青未了”写山色绵延无际；中二联以“钟”“割”二字写造化之奇与山势之高；结句“会当凌绝顶，一览众山小”由望岳转为登岳之志，气象宏阔，是杜诗少见的少年豪语。",
       "glossary": [
-        { "word": "岱宗", "reading": "dài zōng", "meaning": "泰山的尊称，岱为诸山之长" },
-        { "word": "阴阳", "reading": "yīn yáng", "meaning": "山北为阴、山南为阳，此指山体两面" },
-        { "word": "决眦", "reading": "jué zì", "meaning": "眼眶睁裂，形容极力远望" },
-        { "word": "会当", "reading": "huì dāng", "meaning": "终当、定要" }
+        {
+          "word": "岱宗",
+          "reading": "dài zōng",
+          "meaning": "泰山的尊称，岱为诸山之长"
+        },
+        {
+          "word": "阴阳",
+          "reading": "yīn yáng",
+          "meaning": "山北为阴、山南为阳，此指山体两面"
+        },
+        {
+          "word": "决眦",
+          "reading": "jué zì",
+          "meaning": "眼眶睁裂，形容极力远望"
+        },
+        {
+          "word": "会当",
+          "reading": "huì dāng",
+          "meaning": "终当、定要"
+        }
       ],
-      "place": { "placeName": "泰山（岱宗）", "lat": 36.25, "lon": 117.1, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "泰山（岱宗）",
+        "lat": 36.25,
+        "lon": 117.1,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-dufu-01-1",
           "type": "single",
           "stem": "“造化钟神秀，阴阳割昏晓”中“割”字的表达效果是？",
           "options": [
-            { "key": "A", "text": "写出山色的青翠" },
-            { "key": "B", "text": "写出泰山高大、遮天蔽日，两面明暗判然" },
-            { "key": "C", "text": "写出登山路径的险峻" },
-            { "key": "D", "text": "写山间云雾聚散" }
+            {
+              "key": "A",
+              "text": "写出山色的青翠"
+            },
+            {
+              "key": "B",
+              "text": "写出泰山高大、遮天蔽日，两面明暗判然"
+            },
+            {
+              "key": "C",
+              "text": "写出登山路径的险峻"
+            },
+            {
+              "key": "D",
+              "text": "写山间云雾聚散"
+            }
           ],
           "answer": "B",
           "analysis": "“割”有分割之意，言山峰高峻，将山南山北划为明暗两界，化静为动，极写泰山之高。",
@@ -62,7 +103,16 @@
           "questionId": "q-dufu-01-2",
           "type": "judge",
           "stem": "《望岳》是杜甫青年时期所作，诗中洋溢着蓬勃向上的气概。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "此诗作于杜甫二十四岁漫游齐赵时，“会当凌绝顶，一览众山小”正是少年壮志的写照。",
           "source": "自编",
@@ -89,22 +139,54 @@
       "background": "至德二载（757年）春，安史叛军据长安，杜甫被俘困居城中，妻儿远在羌村。他望春城而伤国事，写下此诗。",
       "appreciation": "首联“国破”与“山河在”、“城春”与“草木深”两组反衬，写盛世都城荒芜之状；颔联移情于物，花鸟亦溅泪惊心；颈联以“家书抵万金”写乱世亲情之贵；尾联以白发搔短收束，忧愤入骨。",
       "glossary": [
-        { "word": "国破", "reading": "guó pò", "meaning": "国都沦陷，指长安被叛军所占" },
-        { "word": "浑欲", "reading": "hún yù", "meaning": "简直要" },
-        { "word": "不胜簪", "reading": "bù shēng zān", "meaning": "插不住簪子，形容白发稀疏" }
+        {
+          "word": "国破",
+          "reading": "guó pò",
+          "meaning": "国都沦陷，指长安被叛军所占"
+        },
+        {
+          "word": "浑欲",
+          "reading": "hún yù",
+          "meaning": "简直要"
+        },
+        {
+          "word": "不胜簪",
+          "reading": "bù shēng zān",
+          "meaning": "插不住簪子，形容白发稀疏"
+        }
       ],
-      "place": { "placeName": "长安", "lat": 34.27, "lon": 108.94, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "dufu-01" },
+      "place": {
+        "placeName": "长安",
+        "lat": 34.27,
+        "lon": 108.94,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "dufu-01"
+      },
       "questions": [
         {
           "questionId": "q-dufu-02-1",
           "type": "single",
           "stem": "“感时花溅泪，恨别鸟惊心”主要运用了什么手法？",
           "options": [
-            { "key": "A", "text": "借景抒情、移情于物" },
-            { "key": "B", "text": "直抒胸臆" },
-            { "key": "C", "text": "用典抒情" },
-            { "key": "D", "text": "托物言志" }
+            {
+              "key": "A",
+              "text": "借景抒情、移情于物"
+            },
+            {
+              "key": "B",
+              "text": "直抒胸臆"
+            },
+            {
+              "key": "C",
+              "text": "用典抒情"
+            },
+            {
+              "key": "D",
+              "text": "托物言志"
+            }
           ],
           "answer": "A",
           "analysis": "花鸟本无情，诗人以我之悲观物，遂觉花亦溅泪、鸟亦惊心，是移情于物的写法。",
@@ -116,7 +198,16 @@
           "questionId": "q-dufu-02-2",
           "type": "judge",
           "stem": "“家书抵万金”写的是战乱中家信难得、亲情可贵。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "“烽火连三月”言战乱之久，“抵万金”极言家书之珍贵，正写乱世离散之苦。",
           "source": "自编",
@@ -149,23 +240,59 @@
       "background": "上元二年（761年）秋，杜甫居成都浣花溪草堂，茅屋为秋风所破，连夜雨漏，长夜难眠，遂作此诗。此时他弃官漂泊已五年，家国身世之痛并集。",
       "appreciation": "全篇由叙事入抒情：先写风卷茅、童抱茅的狼狈，再写雨夜沾湿的苦况，层层写个人困顿；末段忽转“安得广厦千万间，大庇天下寒士”，由一己之苦推及天下寒士，结以“吾庐独破受冻死亦足”，见仁者胸怀，是杜诗“沉郁顿挫”的极致。",
       "glossary": [
-        { "word": "挂罥", "reading": "guà juàn", "meaning": "缠挂" },
-        { "word": "塘坳", "reading": "táng ào", "meaning": "池塘低洼处" },
-        { "word": "布衾", "reading": "bù qīn", "meaning": "布被子" },
-        { "word": "突兀", "reading": "tū wù", "meaning": "高耸的样子，此处指忽然出现" }
+        {
+          "word": "挂罥",
+          "reading": "guà juàn",
+          "meaning": "缠挂"
+        },
+        {
+          "word": "塘坳",
+          "reading": "táng ào",
+          "meaning": "池塘低洼处"
+        },
+        {
+          "word": "布衾",
+          "reading": "bù qīn",
+          "meaning": "布被子"
+        },
+        {
+          "word": "突兀",
+          "reading": "tū wù",
+          "meaning": "高耸的样子，此处指忽然出现"
+        }
       ],
-      "place": { "placeName": "成都草堂", "lat": 30.66, "lon": 104.03, "approx": false },
-      "trajectory": { "order": 3, "prevActId": "dufu-02" },
+      "place": {
+        "placeName": "成都草堂",
+        "lat": 30.66,
+        "lon": 104.03,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "dufu-02"
+      },
       "questions": [
         {
           "questionId": "q-dufu-03-1",
           "type": "single",
           "stem": "“安得广厦千万间，大庇天下寒士俱欢颜”表现了杜甫怎样的情怀？",
           "options": [
-            { "key": "A", "text": "对安居生活的羡慕" },
-            { "key": "B", "text": "推己及人、忧念天下寒士的仁者胸怀" },
-            { "key": "C", "text": "对富贵人家的讥讽" },
-            { "key": "D", "text": "对归隐山林的向往" }
+            {
+              "key": "A",
+              "text": "对安居生活的羡慕"
+            },
+            {
+              "key": "B",
+              "text": "推己及人、忧念天下寒士的仁者胸怀"
+            },
+            {
+              "key": "C",
+              "text": "对富贵人家的讥讽"
+            },
+            {
+              "key": "D",
+              "text": "对归隐山林的向往"
+            }
           ],
           "answer": "B",
           "analysis": "由自身茅屋破漏之苦推想天下寒士，宁“吾庐独破受冻死亦足”，正是推己及人的仁者之心。",
@@ -177,9 +304,1336 @@
           "questionId": "q-dufu-03-2",
           "type": "judge",
           "stem": "此诗写于杜甫寓居成都草堂期间。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "上元元年杜甫于浣花溪畔营草堂，次年秋茅屋为风雨所破，遂有此作。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "dufu-04",
+      "title": "兵车行",
+      "author": "杜甫",
+      "year": 751,
+      "yearLabel": "天宝十载",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "车辚辚，马萧萧，行人弓箭各在腰。",
+        "耶娘妻子走相送，尘埃不见咸阳桥。",
+        "牵衣顿足拦道哭，哭声直上干云霄。",
+        "道旁过者问行人，行人但云点行频。",
+        "或从十五北防河，便至四十西营田。",
+        "去时里正与裹头，归来头白还戍边。",
+        "边庭流血成海水，武皇开边意未已。",
+        "君不闻汉家山东二百州，千村万落生荆杞。",
+        "纵有健妇把锄犁，禾生陇亩无东西。",
+        "况复秦兵耐苦战，被驱不异犬与鸡。",
+        "长者虽有问，役夫敢申恨？",
+        "且如今年冬，未休关西卒。",
+        "县官急索租，租税从何出？",
+        "信知生男恶，反是生女好。",
+        "生女犹得嫁比邻，生男埋没随百草。",
+        "君不见青海头，古来白骨无人收。",
+        "新鬼烦冤旧鬼哭，天阴雨湿声啾啾！"
+      ],
+      "background": "天宝十载，唐玄宗连年开边，征兵不休。杜甫在咸阳桥边见征夫与家人诀别，作此诗纪其事，为杜甫“即事名篇”的新题乐府之首。",
+      "appreciation": "开篇三字一顿，车声、马声、弓箭在腰，一片催行之势。接着写送别：爷娘妻子追着跑，尘埃遮了咸阳桥；牵衣、顿足、拦道、痛哭，四个动作连着，哭声直上云霄。中段是问答，“点行频”三字是全部症结。末段最狠：生男反不如生女，生女还能嫁在近邻，生男却埋没随百草。结尾以青海头的白骨与新鬼旧鬼作结，不作议论而议论自见。",
+      "glossary": [
+        {
+          "word": "辚辚",
+          "reading": "lín lín",
+          "meaning": "车行声"
+        },
+        {
+          "word": "萧萧",
+          "reading": "xiāo xiāo",
+          "meaning": "马鸣声"
+        },
+        {
+          "word": "点行",
+          "reading": "diǎn xíng",
+          "meaning": "按名册征发兵役"
+        },
+        {
+          "word": "裹头",
+          "reading": "guǒ tóu",
+          "meaning": "男子成丁时以布裹头"
+        },
+        {
+          "word": "荆杞",
+          "reading": "jīng qǐ",
+          "meaning": "荆棘，指田园荒废"
+        }
+      ],
+      "place": {
+        "placeName": "咸阳桥（今陕西咸阳）",
+        "lat": 34.33,
+        "lon": 108.7,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "dufu-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-04-1",
+          "type": "single",
+          "stem": "“信知生男恶，反是生女好”所反映的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "唐代普遍轻视男子"
+            },
+            {
+              "key": "B",
+              "text": "兵役慘重使人宁愿生女，是极沉痛的控诉"
+            },
+            {
+              "key": "C",
+              "text": "诗人劝人多生女儿"
+            },
+            {
+              "key": "D",
+              "text": "农家缺少女劳力"
+            }
+          ],
+          "answer": "B",
+          "analysis": "生男则死于边塞，生女尚能嫁在近邻；反常之语，出于常情之痛。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-04-2",
+          "type": "judge",
+          "stem": "全诗以问答展开，借役夫之言揭露征兵之频与租税之急。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“道旁过者问”“役夫敢申恨”，一问一答，最便叙事。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "dufu-05",
+      "title": "石壕吏",
+      "author": "杜甫",
+      "year": 759,
+      "yearLabel": "乾元二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "暮投石壕村，有吏夜捉人。",
+        "老翁逾墙走，老妇出门看。",
+        "吏呼一何怒！妇啼一何苦！",
+        "听妇前致词：三男邺城戍。",
+        "一男附书至，二男新战死。",
+        "存者且偷生，死者长已矣！",
+        "室中更无人，惟有乳下孙。",
+        "有孙母未去，出入无完裙。",
+        "老妪力虽衰，请从吏夜归。",
+        "急应河阳役，犹得备晨炊。",
+        "夜久语声绝，如闻泣幽咽。",
+        "天明登前途，独与老翁别。"
+      ],
+      "background": "乾元二年，唐军九节度使兵溃邺城，官府四处抓丁。杜甫自洛阳返华州，途经石壕村，投宿一夜，亲见吏夜捉人，遂作此诗，为“三吏”之一。",
+      "appreciation": "全诗是现场实录：暮投村，夜捉人，翁逾墙，妇出门。两句一景，不加评断。“吏呼一何怒！妇啼一何苦！”一怒一苦，声口俱在。中段全是老妇的话：三子戍邺城，两子已死，家中只剩吃奶的孙儿与无完裙的儿媳，于是自请随吏夜归，去河阳服役。末段只写声与影：“夜久语声绝，如闻泣幽咽”；天亮上路，“独与老翁别”——老妇已被带走。诗人始终不说一句议论，而惨状已极。",
+      "glossary": [
+        {
+          "word": "石壕",
+          "reading": "shí háo",
+          "meaning": "石壕村，在今河南陕县东南"
+        },
+        {
+          "word": "投",
+          "reading": "tóu",
+          "meaning": "投宿"
+        },
+        {
+          "word": "乳下孙",
+          "reading": "rǔ xià sūn",
+          "meaning": "尚在吃奶的孙儿"
+        },
+        {
+          "word": "河阳",
+          "reading": "hé yáng",
+          "meaning": "今河南孟州，唐军驻地"
+        },
+        {
+          "word": "幽咽",
+          "reading": "yōu yè",
+          "meaning": "低声哭噎"
+        }
+      ],
+      "place": {
+        "placeName": "石壕村（今河南陕县）",
+        "lat": 34.72,
+        "lon": 111.6,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "dufu-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-05-1",
+          "type": "single",
+          "stem": "“天明登前途，独与老翁别”的“独”字暗含？",
+          "options": [
+            {
+              "key": "A",
+              "text": "诗人独自行路"
+            },
+            {
+              "key": "B",
+              "text": "老妇已被捉走，只剩老翁，惨状不言而喻"
+            },
+            {
+              "key": "C",
+              "text": "村民都已逃散"
+            },
+            {
+              "key": "D",
+              "text": "老翁独自送行"
+            }
+          ],
+          "answer": "B",
+          "analysis": "前夜老妇自请应役，天明只余老翁，一个“独”字收尽全篇。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-05-2",
+          "type": "judge",
+          "stem": "全诗几乎不作议论，主要靠人物言语与场景白描见意。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "作者退到一旁，只录其声其事，反而更具控诉力。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 6,
+      "actId": "dufu-06",
+      "title": "月夜忆舍弟",
+      "author": "杜甫",
+      "year": 759,
+      "yearLabel": "乾元二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "戍鼓断人行，边秋一雁声。",
+        "露从今夜白，月是故乡明。",
+        "有弟皆分散，无家问死生。",
+        "寄书长不达，况乃未休兵。"
+      ],
+      "background": "乾元二年秋，杜甫弃官携家至秦州。时安史之乱未平，诸弟分散于山东河南，音信不通，因秋夜闻雁而作。",
+      "appreciation": "首联写边地秋夜：戍鼓一响，行人断绝；边秋寂寂，只一雁之声。鼓与雁都是边塞的符号，一听便觉荒凉。颔联最著名：“露从今夜白，月是故乡明。”前句是节气（白露），后句是心思——月本一样，偏说故乡的明，无理而有情。颈联直陈：诸弟分散，无家可问死生。尾联说寄书常不达，何况战事未休。由景到情，由情到事，层层落到实处。",
+      "glossary": [
+        {
+          "word": "戍鼓",
+          "reading": "shù gǔ",
+          "meaning": "戍守之地的更鼓"
+        },
+        {
+          "word": "断人行",
+          "reading": "duàn rén xíng",
+          "meaning": "宵禁，行人断绝"
+        },
+        {
+          "word": "舍弟",
+          "reading": "shè dì",
+          "meaning": "谦称自己的弟弟"
+        },
+        {
+          "word": "况乃",
+          "reading": "kuàng nǎi",
+          "meaning": "何况"
+        }
+      ],
+      "place": {
+        "placeName": "秦州（今甘肃天水）",
+        "lat": 34.58,
+        "lon": 105.72,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 6,
+        "prevActId": "dufu-05"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-06-1",
+          "type": "single",
+          "stem": "“月是故乡明”一句的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "如实说明故乡的月亮更亮"
+            },
+            {
+              "key": "B",
+              "text": "以主观错觉写思乡，无理而妙"
+            },
+            {
+              "key": "C",
+              "text": "描写故乡的环境清幽"
+            },
+            {
+              "key": "D",
+              "text": "说明边地多阴雨"
+            }
+          ],
+          "answer": "B",
+          "analysis": "月无异地，明在人心；正因不合理，才见情深。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-06-2",
+          "type": "judge",
+          "stem": "“露从今夜白”既点白露节气，又为下句望月思乡作引。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "节气入诗，最见时令之感；露白月明，自然引出怀乡。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 7,
+      "actId": "dufu-07",
+      "title": "蜀相",
+      "author": "杜甫",
+      "year": 760,
+      "yearLabel": "上元元年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "丞相祠堂何处寻？锦官城外柏森森。",
+        "映阶碧草自春色，隔叶黄鹂空好音。",
+        "三顾频烦天下计，两朝开济老臣心。",
+        "出师未捷身先死，长使英雄泪满襟。"
+      ],
+      "background": "杜甫初到成都，寻访武侯祠而作。此时安史之乱未平，国势倾颓，诗人由诸葛之忠而叹当世之无其人。",
+      "appreciation": "首联以问起：祠堂何处？答在锦官城外柏树森森处。一问一答，如人行寻访之路。颔联写祠内：碧草映阶，自呈春色；黄鹂隔叶，空有好音。两个“自”“空”最沉——草木禽鸟不管人事，愈见祠堂之寂。颈联概括诸葛亮一生：三顾而定天下之计，两朝而尽老臣之心。尾联一叹：“出师未捷身先死”，六个字写尽千古英雄之恨。",
+      "glossary": [
+        {
+          "word": "丞相祠堂",
+          "reading": "chéng xiàng cí táng",
+          "meaning": "武侯祠，祀诸葛亮"
+        },
+        {
+          "word": "锦官城",
+          "reading": "jǐn guān chéng",
+          "meaning": "成都的别称"
+        },
+        {
+          "word": "频烦",
+          "reading": "pín fán",
+          "meaning": "多次烦劳"
+        },
+        {
+          "word": "开济",
+          "reading": "kāi jì",
+          "meaning": "开创基业、匡济时艰"
+        }
+      ],
+      "place": {
+        "placeName": "武侯祠（今四川成都）",
+        "lat": 30.65,
+        "lon": 104.03,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 7,
+        "prevActId": "dufu-06"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-07-1",
+          "type": "single",
+          "stem": "“映阶碧草自春色，隔叶黄鹂空好音”中“自”“空”二字的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "赞美祠堂春景之美"
+            },
+            {
+              "key": "B",
+              "text": "写草木禽鸟自得其乐，反衬人事寂寥与缅怀之深"
+            },
+            {
+              "key": "C",
+              "text": "说明祠堂无人打扫"
+            },
+            {
+              "key": "D",
+              "text": "描写黄鹂的叫声动听"
+            }
+          ],
+          "answer": "B",
+          "analysis": "景自好而无人赏，故曰“自”“空”，吊古之情由此转出。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-07-2",
+          "type": "judge",
+          "stem": "尾联“长使英雄泪满襟”中的“英雄”，也包括诗人自己。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "凡有志而不得遂者皆在其中，故千载下读之犹动人。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 8,
+      "actId": "dufu-08",
+      "title": "春夜喜雨",
+      "author": "杜甫",
+      "year": 761,
+      "yearLabel": "上元二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "好雨知时节，当春乃发生。",
+        "随风潜入夜，润物细无声。",
+        "野径云俱黑，江船火独明。",
+        "晓看红湿处，花重锦官城。"
+      ],
+      "background": "杜甫居成都草堂时，见春夜细雨而作。写雨而不着一个“喜”字，喜在言外，是杜甫咏物诗中的名篇。",
+      "appreciation": "首联一个“知”字把雨写活：好雨知道时节，当春就下。颔联是千古名句：“随风潜入夜，润物细无声。”一个“潜”字写它来得悄，一个“细”字写它落得轻；“润物”二字，则把雨的功德说尽了。颈联转写夜色：野径与云俱黑，唯江船一点火明——黑得愈彻底，那点火愈显；也见雨之密。尾联是想象明晨：花上带雨，红而沉重，锦官城一片湿艳。全诗由夜到晓，由雨到花，喜意层层加厚。",
+      "glossary": [
+        {
+          "word": "发生",
+          "reading": "fā shēng",
+          "meaning": "催发植物生长"
+        },
+        {
+          "word": "潜",
+          "reading": "qián",
+          "meaning": "暗暗地、悄悄地"
+        },
+        {
+          "word": "野径",
+          "reading": "yě jìng",
+          "meaning": "乡间小路"
+        },
+        {
+          "word": "花重",
+          "reading": "huā zhòng",
+          "meaning": "花因饱含雨水而显得沉重"
+        }
+      ],
+      "place": {
+        "placeName": "成都草堂（今四川成都）",
+        "lat": 30.66,
+        "lon": 104.03,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 8,
+        "prevActId": "dufu-07"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-08-1",
+          "type": "single",
+          "stem": "“随风潜入夜，润物细无声”中“潜”“细”二字的好处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写雨大而急"
+            },
+            {
+              "key": "B",
+              "text": "写春雨悄然而来、轻柔无声，正合“好雨”之性"
+            },
+            {
+              "key": "C",
+              "text": "写夜里有人偷偷行动"
+            },
+            {
+              "key": "D",
+              "text": "写风把雨吹散了"
+            }
+          ],
+          "answer": "B",
+          "analysis": "潜是无形，细是无声；雨之德在不扰而润。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-08-2",
+          "type": "judge",
+          "stem": "全诗题为“喜雨”而通篇不出现“喜”字，喜意由雨之好与花之重透出。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“好雨”“润物”“花重”，处处是喜，不必明说。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 9,
+      "actId": "dufu-09",
+      "title": "江畔独步寻花（其五）",
+      "author": "杜甫",
+      "year": 761,
+      "yearLabel": "上元二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "黄师塔前江水东，春光懒困倚微风。",
+        "桃花一簇开无主，可爱深红爱浅红？"
+      ],
+      "background": "杜甫居成都时作《江畔独步寻花》七首，此其五。黄师塔在成都西郊，诗人独行江畔，见桃花而作。",
+      "appreciation": "首句点地：黄师塔前，江水东流。次句写人：春光懒困，倚着微风——不是风倚人，是人倚风，把春日的慵倦写得极妙。后两句见花：一簇桃花开着，无人之主。末句一问：“可爱深红爱浅红？”两种颜色都可爱，竟不知爱哪一种好。这一问看似闲笔，却把看花人的痴与花的盛都写足了。",
+      "glossary": [
+        {
+          "word": "黄师塔",
+          "reading": "huáng shī tǎ",
+          "meaning": "成都西郊一僧塔"
+        },
+        {
+          "word": "懒困",
+          "reading": "lǎn kùn",
+          "meaning": "困倦慵懒"
+        },
+        {
+          "word": "无主",
+          "reading": "wú zhǔ",
+          "meaning": "没有主人，自开自落"
+        }
+      ],
+      "place": {
+        "placeName": "成都西郊（今四川成都）",
+        "lat": 30.68,
+        "lon": 103.95,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 9,
+        "prevActId": "dufu-08"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-09-1",
+          "type": "single",
+          "stem": "“可爱深红爱浅红”这一问的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "表示诗人分不清颜色"
+            },
+            {
+              "key": "B",
+              "text": "以选择的疑难写花之繁盛与看花人的欣喜"
+            },
+            {
+              "key": "C",
+              "text": "抱怨桃花颜色不纯"
+            },
+            {
+              "key": "D",
+              "text": "询问旁人喜欢哪种颜色"
+            }
+          ],
+          "answer": "B",
+          "analysis": "两色皆可爱而难择，正是花开之盛、人心之悦。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-09-2",
+          "type": "judge",
+          "stem": "“春光懒困倚微风”写诗人被春光熏得慵懒，倚风而立。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "主语是人，写人之慵倦，反见春光之浓。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 10,
+      "actId": "dufu-10",
+      "title": "绝句（迟日江山丽）",
+      "author": "杜甫",
+      "year": 761,
+      "yearLabel": "上元二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "迟日江山丽，春风花草香。",
+        "泥融飞燕子，沙暖睡鸳鸯。"
+      ],
+      "background": "杜甫居草堂时作《绝句二首》，此其一。写春日景物，四句四景，是杜甫少见的纯然明丽之作。",
+      "appreciation": "首句写光：春日迟迟，江山明丽。次句写气：春风过处，花草皆香。后两句写物：泥土化开，燕子衔泥而飞；沙滩晒暖，鸳鸯并卧而睡。一“飞”一“睡”，一动一静；动者忙，静者闲，春日的生意与安适都在其中。全诗不用一个动词以外的虚字，也不发一句议论，只把四样景排开，便是一幅工笔小品。",
+      "glossary": [
+        {
+          "word": "迟日",
+          "reading": "chí rì",
+          "meaning": "春日昼长，日行迟迟"
+        },
+        {
+          "word": "泥融",
+          "reading": "ní róng",
+          "meaning": "春土解冻湿润"
+        },
+        {
+          "word": "鸳鸯",
+          "reading": "yuān yāng",
+          "meaning": "水鸟，雌雄常并游"
+        }
+      ],
+      "place": {
+        "placeName": "成都草堂（今四川成都）",
+        "lat": 30.66,
+        "lon": 104.03,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 10,
+        "prevActId": "dufu-09"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-10-1",
+          "type": "single",
+          "stem": "“泥融飞燕子，沙暖睡鸳鸯”两句的关系是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "两句都写飞鸟的动态"
+            },
+            {
+              "key": "B",
+              "text": "一飞一睡，一动一静，相映成趣"
+            },
+            {
+              "key": "C",
+              "text": "前句写春，后句写秋"
+            },
+            {
+              "key": "D",
+              "text": "两句互相矛盾"
+            }
+          ],
+          "answer": "B",
+          "analysis": "燕忙而鸳闲，动与静相衬，春景乃全。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-10-2",
+          "type": "judge",
+          "stem": "“迟日”指春日昼长、日行迟迟，非指太阳落得晚。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "语出《诗经》“春日迟迟”，写春日之长与暖。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 11,
+      "actId": "dufu-11",
+      "title": "客至",
+      "author": "杜甫",
+      "year": 761,
+      "yearLabel": "上元二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "舍南舍北皆春水，但见群鸥日日来。",
+        "花径不曾缘客扫，蓬门今始为君开。",
+        "盘飧市远无兼味，樽酒家贫只旧醅。",
+        "肯与邻翁相对饮，隔篱呼取尽余杯。"
+      ],
+      "background": "杜甫居成都草堂，友人崔明府来访，作此诗。题下自注“喜崔明府相过”。草堂僻远，客至不易，故喜。",
+      "appreciation": "首联写居处：舍南舍北都是春水，只见群鸥日日飞来——鸥来而人不到，正见其僻。颔联最亲切：“花径不曾缘客扫，蓬门今始为君开。”花径从未因客而扫，今日为你扫；柴门从未为谁开，今日为你开。两句一“不曾”一“今始”，把“稀客”二字说得极重。颈联写待客之简：市远无兼味，家贫只旧醅。尾联更妙：肯不肯与邻翁对饮？隔着篱笆喊他过来干杯。家常之极，而情味极厚。",
+      "glossary": [
+        {
+          "word": "舍",
+          "reading": "shè",
+          "meaning": "房屋，此指草堂"
+        },
+        {
+          "word": "缘客扫",
+          "reading": "yuán kè sǎo",
+          "meaning": "因为来客而打扫"
+        },
+        {
+          "word": "盘飧",
+          "reading": "pán sūn",
+          "meaning": "泛指菜肴"
+        },
+        {
+          "word": "旧醅",
+          "reading": "jiù pēi",
+          "meaning": "未滤的陈酒"
+        }
+      ],
+      "place": {
+        "placeName": "成都草堂（今四川成都）",
+        "lat": 30.66,
+        "lon": 104.03,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 11,
+        "prevActId": "dufu-10"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-11-1",
+          "type": "single",
+          "stem": "“花径不曾缘客扫，蓬门今始为君开”所表达的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "抱怨平日无人来访"
+            },
+            {
+              "key": "B",
+              "text": "以从未扫径开门反衬今日待客之诚与喜悦"
+            },
+            {
+              "key": "C",
+              "text": "说明诗人懒于家务"
+            },
+            {
+              "key": "D",
+              "text": "描写草堂的荒凉"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“不曾”“今始”相对，稀客之喜尽在其中。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-11-2",
+          "type": "judge",
+          "stem": "尾联隔篱呼邻翁共饮，见出乡居生活的质朴与亲切。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "不避家贫酒薄，反邀邻翁，愈见真率。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 12,
+      "actId": "dufu-12",
+      "title": "闻官军收河南河北",
+      "author": "杜甫",
+      "year": 763,
+      "yearLabel": "广德元年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "剑外忽传收蓟北，初闻涕泪满衣裳。",
+        "却看妻子愁何在，漫卷诗书喜欲狂。",
+        "白日放歌须纵酒，青春作伴好还乡。",
+        "即从巴峡穿巫峡，便下襄阳向洛阳。"
+      ],
+      "background": "广德元年春，史朝义自缢，安史之乱平。杜甫时在梓州，闻讯而作，人称“生平第一快诗”。",
+      "appreciation": "首句一个“忽”字，消息来得突然；次句一个“满”字，泪来得汹涌。颔联写家中：回头看妻子，愁已不知何处去了；胡乱卷起诗书，喜得发狂。“喜欲狂”三字是全诗的题眼。颈联写打算：白日放歌，须要纵酒；春光正好，可以还乡。尾联四个地名连成一串：巴峡、巫峡、襄阳、洛阳，一路疾驰而下，读来如舟行千里。八句之中，喜气奔涌，确是老杜一生仅见。",
+      "glossary": [
+        {
+          "word": "剑外",
+          "reading": "jiàn wài",
+          "meaning": "剑门以南，指蜀地"
+        },
+        {
+          "word": "蓟北",
+          "reading": "jì běi",
+          "meaning": "今河北北部，安史叛军老巢"
+        },
+        {
+          "word": "漫卷",
+          "reading": "màn juǎn",
+          "meaning": "胡乱地卷起"
+        },
+        {
+          "word": "青春",
+          "reading": "qīng chūn",
+          "meaning": "明媚的春光"
+        }
+      ],
+      "place": {
+        "placeName": "梓州（今四川三台）",
+        "lat": 31.1,
+        "lon": 105.1,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 12,
+        "prevActId": "dufu-11"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-12-1",
+          "type": "single",
+          "stem": "尾联“即从巴峡穿巫峡，便下襄阳向洛阳”的表达效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "如实记录还乡路线"
+            },
+            {
+              "key": "B",
+              "text": "四个地名一气连缀，写出归心似箭之势"
+            },
+            {
+              "key": "C",
+              "text": "说明路途遥远难行"
+            },
+            {
+              "key": "D",
+              "text": "表现诗人对地理的熟悉"
+            }
+          ],
+          "answer": "B",
+          "analysis": "地名连用而节奏迅疾，正是“喜欲狂”在行程上的投影。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-12-2",
+          "type": "judge",
+          "stem": "“初闻涕泪满衣裳”的泪是喜极而泣，与《春望》中的忧国之泪不同。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "同为泪，一为乱离之悲，一为平定之喜，情境迥异。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 13,
+      "actId": "dufu-13",
+      "title": "绝句（两个黄鹂鸣翠柳）",
+      "author": "杜甫",
+      "year": 764,
+      "yearLabel": "广德二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "两个黄鹂鸣翠柳，一行白鹭上青天。",
+        "窗含西岭千秋雪，门泊东吴万里船。"
+      ],
+      "background": "杜甫回到成都草堂时作。四句四景，颜色、数量、动静、远近俱备，是七绝中结构最工的一首。",
+      "appreciation": "首句写近景与声：两个黄鹂在翠柳上鸣。次句写远景与势：一行白鹭直上青天。黄与翠、白与青，四色相映；两点与一行，疏密相间。第三句忽然把窗框当画框：“窗含西岭千秋雪”——雪是千秋之雪，窗是方寸之窗，一“含”字便把万里之景收进屋里。末句写门外的船：“门泊东吴万里船”，船是万里之船，门是自家之门。四句皆对，而不觉其对；四景皆静，而有声有势。",
+      "glossary": [
+        {
+          "word": "黄鹂",
+          "reading": "huáng lí",
+          "meaning": "黄莺"
+        },
+        {
+          "word": "西岭",
+          "reading": "xī lǐng",
+          "meaning": "成都西面的岷山雪岭"
+        },
+        {
+          "word": "千秋雪",
+          "reading": "qiān qiū xuě",
+          "meaning": "终年不化的积雪"
+        },
+        {
+          "word": "东吴",
+          "reading": "dōng wú",
+          "meaning": "今江苏一带"
+        }
+      ],
+      "place": {
+        "placeName": "成都草堂（今四川成都）",
+        "lat": 30.66,
+        "lon": 104.03,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 13,
+        "prevActId": "dufu-12"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-13-1",
+          "type": "single",
+          "stem": "“窗含西岭千秋雪”中“含”字的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写窗子可以关闭"
+            },
+            {
+              "key": "B",
+              "text": "把窗框比作画框，将远山雪景收入室内，小中见大"
+            },
+            {
+              "key": "C",
+              "text": "写雪落在窗台上"
+            },
+            {
+              "key": "D",
+              "text": "说明窗户很小"
+            }
+          ],
+          "answer": "B",
+          "analysis": "一“含”字使窗成画框，千秋之雪尽在方寸之间。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-13-2",
+          "type": "judge",
+          "stem": "四句两两相对，色彩、动静、远近相配，是此诗结构上的特点。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "黄翠白青四色，两点一行，窗与门，雪与船，处处成对。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 14,
+      "actId": "dufu-14",
+      "title": "登高",
+      "author": "杜甫",
+      "year": 767,
+      "yearLabel": "大历二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "风急天高猿啸哀，渚清沙白鸟飞回。",
+        "无边落木萧萧下，不尽长江滚滚来。",
+        "万里悲秋常作客，百年多病独登台。",
+        "艰难苦恨繁霜鬓，潦倒新停浊酒杯。"
+      ],
+      "background": "大历二年秋，杜甫寓夔州，重九登高而作。此时诗人五十六岁，肺病、疟疾、耳聋俱在，漂泊已十年。此诗被誉为“古今七律第一”。",
+      "appreciation": "首联六种景物叠出：风急、天高、猿哀、渚清、沙白、鸟回。十四个字六样，一句之内已极密。颔联忽然放大：“无边落木萧萧下，不尽长江滚滚来。”叶落无边，江流不尽，时间与空间同时铺开，气象雄阔到极处。颈联由景入人：“万里悲秋常作客，百年多病独登台。”万里是空间，百年是时间，常作客是漂泊，独登台是孤身——八重悲意叠在一联。尾联落到眼前：艰难苦恨，鬓发如霜；潦倒之中，连浊酒也新停了。全诗八句皆对，而不见斧凿。",
+      "glossary": [
+        {
+          "word": "渚",
+          "reading": "zhǔ",
+          "meaning": "水中小洲"
+        },
+        {
+          "word": "落木",
+          "reading": "luò mù",
+          "meaning": "落叶"
+        },
+        {
+          "word": "百年",
+          "reading": "bǎi nián",
+          "meaning": "指一生、暮年"
+        },
+        {
+          "word": "新停",
+          "reading": "xīn tíng",
+          "meaning": "近来刚刚停止（因多病戒酒）"
+        }
+      ],
+      "place": {
+        "placeName": "夔州（今重庆奉节）",
+        "lat": 31.02,
+        "lon": 109.47,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 14,
+        "prevActId": "dufu-13"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-14-1",
+          "type": "single",
+          "stem": "“万里悲秋常作客，百年多病独登台”所含的悲意有？",
+          "options": [
+            {
+              "key": "A",
+              "text": "只有秋景萧瑟一层"
+            },
+            {
+              "key": "B",
+              "text": "羁旅、悲秋、多病、孤独、年老、离乡等多重悲意叠合"
+            },
+            {
+              "key": "C",
+              "text": "只是身体多病"
+            },
+            {
+              "key": "D",
+              "text": "只是思念友人"
+            }
+          ],
+          "answer": "B",
+          "analysis": "万里、悲秋、作客、常、百年、多病、独、登台，字字是一层悲。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-14-2",
+          "type": "judge",
+          "stem": "“无边落木萧萧下，不尽长江滚滚来”以落木与长江写时空之无穷，气象雄浑。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "无边写空间，不尽写时间；两句一纵一横，境界极大。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 15,
+      "actId": "dufu-15",
+      "title": "登岳阳楼",
+      "author": "杜甫",
+      "year": 768,
+      "yearLabel": "大历三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "昔闻洞庭水，今上岳阳楼。",
+        "吴楚东南坼，乾坤日夜浮。",
+        "亲朋无一字，老病有孤舟。",
+        "戎马关山北，凭轩涕泗流。"
+      ],
+      "background": "大历三年冬，杜甫自夔州出峡，漂泊至岳州，登岳阳楼而作。此时距去世不到两年，一身老病，天下犹乱。",
+      "appreciation": "首联极平：“昔闻”“今上”，两句如口语，却是半生漂泊之后才得一见，平中见沉。颔联忽然撑开天地：“吴楚东南坼，乾坤日夜浮。”吴楚之地由此裂开，天地日月浮在湖上——十字之内，洞庭之大尽出。颈联骤转写身：亲朋无一字，老病只一舟。前后相较，天地愈阔，身世愈孤。尾联由己及国：关山以北还在打仗，倚窗一望，涕泪交流。个人的孤与国家的乱，合成一哭。",
+      "glossary": [
+        {
+          "word": "坼",
+          "reading": "chè",
+          "meaning": "分裂、裂开"
+        },
+        {
+          "word": "乾坤",
+          "reading": "qián kūn",
+          "meaning": "天地"
+        },
+        {
+          "word": "无一字",
+          "reading": "wú yī zì",
+          "meaning": "没有一点音信"
+        },
+        {
+          "word": "戎马",
+          "reading": "róng mǎ",
+          "meaning": "兵马，指战事"
+        },
+        {
+          "word": "凭轩",
+          "reading": "píng xuān",
+          "meaning": "倚着栏杆"
+        }
+      ],
+      "place": {
+        "placeName": "岳阳楼（今湖南岳阳）",
+        "lat": 29.37,
+        "lon": 113.13,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 15,
+        "prevActId": "dufu-14"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-15-1",
+          "type": "single",
+          "stem": "“吴楚东南坼，乾坤日夜浮”所写洞庭湖的特点是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "面积狭小，景色清幽"
+            },
+            {
+              "key": "B",
+              "text": "浩阔到分裂吴楚、浮载天地，气象极雄"
+            },
+            {
+              "key": "C",
+              "text": "水位很低，露出洲渚"
+            },
+            {
+              "key": "D",
+              "text": "风浪险恶，舟不能行"
+            }
+          ],
+          "answer": "B",
+          "analysis": "坼、浮二字把湖写成了能分地载天的巨物，愈大则身世愈孤。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-15-2",
+          "type": "judge",
+          "stem": "尾联由个人身世转向国家战事，扩大了全诗的境界。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "凭轩涕泗，为戎马而流，非止为己，故境界顿大。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 16,
+      "actId": "dufu-16",
+      "title": "江南逢李龟年",
+      "author": "杜甫",
+      "year": 770,
+      "yearLabel": "大历五年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "岐王宅里寻常见，崔九堂前几度闻。",
+        "正是江南好风景，落花时节又逢君。"
+      ],
+      "background": "李龟年是开元年间著名乐工，杜甫少年时在洛阳常闻其歌。五十年后，两人同漂泊于潭州，偶然重逢，作此诗。这是杜甫最后一首七绝。",
+      "appreciation": "前两句忆旧：当年在岐王宅里常常见你，崔九堂前也几度听你。两个宅第，是开元盛世的缩影。后两句写今：“正是江南好风景，落花时节又逢君。”——风景越好，人越不堪；落花时节四字，既是春暮，也是身世，也是国运。全诗二十八字，不写一句感慨，只把“昔”与“今”并排，半个盛唐的兴衰便在其中。后世推为杜甫七绝的压卷之作。",
+      "glossary": [
+        {
+          "word": "李龟年",
+          "reading": "lǐ guī nián",
+          "meaning": "开元、天宝间著名乐师"
+        },
+        {
+          "word": "岐王",
+          "reading": "qí wáng",
+          "meaning": "唐玄宗弟李范，好文学"
+        },
+        {
+          "word": "崔九",
+          "reading": "cuī jiǔ",
+          "meaning": "殿中监崔涤，玄宗宠臣"
+        },
+        {
+          "word": "落花时节",
+          "reading": "luò huā shí jié",
+          "meaning": "春末花落之时，亦喻盛世衰败"
+        }
+      ],
+      "place": {
+        "placeName": "潭州（今湖南长沙）",
+        "lat": 28.2,
+        "lon": 112.97,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 16,
+        "prevActId": "dufu-15"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-16-1",
+          "type": "single",
+          "stem": "“落花时节又逢君”中“落花时节”的含意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "只指春末的自然节气"
+            },
+            {
+              "key": "B",
+              "text": "兼指春暮、人老与盛世衰败，一语三关"
+            },
+            {
+              "key": "C",
+              "text": "说明两人在花园相遇"
+            },
+            {
+              "key": "D",
+              "text": "抱怨花落难扫"
+            }
+          ],
+          "answer": "B",
+          "analysis": "景、身、国三者叠于一语，故二十八字而含半代兴亡。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-16-2",
+          "type": "judge",
+          "stem": "前两句写昔日盛况，后两句写今日重逢，今昔对照是此诗的结构。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "岐王宅、崔九堂与江南落花相对，盛衰自见。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

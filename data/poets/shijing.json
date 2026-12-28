@@ -13,7 +13,12 @@
     "sourceNote": "原文据《毛诗》通行本（公版）；背景与讲解为编者整理；诗中地名多有异说，坐标标为约略；题目取材公开中小学语文试题并改写。"
   },
   "eraMap": {
-    "preqin": { "name": "先秦", "yearStart": -770, "yearEnd": -221, "mapPeriod": "shangzhou" }
+    "preqin": {
+      "name": "先秦",
+      "yearStart": -770,
+      "yearEnd": -221,
+      "mapPeriod": "shangzhou"
+    }
   },
   "acts": [
     {
@@ -35,23 +40,59 @@
       "background": "《关雎》为《诗经》首篇，属《周南》，是周代南土（今江汉一带）的民歌。诗中写君子对淑女的思慕，由求之不得的辗转难眠，到想象以琴瑟钟鼓迎娶之乐。",
       "appreciation": "全诗以“关关雎鸠”起兴，雎鸠和鸣喻男女相得，兴中有比；“流”“采”“芼”三字递进，写荇菜由可采到可食，暗写情之由慕到成；重章叠句、回环往复，为《诗经》最典型的形式。孔子评其“乐而不淫，哀而不伤”。",
       "glossary": [
-        { "word": "雎鸠", "reading": "jū jiū", "meaning": "水鸟名，相传雌雄情笃，喻夫妇" },
-        { "word": "好逑", "reading": "hǎo qiú", "meaning": "好的配偶" },
-        { "word": "荇菜", "reading": "xìng cài", "meaning": "水生植物，可食" },
-        { "word": "芼", "reading": "mào", "meaning": "择取" }
+        {
+          "word": "雎鸠",
+          "reading": "jū jiū",
+          "meaning": "水鸟名，相传雌雄情笃，喻夫妇"
+        },
+        {
+          "word": "好逑",
+          "reading": "hǎo qiú",
+          "meaning": "好的配偶"
+        },
+        {
+          "word": "荇菜",
+          "reading": "xìng cài",
+          "meaning": "水生植物，可食"
+        },
+        {
+          "word": "芼",
+          "reading": "mào",
+          "meaning": "择取"
+        }
       ],
-      "place": { "placeName": "江汉（周南）", "lat": 30.6, "lon": 112.2, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "江汉（周南）",
+        "lat": 30.6,
+        "lon": 112.2,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-shijing-01-1",
           "type": "single",
           "stem": "“关关雎鸠，在河之洲”在全诗中起什么作用？",
           "options": [
-            { "key": "A", "text": "单纯写景" },
-            { "key": "B", "text": "起兴，以雎鸠和鸣引出对淑女的思慕" },
-            { "key": "C", "text": "交代地点与时间" },
-            { "key": "D", "text": "讽刺贵族生活" }
+            {
+              "key": "A",
+              "text": "单纯写景"
+            },
+            {
+              "key": "B",
+              "text": "起兴，以雎鸠和鸣引出对淑女的思慕"
+            },
+            {
+              "key": "C",
+              "text": "交代地点与时间"
+            },
+            {
+              "key": "D",
+              "text": "讽刺贵族生活"
+            }
           ],
           "answer": "B",
           "analysis": "先言他物以引起所咏之词，是为“兴”；雎鸠雌雄情笃，又兼比义，故兴中有比。",
@@ -63,7 +104,16 @@
           "questionId": "q-shijing-01-2",
           "type": "judge",
           "stem": "《关雎》是《诗经》的第一篇，属十五国风中的《周南》。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "《诗经》以《关雎》冠首，其所属为《周南》，是南土民歌，非雅颂。",
           "source": "自编",
@@ -92,23 +142,59 @@
       "background": "《蒹葭》属《秦风》，是秦地（今陕西、甘肃一带）的民歌。秋水方盛，芦苇苍苍，诗人溯流上下以求所思之人，而其人终在可望不可即之处。",
       "appreciation": "三章一意，只换“苍苍、萋萋、采采”与“霜、晞、已”等字，写白露由凝到干，时间暗暗推移；“宛在水中央”“水中坻”“水中沚”，位置愈寻愈远。凄婉朦胧，被誉为《诗经》中意境最深的一篇，后世“在水一方”之思皆自此出。",
       "glossary": [
-        { "word": "蒹葭", "reading": "jiān jiā", "meaning": "芦苇，蒹是没长穗的，葭是初生的" },
-        { "word": "溯洄", "reading": "sù huí", "meaning": "逆流而上" },
-        { "word": "晞", "reading": "xī", "meaning": "晒干" },
-        { "word": "湄", "reading": "méi", "meaning": "水边草地" }
+        {
+          "word": "蒹葭",
+          "reading": "jiān jiā",
+          "meaning": "芦苇，蒹是没长穗的，葭是初生的"
+        },
+        {
+          "word": "溯洄",
+          "reading": "sù huí",
+          "meaning": "逆流而上"
+        },
+        {
+          "word": "晞",
+          "reading": "xī",
+          "meaning": "晒干"
+        },
+        {
+          "word": "湄",
+          "reading": "méi",
+          "meaning": "水边草地"
+        }
       ],
-      "place": { "placeName": "秦地（渭水）", "lat": 34.36, "lon": 107.0, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "shijing-01" },
+      "place": {
+        "placeName": "秦地（渭水）",
+        "lat": 34.36,
+        "lon": 107,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "shijing-01"
+      },
       "questions": [
         {
           "questionId": "q-shijing-02-1",
           "type": "single",
           "stem": "诗中“白露为霜—白露未晞—白露未已”的变化，暗示了什么？",
           "options": [
-            { "key": "A", "text": "季节由秋转冬" },
-            { "key": "B", "text": "时间推移，诗人久久徘徊" },
-            { "key": "C", "text": "天气由晴转雨" },
-            { "key": "D", "text": "地点由水边转到山上" }
+            {
+              "key": "A",
+              "text": "季节由秋转冬"
+            },
+            {
+              "key": "B",
+              "text": "时间推移，诗人久久徘徊"
+            },
+            {
+              "key": "C",
+              "text": "天气由晴转雨"
+            },
+            {
+              "key": "D",
+              "text": "地点由水边转到山上"
+            }
           ],
           "answer": "B",
           "analysis": "露由凝霜到未干，是一夜到天明的推移；诗人在水边往复寻求，时间正随之暗走。",
@@ -120,7 +206,16 @@
           "questionId": "q-shijing-02-2",
           "type": "judge",
           "stem": "《蒹葭》三章句式相同而只换少数词语，是《诗经》典型的重章叠句。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "三章结构全同，仅换韵脚与个别字，回环咏叹而意渐深，正是重章叠句之法。",
           "source": "自编",
@@ -146,23 +241,59 @@
       "background": "《氓》属《卫风》，写卫国女子自述与“氓”相识、成婚到被弃的全过程，是《诗经》中叙事最完整的一首弃妇诗。此为开篇，写氓以贸丝为名前来求婚。",
       "appreciation": "开篇八句全是女子口吻的追述：“蚩蚩”写氓伪作憨态，“匪来贸丝，来即我谋”一语揭破；送过淇水、直至顿丘，见其情深；“将子无怒，秋以为期”又见其委曲迁就。叙事简净而人物口吻毕肖，为后世叙事诗立范。",
       "glossary": [
-        { "word": "氓", "reading": "méng", "meaning": "民、男子，此指诗中男子" },
-        { "word": "蚩蚩", "reading": "chī chī", "meaning": "憨厚的样子，此含讥讽" },
-        { "word": "愆期", "reading": "qiān qī", "meaning": "误期、拖延婚期" },
-        { "word": "将", "reading": "qiāng", "meaning": "请、愿" }
+        {
+          "word": "氓",
+          "reading": "méng",
+          "meaning": "民、男子，此指诗中男子"
+        },
+        {
+          "word": "蚩蚩",
+          "reading": "chī chī",
+          "meaning": "憨厚的样子，此含讥讽"
+        },
+        {
+          "word": "愆期",
+          "reading": "qiān qī",
+          "meaning": "误期、拖延婚期"
+        },
+        {
+          "word": "将",
+          "reading": "qiāng",
+          "meaning": "请、愿"
+        }
       ],
-      "place": { "placeName": "卫地（濮阳）", "lat": 35.76, "lon": 115.03, "approx": true },
-      "trajectory": { "order": 3, "prevActId": "shijing-02" },
+      "place": {
+        "placeName": "卫地（濮阳）",
+        "lat": 35.76,
+        "lon": 115.03,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "shijing-02"
+      },
       "questions": [
         {
           "questionId": "q-shijing-03-1",
           "type": "single",
           "stem": "“匪来贸丝，来即我谋”的意思是？",
           "options": [
-            { "key": "A", "text": "他不是来买丝，是来与我商量婚事" },
-            { "key": "B", "text": "他买丝不成，就来偷东西" },
-            { "key": "C", "text": "他不想换丝，只想讨价还价" },
-            { "key": "D", "text": "他带来丝，却不肯交换" }
+            {
+              "key": "A",
+              "text": "他不是来买丝，是来与我商量婚事"
+            },
+            {
+              "key": "B",
+              "text": "他买丝不成，就来偷东西"
+            },
+            {
+              "key": "C",
+              "text": "他不想换丝，只想讨价还价"
+            },
+            {
+              "key": "D",
+              "text": "他带来丝，却不肯交换"
+            }
           ],
           "answer": "A",
           "analysis": "“匪”通“非”，“即”是就、接近，“谋”指商量婚事；一句揭出男子以贸丝为借口前来求婚。",
@@ -174,9 +305,328 @@
           "questionId": "q-shijing-03-2",
           "type": "judge",
           "stem": "《氓》是一首弃妇诗，以女子口吻自述婚姻始末。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "全篇为女子追述恋爱、结婚与被弃经过，末章“反是不思，亦已焉哉”见其决绝，是《诗经》弃妇诗的代表。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "shijing-04",
+      "title": "秦风·无衣",
+      "author": "诗经·国风",
+      "year": -700,
+      "yearLabel": "约春秋前期",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "岂曰无衣？与子同袍。王于兴师，修我戈矛。与子同仇！",
+        "岂曰无衣？与子同泽。王于兴师，修我矛戟。与子偕作！",
+        "岂曰无衣？与子同裳。王于兴师，修我甲兵。与子偕行！"
+      ],
+      "background": "《诗经·秦风》篇。秦地近戎狄，战事频仍，此诗写军中同袍相勉、共赴战阵之志，是《诗经》中最富战斗精神的作品。",
+      "appreciation": "全诗三章，章法极整。每章都以“岂曰无衣”一问起 —— 谁说没有衣裳？接着一句“与子同袍”，把答话说完：我与你共穿一件战袍。问得干脆，答得斩截，士气便出来了。中段“王于兴师，修我戈矛”，是行动：王要出兵，我们磨好兵器。末句“与子同仇”三字最重 —— 你我同仇，则生死与共。三章只换几个字，层层推进，如军歌叠唱，愈唱愈壮。",
+      "glossary": [
+        {
+          "word": "袍",
+          "reading": "páo",
+          "meaning": "长衣，此指战袍"
+        },
+        {
+          "word": "泽",
+          "reading": "zé",
+          "meaning": "内衣，同“襗”"
+        },
+        {
+          "word": "王于兴师",
+          "reading": "wáng yù xīng shī",
+          "meaning": "君王出兵"
+        },
+        {
+          "word": "同仇",
+          "reading": "tóng chóu",
+          "meaning": "共同对敌"
+        },
+        {
+          "word": "偕行",
+          "reading": "xié xíng",
+          "meaning": "一同前往"
+        }
+      ],
+      "place": {
+        "placeName": "秦地雍城（今陕西凤翔）",
+        "lat": 34.52,
+        "lon": 107.39,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "shijing-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-shijing-04-1",
+          "type": "single",
+          "stem": "全诗三章只更换少量字句，这种写法的效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "重复拖沓，内容单薄"
+            },
+            {
+              "key": "B",
+              "text": "如军歌叠唱，层层递进，士气愈唱愈壮"
+            },
+            {
+              "key": "C",
+              "text": "便于记诵，与内容无关"
+            },
+            {
+              "key": "D",
+              "text": "表现士兵服饰的变化"
+            }
+          ],
+          "answer": "B",
+          "analysis": "《诗经》重章叠句之体，正宜于集体歌唱，反复即是加强。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shijing-04-2",
+          "type": "judge",
+          "stem": "“与子同仇”意为与你共同对敌，是全诗精神所在。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "同袍、同泽、同裳是物质上的共，同仇、偕作、偕行是意志上的共。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "shijing-05",
+      "title": "魏风·硕鼠",
+      "author": "诗经·国风",
+      "year": -650,
+      "yearLabel": "约春秋中期",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "硕鼠硕鼠，无食我黍！三岁贯女，莫我肯顾。",
+        "逝将去女，适彼乐土。乐土乐土，爰得我所。",
+        "硕鼠硕鼠，无食我麦！三岁贯女，莫我肯德。",
+        "逝将去女，适彼乐国。乐国乐国，爰得我直。",
+        "硕鼠硕鼠，无食我苗！三岁贯女，莫我肯劳。",
+        "逝将去女，适彼乐郊。乐郊乐郊，谁之永号？"
+      ],
+      "background": "《诗经·魏风》篇。以硕鼠喻不劳而食的剥削者，写农人多年供养而不得顾念，终欲离去他乡。",
+      "appreciation": "每章开头都直呼“硕鼠硕鼠”，如当面斥骂：别吃我的黍！接着陈述：“三岁贯女，莫我肯顾。”—— 供养你多年，你却不肯顾念我。一“三岁”见其久，一“莫我肯”见其绝。后四句是决绝之语：“逝将去女，适彼乐土。”要离开你，到那乐土去。而“乐土乐土”的重复，恰是向往之切。末句“谁之永号”一问，把乐郊想得愈美，现实便愈苦。以鼠喻人，是《诗经》比体的名例。",
+      "glossary": [
+        {
+          "word": "硕鼠",
+          "reading": "shuò shǔ",
+          "meaning": "大老鼠，喻剥削者"
+        },
+        {
+          "word": "三岁贯女",
+          "reading": "sān suì guàn rǔ",
+          "meaning": "多年供养你，女同“汝”"
+        },
+        {
+          "word": "逝",
+          "reading": "shì",
+          "meaning": "通“誓”"
+        },
+        {
+          "word": "爰",
+          "reading": "yuán",
+          "meaning": "于是、才"
+        },
+        {
+          "word": "永号",
+          "reading": "yǒng háo",
+          "meaning": "长声哀号"
+        }
+      ],
+      "place": {
+        "placeName": "魏地（今山西芮城）",
+        "lat": 34.7,
+        "lon": 110.7,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "shijing-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-shijing-05-1",
+          "type": "single",
+          "stem": "“硕鼠”在全诗中的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "实写田间的鼠害"
+            },
+            {
+              "key": "B",
+              "text": "以硕鼠喻不劳而食的剥削者，是比体"
+            },
+            {
+              "key": "C",
+              "text": "象征丰收"
+            },
+            {
+              "key": "D",
+              "text": "写农人捕鼠的方法"
+            }
+          ],
+          "answer": "B",
+          "analysis": "鼠食人粟而不顾人，与剥削者同；全篇借鼠立言，故为比体。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shijing-05-2",
+          "type": "judge",
+          "stem": "“乐土乐土”的重复，表现了对理想之地的急切向往。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "叠字呼唤，愈见其向往之切，也愈见现实之不堪。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 6,
+      "actId": "shijing-06",
+      "title": "郑风·子衿",
+      "author": "诗经·国风",
+      "year": -600,
+      "yearLabel": "约春秋后期",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "青青子衿，悠悠我心。纵我不往，子宁不嗣音？",
+        "青青子佩，悠悠我思。纵我不往，子宁不来？",
+        "挑兮达兮，在城阙兮。一日不见，如三月兮。"
+      ],
+      "background": "《诗经·郑风》篇。写女子在城阙等候心上人不至的惆怅。一说为学子相思之诗，后世“青衿”遂成学子代称。",
+      "appreciation": "前两章由物及人：看见青青的衣领，心里便悠悠不定；看见青青的佩带，思念又起。“纵我不往，子宁不嗣音？”—— 纵然我不去找你，你就不能捎个信来吗？一“纵”一“宁”，是怨，也是盼。第三章换了场景：在城阙上来回张望。“一日不见，如三月兮”—— 一天不见，像过了三个月。此句以极短的时距比极长的感受，把等待的焦灼写绝，后来“一日三秋”即由此化出。",
+      "glossary": [
+        {
+          "word": "子衿",
+          "reading": "zǐ jīn",
+          "meaning": "你的衣领，衿即衣领"
+        },
+        {
+          "word": "嗣音",
+          "reading": "sì yīn",
+          "meaning": "传寄音信"
+        },
+        {
+          "word": "挑兮达兮",
+          "reading": "tiāo xī tà xī",
+          "meaning": "来回徘徊的样子"
+        },
+        {
+          "word": "城阙",
+          "reading": "chéng què",
+          "meaning": "城门两侧的楼观"
+        }
+      ],
+      "place": {
+        "placeName": "郑地新郑（今河南新郑）",
+        "lat": 34.4,
+        "lon": 113.74,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 6,
+        "prevActId": "shijing-05"
+      },
+      "questions": [
+        {
+          "questionId": "q-shijing-06-1",
+          "type": "single",
+          "stem": "“一日不见，如三月兮”的表达效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "如实记录分别的时间"
+            },
+            {
+              "key": "B",
+              "text": "以极短时距比极长感受，写尽等待的焦灼"
+            },
+            {
+              "key": "C",
+              "text": "说明两人三个月未见"
+            },
+            {
+              "key": "D",
+              "text": "写季节由春到夏"
+            }
+          ],
+          "answer": "B",
+          "analysis": "心理时间与物理时间相背，故一日如三月，后来“一日三秋”同此机杼。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shijing-06-2",
+          "type": "judge",
+          "stem": "“青青子衿”以对方的衣饰起兴，后世遂以“青衿”代指学子。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "曹操《短歌行》“青青子衿，悠悠我心”即用此语，指贤才。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

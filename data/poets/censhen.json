@@ -13,7 +13,12 @@
     "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -39,26 +44,74 @@
       "background": "岑参在北庭都护府封常清幕中任判官，同僚武判官奉命回京，诗人在轮台置酒送行，写下这首七言歌行。其时正值八月飞雪，塞外奇寒，诗中的雪既是眼前景，也是别情的底色。",
       "appreciation": "开篇“北风卷地白草折”一句先立起塞外的风，再以“胡天八月即飞雪”点出时令之异。最惊人的是“忽如一夜春风来，千树万树梨花开”——把苦寒的雪写成怒放的梨花，以南国春景写北地冬雪，想象之奇、色彩之丽，千古无两。中段写寒：珠帘湿、罗幕冷、狐裘不暖、角弓不控、铁衣难着，从帐内写到帐外，从人写到兵器，寒气压得住一切。“瀚海阑干百丈冰，愁云惨淡万里凝”以极大的空间收束景语，接着转入置酒送行，胡琴琵琶羌笛齐作，热闹中已含别意。“风掣红旗冻不翻”是一幅奇景：雪大风急，红旗竟冻得不能飘动，静中有动，冷得可触。结尾三句最见笔力：人已转过山去，只剩雪上一行马蹄印。不说惜别，而惜别之意漫山遍野。",
       "glossary": [
-        { "word": "白草", "reading": "bái cǎo", "meaning": "西域牧草，干熟时色白，牛马所食" },
-        { "word": "角弓", "reading": "jiǎo gōng", "meaning": "以兽角装饰的硬弓" },
-        { "word": "都护", "reading": "dū hù", "meaning": "都护府长官，此指边将" },
-        { "word": "瀚海", "reading": "hàn hǎi", "meaning": "沙漠；一说指北方大湖" },
-        { "word": "阑干", "reading": "lán gān", "meaning": "纵横交错的样子" },
-        { "word": "辕门", "reading": "yuán mén", "meaning": "军营大门，以车辕相向为门" },
-        { "word": "掣", "reading": "chè", "meaning": "拉扯、牵动" }
+        {
+          "word": "白草",
+          "reading": "bái cǎo",
+          "meaning": "西域牧草，干熟时色白，牛马所食"
+        },
+        {
+          "word": "角弓",
+          "reading": "jiǎo gōng",
+          "meaning": "以兽角装饰的硬弓"
+        },
+        {
+          "word": "都护",
+          "reading": "dū hù",
+          "meaning": "都护府长官，此指边将"
+        },
+        {
+          "word": "瀚海",
+          "reading": "hàn hǎi",
+          "meaning": "沙漠；一说指北方大湖"
+        },
+        {
+          "word": "阑干",
+          "reading": "lán gān",
+          "meaning": "纵横交错的样子"
+        },
+        {
+          "word": "辕门",
+          "reading": "yuán mén",
+          "meaning": "军营大门，以车辕相向为门"
+        },
+        {
+          "word": "掣",
+          "reading": "chè",
+          "meaning": "拉扯、牵动"
+        }
       ],
-      "place": { "placeName": "轮台（今乌鲁木齐附近）", "lat": 43.75, "lon": 87.55, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "轮台（今乌鲁木齐附近）",
+        "lat": 43.75,
+        "lon": 87.55,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-censhen-01-1",
           "type": "single",
           "stem": "“忽如一夜春风来，千树万树梨花开”所写的是什么景象？",
           "options": [
-            { "key": "A", "text": "边塞春天梨花盛开" },
-            { "key": "B", "text": "一夜大雪覆盖枝头，宛如梨花盛开" },
-            { "key": "C", "text": "春风吹化了满山积雪" },
-            { "key": "D", "text": "军营中移栽的梨树开花" }
+            {
+              "key": "A",
+              "text": "边塞春天梨花盛开"
+            },
+            {
+              "key": "B",
+              "text": "一夜大雪覆盖枝头，宛如梨花盛开"
+            },
+            {
+              "key": "C",
+              "text": "春风吹化了满山积雪"
+            },
+            {
+              "key": "D",
+              "text": "军营中移栽的梨树开花"
+            }
           ],
           "answer": "B",
           "analysis": "诗写“胡天八月即飞雪”，梨花只是雪的喻体：雪压枝头如花开满树，故有“忽如”之奇。",
@@ -70,7 +123,16 @@
           "questionId": "q-censhen-01-2",
           "type": "judge",
           "stem": "“山回路转不见君，雪上空留马行处”以景结情，含蓄地写出伫望之久与惜别之深。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "人不写而写雪上蹄痕，诗人一直站到看不见友人仍在望，情在言外，是典型的以景结情。",
           "source": "改编",
@@ -95,24 +157,64 @@
       "background": "岑参首次赴安西节度使高仙芝幕府，行至途中遇见东归长安的使者，匆匆一晤，写下这首诗。此时他离家万里，前路是陌生的西域。",
       "appreciation": "第一句“故园东望路漫漫”，一个“望”字把身子与家乡拉成一条无尽的长路。第二句“双袖龙钟泪不干”不避形迹，写自己哭得两袖尽湿，是唐人诗里少见的坦白。后两句忽然收住：马上相逢，没有纸笔，只好托你带一句话——只报平安。满腔的话，到最后只剩两个字。愈是只说平安，愈见不能说尽的苦；愈是语浅，愈见情长。二十八字写尽远行人的软处。",
       "glossary": [
-        { "word": "入京使", "reading": "rù jīng shǐ", "meaning": "回京城长安的使者" },
-        { "word": "故园", "reading": "gù yuán", "meaning": "故乡，此指长安的家" },
-        { "word": "龙钟", "reading": "lóng zhōng", "meaning": "本指老态，此形容泪水淋漓沾湿的样子" },
-        { "word": "凭", "reading": "píng", "meaning": "请求、依靠" },
-        { "word": "传语", "reading": "chuán yǔ", "meaning": "捎个口信" }
+        {
+          "word": "入京使",
+          "reading": "rù jīng shǐ",
+          "meaning": "回京城长安的使者"
+        },
+        {
+          "word": "故园",
+          "reading": "gù yuán",
+          "meaning": "故乡，此指长安的家"
+        },
+        {
+          "word": "龙钟",
+          "reading": "lóng zhōng",
+          "meaning": "本指老态，此形容泪水淋漓沾湿的样子"
+        },
+        {
+          "word": "凭",
+          "reading": "píng",
+          "meaning": "请求、依靠"
+        },
+        {
+          "word": "传语",
+          "reading": "chuán yǔ",
+          "meaning": "捎个口信"
+        }
       ],
-      "place": { "placeName": "安西（今新疆库车）", "lat": 41.7, "lon": 82.9, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "censhen-01" },
+      "place": {
+        "placeName": "安西（今新疆库车）",
+        "lat": 41.7,
+        "lon": 82.9,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "censhen-01"
+      },
       "questions": [
         {
           "questionId": "q-censhen-02-1",
           "type": "single",
           "stem": "“凭君传语报平安”一句的好处在于？",
           "options": [
-            { "key": "A", "text": "说明边地邮驿不便，交代背景" },
-            { "key": "B", "text": "千言万语只报平安，语浅而情长" },
-            { "key": "C", "text": "表现诗人性格爽朗、不重离别" },
-            { "key": "D", "text": "点出友人身份，呼应诗题" }
+            {
+              "key": "A",
+              "text": "说明边地邮驿不便，交代背景"
+            },
+            {
+              "key": "B",
+              "text": "千言万语只报平安，语浅而情长"
+            },
+            {
+              "key": "C",
+              "text": "表现诗人性格爽朗、不重离别"
+            },
+            {
+              "key": "D",
+              "text": "点出友人身份，呼应诗题"
+            }
           ],
           "answer": "B",
           "analysis": "相逢仓促、无纸笔可写，只能捎一句平安；话说得最少，牵挂反而最重。",
@@ -124,9 +226,111 @@
           "questionId": "q-censhen-02-2",
           "type": "judge",
           "stem": "“双袖龙钟泪不干”直写自己泪湿双袖，情感坦露，不加掩饰。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "“龙钟”在此形容泪流沾湿，诗人不避软弱之态，正见其思家之切。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "censhen-03",
+      "title": "行军九日思长安故园",
+      "author": "岑参",
+      "year": 755,
+      "yearLabel": "天宝十四载",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "强欲登高去，无人送酒来。",
+        "遥怜故园菊，应傍战场开。"
+      ],
+      "background": "重阳节行军途中作。时安史之乱起，长安沦陷，诗人从军在外，念故园而作。",
+      "appreciation": "首句“强欲登高去”—— 重阳本当登高，着一“强”字，见其勉强。次句用陶渊明重阳无酒、王弘送酒之典，反说“无人送酒来”，孤寂自见。后两句忽然一转，不写自己，而写故园之菊：“遥怜故园菊，应傍战场开。”想象那菊花此时大约正靠着战场开着。一“怜”字，把花与人、园与国全系在一处。二十字，写重阳而及战乱，是以小见大之笔。",
+      "glossary": [
+        {
+          "word": "九日",
+          "reading": "jiǔ rì",
+          "meaning": "农历九月初九，重阳节"
+        },
+        {
+          "word": "送酒",
+          "reading": "sòng jiǔ",
+          "meaning": "用王弘遣人送酒与陶渊明事"
+        },
+        {
+          "word": "傍",
+          "reading": "bàng",
+          "meaning": "靠近"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "censhen-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-censhen-03-1",
+          "type": "single",
+          "stem": "“遥怜故园菊，应傍战场开”的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "只是想象家中菊花盛开的美景"
+            },
+            {
+              "key": "B",
+              "text": "由菊及战乱，以故园之菊傍战场而开，寄家国之痛"
+            },
+            {
+              "key": "C",
+              "text": "说明长安的菊花品种好"
+            },
+            {
+              "key": "D",
+              "text": "写诗人想回家赏菊"
+            }
+          ],
+          "answer": "B",
+          "analysis": "不直写战乱，只写菊开战场，愈见沉痛。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-censhen-03-2",
+          "type": "judge",
+          "stem": "“强欲登高去”的“强”字，写出重阳登高的勉强与心绪的沉重。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "节令当登而心不欲，一“强”字便见其苦。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10
