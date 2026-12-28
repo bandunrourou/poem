@@ -12,7 +12,7 @@ concurrency:
 
 jobs:
   verify:
-    name: 五套校验
+    name: 六套校验
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -37,6 +37,9 @@ jobs:
 
       - name: 前端本地校验
         run: node tests/frontend_test.mjs
+
+      - name: 手机适配守卫
+        run: node tests/mobile_test.mjs
 
       - name: 启动冒烟
         run: node tests/e2e_smoke.mjs

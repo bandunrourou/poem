@@ -47,7 +47,6 @@ export async function createMapView(container) {
   let period = 'suitang';
   let geo = null;
   let lastDraw = null;
-  let labelTick = 0;
 
   function applyViewBox() {
     if (svg) svg.setAttribute('viewBox', vb.x + ' ' + vb.y + ' ' + vb.w + ' ' + vb.h);
@@ -354,33 +353,74 @@ export async function createMapView(container) {
 
   function enableInteract() {
     if (!svg) return;
-    let dragging = false, lastX = 0, lastY = 0;
+    // 鼠标拖拽 + 滚轮缩放；手机单指平移 + 双指捏合缩放
     svg.style.cursor = 'grab';
-    svg.addEventListener('mousedown', (e) => { dragging = true; lastX = e.clientX; lastY = e.clientY; svg.style.cursor = 'grabbing'; });
-    window.addEventListener('mouseup', () => { dragging = false; if (svg) svg.style.cursor = 'grab'; });
-    window.addEventListener('mousemove', (e) => {
-      if (!dragging || !svg) return;
-      const rect = svg.getBoundingClientRect();
-      const dx = (e.clientX - lastX) * (vb.w / rect.width);
-      const dy = (e.clientY - lastY) * (vb.h / rect.height);
-      vb.x -= dx; vb.y -= dy;
-      lastX = e.clientX; lastY = e.clientY;
+    svg.style.touchAction = 'none';
+    const pointers = new Map();      // pointerId -> { x, y }
+    let pinchStart = null;           // { dist, w, cx, cy }
+    let zoomTick = 0;
+
+    const zoomRedraw = () => {
+      const tick = ++zoomTick;
+      requestAnimationFrame(() => { if (tick === zoomTick) renderOverlay(); });
+    };
+    // 以图内锚点缩放：锚点下的地理位置在缩放前后保持不动
+    const zoomAt = (targetW, anchorX, anchorY) => {
+      const nw = Math.max(220, Math.min(MAP_W, targetW));
+      const nh = nw * (MAP_H / MAP_W);
+      vb.x = anchorX - (anchorX - vb.x) * (nw / vb.w);
+      vb.y = anchorY - (anchorY - vb.y) * (nh / vb.h);
+      vb.w = nw; vb.h = nh;
       applyViewBox();
+      zoomRedraw();
+    };
+
+    svg.addEventListener('pointerdown', (e) => {
+      pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (svg.setPointerCapture) { try { svg.setPointerCapture(e.pointerId); } catch (_) { /* 部分环境不支持捕获 */ } }
+      if (pointers.size === 1) svg.style.cursor = 'grabbing';
+      if (pointers.size === 2) {
+        const [a, b] = [...pointers.values()];
+        pinchStart = { dist: Math.max(12, Math.hypot(a.x - b.x, a.y - b.y)), w: vb.w, cx: (a.x + b.x) / 2, cy: (a.y + b.y) / 2 };
+      }
     });
+
+    svg.addEventListener('pointermove', (e) => {
+      if (!svg || !pointers.has(e.pointerId)) return;
+      const prev = pointers.get(e.pointerId);
+      pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      const rect = svg.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      if (pointers.size === 1) {
+        vb.x -= (e.clientX - prev.x) * (vb.w / rect.width);
+        vb.y -= (e.clientY - prev.y) * (vb.h / rect.height);
+        applyViewBox();
+      } else if (pointers.size === 2 && pinchStart) {
+        const [a, b] = [...pointers.values()];
+        const dist = Math.hypot(a.x - b.x, a.y - b.y);
+        const anchorX = vb.x + (pinchStart.cx - rect.left) * (vb.w / rect.width);
+        const anchorY = vb.y + (pinchStart.cy - rect.top) * (vb.h / rect.height);
+        zoomAt(pinchStart.w * (pinchStart.dist / Math.max(24, dist)), anchorX, anchorY);
+      }
+    });
+
+    const release = (e) => {
+      if (!pointers.has(e.pointerId)) return;
+      pointers.delete(e.pointerId);
+      if (svg && svg.releasePointerCapture) { try { svg.releasePointerCapture(e.pointerId); } catch (_) { /* 已释放 */ } }
+      if (pointers.size < 2) pinchStart = null;
+      if (pointers.size === 0 && svg) svg.style.cursor = 'grab';
+    };
+    svg.addEventListener('pointerup', release);
+    svg.addEventListener('pointercancel', release);
+
     svg.addEventListener('wheel', (e) => {
       e.preventDefault();
       const rect = svg.getBoundingClientRect();
       const px = vb.x + (e.clientX - rect.left) * (vb.w / rect.width);
       const py = vb.y + (e.clientY - rect.top) * (vb.h / rect.height);
       const factor = e.deltaY < 0 ? 0.85 : 1.18;
-      const nw = Math.max(220, Math.min(MAP_W, vb.w * factor));
-      const nh = nw * (MAP_H / MAP_W);
-      vb.x = px - (px - vb.x) * (nw / vb.w);
-      vb.y = py - (py - vb.y) * (nh / vb.h);
-      vb.w = nw; vb.h = nh;
-      applyViewBox();
-      const tick = ++labelTick;
-      requestAnimationFrame(() => { if (tick === labelTick) renderOverlay(); });
+      zoomAt(vb.w * factor, px, py);
     }, { passive: false });
   }
 

@@ -117,7 +117,7 @@ function litActNos() {
 
 function topbar(title, extraBtn) {
   return '<div class="topbar">'
-    + '<button class="brand brand-link" data-act="home" title="返回卷首页">诗云 · 诗人诗境舆图</button>'
+    + '<button class="brand brand-link" data-act="home" title="返回卷首页"><span class="brand-name">诗云</span><span class="brand-tail"> · 诗人诗境舆图</span></button>'
     + '<div class="tb-mid">' + esc(title || '') + '</div>'
     + '<div class="tb-right"><button class="tb-guide" data-act="guide">玩法指南</button>'
     + (extraBtn || '') + '</div></div>';
@@ -664,6 +664,15 @@ function renderAct() {
 
   bindCommon();
   bindActEvents();
+
+  // 手机端幕序单行横向滑动：把当前幕的序号滚到中间，免得开局就看不到进度
+  const prog = app.querySelector('.progress');
+  const curDot = prog && prog.querySelector('.dot.active');
+  if (prog && curDot && prog.scrollWidth > prog.clientWidth + 1) {
+    const pr = prog.getBoundingClientRect();
+    const dr = curDot.getBoundingClientRect();
+    prog.scrollLeft += (dr.left - pr.left) - (pr.width - dr.width) / 2;
+  }
 
   // 地图
   const mapBox = document.getElementById('map');

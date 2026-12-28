@@ -24,9 +24,13 @@ body {
     radial-gradient(circle at 20% 10%, rgba(176,141,87,0.06), transparent 40%),
     radial-gradient(circle at 80% 90%, rgba(74,143,123,0.05), transparent 45%),
     var(--paper);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
 }
 
-#app { max-width: 1200px; height: 100vh; margin: 0 auto; display: flex; flex-direction: column; overflow: hidden; }
+/* 高度用 dvh：手机浏览器地址栏收放时不会被 100vh 多算高度、把页脚挤出屏幕 */
+#app { max-width: 1200px; height: 100vh; height: 100dvh; margin: 0 auto; display: flex; flex-direction: column; overflow: hidden; }
 .boot { flex: 1; display: grid; place-items: center; color: var(--muted); letter-spacing: 4px; }
 
 /* 顶栏 */
@@ -261,19 +265,26 @@ body {
 .summary-table th, .summary-table td { border: 1px solid var(--line); padding: clamp(5px, 0.9vh, 10px); text-align: center; }
 .summary-table th { background: var(--paper-2); color: var(--ink-soft); }
 
-/* 窄屏 / 矮屏适配：保持左右分栏与无滚动 */
+/* 触屏设备不保留悬停态：避免点过一次后样式“粘住” */
+@media (hover: none) {
+  .brand-link:hover { color: var(--ink); }
+  .tb-guide:hover { color: var(--ink-soft); border-color: var(--line); }
+  .btn:hover { border-color: var(--gold); color: var(--ink); }
+  .btn-primary:hover { background: var(--cinnabar); color: #fff; border-color: var(--cinnabar); }
+  .era-tab:hover { border-color: var(--line); color: var(--ink-soft); }
+  .dot.lit:hover, .dot.lit:focus-visible { background: transparent; color: var(--teal); border-color: var(--teal); }
+  .dot.lit.active:hover { background: var(--cinnabar); color: #fff; border-color: var(--cinnabar); }
+  .speak-btn:hover, .speak-rate:hover { color: var(--ink-soft); border-color: var(--line); }
+  .option:hover { border-color: var(--line); }
+  .guide-x:hover { color: var(--muted); }
+}
+
+/* 窄屏 / 矮屏适配 */
 @media (max-width: 860px) {
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cover-foot { display: none; }
   .act-layout { grid-template-columns: 42% 1fr; gap: 10px; }
   .tb-mid { display: none; }
-}
-@media (max-width: 560px) {
-  .topbar { flex-wrap: wrap; gap: 6px; }
-  .cover-veil { background: linear-gradient(180deg, rgba(246,241,231,0.94) 0%, rgba(246,241,231,0.85) 60%, rgba(246,241,231,0.35) 100%); }
-  .cover-title-main { font-size: 42px; letter-spacing: 8px; }
-  .act-layout { grid-template-columns: 38% 1fr; }
-  .era-tab { letter-spacing: 1px; }
 }
 @media (max-height: 720px) {
   .cover-content { padding: 12px 24px; }
@@ -281,14 +292,123 @@ body {
   .cover-actions { margin-top: 12px; }
   .poem { padding: 6px 10px; margin: 5px 0; }
   .poem-wrap .poem { padding-right: 38px; margin: 5px 0; }
-  .speak-btn { width: 24px; height: 24px; top: 5px; right: 6px; }
-  .speak-btn svg { width: 14px; height: 14px; }
   .pc-intro { line-height: 1.45; }
 }
-@media (max-width: 560px) {
-  .poet-filter { margin-left: 0; width: 100%; }
-  .pn-label .pn-wheel { display: none; }
-  .page-nav { gap: 6px; }
-  .speak-rate { height: 24px; top: 5px; right: 36px; font-size: 10px; padding: 0 6px; }
+
+/* ========== 手机竖屏（≤ 640px）：顶栏收紧、幕卷改单列、触控区放大、适配安全区 ========== */
+@media (max-width: 640px) {
+  .topbar { padding: calc(6px + env(safe-area-inset-top)) 12px 6px; gap: 8px; flex-wrap: nowrap; }
+  .brand { font-size: 14px; letter-spacing: 1px; }
+  .brand-tail { display: none; }
+  .tb-right { gap: 6px; }
+  .tb-guide { min-height: 32px; padding: 5px 9px; font-size: 12px; }
+  .screen { padding: 10px 12px; }
+  .lead { display: none; }
+
+  /* 按钮：触控高度不小于 40px，操作区按钮均分整行 */
+  .btn { min-height: 40px; padding: 8px 14px; font-size: 14px; margin-right: 0; }
+  .btn-lg { min-height: 44px; font-size: 15px; }
+  .actions { gap: 8px; }
+  .actions .btn { flex: 1 1 auto; }
+
+  .page-nav { padding: 6px 12px calc(6px + env(safe-area-inset-bottom)); gap: 8px; }
+  .page-nav .btn { min-height: 34px; padding: 5px 10px; font-size: 12.5px; }
+  .pn-space { width: 60px; }
+  .pn-label { font-size: 11.5px; letter-spacing: 1px; }
+  .pn-wheel { display: none; }
+
+  /* 卷首一：竖屏不再全幅裁切底图，改为「画在上、文在下」，封面山水完整可见 */
+  .cover-hero { flex-direction: column; align-items: stretch; background: var(--paper); }
+  .cover-art { position: static; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
+  .cover-veil { display: none; }
+  .cover-content { margin-top: auto; margin-bottom: auto; padding: 20px 20px calc(20px + env(safe-area-inset-bottom)); max-width: none; }
+  .cover-kicker { letter-spacing: 3px; }
+  .cover-title-main { font-size: 46px; letter-spacing: 10px; }
+  .cover-tagline { font-size: 15px; line-height: 1.85; }
+  .cover-sub { font-size: 12.5px; letter-spacing: 1px; }
+  .cover-actions { flex-direction: column; align-items: stretch; gap: 8px; margin-top: 20px; }
+  .cover-actions .btn { width: 100%; }
+
+  /* 卷首二：时代行折行两排，检索框独占一行 */
+  .era-bar { flex-wrap: wrap; gap: 5px; padding: 6px 8px; }
+  .era-tab { flex: none; min-height: 34px; padding: 7px 10px; font-size: 13px; letter-spacing: .5px; }
+  .poet-filter { flex: 1 0 100%; width: auto; margin: 2px 0 0; font-size: 16px; padding: 7px 9px; }
+  .era-note { font-size: 12px; gap: 2px 8px; }
+  .book-stat { font-size: 11.5px; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding-bottom: calc(8px + env(safe-area-inset-bottom)); }
+  .poet-card { padding: 9px 10px; border-radius: 8px; }
+  .pc-name { font-size: 16px; letter-spacing: 2px; }
+  .pc-seal { font-size: 9.5px; padding: 1px 5px; }
+  .pc-dyn { font-size: 10.5px; margin: 1px 0 3px; }
+  .pc-intro { font-size: 11.5px; line-height: 1.5; }
+  .pc-meta { font-size: 10.5px; margin: 3px 0; }
+  .pc-actions { gap: 5px; }
+  .pc-actions .btn { flex: 1; min-height: 30px; padding: 5px 6px; font-size: 12px; }
+
+  /* 弹窗：贴边铺开，留出安全区 */
+  .works-overlay, .guide-overlay { align-items: start; padding-top: calc(8px + env(safe-area-inset-top)); }
+  .works-dialog { width: calc(100vw - 16px); height: min(88dvh, 720px); }
+  .guide-dialog { width: calc(100vw - 16px); max-height: calc(100dvh - 16px - env(safe-area-inset-top)); }
+  .works-top, .works-toolbar, .works-body { padding-left: 14px; padding-right: 14px; }
+
+  /* 幕卷：上图下文单列，舆图给固定高度，正文接余下空间 */
+  .act { gap: 8px; }
+  /* 幕序：单行横向滑动，避免二十余幕点占掉三行高度 */
+  .progress { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; padding-bottom: 2px; }
+  .dot { flex: none; width: 34px; height: 34px; line-height: 34px; font-size: 12.5px; }
+  .act-layout { display: flex; flex-direction: column; gap: 8px; }
+  .map-panel { flex: none; min-height: 0; }
+  .map-box { flex: none; height: 30dvh; min-height: 168px; max-height: 320px; }
+  .map-scroll, .map-scroll svg { touch-action: none; }
+  .map-legend { margin-top: 4px; gap: 3px 8px; font-size: 11px; }
+  .text-panel { flex: 1; min-height: 0; }
+  .act-title { font-size: 18px; line-height: 1.45; }
+  .act-title .by { font-size: 11.5px; margin-left: 6px; }
+  .recite-badge { margin-left: 6px; padding: 1px 6px 2px; font-size: 10.5px; }
+  /* 朗读控件移到诗文上方独立一行，不再压住诗句 */
+  .poem-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .poem-wrap .poem { order: 3; flex: 1 0 100%; margin-top: 2px; max-height: 24dvh; padding: 8px 10px; }
+  .poem-line { font-size: 17px; line-height: 1.8; letter-spacing: 1px; }
+  .speak-rate { order: 1; position: static; margin-left: auto; height: 32px; padding: 0 9px; font-size: 11.5px; }
+  .speak-btn { order: 2; position: static; width: 32px; height: 32px; }
+  .speak-btn svg { width: 18px; height: 18px; }
+  .act-tabs { gap: 6px; margin-bottom: 5px; }
+  .act-tab { flex: 1; padding: 8px 0; font-size: 12.5px; text-align: center; min-height: 36px; }
+  .act-info { flex: 1 1 0; min-height: 0; padding-right: 2px; }
+  .act-info h4 { font-size: 13px; margin-bottom: 4px; }
+  .act-info p, .glossary { font-size: 13.5px; line-height: 1.8; }
+  .challenge { gap: 8px; }
+  .challenge .btn { flex: 1; }
+
+  /* 背诵 / 答题 / 评分 */
+  .taskbar { gap: 8px; margin-bottom: 8px; }
+  .taskbar .btn { flex: 1; }
+  .recite-input { font-size: 16px; padding: 10px; line-height: 1.75; }
+  .feedback { max-height: 44%; }
+  .quiz-list { gap: 10px; }
+  .qcard { padding: 12px; }
+  .option { min-height: 42px; font-size: 14px; }
+  .quiz-summary { font-size: 13px; }
+  .score-card { padding: 16px 12px; }
+  .score-num { font-size: 52px; }
+  .score-grade { font-size: 18px; margin-left: 8px; }
+  .breakdown { flex-direction: column; gap: 4px; }
+  .summary-table { font-size: 12px; }
+  .summary-table th, .summary-table td { padding: 6px 4px; }
+}
+
+/* 手机横屏：横向空间够，恢复左右分栏，压缩纵向留白 */
+@media (orientation: landscape) and (max-height: 520px) and (max-width: 960px) {
+  .screen { padding: 8px 12px; }
+  .act { gap: 6px; }
+  .act-layout { display: grid; grid-template-columns: 42% 1fr; gap: 8px; }
+  .map-panel { display: flex; }
+  .map-box { flex: 1; height: auto; min-height: 0; max-height: none; }
+  .poem-wrap .poem { max-height: 30dvh; }
+  .cover-content { padding: 14px 20px; }
+  .cover-title-main { font-size: 34px; letter-spacing: 8px; }
+  .cover-actions { flex-direction: row; margin-top: 10px; }
+  .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .dot { width: 28px; height: 28px; line-height: 28px; }
 }
 

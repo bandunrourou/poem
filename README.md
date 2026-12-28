@@ -47,6 +47,8 @@
 
 幕卷页顶栏提供「玩法指南」弹层与「返回卷首」；正文左侧为舆图，右侧为诗文与四页签（背景 / 讲解 / 注释 / 释文），底部进入背诵、答题、评分与卷末总评。
 
+**手机端**（宽 ≤ 640px 竖屏）另作排布：封面改为「画在上、文在下」不裁切山水，顶栏只留「诗云」，时代行与检索框分行，幕卷改为上图下文单列（舆图固定约 30% 屏高），幕序单行横向滑动并自动把当前幕滚到中间，朗读控件移到诗文上方不压字，按钮触控高度不小于 40px，顶栏与页脚留出刘海屏与底部 Home 指示条的安全区；舆图在手机上支持单指平移、双指捏合缩放。横屏时恢复左右分栏。
+
 ## 技术栈
 
 | 层 | 选型 |
@@ -87,7 +89,7 @@ poem/
 │  ├─ poets/<poetId>.json    # 单卷诗包：meta + acts[]（每幕含题）
 │  ├─ eras.json              # 六时代与诗人名录
 │  └─ tolerance.json         # 背诵容错配置
-└─ tests/                    # 五套 node 校验 + run_all.mjs 统一入口
+└─ tests/                    # 六套 node 校验 + run_all.mjs 统一入口
 ```
 
 ## 本地运行
@@ -127,7 +129,7 @@ Windows 也可双击 `启动游戏.bat`：自动起本地静态服务，并以�
 运行：
 
 ```bash
-npm test                          # 一次跑完五套，失败即非零退出并列出失败项
+npm test                          # 一次跑完六套，失败即非零退出并列出失败项
 node tests/pack_schema_test.mjs   # 也可单跑某一套
 ```
 
@@ -137,6 +139,7 @@ node tests/pack_schema_test.mjs   # 也可单跑某一套
 | `tests/anthology_test.mjs` | 194 位诗人均有名作条目、499 首、教材 280 首、代表篇目抽查 | 7/7 |
 | `tests/mapview_test.mjs` | 城邑标注、点亮、朱砂虚线游踪、相近点位错开 | 11/11 |
 | `tests/frontend_test.mjs` | 离线判分与后端口径一致 | 5/5 |
+| `tests/mobile_test.mjs` | 手机竖屏单列、`dvh` 高度、安全区内边距、触控尺寸、舆图指针手势规则不回退 | 17/17 |
 | `tests/e2e_smoke.mjs` | 卷首两页、滚轮翻页、引导与名作弹窗、六时代切换、诗人检索、序号回看、离线降级 | 29/29 |
 
 - **本地推前守卫**：`.githooks/pre-push`，跑同一入口，不通过就中止 `git push`。每个克隆启用一次：
@@ -147,7 +150,7 @@ node tests/pack_schema_test.mjs   # 也可单跑某一套
 
   紧急情况可 `git push --no-verify` 绕过，但云端仍会记录失败。
 
-- **云端 CI**：`.github/workflows/ci.yml`，`push` 到 `main`、`pull_request`、手动 `workflow_dispatch` 触发；`ubuntu-latest` + Node 22，五套各占一个 step，哪套红了在 Actions 页面直接可见。
+- **云端 CI**：`.github/workflows/ci.yml`，`push` 到 `main`、`pull_request`、手动 `workflow_dispatch` 触发；`ubuntu-latest` + Node 22，六套各占一个 step，哪套红了在 Actions 页面直接可见。
 
 ## 新增一卷的约定
 

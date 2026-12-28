@@ -12,6 +12,7 @@ const SUITES = [
   ['名作收录测试', 'anthology_test.mjs'],
   ['舆图标注测试', 'mapview_test.mjs'],
   ['前端本地校验', 'frontend_test.mjs'],
+  ['手机适配守卫', 'mobile_test.mjs'],
   ['启动冒烟', 'e2e_smoke.mjs'],
 ];
 
