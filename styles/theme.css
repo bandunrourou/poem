@@ -36,7 +36,11 @@ body {
   border-bottom: 1px solid var(--line);
   background: linear-gradient(180deg, var(--paper-2), var(--paper));
 }
+.brand-link { border: 0; background: transparent; padding: 0; cursor: pointer; font-family: inherit; text-align: left; }
+.brand-link:hover { color: var(--cinnabar); }
+.brand { font-size: clamp(15px, 2vh, 18px); font-weight: 700; letter-spacing: 2px; color: var(--ink); }
 .tb-mid { color: var(--ink-soft); font-size: clamp(12px, 1.6vh, 14px); flex: 1; text-align: center; letter-spacing: 2px; }
+.tb-mid:empty { display: none; }
 .tb-right { display: flex; align-items: center; gap: 8px; flex: none; margin-left: auto; }
 .tb-guide { font-family: inherit; font-size: clamp(11px, 1.4vh, 13px); color: var(--ink-soft); background: transparent; border: 1px solid var(--line); border-radius: 6px; padding: clamp(3px, 0.6vh, 5px) 10px; cursor: pointer; }
 .tb-guide:hover { color: var(--cinnabar); border-color: var(--cinnabar); }

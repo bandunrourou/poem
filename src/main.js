@@ -76,6 +76,7 @@ function litActNos() {
 
 function topbar(title, extraBtn) {
   return '<div class="topbar">'
+    + '<button class="brand brand-link" data-act="home" title="返回卷首页">诗云 · 诗人诗境舆图</button>'
     + '<div class="tb-mid">' + esc(title || '') + '</div>'
     + '<div class="tb-right"><button class="tb-guide" data-act="guide">玩法指南</button>'
     + (extraBtn || '') + '</div></div>';
@@ -175,7 +176,7 @@ function renderHomeCover() {
     + '<button class="btn btn-lg" data-act="to-how">玩法介绍</button>'
     + '<button class="btn btn-ghost btn-lg" data-act="guide">玩法指南</button>';
 
-  app.innerHTML = topbar('卷首一')
+  app.innerHTML = topbar('')
     + '<div class="screen home-cover">'
     + '<section class="cover-hero">'
     + '<img class="cover-art" src="./assets/cover.svg" alt="诗云游戏封面：水墨远山、明月、瀑布与孤舟">'
@@ -216,7 +217,7 @@ function renderHomeHow() {
     { t: '离线可玩', d: '在线走服务端判分，离线自动切换本地同源校验。' }
   ].map(f => '<div class="feature"><span class="feature-dot"></span><b>' + f.t + '</b><span>' + f.d + '</span></div>').join('');
 
-  app.innerHTML = topbar('卷首二')
+  app.innerHTML = topbar('')
     + '<div class="screen home-how">'
     + '<div class="home-how-inner">'
     + '<section class="home-section">'
@@ -403,7 +404,7 @@ function renderPoemBook() {
       + (w.works.length ? '<button class="btn btn-ghost" data-act="works" data-poet="' + esc(p.name) + '">名作一览</button>' : '')
       + '</div></div>';
   }
-  app.innerHTML = topbar('卷首三 · 择诗人')
+  app.innerHTML = topbar('')
     + '<div class="screen poem-book">'
     + '<p class="lead">择时代、择诗人，展其诗卷；按其行年次第读诗，背诵以记，答题以悟，循迹于九州舆图。</p>'
     + '<div class="era-bar" role="tablist" aria-label="选择时代">' + eraTabs + '</div>'
