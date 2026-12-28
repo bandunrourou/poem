@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "poetId": "wangshizhen_ruanting",
+    "name": "王士禛",
+    "reading": "wáng shì zhēn",
+    "dynasty": "清",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1634,
+    "deathYear": 1711,
+    "intro": "字子真，一字贻上，号阮亭，又号渔洋山人，山东新城人。顺治进士，官至刑部尚书。清初诗坛领袖，主“神韵”说，诗清淡蕴藉，有《带经堂集》《渔洋诗话》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《带经堂集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wangshizhen_ruanting-01",
+      "title": "真州绝句",
+      "author": "王士禛",
+      "year": 1662,
+      "yearLabel": "康熙元年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "江干多是钓人居，柳陌菱塘一带疏。",
+        "好是日斜风定后，半江红树卖鲈鱼。"
+      ],
+      "background": "真州即今江苏仪征，在长江北岸。诗人舟行过此，写江村晚景，是他“神韵”说的代表之作，一时传诵。",
+      "appreciation": "首句写人：江岸边多是渔家住处。次句写境：柳树成行的小路、种菱的池塘，疏疏落落地分布着。“一带疏”三字，把江村的清淡写得恰好——不密、不闹。第三句点出最好的时刻：“好是日斜风定后。”日落、风停，是江上最静的一刻，也是全诗转折处。末句是名句：“半江红树卖鲈鱼。”夕阳把江边的树染红了一半，渔家在树下卖鲈鱼。七字之中有声有色，有人间烟火而无尘嚣。神韵之说，正在这种不着力处。",
+      "glossary": [
+        { "word": "真州", "reading": "zhēn zhōu", "meaning": "今江苏仪征" },
+        { "word": "江干", "reading": "jiāng gān", "meaning": "江岸" },
+        { "word": "柳陌", "reading": "liǔ mò", "meaning": "柳树成荫的小路" },
+        { "word": "菱塘", "reading": "líng táng", "meaning": "种菱的池塘" },
+        { "word": "鲈鱼", "reading": "lú yú", "meaning": "江中名鱼，松江鲈尤著名" }
+      ],
+      "place": { "placeName": "真州（今江苏仪征）", "lat": 32.27, "lon": 119.18, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-wangshizhen_ruanting-01-1",
+          "type": "single",
+          "stem": "“半江红树卖鲈鱼”一句的妙处是？",
+          "options": [
+            { "key": "A", "text": "以夸张手法写江上鱼市之盛" },
+            { "key": "B", "text": "七字之中色彩、物产、人烟俱在，清淡而有味" },
+            { "key": "C", "text": "只是交代渔人卖鱼的地点" },
+            { "key": "D", "text": "写鲈鱼的价格" }
+          ],
+          "answer": "B",
+          "analysis": "红树是色，“卖鲈鱼”是声与事；不着一情语而境地自出，是神韵本色。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangshizhen_ruanting-01-2",
+          "type": "judge",
+          "stem": "“好是日斜风定后”点出最佳时刻，为末句的江村晚景作铺垫。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "日落风定，江面才静、树色才红，末句之景方成立。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "wangshizhen_ruanting-02",
+      "title": "题秋江独钓图",
+      "author": "王士禛",
+      "year": 1670,
+      "yearLabel": "约康熙年间",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "一蓑一笠一扁舟，一丈丝纶一寸钩。",
+        "一曲高歌一樽酒，一人独钓一江秋。"
+      ],
+      "background": "此为题画诗。画名“秋江独钓”，诗人以九个“一”字贯穿全篇，是清诗中形式极工而意境极远的名作。",
+      "appreciation": "全诗二十八字，九个“一”字。前两句数物：一蓑、一笠、一扁舟，一丈丝纶、一寸钩——都是极少、极小之物。后两句写人：一曲高歌、一樽酒，一人独钓一江秋。物愈少，境愈大；人愈孤，天地愈宽。最妙在最后一个“一”字：一江秋。钓的不是鱼，是一江秋色。若说前面八个“一”是实，这第九个“一”便是虚而极大。形式之巧，不掩意境之远，是题画诗中的绝品。",
+      "glossary": [
+        { "word": "蓑笠", "reading": "suō lì", "meaning": "蓑衣与斗笠，渔人雨具" },
+        { "word": "扁舟", "reading": "piān zhōu", "meaning": "小船" },
+        { "word": "丝纶", "reading": "sī lún", "meaning": "钓丝" },
+        { "word": "樽", "reading": "zūn", "meaning": "酒杯" },
+        { "word": "一江秋", "reading": "yī jiāng qiū", "meaning": "一江的秋色" }
+      ],
+      "place": { "placeName": "扬州（今江苏扬州）", "lat": 32.39, "lon": 119.42, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "wangshizhen_ruanting-01" },
+      "questions": [
+        {
+          "questionId": "q-wangshizhen_ruanting-02-1",
+          "type": "single",
+          "stem": "“一人独钓一江秋”中的“一江秋”妙在？",
+          "options": [
+            { "key": "A", "text": "说明江水很凉" },
+            { "key": "B", "text": "由钓实物转为钓秋色，化实为虚，境界顿开" },
+            { "key": "C", "text": "表示秋天鱼多" },
+            { "key": "D", "text": "只为凑满九个“一”字" }
+          ],
+          "answer": "B",
+          "analysis": "前八“一”皆实指，末“一”虚而涵容一江，是全诗的点睛。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangshizhen_ruanting-02-2",
+          "type": "judge",
+          "stem": "全诗用九个“一”字，是刻意为之的形式，但并不妨碍意境的悠远。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "数词铺排而气脉贯通，物少境大，形式与意境并不相害。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

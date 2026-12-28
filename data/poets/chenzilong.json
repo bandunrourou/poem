@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "poetId": "chenzilong",
+    "name": "陈子龙",
+    "reading": "chén zǐ lóng",
+    "dynasty": "明",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1608,
+    "deathYear": 1647,
+    "intro": "字卧子，号大樽，松江华亭人。崇祯进士。南明时起兵抗清，兵败被执，投水而死。词为明末大家，苍凉悲壮，有《湘真阁存稿》；诗亦称“明诗殿军”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《陈子龙诗集》通行本（公版）；词据《湘真阁存稿》；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "chenzilong-01",
+      "title": "渡易水",
+      "author": "陈子龙",
+      "year": 1638,
+      "yearLabel": "崇祯十一年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "并刀昨夜匣中鸣，燕赵悲歌最不平。",
+        "易水潺湲云草碧，可怜无处送荆卿。"
+      ],
+      "background": "崇祯十一年，陈子龙北行过易水。其时清兵深入，边事日急，而朝中主和避战。诗人吊荆轲旧事，实伤当世之无人。",
+      "appreciation": "首句写刀：并州的快刀昨夜在匣中自鸣。刀鸣是古人所说的“兵象”，一句便有杀气。次句写地：燕赵自古多悲歌慷慨之士，“最不平”三字，把一腔郁气都放在这片土地上。后两句忽然一转：“易水潺湲云草碧，可怜无处送荆卿。”易水还是那样缓缓地流，云和草还是那样绿，可是再没有荆轲那样的人可以送了。“无处”二字最痛——不是没有易水，是没有壮士。二十八字，吊古而伤今。",
+      "glossary": [
+        { "word": "并刀", "reading": "bīng dāo", "meaning": "并州所产的快刀" },
+        { "word": "匣中鸣", "reading": "xiá zhōng míng", "meaning": "刀在匣中自鸣，古人以为将有战事" },
+        { "word": "燕赵", "reading": "yān zhào", "meaning": "古燕国、赵国之地，在今河北一带" },
+        { "word": "易水", "reading": "yì shuǐ", "meaning": "在今河北易县，荆轲刺秦王出发处" },
+        { "word": "荆卿", "reading": "jīng qīng", "meaning": "荆轲，卿为敬称" }
+      ],
+      "place": { "placeName": "易水（今河北易县）", "lat": 39.35, "lon": 115.5, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-chenzilong-01-1",
+          "type": "single",
+          "stem": "“可怜无处送荆卿”的深意是？",
+          "options": [
+            { "key": "A", "text": "惋惜易水风景已不如从前" },
+            { "key": "B", "text": "慨叹当世再无荆轲那样的壮士，实伤时局" },
+            { "key": "C", "text": "抱怨自己没有机会送别友人" },
+            { "key": "D", "text": "说明荆轲的墓已找不到" }
+          ],
+          "answer": "B",
+          "analysis": "“无处”不是无地，是无人；吊古之痛正为伤今。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-chenzilong-01-2",
+          "type": "judge",
+          "stem": "“并刀昨夜匣中鸣”以刀鸣起笔，暗含战事将起的紧张。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "刀剑自鸣是古代兵象之说，一起笔便有肃杀之气，为末句作势。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "chenzilong-02",
+      "title": "点绛唇·春日风雨有感",
+      "author": "陈子龙",
+      "year": 1644,
+      "yearLabel": "崇祯十七年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "满眼韶华，东风惯是吹红去。",
+        "几番烟雾，只有花难护。",
+        "梦里相思，故国王孙路。",
+        "春无主。杜鹃啼处，泪染胭脂雨。"
+      ],
+      "background": "崇祯十七年，李自成破北京，清兵入关。陈子龙此词作于国变之际，表面写惜春，实为亡国之痛，是明代最后的血泪之词。",
+      "appreciation": "上片写春去：满眼都是好春光，可东风惯会把红吹走。“惯是”二字最无情——年年如此，毫不留情。几番烟雾之后，“只有花难护”，护不住的偏是最美的，一句写尽无力。下片转出国事：“梦里相思，故国王孙路。”梦里念的是故国的路。三字一顿：“春无主。”春天没有了主人——国也没有了主人。末句以杜鹃收：“杜鹃啼处，泪染胭脂雨。”杜鹃啼血，泪和着胭脂般的雨。写春而实写国，一字一泪，是明词的绝响。",
+      "glossary": [
+        { "word": "韶华", "reading": "sháo huá", "meaning": "美好的春光，也指青春" },
+        { "word": "吹红", "reading": "chuī hóng", "meaning": "把红花吹落" },
+        { "word": "王孙", "reading": "wáng sūn", "meaning": "贵族子弟，此指故国宗室" },
+        { "word": "春无主", "reading": "chūn wú zhǔ", "meaning": "春天无人作主，暗喻国无君主" },
+        { "word": "杜鹃", "reading": "dù juān", "meaning": "啼声凄切，传说啼至出血" }
+      ],
+      "place": { "placeName": "松江（今上海松江）", "lat": 31.03, "lon": 121.22, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "chenzilong-01" },
+      "questions": [
+        {
+          "questionId": "q-chenzilong-02-1",
+          "type": "single",
+          "stem": "“春无主”三字的深意是？",
+          "options": [
+            { "key": "A", "text": "春天没有人照管，花木荒芜" },
+            { "key": "B", "text": "语带双关，暗指国已无君、社稷倾覆" },
+            { "key": "C", "text": "写诗人自己无心赏春" },
+            { "key": "D", "text": "说明时令已至暮春" }
+          ],
+          "answer": "B",
+          "analysis": "春无主即国无主，词人借眼前节候写亡国之痛，是比兴之法。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-chenzilong-02-2",
+          "type": "judge",
+          "stem": "“只有花难护”以护花不得写无力回天之感。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "东风惯吹红去，人力难护，正与国势已去相合。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

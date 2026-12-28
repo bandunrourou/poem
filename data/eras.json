@@ -128,7 +128,26 @@
         { "name": "李清照", "title": "易安居士", "years": "两宋 1084—约1155", "intro": "婉约词宗，前期清丽、后期沉哀，《声声慢》《如梦令》脍炙人口。", "status": "available", "poetId": "liqingzhao", "actCount": 3 },
         { "name": "陆游", "title": "放翁", "years": "南宋 1125—1210", "intro": "存诗九千余首，一生志在恢复，《示儿》《游山西村》传诵不绝。", "status": "available", "poetId": "luyou", "actCount": 3 },
         { "name": "柳永", "title": "慢词之祖", "years": "北宋 约984—约1053", "intro": "专力填词，以慢词长调开一代风气，“凡有井水处皆能歌柳词”。", "status": "available", "poetId": "liuyong", "actCount": 2 },
-        { "name": "辛弃疾", "title": "稼轩居士", "years": "南宋 1140—1207", "intro": "以豪气入词，志在恢复，《破阵子》《永遇乐》慷慨激越。", "status": "available", "poetId": "xinqiji", "actCount": 3 }
+        { "name": "辛弃疾", "title": "稼轩居士", "years": "南宋 1140—1207", "intro": "以豪气入词，志在恢复，《破阵子》《永遇乐》慷慨激越。", "status": "available", "poetId": "xinqiji", "actCount": 3 },
+        { "name": "范仲淹", "title": "先忧后乐", "years": "北宋 989—1052", "intro": "庆历新政主持者，官至参知政事。曾知延州御西夏，边人称“小范老子”。", "status": "available", "poetId": "fanzhongyan", "actCount": 2 },
+        { "name": "晏殊", "title": "珠玉词人", "years": "北宋 991—1055", "intro": "十四岁以神童入试，官至同平章事，为一代名相。词承南唐冯延巳，闲雅温润，多写富贵闲愁，有《珠玉词》。", "status": "available", "poetId": "yanshu", "actCount": 2 },
+        { "name": "欧阳修", "title": "六一居士", "years": "北宋 1007—1072", "intro": "北宋诗文革新领袖，苏轼、曾巩皆出其门。散文委婉多姿，《醉翁亭记》为千古名篇；词承南唐余绪而清新自然。", "status": "available", "poetId": "ouyangxiu", "actCount": 2 },
+        { "name": "王安石", "title": "王荆公体", "years": "北宋 1021—1086", "intro": "熙宁年间主持变法，官至宰相，封荆国公。诗文皆工，晚年退居钟山，绝句精深华妙，人称“王荆公体”。", "status": "available", "poetId": "wanganshi", "actCount": 2 },
+        { "name": "黄庭坚", "title": "江西诗派宗", "years": "北宋 1045—1105", "intro": "苏轼门下四学士之一，江西诗派开创者。诗主“点铁成金”“夺胎换骨”，好用奇字拗句，瘦硬生新，与苏轼并称“苏黄”。", "status": "available", "poetId": "huangtingjian", "actCount": 2 },
+        { "name": "秦观", "title": "淮海居士", "years": "北宋 1049—1100", "intro": "苏门四学士之一。词情韵兼胜，语工而入律，被誉为“词家正宗”，有《淮海居士长短句》。", "status": "available", "poetId": "qinguan", "actCount": 2 },
+        { "name": "周邦彦", "title": "清真词", "years": "北宋 1056—1121", "intro": "徽宗时提举大晟府，为宫廷制乐。词章法缜密，音律精严，长于铺叙，被推为“词家之冠”，有《清真集》。", "status": "available", "poetId": "zhoubangyan", "actCount": 2 },
+        { "name": "姜夔", "title": "白石道人", "years": "南宋 约1155—约1221", "intro": "终身布衣，往来江湖间。词清空骚雅，自度曲尤精，有《白石道人歌曲》；诗亦以“清苦”见称。", "status": "available", "poetId": "jiangkui", "actCount": 2 },
+        { "name": "杨万里", "title": "诚斋体", "years": "南宋 1127—1206", "intro": "官至宝谟阁学士。", "status": "available", "poetId": "yangwanli", "actCount": 2 },
+        { "name": "范成大", "title": "田园四时", "years": "南宋 1126—1193", "intro": "官至参知政事，曾使金不屈。晚年退居石湖，作《四时田园杂兴》六十首，为古代田园诗的集大成之作。", "status": "available", "poetId": "fanchengda", "actCount": 2 },
+        { "name": "文天祥", "title": "正气歌", "years": "南宋 1236—1283", "intro": "宝祐四年状元。元兵南下，散尽家财起兵勤王，兵败被俘，囚燕京四年，坚拒诱降，从容就义于柴市。", "status": "available", "poetId": "wentianxiang", "actCount": 2 },
+        { "name": "林逋", "title": "梅妻鹤子", "years": "北宋 967—1028", "intro": "隐居西湖孤山二十年，不仕不娶，种梅养鹤，人称“梅妻鹤子”。诗风清瘦孤高，多写湖山清景，有《林和靖诗集》。", "status": "available", "poetId": "linbu", "actCount": 2 },
+        { "name": "梅尧臣", "title": "宋诗开山", "years": "北宋 1002—1060", "intro": "与苏舜钦并称“苏梅”，是宋诗的开山者。主张“状难写之景如在目前”，诗风平淡朴实，多写民生疾苦。", "status": "available", "poetId": "meiyaochen", "actCount": 2 },
+        { "name": "元好问", "title": "中州之雄", "years": "金 1190—1257", "intro": "金兴定五年进士，官至尚书省左司员外郎。金亡不仕，以诗文存故国文献，为金元之际文坛盟主，有《遗山集》《中州集》。", "status": "available", "poetId": "yuanhaowen", "actCount": 2 },
+        { "name": "关汉卿", "title": "曲家之冠", "years": "元 约1234—约1300", "intro": "元杂剧奠基者，元曲四大家之首。所作杂剧六十余种，今存《窦娥冤》《救风尘》《单刀会》等，散曲亦泼辣豪宕。", "status": "available", "poetId": "guanhanqing", "actCount": 2 },
+        { "name": "马致远", "title": "秋思之祖", "years": "元 约1250—1321", "intro": "元曲四大家之一，曾任江浙行省务官，晚年退隐。杂剧以《汉宫秋》最著，散曲清逸疏宕，被誉为“曲状元”。", "status": "available", "poetId": "mazhiyuan", "actCount": 2 },
+        { "name": "白朴", "title": "元曲四大家", "years": "元 1226—约1306", "intro": "金亡后不仕元朝，徙居金陵。元曲四大家之一，杂剧以《梧桐雨》《墙头马上》最著，散曲清丽婉约。", "status": "available", "poetId": "baipu", "actCount": 2 },
+        { "name": "张养浩", "title": "潼关怀古", "years": "元 1270—1329", "intro": "官至礼部尚书、参议中书省事，后辞官归隐。天历二年关中大旱，应召赴任途中赈灾，积劳而卒。", "status": "available", "poetId": "zhangyanghao", "actCount": 2 },
+        { "name": "王冕", "title": "墨梅", "years": "元 1287—1359", "intro": "出身农家，刻苦自学，屡试不第，遂隐居九里山，卖画为生。善画墨梅，诗亦清峭孤高，有《竹斋集》。", "status": "available", "poetId": "wangmian", "actCount": 2 }
       ]
     },
     {
@@ -140,7 +159,25 @@
       "poets": [
         { "name": "唐寅", "title": "江南第一风流才子", "years": "明 1470—1524", "intro": "字伯虎，诗画兼擅，《桃花庵歌》洒脱旷达。", "status": "available", "poetId": "tangyin", "actCount": 2 },
         { "name": "纳兰性德", "title": "饮水词人", "years": "清 1655—1685", "intro": "字容若，词风清丽哀婉，《木兰花·拟古决绝词》广为传诵。", "status": "available", "poetId": "nalanxingde", "actCount": 3 },
-        { "name": "龚自珍", "title": "剑气箫心", "years": "清 1792—1841", "intro": "《己亥杂诗》三百一十五首，开近代诗风之先声。", "status": "available", "poetId": "gongzizhen", "actCount": 2 }
+        { "name": "龚自珍", "title": "剑气箫心", "years": "清 1792—1841", "intro": "《己亥杂诗》三百一十五首，开近代诗风之先声。", "status": "available", "poetId": "gongzizhen", "actCount": 2 },
+        { "name": "高启", "title": "明代诗人之冠", "years": "明 1336—1374", "intro": "明初最有成就的诗人，与杨基、张羽、徐贲并称“吴中四杰”。诗兼众体，才气豪健，后因文祸被腰斩，年仅三十九。", "status": "available", "poetId": "gaoqi", "actCount": 2 },
+        { "name": "于谦", "title": "忠肃公", "years": "明 1398—1457", "intro": "永乐进士，官至兵部尚书。土木堡之变后拥立景帝，率师保卫北京，击退瓦剌。", "status": "available", "poetId": "yuqian", "actCount": 2 },
+        { "name": "杨慎", "title": "升庵", "years": "明 1488—1559", "intro": "正德六年状元，官翰林修撰。嘉靖三年因议大礼忤旨，廷杖谪戍云南永昌，居滇三十余年，著述四百余种，为明代第一博学之士。", "status": "available", "poetId": "yangshen", "actCount": 2 },
+        { "name": "李梦阳", "title": "前七子", "years": "明 1472—1530", "intro": "弘治进士，官户部郎中。明代“前七子”领袖，倡“文必秦汉，诗必盛唐”，力矫台阁体之弱，影响一代诗风。", "status": "available", "poetId": "limengyang", "actCount": 2 },
+        { "name": "王世贞", "title": "后七子", "years": "明 1526—1590", "intro": "嘉靖进士，官至南京刑部尚书。明代“后七子”领袖，主文坛二十年，学问淹博，著述极富，有《弇州山人四部稿》。", "status": "available", "poetId": "wangshizhen", "actCount": 1 },
+        { "name": "袁宏道", "title": "公安派", "years": "明 1568—1610", "intro": "万历进士，官至吏部郎中。与兄宗道、弟中道并称“三袁”，为公安派领袖，倡“独抒性灵，不拘格套”，反对拟古。", "status": "available", "poetId": "yuanhongdao", "actCount": 1 },
+        { "name": "陈子龙", "title": "明诗殿军", "years": "明 1608—1647", "intro": "崇祯进士。南明时起兵抗清，兵败被执，投水而死。词为明末大家，苍凉悲壮，有《湘真阁存稿》；诗亦称“明诗殿军”。", "status": "available", "poetId": "chenzilong", "actCount": 2 },
+        { "name": "夏完淳", "title": "少年英烈", "years": "明 1631—1647", "intro": "父夏允彝殉国后，随师陈子龙起兵抗清。鲁王授中书舍人。兵败被执，慷慨就义于南京，年仅十七。", "status": "available", "poetId": "xiawanchun", "actCount": 2 },
+        { "name": "吴伟业", "title": "梅村体", "years": "明末清初 1609—1672", "intro": "崇祯四年榜眼，官至左庶子。明亡后被迫出仕清廷，终身以为憾。诗宗唐人，长于七言歌行，《圆圆曲》最为传诵，人称“梅村体”。", "status": "available", "poetId": "wuweiye", "actCount": 2 },
+        { "name": "顾炎武", "title": "亭林", "years": "明末清初 1613—1682", "intro": "明亡后遍游北方，结纳豪杰，图谋恢复。为清初三大儒之一，倡“经世致用”“天下兴亡，匹夫有责”。", "status": "available", "poetId": "guyanwu", "actCount": 2 },
+        { "name": "王士禛", "title": "神韵说", "years": "清 1634—1711", "intro": "顺治进士，官至刑部尚书。清初诗坛领袖，主“神韵”说，诗清淡蕴藉，有《带经堂集》《渔洋诗话》。", "status": "available", "poetId": "wangshizhen_ruanting", "actCount": 2 },
+        { "name": "袁枚", "title": "性灵说", "years": "清 1716—1798", "intro": "乾隆四年进士，曾任江宁知县，三十三岁辞官，筑随园于小仓山，优游五十年。", "status": "available", "poetId": "yuanmei", "actCount": 2 },
+        { "name": "郑燮", "title": "板桥", "years": "清 1693—1765", "intro": "乾隆元年进士，曾任范县、潍县知县，因赈济灾民忤上官而罢官，归扬州卖画。", "status": "available", "poetId": "zhengxie", "actCount": 2 },
+        { "name": "赵翼", "title": "瓯北", "years": "清 1727—1814", "intro": "乾隆二十六年探花，官至贵西兵备道，后辞官主讲安定书院。长于史学，诗主创新，与袁枚、蒋士铨并称“乾隆三大家”。", "status": "available", "poetId": "zhaoyi", "actCount": 2 },
+        { "name": "黄景仁", "title": "两当轩", "years": "清 1749—1783", "intro": "家贫早孤，一生潦倒，奔走四方，三十五岁卒于运城。诗学李白、李商隐而自出机杼，凄怆清苦，为清代第一伤心人。", "status": "available", "poetId": "huangjingren", "actCount": 2 },
+        { "name": "林则徐", "title": "苟利国家", "years": "清 1785—1850", "intro": "嘉庆进士，官至湖广总督、两广总督。道光十九年赴广东禁烟，虎门销烟二万余箱，为近代第一位民族英雄。", "status": "available", "poetId": "linzexu", "actCount": 2 },
+        { "name": "黄遵宪", "title": "诗界革命", "years": "清 1848—1905", "intro": "举人出身，历任驻日参赞、旧金山总领事、驻英参赞、新加坡总领事、湖南按察使。", "status": "available", "poetId": "huangzunxian", "actCount": 2 },
+        { "name": "秋瑾", "title": "鉴湖女侠", "years": "清末 1875—1907", "intro": "嫁湘人王廷钧，后东渡日本留学，加入同盟会与光复会。归国主持大通学堂，筹划起义，事泄被执，就义于绍兴轩亭口，年三十三。", "status": "available", "poetId": "qiujin", "actCount": 2 }
       ]
     }
   ]

@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "poetId": "yanshu",
+    "name": "晏殊",
+    "reading": "yàn shū",
+    "dynasty": "北宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 991,
+    "deathYear": 1055,
+    "intro": "字同叔，抚州临川人。十四岁以神童入试，官至同平章事，为一代名相。词承南唐冯延巳，闲雅温润，多写富贵闲愁，有《珠玉词》。与其子晏几道并称“二晏”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "词据《珠玉词》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "yanshu-01",
+      "title": "浣溪沙（一曲新词酒一杯）",
+      "author": "晏殊",
+      "year": 1030,
+      "yearLabel": "约天圣年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "一曲新词酒一杯，去年天气旧亭台。夕阳西下几时回？",
+        "无可奈何花落去，似曾相识燕归来。小园香径独徘徊。"
+      ],
+      "background": "晏殊一生富贵闲适，此词写宴饮之际的怅惘。亭台依旧，天气如昨，而人事已非，遂有“无可奈何”之叹。",
+      "appreciation": "起句写眼前：一曲新词、一杯酒，是最寻常的宴乐。次句忽然一沉——“去年天气旧亭台”，景与去年一样，可时间已经过去了一年。第三句以问作结：夕阳西下，几时回来？问的是日，叹的是人。下片对句最有名：“无可奈何花落去，似曾相识燕归来。”花落不可挽，燕归似相识，一去一来之间，是万物循环而人生不返的道理。末句“小园香径独徘徊”，一个“独”字收住全篇，把前面所有从容的景物都染上了一点寂寞。晏殊词的高处，正在于把道理说得温润，不叫人不堪。",
+      "glossary": [
+        { "word": "新词", "reading": "xīn cí", "meaning": "新填的词曲" },
+        { "word": "香径", "reading": "xiāng jìng", "meaning": "落花飘香的小路" },
+        { "word": "徘徊", "reading": "pái huái", "meaning": "来回走动，有心事的样子" },
+        { "word": "似曾相识", "reading": "sì céng xiāng shí", "meaning": "好像曾经见过" }
+      ],
+      "place": { "placeName": "汴京（今河南开封）", "lat": 34.8, "lon": 114.3, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-yanshu-01-1",
+          "type": "single",
+          "stem": "“无可奈何花落去，似曾相识燕归来”所表达的情思是？",
+          "options": [
+            { "key": "A", "text": "对春天花草的喜爱" },
+            { "key": "B", "text": "时光流逝、美好难留而生生不息的怅惘与慰藉" },
+            { "key": "C", "text": "思念远方的亲人" },
+            { "key": "D", "text": "对燕子归来的厌恶" }
+          ],
+          "answer": "B",
+          "analysis": "花落是消逝之无奈，燕归是循环之慰藉；一联之内，哀与解并存。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yanshu-01-2",
+          "type": "judge",
+          "stem": "“去年天气旧亭台”以景之依旧反衬人事之已非。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "天气、亭台都不变，变的只能是人；景愈如昨，感慨愈深。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "yanshu-02",
+      "title": "蝶恋花（槛菊愁烟兰泣露）",
+      "author": "晏殊",
+      "year": 1035,
+      "yearLabel": "约景祐年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "槛菊愁烟兰泣露。罗幕轻寒，燕子双飞去。",
+        "明月不谙离恨苦，斜光到晓穿朱户。",
+        "昨夜西风凋碧树。独上高楼，望尽天涯路。",
+        "欲寄彩笺兼尺素，山长水阔知何处。"
+      ],
+      "background": "此词写闺中思念远人。晏殊以富贵之身写离恨，笔致清雅，而“昨夜西风凋碧树”三句被王国维借作古今成大事业者第一境界。",
+      "appreciation": "起句把菊与兰都写成人：菊含愁烟，兰泣清露，景物先有了情绪。“罗幕轻寒，燕子双飞去”，一双燕子反衬人之独。下句更进一层：明月不懂离恨，整夜把光送进窗来——怨月，其实是怨睡不着。下片忽然开阔：“昨夜西风凋碧树。独上高楼，望尽天涯路。”西风一夜吹尽树叶，视线再无遮挡，于是独自登高，一直望到天的尽头。这三句气象极大，把相思写成了一种执着的追寻。结句又落回现实：想寄信，可是山长水阔，不知人在何处。由极阔收到极无奈，是全词的妙处。",
+      "glossary": [
+        { "word": "槛", "reading": "jiàn", "meaning": "栏杆，此指围栏边的花" },
+        { "word": "罗幕", "reading": "luó mù", "meaning": "丝织的帷幕" },
+        { "word": "不谙", "reading": "bù ān", "meaning": "不懂得" },
+        { "word": "朱户", "reading": "zhū hù", "meaning": "朱红色的门户" },
+        { "word": "彩笺", "reading": "cǎi jiān", "meaning": "彩色的信纸" },
+        { "word": "尺素", "reading": "chǐ sù", "meaning": "一尺长的白绢，指书信" }
+      ],
+      "place": { "placeName": "汴京（今河南开封）", "lat": 34.8, "lon": 114.3, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "yanshu-01" },
+      "questions": [
+        {
+          "questionId": "q-yanshu-02-1",
+          "type": "single",
+          "stem": "“独上高楼，望尽天涯路”所表现的是？",
+          "options": [
+            { "key": "A", "text": "登高赏秋的闲情" },
+            { "key": "B", "text": "极目远望而不知所思之人在何处的执着与怅惘" },
+            { "key": "C", "text": "对高楼上风景的赞叹" },
+            { "key": "D", "text": "盼望西风停息" }
+          ],
+          "answer": "B",
+          "analysis": "叶落而视野开阔，故能“望尽”，然而望尽亦不见人，执着与失落并在。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yanshu-02-2",
+          "type": "judge",
+          "stem": "“明月不谙离恨苦”把怨意加于明月，是借物抒情的写法。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "月本无知，诗人偏说它不懂离恨，怨月正是怨自己长夜难眠。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

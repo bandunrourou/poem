@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "poetId": "yuanmei",
+    "name": "袁枚",
+    "reading": "yuán méi",
+    "dynasty": "清",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1716,
+    "deathYear": 1798,
+    "intro": "字子才，号简斋，钱塘人。乾隆四年进士，曾任江宁知县，三十三岁辞官，筑随园于小仓山，优游五十年。倡“性灵说”，主张诗写真情与个性，有《小仓山房集》《随园诗话》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《小仓山房集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "yuanmei-01",
+      "title": "苔",
+      "author": "袁枚",
+      "year": 1780,
+      "yearLabel": "约乾隆年间",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "白日不到处，青春恰自来。",
+        "苔花如米小，也学牡丹开。"
+      ],
+      "background": "此诗写苔藓。苔生阴暗之处，不为人所重，而自有生机。诗人以小物写大旨，是“性灵说”中极富于人情味的一篇。",
+      "appreciation": "首句设定处境：太阳照不到的地方。次句一转：“青春恰自来。”青春不是被赐予的，是自己来的——这一个“自”字，全诗的骨气在此。第三句写小：“苔花如米小”，小到如米粒。末句忽然一扬：“也学牡丹开。”一个“也”字，一个“学”字，谦卑里带着倔强。牡丹开在台上，苔花开在墙角，都要开。此诗二十字，写尽小人物的自尊，故后世传诵不绝。",
+      "glossary": [
+        { "word": "白日", "reading": "bái rì", "meaning": "太阳、阳光" },
+        { "word": "青春", "reading": "qīng chūn", "meaning": "春天的生机，此指苔的生机" },
+        { "word": "恰", "reading": "qià", "meaning": "正好、偏偏" },
+        { "word": "苔花", "reading": "tái huā", "meaning": "苔藓细小的花状部分" }
+      ],
+      "place": { "placeName": "随园（今江苏南京）", "lat": 32.06, "lon": 118.78, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-yuanmei-01-1",
+          "type": "single",
+          "stem": "“苔花如米小，也学牡丹开”所寄托的意旨是？",
+          "options": [
+            { "key": "A", "text": "嘲笑苔花不自量力" },
+            { "key": "B", "text": "即使渺小卑微，也有自己的生机与尊严" },
+            { "key": "C", "text": "赞美牡丹雍容华贵" },
+            { "key": "D", "text": "说明植物生长需要阳光" }
+          ],
+          "answer": "B",
+          "analysis": "“也”字含不甘，“学”字含自尊；小物而有大志，是托物言志。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuanmei-01-2",
+          "type": "judge",
+          "stem": "“青春恰自来”中的“自”字，写出苔不待外求、自有生机的意味。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "阳光不至而春自至，一个“自”字立起全诗的精神。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "yuanmei-02",
+      "title": "所见",
+      "author": "袁枚",
+      "year": 1770,
+      "yearLabel": "约乾隆年间",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "牧童骑黄牛，歌声振林樾。",
+        "意欲捕鸣蝉，忽然闭口立。"
+      ],
+      "background": "写乡村所见的一个瞬间：牧童高歌而行，忽见鸣蝉，遂噤声而立。二十字如一幅速写，是袁枚“性灵”诗中最见机趣的一首。",
+      "appreciation": "前两句写动：牧童骑在黄牛背上，歌声响亮得震动树林。一个“振”字，把声音写得有分量。后两句写静：他想要捕那只叫着的蝉，忽然闭了嘴站住。全诗最妙在“忽然”二字——前一秒还歌声振林，后一秒便屏息不动，孩子的机灵与专注都在这一转之间。诗人不写一句评论，只把这个瞬间捉住，便成了好诗。性灵之说，重在此种“真”。",
+      "glossary": [
+        { "word": "牧童", "reading": "mù tóng", "meaning": "放牛的孩子" },
+        { "word": "林樾", "reading": "lín yuè", "meaning": "树林的荫蔽" },
+        { "word": "意欲", "reading": "yì yù", "meaning": "心里想要" },
+        { "word": "鸣蝉", "reading": "míng chán", "meaning": "叫着的蝉" }
+      ],
+      "place": { "placeName": "随园（今江苏南京）", "lat": 32.06, "lon": 118.78, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "yuanmei-01" },
+      "questions": [
+        {
+          "questionId": "q-yuanmei-02-1",
+          "type": "single",
+          "stem": "“忽然闭口立”一句写出了牧童怎样的情态？",
+          "options": [
+            { "key": "A", "text": "生气不愿再唱歌" },
+            { "key": "B", "text": "怕惊走鸣蝉而屏息专注的机灵" },
+            { "key": "C", "text": "困倦停下休息" },
+            { "key": "D", "text": "被大人喝止" }
+          ],
+          "answer": "B",
+          "analysis": "由歌声振林到闭口而立，一转之间最见童趣。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuanmei-02-2",
+          "type": "judge",
+          "stem": "全诗以动起、以静收，两幅画面合为一个瞬间。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "骑牛高歌为动，闭口而立为静；动静相形，画面遂活。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

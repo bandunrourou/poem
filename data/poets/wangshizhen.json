@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "poetId": "wangshizhen",
+    "name": "王世贞",
+    "reading": "wáng shì zhēn",
+    "dynasty": "明",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1526,
+    "deathYear": 1590,
+    "intro": "字元美，号凤洲，又号弇州山人，太仓人。嘉靖进士，官至南京刑部尚书。明代“后七子”领袖，主文坛二十年，学问淹博，著述极富，有《弇州山人四部稿》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《弇州山人四部稿》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wangshizhen-01",
+      "title": "登太白楼",
+      "author": "王世贞",
+      "year": 1560,
+      "yearLabel": "约嘉靖年间",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "昔闻李供奉，长啸独登楼。",
+        "此地一垂顾，高名百代留。",
+        "白云海色曙，明月天门秋。",
+        "欲觅重来者，潺湲济水流。"
+      ],
+      "background": "太白楼在济宁，传为李白客游任城时饮酒处。王世贞登楼怀古，以“重来者”自许而终觉无人，气象阔大。",
+      "appreciation": "首联写李白：当年听说李供奉一声长啸，独自登楼。“长啸”“独登”四字，把李白的风神立住了。颔联说此地：他不过在此一顾，高名便留了百代——人的一次回眸，抵得时间千年。颈联忽然放开去写景：白云与海色一同破晓，明月悬在天门之上，秋意弥漫。这两句不写楼，而气象极大，仿佛李白的精神还在天地间。尾联收得极妙：“欲觅重来者，潺湲济水流。”想找一个能再来的人，只见济水潺潺流去。问“重来者”而不说自己，是极有分寸的自负。",
+      "glossary": [
+        { "word": "李供奉", "reading": "lǐ gòng fèng", "meaning": "指李白，曾任翰林供奉" },
+        { "word": "长啸", "reading": "cháng xiào", "meaning": "撮口发出悠长的声音，古人抒怀之举" },
+        { "word": "垂顾", "reading": "chuí gù", "meaning": "光临、俯顾" },
+        { "word": "天门", "reading": "tiān mén", "meaning": "天上之门，亦指泰山天门" },
+        { "word": "潺湲", "reading": "chán yuán", "meaning": "水流缓缓的样子" },
+        { "word": "济水", "reading": "jǐ shuǐ", "meaning": "古河名，流经济宁一带" }
+      ],
+      "place": { "placeName": "太白楼（今山东济宁）", "lat": 35.41, "lon": 116.58, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-wangshizhen-01-1",
+          "type": "single",
+          "stem": "“欲觅重来者，潺湲济水流”的意味是？",
+          "options": [
+            { "key": "A", "text": "希望李白真的能再回来" },
+            { "key": "B", "text": "欲寻后继之人而不可得，唯见流水，含自负与怅惘" },
+            { "key": "C", "text": "描写济水的水势" },
+            { "key": "D", "text": "感叹楼已荒废" }
+          ],
+          "answer": "B",
+          "analysis": "问“重来者”而不明说己，是含蓄的自负；只见水流，则又归于寂寥。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangshizhen-01-2",
+          "type": "judge",
+          "stem": "颔联“此地一垂顾，高名百代留”以极短的时间与极长的时间相对。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“一垂顾”是瞬间，“百代留”是千年；一瞬与千年相形，见名之不朽。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

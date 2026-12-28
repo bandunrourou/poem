@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "poetId": "yangwanli",
+    "name": "杨万里",
+    "reading": "yáng wàn lǐ",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1127,
+    "deathYear": 1206,
+    "intro": "字廷秀，号诚斋，吉州吉水人。官至宝谟阁学士。诗初学江西派，晚年自成一格，活泼自然、幽默清新，人称“诚斋体”，与陆游、范成大、尤袤并称“中兴四大诗人”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《诚斋集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "yangwanli-01",
+      "title": "小池",
+      "author": "杨万里",
+      "year": 1170,
+      "yearLabel": "约乾道年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "泉眼无声惜细流，树阴照水爱晴柔。",
+        "小荷才露尖尖角，早有蜻蜓立上头。"
+      ],
+      "background": "写初夏小池的一角小景。诗人以极细的观察捕捉瞬间，是“诚斋体”最典型的代表。",
+      "appreciation": "前两句各用一个“惜”“爱”，把泉眼与水、树阴与水都写成了有情的：泉眼舍不得多流，树阴偏爱晴日的柔光。写景而不说人爱，偏说物自爱，句子便活了。后两句是名句：小荷刚露尖角，蜻蜓已经立在上面。“才”与“早”两个字一紧一快，把初夏万物争先的那点生气全写出来。二十八字，写的是极小的一角，却让人觉得整个夏天都在动。杨万里善于在细处使诗有生意，此诗可作标本。",
+      "glossary": [
+        { "word": "泉眼", "reading": "quán yǎn", "meaning": "泉水的出口" },
+        { "word": "惜细流", "reading": "xī xì liú", "meaning": "吝惜地让细流缓缓流出" },
+        { "word": "晴柔", "reading": "qíng róu", "meaning": "晴天柔和的光色" },
+        { "word": "尖尖角", "reading": "jiān jiān jiǎo", "meaning": "初生的荷叶卷起如尖角" }
+      ],
+      "place": { "placeName": "吉水（今江西吉水）", "lat": 27.21, "lon": 115.13, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-yangwanli-01-1",
+          "type": "single",
+          "stem": "“小荷才露尖尖角，早有蜻蜓立上头”中“才”“早”的表达作用是？",
+          "options": [
+            { "key": "A", "text": "说明时节尚早，景物稀少" },
+            { "key": "B", "text": "以两个时间词相接，写出新荷初生即被青睐的机趣与生机" },
+            { "key": "C", "text": "表示蜻蜓来得不是时候" },
+            { "key": "D", "text": "只为构成对仗" }
+          ],
+          "answer": "B",
+          "analysis": "“才”言其新，“早”言其捷，一物初生而一物已至，夏日的活泼尽在其中。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yangwanli-01-2",
+          "type": "judge",
+          "stem": "“泉眼无声惜细流”把泉眼写得有人情，是拟人手法。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "泉本无知，“惜”字赋予其情意，与下句“爱”字同法。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "yangwanli-02",
+      "title": "晓出净慈寺送林子方",
+      "author": "杨万里",
+      "year": 1187,
+      "yearLabel": "淳熙十四年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "毕竟西湖六月中，风光不与四时同。",
+        "接天莲叶无穷碧，映日荷花别样红。"
+      ],
+      "background": "林子方与杨万里为友，时赴福州任职。诗人清晨自净慈寺送行，写西湖六月荷景。净慈寺在西湖南岸。",
+      "appreciation": "首句以“毕竟”二字起，语气斩截：到底是六月的西湖；次句一笔总括：风光与四时都不同。后两句便把“不同”展开：莲叶接天，是无尽的碧；荷花映日，是别样的红。“接天”与“映日”一横一纵，碧与红相映，画面极开阔而颜色极浓。寻常送别诗多写离情，此篇全写荷，只把最好的时辰与最好的景留给行人，送别之意在言外。",
+      "glossary": [
+        { "word": "净慈寺", "reading": "jìng cí sì", "meaning": "西湖南岸名刹" },
+        { "word": "林子方", "reading": "lín zǐ fāng", "meaning": "作者友人，时任直阁秘书" },
+        { "word": "毕竟", "reading": "bì jìng", "meaning": "终究、到底" },
+        { "word": "四时", "reading": "sì shí", "meaning": "春夏秋冬四季" },
+        { "word": "别样", "reading": "bié yàng", "meaning": "特别、不同一般" }
+      ],
+      "place": { "placeName": "净慈寺（今浙江杭州西湖）", "lat": 30.23, "lon": 120.15, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "yangwanli-01" },
+      "questions": [
+        {
+          "questionId": "q-yangwanli-02-1",
+          "type": "single",
+          "stem": "“接天莲叶无穷碧，映日荷花别样红”在写景上的特点是？",
+          "options": [
+            { "key": "A", "text": "以工笔细描单片荷叶" },
+            { "key": "B", "text": "眼界开阔、色彩浓烈，以“接天”“映日”写荷之盛" },
+            { "key": "C", "text": "以冷色调写荷的凄清" },
+            { "key": "D", "text": "借荷写人的容颜" }
+          ],
+          "answer": "B",
+          "analysis": "碧到无穷，红到别样，一纵一横撑开画面，是宏观设色之法。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yangwanli-02-2",
+          "type": "judge",
+          "stem": "此诗题为送别，正文却不写离情，只写西湖荷景。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "以最美之景送人，情在景中；宋诗常有此种写法。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

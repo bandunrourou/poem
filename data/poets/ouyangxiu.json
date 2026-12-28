@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "poetId": "ouyangxiu",
+    "name": "欧阳修",
+    "reading": "ōu yáng xiū",
+    "dynasty": "北宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1007,
+    "deathYear": 1072,
+    "intro": "字永叔，号醉翁、六一居士，吉州永丰人。北宋诗文革新领袖，苏轼、曾巩皆出其门。散文委婉多姿，《醉翁亭记》为千古名篇；词承南唐余绪而清新自然。",
+    "packVersion": "1.0.0",
+    "sourceNote": "词据《六一词》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "ouyangxiu-01",
+      "title": "生查子·元夕",
+      "author": "欧阳修",
+      "year": 1036,
+      "yearLabel": "约景祐三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "去年元夜时，花市灯如昼。",
+        "月上柳梢头，人约黄昏后。",
+        "今年元夜时，月与灯依旧。",
+        "不见去年人，泪湿春衫袖。"
+      ],
+      "background": "此词写元宵夜的今昔之感。一说为朱淑真作，今多归欧阳修。上下片句式相同而情境相反，以“去年”“今年”对举，是全词的结构。",
+      "appreciation": "上片写去年的元夜：花市灯火如昼，月刚上柳梢，人约在黄昏之后。四句全是明亮热闹的，连约会的时间都选在最温柔的一刻。下片换一个字——“今年元夜时”，月与灯依旧，可是人不见了。景物一模一样，人却缺席，于是“泪湿春衫袖”。全词不写一句思念，只把两个元夜并排放着，一有一无，欢乐与失落自动成立。语言近乎口语，而结构极工，是宋词中最简净的一首。",
+      "glossary": [
+        { "word": "元夜", "reading": "yuán yè", "meaning": "元宵之夜，正月十五" },
+        { "word": "花市", "reading": "huā shì", "meaning": "元宵卖花灯的热闹市集" },
+        { "word": "灯如昼", "reading": "dēng rú zhòu", "meaning": "灯火通明如同白昼" },
+        { "word": "柳梢头", "reading": "liǔ shāo tóu", "meaning": "柳树枝头" },
+        { "word": "春衫", "reading": "chūn shān", "meaning": "春日所穿的薄衫" }
+      ],
+      "place": { "placeName": "汴京（今河南开封）", "lat": 34.8, "lon": 114.3, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-ouyangxiu-01-1",
+          "type": "single",
+          "stem": "全词的结构特点是？",
+          "options": [
+            { "key": "A", "text": "以议论开篇，以写景收束" },
+            { "key": "B", "text": "上下片以“去年”“今年”对举，景同而人异" },
+            { "key": "C", "text": "上片写景，下片全用典故" },
+            { "key": "D", "text": "通篇用问句推进" }
+          ],
+          "answer": "B",
+          "analysis": "两片句式几乎重复，只换“去年”“今年”，灯月依旧而人不复，对比自然成立。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-ouyangxiu-01-2",
+          "type": "judge",
+          "stem": "“月与灯依旧”一句以景之不变反衬人之已变。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "依旧是月与灯，不依旧的是人；愈写景之如常，愈见情之难堪。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "ouyangxiu-02",
+      "title": "采桑子（轻舟短棹西湖好）",
+      "author": "欧阳修",
+      "year": 1071,
+      "yearLabel": "熙宁四年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "轻舟短棹西湖好，绿水逶迤。芳草长堤，隐隐笙歌处处随。",
+        "无风水面琉璃滑，不觉船移。微动涟漪，惊起沙禽掠岸飞。"
+      ],
+      "background": "欧阳修晚年致仕后退居颍州，作《采桑子》十首咏颍州西湖，此为其一。词写泛舟之乐，笔致疏淡，是宋词中写湖景最清丽的一篇。",
+      "appreciation": "上片写舟行之景：轻舟短棹，绿水逶迤，芳草长堤，笙歌隐隐随人而行。四样景物都轻，连声音都是“隐隐”的，湖上便有了闲静的空气。下片写水：无风时水面如琉璃般滑，船行而不觉其动——这是极细致的观察，只有真正闲下来的人才写得出。末两句忽然一动：涟漪微起，惊起沙禽掠岸飞去。全词以动收静，一只鸟的飞起，把整个湖面的安静反而衬得更深。欧阳修晚年的心境，就在这一“不觉”与一惊之间。",
+      "glossary": [
+        { "word": "短棹", "reading": "duǎn zhào", "meaning": "短桨" },
+        { "word": "逶迤", "reading": "wēi yí", "meaning": "曲折绵延的样子" },
+        { "word": "笙歌", "reading": "shēng gē", "meaning": "奏乐唱歌" },
+        { "word": "琉璃", "reading": "liú lí", "meaning": "光滑透明的釉质物，此喻水面" },
+        { "word": "涟漪", "reading": "lián yī", "meaning": "细小的水波" },
+        { "word": "沙禽", "reading": "shā qín", "meaning": "沙洲上的水鸟" }
+      ],
+      "place": { "placeName": "颍州西湖（今安徽阜阳）", "lat": 32.9, "lon": 115.8, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "ouyangxiu-01" },
+      "questions": [
+        {
+          "questionId": "q-ouyangxiu-02-1",
+          "type": "single",
+          "stem": "“无风水面琉璃滑，不觉船移”写出的是？",
+          "options": [
+            { "key": "A", "text": "湖面结冰，船行困难" },
+            { "key": "B", "text": "水静如镜，船行平稳，人几乎不觉其在动" },
+            { "key": "C", "text": "风大浪急，船身摇晃" },
+            { "key": "D", "text": "船已靠岸，不再前行" }
+          ],
+          "answer": "B",
+          "analysis": "琉璃喻水之滑净，“不觉”二字写闲适的错觉，非真有奇景，而在体物之细。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-ouyangxiu-02-2",
+          "type": "judge",
+          "stem": "末句“惊起沙禽掠岸飞”以动写静，使湖上愈显幽静。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "一声鸟飞打破沉寂，反衬此前之静；以动衬静，是诗词常用之法。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

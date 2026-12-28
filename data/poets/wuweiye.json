@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "poetId": "wuweiye",
+    "name": "吴伟业",
+    "reading": "wú wěi yè",
+    "dynasty": "明末清初",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1609,
+    "deathYear": 1672,
+    "intro": "字骏公，号梅村，太仓人。崇祯四年榜眼，官至左庶子。明亡后被迫出仕清廷，终身以为憾。诗宗唐人，长于七言歌行，《圆圆曲》最为传诵，人称“梅村体”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《梅村家藏稿》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wuweiye-01",
+      "title": "过淮阴有感（其二）",
+      "author": "吴伟业",
+      "year": 1656,
+      "yearLabel": "顺治十三年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "登高怅望八公山，琪树丹崖未可攀。",
+        "莫想阴符遇黄石，好将鸿宝驻朱颜。",
+        "浮生所欠只一死，尘世无由识九还。",
+        "我本淮王旧鸡犬，不随仙去落人间。"
+      ],
+      "background": "此诗作于诗人北上仕清途中，过淮阴而望八公山。八公山是淮南王刘安与八公白日飞升之地。诗人借仙凡之别，自伤失节。",
+      "appreciation": "首联写望：登高怅望八公山，山上玉树丹崖，可望而不可攀。“未可攀”三字已定全篇基调——仙境在那儿，自己上不去。颔联用两典：不想像张良那样得黄石公授兵书，只好学淮南王炼丹药求驻颜。这两句是自我宽解，也是自嘲。颈联最沉痛：“浮生所欠只一死”——这一生只欠一死；“尘世无由识九还”，人世之间又求不到九转还丹。尾联用淮南王鸡犬升天的故事反说：“我本淮王旧鸡犬，不随仙去落人间。”我本是那鸡犬之一，没能跟着升天，落到了人间。自比鸡犬，是极狠的自责。",
+      "glossary": [
+        { "word": "八公山", "reading": "bā gōng shān", "meaning": "在今安徽淮南，传淮南王刘安与八公于此升仙" },
+        { "word": "琪树丹崖", "reading": "qí shù dān yá", "meaning": "玉树与红色山崖，指仙境景物" },
+        { "word": "阴符遇黄石", "reading": "yīn fú yù huáng shí", "meaning": "张良于圯上遇黄石公得《阴符》兵书事" },
+        { "word": "鸿宝", "reading": "hóng bǎo", "meaning": "道家讲炼丹长生之书《枕中鸿宝》" },
+        { "word": "九还", "reading": "jiǔ huán", "meaning": "九转还丹，道家所谓仙丹" },
+        { "word": "淮王旧鸡犬", "reading": "huái wáng jiù jī quǎn", "meaning": "传说淮南王升天，鸡犬舐余药亦升天" }
+      ],
+      "place": { "placeName": "八公山（今安徽淮南）", "lat": 32.62, "lon": 116.99, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-wuweiye-01-1",
+          "type": "single",
+          "stem": "“浮生所欠只一死”所表达的复杂情感是？",
+          "options": [
+            { "key": "A", "text": "对死亡的恐惧" },
+            { "key": "B", "text": "自悔未能殉国，以失节为终身之欠" },
+            { "key": "C", "text": "希望早日病愈" },
+            { "key": "D", "text": "感叹人生短促，当及时行乐" }
+          ],
+          "answer": "B",
+          "analysis": "“欠”字极重：所欠的不是别的，是一死；自责之意，尽在五字。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wuweiye-01-2",
+          "type": "judge",
+          "stem": "尾联自比“淮王旧鸡犬”，是自谦之词，并无自责之意。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "F",
+          "analysis": "鸡犬本贱，而不能随主升天更贱；此是极狠的自嘲与自责。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "wuweiye-02",
+      "title": "临终诗（其一）",
+      "author": "吴伟业",
+      "year": 1671,
+      "yearLabel": "康熙十年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "忍死偷生廿载余，而今罪孽怎消除。",
+        "受恩欠债应填补，总比鸿毛也不如。"
+      ],
+      "background": "吴伟业晚年深悔仕清，临终作诗四首。此为其一，语极沉痛，不留余地，是古代自悔诗中最坦白的一篇。",
+      "appreciation": "首句算账：忍着不死、苟且偷生，已经二十多年。一个“忍”字，说明活着比死更难受。次句直说：“而今罪孽怎消除。”不辩解、不推诿，只问如何消除——其实他知道消除不了。第三句用“受恩欠债”四字：受明朝之恩，便欠明朝之债，理应填补。末句最狠：“总比鸿毛也不如。”司马迁说死有重于泰山、有轻于鸿毛，他连鸿毛都比不上。二十八字，是一份自定的判决书。",
+      "glossary": [
+        { "word": "忍死偷生", "reading": "rěn sǐ tōu shēng", "meaning": "忍着不死而苟且活着" },
+        { "word": "廿载余", "reading": "niàn zǎi yú", "meaning": "二十多年“廿”即二十" },
+        { "word": "罪孽", "reading": "zuì niè", "meaning": "罪过" },
+        { "word": "受恩欠债", "reading": "shòu ēn qiàn zhài", "meaning": "受人之恩便如欠人之债" },
+        { "word": "鸿毛", "reading": "hóng máo", "meaning": "大雁的羽毛，喻极轻" }
+      ],
+      "place": { "placeName": "太仓（今江苏太仓）", "lat": 31.45, "lon": 121.1, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "wuweiye-01" },
+      "questions": [
+        {
+          "questionId": "q-wuweiye-02-1",
+          "type": "single",
+          "stem": "“总比鸿毛也不如”化用了谁的言论？",
+          "options": [
+            { "key": "A", "text": "文天祥“留取丹心照汗青”" },
+            { "key": "B", "text": "司马迁“死有重于泰山，或轻于鸿毛”" },
+            { "key": "C", "text": "屈原“虽九死其犹未悔”" },
+            { "key": "D", "text": "陶渊明“托体同山阿”" }
+          ],
+          "answer": "B",
+          "analysis": "司马迁论人死之轻重，吴伟业反用其意，谓己之死连鸿毛都不如。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wuweiye-02-2",
+          "type": "judge",
+          "stem": "全诗不为自己辩解，直陈罪悔，语气近乎自我审判。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "四句皆为自责之辞，无一句开脱，故读来沉痛至极。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

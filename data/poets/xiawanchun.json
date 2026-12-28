@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "poetId": "xiawanchun",
+    "name": "夏完淳",
+    "reading": "xià wán chūn",
+    "dynasty": "明",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1631,
+    "deathYear": 1647,
+    "intro": "原名复，字存古，松江华亭人。父夏允彝殉国后，随师陈子龙起兵抗清。鲁王授中书舍人。兵败被执，慷慨就义于南京，年仅十七。有《夏完淳集》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《夏完淳集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "xiawanchun-01",
+      "title": "别云间",
+      "author": "夏完淳",
+      "year": 1647,
+      "yearLabel": "永历元年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "三年羁旅客，今日又南冠。",
+        "无限河山泪，谁言天地宽。",
+        "已知泉路近，欲别故乡难。",
+        "毅魄归来日，灵旗空际看。"
+      ],
+      "background": "永历元年，夏完淳在家乡松江被捕，押解南京，诀别故乡而作。云间即松江古称。同年九月就义，年十七。",
+      "appreciation": "首联自述：三年来奔走为客，今日又成了囚徒。“又”字含多少不甘。颔联最重：“无限河山泪，谁言天地宽。”山河沦陷，泪流不尽；天地之大，竟无处容身——这一问把亡国之痛写到了尽头。颈联转回自身：明知死路已近，可要告别故乡还是难。前六句一层层收紧，末联忽然向未来放出一笔：“毅魄归来日，灵旗空际看。”魂魄归来那天，请看天上招展的灵旗。十七岁的少年，把死写成了另一次出征。",
+      "glossary": [
+        { "word": "云间", "reading": "yún jiān", "meaning": "松江的古称" },
+        { "word": "南冠", "reading": "nán guān", "meaning": "囚徒的代称，典出楚囚钟仪" },
+        { "word": "泉路", "reading": "quán lù", "meaning": "黄泉之路，指死亡" },
+        { "word": "毅魄", "reading": "yì pò", "meaning": "刚毅的魂魄" },
+        { "word": "灵旗", "reading": "líng qí", "meaning": "古代出师祭旗，此指魂魄所举之旗" }
+      ],
+      "place": { "placeName": "松江（今上海松江）", "lat": 31.03, "lon": 121.22, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-xiawanchun-01-1",
+          "type": "single",
+          "stem": "“无限河山泪，谁言天地宽”所表达的是？",
+          "options": [
+            { "key": "A", "text": "抱怨天地不够辽阔" },
+            { "key": "B", "text": "山河沦丧、无处容身的亡国之痛" },
+            { "key": "C", "text": "思念远方的亲友" },
+            { "key": "D", "text": "感慨行路艰难" }
+          ],
+          "answer": "B",
+          "analysis": "天地本宽，而志士无地可立，反问之中是国破之痛。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-xiawanchun-01-2",
+          "type": "judge",
+          "stem": "尾联“毅魄归来日，灵旗空际看”写死后的魂魄仍将归来观战，化悲为壮。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "以“归来”“空际看”作结，把就义写成再赴战场，故悲而不衰。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "xiawanchun-02",
+      "title": "即事（复楚情何极）",
+      "author": "夏完淳",
+      "year": 1646,
+      "yearLabel": "永历元年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "复楚情何极，亡秦气未平。",
+        "雄风清角劲，落日大旗明。",
+        "缟素酬家国，戈船决死生。",
+        "胡笳千古恨，一片月临城。"
+      ],
+      "background": "《即事》三首作于随军抗清之时。诗人以“复楚”“亡秦”自励，写军中气象与决死之志。父仇国难并在，故语极沉痛。",
+      "appreciation": "首联两个典故并出：复楚、亡秦，都是亡国之后复仇的故事。“情何极”“气未平”，一腔愤气扑面而来。颔联写军中：雄风之中号角劲吹，落日之下大旗鲜明。两句极有声色，是少年眼中的战场。颈联写志：穿着丧服（缟素）以报家国之仇，乘着战船决一死生。尾联忽然转冷：“胡笳千古恨，一片月临城。”胡笳是敌人之音，月色笼罩孤城，千古之恨都在这片月光里。前六句壮，末二句悲，壮悲相济，正是十七岁的心。",
+      "glossary": [
+        { "word": "复楚", "reading": "fù chǔ", "meaning": "恢复楚国，用申包胥哭秦庭之典" },
+        { "word": "亡秦", "reading": "wáng qín", "meaning": "推翻秦朝，用楚人“三户亡秦”之语" },
+        { "word": "清角", "reading": "qīng jiǎo", "meaning": "凄清的号角" },
+        { "word": "缟素", "reading": "gǎo sù", "meaning": "白色丧服，指为父与国戴孝" },
+        { "word": "戈船", "reading": "gē chuán", "meaning": "战船" },
+        { "word": "胡笳", "reading": "hú jiā", "meaning": "北方民族的管乐器，此指清军之音" }
+      ],
+      "place": { "placeName": "松江（今上海松江）", "lat": 31.03, "lon": 121.22, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "xiawanchun-01" },
+      "questions": [
+        {
+          "questionId": "q-xiawanchun-02-1",
+          "type": "single",
+          "stem": "“缟素酬家国，戈船决死生”表现的是？",
+          "options": [
+            { "key": "A", "text": "为亲人守丧的孝行" },
+            { "key": "B", "text": "身着丧服、乘战船以死报国的决心" },
+            { "key": "C", "text": "对战争的厌倦" },
+            { "key": "D", "text": "对功名的追求" }
+          ],
+          "answer": "B",
+          "analysis": "缟素兼指父仇与国难，戈船言战场，两句合为一句誓言。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-xiawanchun-02-2",
+          "type": "judge",
+          "stem": "尾联以胡笳与月色写敌氛笼罩，使全诗由壮转悲。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "前六句气势勃发，末联忽然低回，壮中含悲，更见其真。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

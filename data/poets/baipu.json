@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "poetId": "baipu",
+    "name": "白朴",
+    "reading": "bái pǔ",
+    "dynasty": "元",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1226,
+    "deathYear": 1306,
+    "intro": "字太素，号兰谷，隩州人。金亡后不仕元朝，徙居金陵。元曲四大家之一，杂剧以《梧桐雨》《墙头马上》最著，散曲清丽婉约。",
+    "packVersion": "1.0.0",
+    "sourceNote": "曲据《全元散曲》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "baipu-01",
+      "title": "天净沙·秋",
+      "author": "白朴",
+      "year": 1260,
+      "yearLabel": "约中统年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "孤村落日残霞，轻烟老树寒鸦，一点飞鸿影下。",
+        "青山绿水，白草红叶黄花。"
+      ],
+      "background": "同调《天净沙》，白朴写秋景而设色明丽。前人以“枯藤老树”写秋之萧瑟，白朴则于萧瑟中出斑斓，是元代小令中别开生面的一篇。",
+      "appreciation": "前三句仍是意象叠加：孤村、落日、残霞，轻烟、老树、寒鸦，一路都是冷色。第三句忽有“一点飞鸿影下”，天上落下一点影子，画面活了。最妙在后两句：“青山绿水，白草红叶黄花。”前三句的灰暗为之一扫，五种颜色一齐铺开。秋在别人笔下是衰，在白朴笔下是艳。同是《天净沙》，马致远写天涯之悲，白朴写四时之色，二人各极其妙。",
+      "glossary": [
+        { "word": "残霞", "reading": "cán xiá", "meaning": "将尽的晚霞" },
+        { "word": "轻烟", "reading": "qīng yān", "meaning": "淡淡的炊烟或雾气" },
+        { "word": "飞鸿", "reading": "fēi hóng", "meaning": "飞雁" },
+        { "word": "白草", "reading": "bái cǎo", "meaning": "秋日枯白的草" }
+      ],
+      "place": { "placeName": "隩州（今山西河曲一带）", "lat": 39.4, "lon": 111.1, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-baipu-01-1",
+          "type": "single",
+          "stem": "“青山绿水，白草红叶黄花”在曲中的作用是？",
+          "options": [
+            { "key": "A", "text": "延续前面的萧瑟之感，更见凄凉" },
+            { "key": "B", "text": "以五种明丽之色扫去前文的灰暗，写秋之斑斓" },
+            { "key": "C", "text": "只是罗列颜色，无关情意" },
+            { "key": "D", "text": "描写春天的景色" }
+          ],
+          "answer": "B",
+          "analysis": "色块铺排，一洗“孤村、残霞、寒鸦”的冷调，是白朴写秋的独到处。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-baipu-01-2",
+          "type": "judge",
+          "stem": "“一点飞鸿影下”以极小之动点破静景，使画面有生气。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“一点”极言其小，而其影落下，整幅静景便活了。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "baipu-02",
+      "title": "沉醉东风·渔夫",
+      "author": "白朴",
+      "year": 1270,
+      "yearLabel": "约至元年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "黄芦岸白蘋渡口，绿杨堤红蓼滩头。",
+        "虽无刎颈交，却有忘机友。",
+        "点秋江白鹭沙鸥。",
+        "傲杀人间万户侯，不识字烟波钓叟。"
+      ],
+      "background": "白朴终身不仕元朝，放浪山水间，此曲即其自道。写渔夫之乐，实写隐者之志。",
+      "appreciation": "前两句纯以颜色布景：黄芦、白蘋、绿杨、红蓼，四种颜色两两相对，渡口滩头便成一幅画。三四句说人事：没有刎颈之交那样的生死朋友，却有忘机之友——不计机心的鸥鹭。第五句写鸥：“点秋江白鹭沙鸥”，一个“点”字，白鸟落在秋江上，如画中之点睛。末两句陡然立骨：“傲杀人间万户侯，不识字烟波钓叟。”万户侯何等尊贵，却敌不过一个不识字的钓叟。傲岸之气，全在末句。",
+      "glossary": [
+        { "word": "白蘋", "reading": "bái pín", "meaning": "水中浮生的白花水草" },
+        { "word": "红蓼", "reading": "hóng liǎo", "meaning": "水边开红花的蓼草" },
+        { "word": "刎颈交", "reading": "wěn jǐng jiāo", "meaning": "同生共死的至交" },
+        { "word": "忘机友", "reading": "wàng jī yǒu", "meaning": "不存心机的朋友，指鸥鸟" },
+        { "word": "傲杀", "reading": "ào shā", "meaning": "傲视至极“杀”表程度" }
+      ],
+      "place": { "placeName": "金陵（今江苏南京）", "lat": 32.05, "lon": 118.78, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "baipu-01" },
+      "questions": [
+        {
+          "questionId": "q-baipu-02-1",
+          "type": "single",
+          "stem": "“傲杀人间万户侯，不识字烟波钓叟”表现了作者怎样的情怀？",
+          "options": [
+            { "key": "A", "text": "羡慕高官厚禄" },
+            { "key": "B", "text": "轻视功名、甘于隐逸的傲岸之情" },
+            { "key": "C", "text": "自伤不识字、无缘仕进" },
+            { "key": "D", "text": "劝人读书以求功名" }
+          ],
+          "answer": "B",
+          "analysis": "以钓叟之“不识字”对万户侯之贵，愈是“不识字”愈见其傲。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-baipu-02-2",
+          "type": "judge",
+          "stem": "“点秋江白鹭沙鸥”中的“点”字，写白鸟点缀于秋江之上，有画意。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“点”是绘画用语，白鸥落于江面如落墨点，画面顿有神采。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "poetId": "mazhiyuan",
+    "name": "马致远",
+    "reading": "mǎ zhì yuǎn",
+    "dynasty": "元",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1250,
+    "deathYear": 1321,
+    "intro": "号东篱，大都人。元曲四大家之一，曾任江浙行省务官，晚年退隐。杂剧以《汉宫秋》最著，散曲清逸疏宕，被誉为“曲状元”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "曲据《全元散曲》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "mazhiyuan-01",
+      "title": "天净沙·秋思",
+      "author": "马致远",
+      "year": 1290,
+      "yearLabel": "约至元年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "枯藤老树昏鸦，小桥流水人家，古道西风瘦马。",
+        "夕阳西下，断肠人在天涯。"
+      ],
+      "background": "此为元人小令，被誉为“秋思之祖”。全曲二十八字，前三句纯以名词叠加成景，末二句点出人物，是古典诗歌中以景写情的极致之作。",
+      "appreciation": "前三句十八个字，九个名词，没有一个动词：“枯藤、老树、昏鸦”“小桥、流水、人家”“古道、西风、瘦马”。三组画面并置，色调由枯败到温软再到荒凉，中间那一组“小桥流水人家”尤其要紧——别人的家越好，越显得自己没有家。第四句“夕阳西下”把时间收拢，一切都被暮色笼罩。末句“断肠人在天涯”才出现人，而这个人是“断肠”的、在天涯的。前面所有的景，都是他的眼睛看到的。以景为骨，以情为魂，故称绝唱。",
+      "glossary": [
+        { "word": "天净沙", "reading": "tiān jìng shā", "meaning": "曲牌名，属越调" },
+        { "word": "昏鸦", "reading": "hūn yā", "meaning": "黄昏时归巢的乌鸦" },
+        { "word": "古道", "reading": "gǔ dào", "meaning": "年代久远的驿道" },
+        { "word": "断肠人", "reading": "duàn cháng rén", "meaning": "极度悲伤的人" },
+        { "word": "天涯", "reading": "tiān yá", "meaning": "极远的地方" }
+      ],
+      "place": { "placeName": "古道（泛指北方驿道）", "lat": 40.0, "lon": 116.3, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-mazhiyuan-01-1",
+          "type": "single",
+          "stem": "“小桥流水人家”一句在曲中的作用是？",
+          "options": [
+            { "key": "A", "text": "只是点缀风景，与主题无关" },
+            { "key": "B", "text": "以他人之家的温暖反衬游子无家可归的孤苦" },
+            { "key": "C", "text": "说明作者正回到自己家中" },
+            { "key": "D", "text": "写江南水乡的富庶" }
+          ],
+          "answer": "B",
+          "analysis": "温软的一组景象夹在枯败与荒凉之间，对比之下，孤旅之感更甚。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-mazhiyuan-01-2",
+          "type": "judge",
+          "stem": "前三句全由名词性词组叠加而成，不用动词，是此曲最突出的语言特点。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "九个意象并置，靠画面自身的张力成句，故称“纯景语”。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "mazhiyuan-02",
+      "title": "寿阳曲·远浦帆归",
+      "author": "马致远",
+      "year": 1295,
+      "yearLabel": "约元贞年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "夕阳下，酒旆闲，两三航未曾着岸。",
+        "落花水香茅舍晚，断桥头卖鱼人散。"
+      ],
+      "background": "马致远作《寿阳曲》八首，写潇湘八景，此为其一“远浦帆归”。写渔村傍晚归帆的闲静，与其《秋思》的苍凉恰成两副笔调。",
+      "appreciation": "起句只三个字：“夕阳下”，时间与光色便定了。次句“酒旆闲”，酒旗闲着不动，可见无风、也无人来。第三句“两三航未曾着岸”，归帆尚在远处，只有两三只——这个“未曾”把归的过程留住，比“已归”更有味。下片写村：落花落在水上，水带了香气，茅舍笼在暮色里。末句“断桥头卖鱼人散”，市散人空，一天的买卖结束了。全曲六句，句句是静的，而静中有归、有散，是渔村最平常的一个黄昏。",
+      "glossary": [
+        { "word": "寿阳曲", "reading": "shòu yáng qǔ", "meaning": "曲牌名，又名落梅风" },
+        { "word": "远浦", "reading": "yuǎn pǔ", "meaning": "远处的水边" },
+        { "word": "酒旆", "reading": "jiǔ pèi", "meaning": "酒家的招子、酒旗" },
+        { "word": "航", "reading": "háng", "meaning": "船" },
+        { "word": "着岸", "reading": "zhuó àn", "meaning": "靠岸" }
+      ],
+      "place": { "placeName": "潇湘（今湖南湘江一带）", "lat": 28.2, "lon": 112.9, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "mazhiyuan-01" },
+      "questions": [
+        {
+          "questionId": "q-mazhiyuan-02-1",
+          "type": "single",
+          "stem": "“两三航未曾着岸”中的“未曾”妙在何处？",
+          "options": [
+            { "key": "A", "text": "说明船已沉没" },
+            { "key": "B", "text": "留住归帆将到未到的片刻，写出闲缓的黄昏节奏" },
+            { "key": "C", "text": "表示渔船不敢靠岸" },
+            { "key": "D", "text": "强调船数太少" }
+          ],
+          "answer": "B",
+          "analysis": "若作“已着岸”，则景尽而味短；“未曾”留下一个过程，闲意便出。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-mazhiyuan-02-2",
+          "type": "judge",
+          "stem": "此曲与《天净沙·秋思》同出马致远之手，而一闲静一苍凉，笔调不同。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "同写黄昏，一为渔村晚归之静，一为天涯孤旅之悲，可见作者手段之宽。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

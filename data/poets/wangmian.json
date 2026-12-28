@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "poetId": "wangmian",
+    "name": "王冕",
+    "reading": "wáng miǎn",
+    "dynasty": "元末明初",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1287,
+    "deathYear": 1359,
+    "intro": "字元章，号煮石山农，诸暨人。出身农家，刻苦自学，屡试不第，遂隐居九里山，卖画为生。善画墨梅，诗亦清峭孤高，有《竹斋集》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《竹斋集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wangmian-01",
+      "title": "墨梅",
+      "author": "王冕",
+      "year": 1350,
+      "yearLabel": "约至正年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "我家洗砚池头树，朵朵花开淡墨痕。",
+        "不要人夸好颜色，只留清气满乾坤。"
+      ],
+      "background": "王冕善画墨梅，此为题画诗。洗砚池用王羲之“临池学书，池水尽墨”之典，借以自况。诗写梅而实写人。",
+      "appreciation": "前两句写画：池边的梅树，朵朵花开都是淡淡的墨痕——因为洗砚的水滋养了它，也因为这是墨画的梅。一个“淡”字，定下全诗格调。后两句转议论：“不要人夸好颜色，只留清气满乾坤。”梅不需要别人夸颜色好，只要把自己的清香留在天地之间。“颜色”是给人看的，“清气”是自己有的；不求外在的赞，只求内在的充。二十八字，是王冕的自画像，也成为后世无数人的自勉之语。",
+      "glossary": [
+        { "word": "洗砚池", "reading": "xǐ yàn chí", "meaning": "洗笔砚的池子，用王羲之典故" },
+        { "word": "淡墨痕", "reading": "dàn mò hén", "meaning": "淡淡的墨迹，指墨梅的颜色" },
+        { "word": "清气", "reading": "qīng qì", "meaning": "清香之气，也指高洁的品格" },
+        { "word": "乾坤", "reading": "qián kūn", "meaning": "天地" }
+      ],
+      "place": { "placeName": "九里山（今浙江诸暨）", "lat": 29.7, "lon": 120.24, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-wangmian-01-1",
+          "type": "single",
+          "stem": "“不要人夸好颜色，只留清气满乾坤”所表现的是？",
+          "options": [
+            { "key": "A", "text": "希望得到众人称赞" },
+            { "key": "B", "text": "不慕外在虚荣、只求品格高洁自守的情怀" },
+            { "key": "C", "text": "嫌自己的梅花画得不好看" },
+            { "key": "D", "text": "描写梅花的香气浓烈" }
+          ],
+          "answer": "B",
+          "analysis": "“颜色”求人夸，“清气”由己出；诗借梅写人，托物言志。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangmian-01-2",
+          "type": "judge",
+          "stem": "“朵朵花开淡墨痕”既写墨梅之色，也暗用洗砚池水尽墨之意。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "以池水尽墨的故事起笔，墨梅的“淡墨痕”便有了来历，也是自况。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "wangmian-02",
+      "title": "白梅",
+      "author": "王冕",
+      "year": 1352,
+      "yearLabel": "约至正年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "冰雪林中著此身，不同桃李混芳尘。",
+        "忽然一夜清香发，散作乾坤万里春。"
+      ],
+      "background": "王冕隐居九里山，植梅千株，画梅咏梅，以梅自况。此诗写白梅之孤洁与一旦盛开的气象。",
+      "appreciation": "首句写处境：把身子安放在冰雪林中——不是暖处，是冷处，这是梅的选择。次句写立场：不肯与桃李混在一处芳尘里，一个“混”字，把趋时与自守分得极清。后两句忽然放大：“忽然一夜清香发，散作乾坤万里春。”一夜之间，香满天地，竟成了万里春色。前两句是“守”，后两句是“发”；守得住冷，才发得开。二十八字，先立骨，后放光，气格极高。",
+      "glossary": [
+        { "word": "著", "reading": "zhuó", "meaning": "安置、寄身" },
+        { "word": "芳尘", "reading": "fāng chén", "meaning": "香尘，指众花纷杂之处" },
+        { "word": "清香发", "reading": "qīng xiāng fā", "meaning": "清香散发开来" },
+        { "word": "乾坤", "reading": "qián kūn", "meaning": "天地" }
+      ],
+      "place": { "placeName": "九里山（今浙江诸暨）", "lat": 29.7, "lon": 120.24, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "wangmian-01" },
+      "questions": [
+        {
+          "questionId": "q-wangmian-02-1",
+          "type": "single",
+          "stem": "此诗前两句与后两句的关系是？",
+          "options": [
+            { "key": "A", "text": "前后重复，皆写梅之香" },
+            { "key": "B", "text": "前写孤洁自守，后写一旦盛开香满天地，先守后发" },
+            { "key": "C", "text": "前写春景，后写冬景" },
+            { "key": "D", "text": "前为比喻，后为叙述" }
+          ],
+          "answer": "B",
+          "analysis": "“著此身”“不同……混”是守；“一夜清香发”“散作万里春”是发，层次分明。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangmian-02-2",
+          "type": "judge",
+          "stem": "“不同桃李混芳尘”中的“混”字，含有不肯趋时随俗之意。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“混”有混杂、苟同之意，与梅之孤洁正相反，一字见立场。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

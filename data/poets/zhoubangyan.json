@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "poetId": "zhoubangyan",
+    "name": "周邦彦",
+    "reading": "zhōu bāng yàn",
+    "dynasty": "北宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1056,
+    "deathYear": 1121,
+    "intro": "字美成，号清真居士，钱塘人。徽宗时提举大晟府，为宫廷制乐。词章法缜密，音律精严，长于铺叙，被推为“词家之冠”，有《清真集》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "词据《清真集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zhoubangyan-01",
+      "title": "苏幕遮（燎沉香）",
+      "author": "周邦彦",
+      "year": 1080,
+      "yearLabel": "约元丰年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "燎沉香，消溽暑。鸟雀呼晴，侵晓窥檐语。",
+        "叶上初阳干宿雨，水面清圆，一一风荷举。",
+        "故乡遥，何日去？家住吴门，久作长安旅。",
+        "五月渔郎相忆否？小楫轻舟，梦入芙蓉浦。"
+      ],
+      "background": "周邦彦以太学生入都，久客汴京而思钱塘故乡，作此词。上片写夏日清晨，下片写思归，王国维极赏“水面清圆，一一风荷举”之句，谓“真能得荷之神理”。",
+      "appreciation": "上片从室内写到室外：焚沉香以消暑气，鸟雀在檐下窥人，叽喳唤晴。接着写雨后荷叶：“叶上初阳干宿雨，水面清圆，一一风荷举。”宿雨初干，荷叶在水面一一挺立，“举”字最有神——不写风，而风在荷上。下片忽然转出乡思：家在吴门，久作长安之客。末句以梦收：五月的渔郎还记得我么？小楫轻舟，梦里回到芙蓉浦。由眼前的荷想到故乡的荷，一线相连，是清真词章法绵密的地方。",
+      "glossary": [
+        { "word": "燎沉香", "reading": "liǎo chén xiāng", "meaning": "焚烧沉香木以驱潮气" },
+        { "word": "溽暑", "reading": "rù shǔ", "meaning": "潮湿闷热的暑气" },
+        { "word": "侵晓", "reading": "qīn xiǎo", "meaning": "天刚亮" },
+        { "word": "宿雨", "reading": "sù yǔ", "meaning": "隔夜的雨" },
+        { "word": "吴门", "reading": "wú mén", "meaning": "苏州一带，此指钱塘故乡" },
+        { "word": "芙蓉浦", "reading": "fú róng pǔ", "meaning": "荷花塘" }
+      ],
+      "place": { "placeName": "汴京（今河南开封）", "lat": 34.8, "lon": 114.3, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-zhoubangyan-01-1",
+          "type": "single",
+          "stem": "“水面清圆，一一风荷举”中“举”字的表达效果是？",
+          "options": [
+            { "key": "A", "text": "写荷叶被风折断" },
+            { "key": "B", "text": "写出荷叶在风中一一挺立的动态与神采" },
+            { "key": "C", "text": "说明荷叶被人采走" },
+            { "key": "D", "text": "只是为押韵而设，无实义" }
+          ],
+          "answer": "B",
+          "analysis": "“举”是挺举、擎起，一字而荷之神理全出，故王国维叹为“真能得荷之神理”。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhoubangyan-01-2",
+          "type": "judge",
+          "stem": "下片由眼前荷花联想到故乡芙蓉浦，上下片以“荷”为线索相勾连。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "上片写汴京之荷，下片以梦入故乡荷塘，正是清真词针线绵密之处。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "zhoubangyan-02",
+      "title": "少年游（并刀如水）",
+      "author": "周邦彦",
+      "year": 1095,
+      "yearLabel": "约绍圣年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "并刀如水，吴盐胜雪，纤手破新橙。",
+        "锦幄初温，兽烟不断，相对坐调笙。",
+        "低声问：向谁行宿？城上已三更。",
+        "马滑霜浓，不如休去，直是少人行。"
+      ],
+      "background": "此词写冬夜相会，以小事件、细物象见长。传说为周邦彦与李师师事而作，未必可信，但其写情境之逼真，为词中白描的极品。",
+      "appreciation": "上片三句全是器物：并州刀明净如水，吴地盐白胜过雪，一双纤手剖开新橙。不着情语，而室内的暖、人的闲都已写出。“锦幄初温，兽烟不断，相对坐调笙”——帐已暖，香不断，两人相对调笙，气氛渐浓。下片全是女子的话，且是“低声”：“向谁行宿？城上已三更。马滑霜浓，不如休去，直是少人行。”一句逼一句，先是问，再是拿时辰说，再拿路滑霜重说，最后说街上已无人了。层层递进而不肯明说挽留，是婉约词中最见机趣的一段。",
+      "glossary": [
+        { "word": "并刀", "reading": "bīng dāo", "meaning": "并州（今太原）所产快刀，以锋利著称" },
+        { "word": "吴盐", "reading": "wú yán", "meaning": "吴地所产细盐，色白" },
+        { "word": "破新橙", "reading": "pò xīn chéng", "meaning": "剖开新鲜的橙子" },
+        { "word": "锦幄", "reading": "jǐn wò", "meaning": "锦制的帐幕" },
+        { "word": "兽烟", "reading": "shòu yān", "meaning": "兽形香炉中升起的香烟" },
+        { "word": "向谁行宿", "reading": "xiàng shuí xíng sù", "meaning": "到哪里去住宿“行”读 háng" }
+      ],
+      "place": { "placeName": "汴京（今河南开封）", "lat": 34.8, "lon": 114.3, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "zhoubangyan-01" },
+      "questions": [
+        {
+          "questionId": "q-zhoubangyan-02-1",
+          "type": "single",
+          "stem": "下片女子的言语在表达上的特点是？",
+          "options": [
+            { "key": "A", "text": "直白地说出爱慕，毫不含蓄" },
+            { "key": "B", "text": "由问宿处到说三更、霜浓、人少，层层递进而不明言挽留" },
+            { "key": "C", "text": "全是怨怒责备之词" },
+            { "key": "D", "text": "引用典故，曲折难解" }
+          ],
+          "answer": "B",
+          "analysis": "四句都是“低声问”，每句都在替对方找留下的理由，情意藏在理由里。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhoubangyan-02-2",
+          "type": "judge",
+          "stem": "上片以并刀、吴盐、新橙等细物入词，是典型的白描手法。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "不写情而写物，物象自带温度与闲雅，正是清真词长于铺叙之处。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

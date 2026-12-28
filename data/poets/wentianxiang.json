@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "poetId": "wentianxiang",
+    "name": "文天祥",
+    "reading": "wén tiān xiáng",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1236,
+    "deathYear": 1283,
+    "intro": "字宋瑞，号文山，吉州庐陵人。宝祐四年状元。元兵南下，散尽家财起兵勤王，兵败被俘，囚燕京四年，坚拒诱降，从容就义于柴市。有《文山集》《指南录》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《文山集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wentianxiang-01",
+      "title": "过零丁洋",
+      "author": "文天祥",
+      "year": 1279,
+      "yearLabel": "祥兴二年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "辛苦遭逢起一经，干戈寥落四周星。",
+        "山河破碎风飘絮，身世浮沉雨打萍。",
+        "惶恐滩头说惶恐，零丁洋里叹零丁。",
+        "人生自古谁无死，留取丹心照汗青。"
+      ],
+      "background": "祥兴二年，文天祥兵败被俘，元将张弘范逼其写信招降张世杰。诗人以此诗相示，张弘范读后叹“好人好诗”，遂不再相逼。零丁洋在今广东珠江口外。",
+      "appreciation": "首联回顾一生：由科举一经而起，辛苦遭逢；抗元四年，干戈寥落。颔联以两个比喻写国与身：山河像风吹的柳絮，身世像雨打的浮萍——国既破碎，身亦无托。颈联最见巧思：惶恐滩、零丁洋都是实地名，诗人把它们拆开当作情绪词用，“说惶恐”“叹零丁”，地名与心境一一相合，险中见工。尾联一振：“人生自古谁无死，留取丹心照汗青。”前六句愈写愈沉，末句忽然立起，把个人的败亡换成千古的气节。",
+      "glossary": [
+        { "word": "起一经", "reading": "qǐ yī jīng", "meaning": "由精通一种经书应科举而起身" },
+        { "word": "四周星", "reading": "sì zhōu xīng", "meaning": "四年，周星即岁星一周" },
+        { "word": "惶恐滩", "reading": "huáng kǒng tān", "meaning": "在今江西万安赣江中的险滩" },
+        { "word": "零丁洋", "reading": "líng dīng yáng", "meaning": "在今广东珠江口外，文天祥被俘经此" },
+        { "word": "汗青", "reading": "hàn qīng", "meaning": "史册，古以竹简炙干去汁称汗青" }
+      ],
+      "place": { "placeName": "零丁洋（今广东珠江口外）", "lat": 22.4, "lon": 113.8, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-wentianxiang-01-1",
+          "type": "single",
+          "stem": "“惶恐滩头说惶恐，零丁洋里叹零丁”的妙处是？",
+          "options": [
+            { "key": "A", "text": "只是重复地名，无深意" },
+            { "key": "B", "text": "巧用地名双关，地名与心境相合，写出身世之悲" },
+            { "key": "C", "text": "说明两处水路都很危险" },
+            { "key": "D", "text": "描写行军途中的地名顺序" }
+          ],
+          "answer": "B",
+          "analysis": "地名本实，而“惶恐”“零丁”又恰是心境，语带双关而不着痕迹。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wentianxiang-01-2",
+          "type": "judge",
+          "stem": "尾联由悲转壮，以“留取丹心照汗青”确立全诗的气节主题。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "前六句写国破身囚之悲，末联突起，以死明志，格局顿开。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "wentianxiang-02",
+      "title": "金陵驿",
+      "author": "文天祥",
+      "year": 1279,
+      "yearLabel": "祥兴二年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "草合离宫转夕晖，孤云飘泊复何依。",
+        "山河风景元无异，城郭人民半已非。",
+        "满地芦花和我老，旧家燕子傍谁飞。",
+        "从今别却江南路，化作啼鹃带血归。"
+      ],
+      "background": "文天祥被俘后自广州押往燕京，途经金陵驿。此时南宋已亡，旧都荒残，诗人感而作此诗。",
+      "appreciation": "首联写景即写身：离宫荒草，夕阳斜照，一朵孤云无所依托——孤云就是诗人自己。颔联化用“山河依旧，城郭人非”的老话，而“元无异”与“半已非”对举，一存一亡，最是刺目。颈联以芦花比我之老，以旧家燕子问我之后：燕子归旧巢，主人已不在，它将依谁而飞？尾联发誓：今日别了江南，日后魂也要化作啼血的杜鹃回来。全诗无一“忠”字，而字字皆是。",
+      "glossary": [
+        { "word": "草合", "reading": "cǎo hé", "meaning": "野草合围、丛生" },
+        { "word": "离宫", "reading": "lí gōng", "meaning": "帝王正宫之外的别宫" },
+        { "word": "元无异", "reading": "yuán wú yì", "meaning": "本来没有不同" },
+        { "word": "旧家燕子", "reading": "jiù jiā yàn zi", "meaning": "用刘禹锡“旧时王谢堂前燕”意" },
+        { "word": "啼鹃带血", "reading": "tí juān dài xuè", "meaning": "杜鹃啼血，喻至死不忘故国" }
+      ],
+      "place": { "placeName": "金陵驿（今江苏南京）", "lat": 32.05, "lon": 118.78, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "wentianxiang-01" },
+      "questions": [
+        {
+          "questionId": "q-wentianxiang-02-1",
+          "type": "single",
+          "stem": "“满地芦花和我老，旧家燕子傍谁飞”所抒之情是？",
+          "options": [
+            { "key": "A", "text": "秋景萧瑟的闲愁" },
+            { "key": "B", "text": "以身世之老与故家之亡相映，写亡国之痛" },
+            { "key": "C", "text": "对燕子归巢的欣喜" },
+            { "key": "D", "text": "感叹芦花无人观赏" }
+          ],
+          "answer": "B",
+          "analysis": "芦花与我同老，是身之衰；燕子无家可归，是国之亡；物我合一。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wentianxiang-02-2",
+          "type": "judge",
+          "stem": "尾联“化作啼鹃带血归”用杜鹃啼血的典故，表示至死不忘故国。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "杜鹃啼血是蜀帝魂化之说，诗人借以自誓：身虽北去，魂必南归。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

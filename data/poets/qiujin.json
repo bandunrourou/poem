@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "poetId": "qiujin",
+    "name": "秋瑾",
+    "reading": "qiū jǐn",
+    "dynasty": "清",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1875,
+    "deathYear": 1907,
+    "intro": "字競雄，号鉴湖女侠，浙江山阴人。嫁湘人王廷钧，后东渡日本留学，加入同盟会与光复会。归国主持大通学堂，筹划起义，事泄被执，就义于绍兴轩亭口，年三十三。",
+    "packVersion": "1.0.0",
+    "sourceNote": "词据《秋瑾集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "qiujin-01",
+      "title": "满江红·小住京华",
+      "author": "秋瑾",
+      "year": 1903,
+      "yearLabel": "光绪二十九年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "小住京华，早又是、中秋佳节。",
+        "为篱下、黄花开遍，秋容如拭。",
+        "四面歌残终破楚，八年风味徒思浙。",
+        "苦将侬、强派作蛾眉，殊未屑！",
+        "身不得，男儿列，心却比，男儿烈。",
+        "算平生肝胆，因人常热。",
+        "俗子胸襟谁识我？英雄末路当磨折。",
+        "莽红尘、何处觅知音？青衫湿！"
+      ],
+      "background": "光绪二十九年，秋瑾随夫居北京，中秋感怀而作。次年即东渡日本，弃家赴难。此词是她由闺阁走向革命的心灵记录。",
+      "appreciation": "上片由节令入：小住京华，转眼又是中秋；篱下菊花开遍，秋色明净如拭。接着两句忽然沉重：“四面歌残终破楚，八年风味徒思浙。”用项羽四面楚歌之典，说自己困在婚姻家室之中；八年客居，只白白思念浙江故乡。末句最烈：“苦将侬、强派作蛾眉，殊未屑！”硬把我派作女子，我实在不屑。下片是全词的精魂：“身不得，男儿列，心却比，男儿烈。”六个字一组，一句一转，掷地有声。结句“何处觅知音？青衫湿”，是英雄的孤独。",
+      "glossary": [
+        { "word": "京华", "reading": "jīng huá", "meaning": "京城，指北京" },
+        { "word": "秋容如拭", "reading": "qiū róng rú shì", "meaning": "秋色明净如刚擦拭过" },
+        { "word": "四面歌残终破楚", "reading": "sì miàn gē cán zhōng pò chǔ", "meaning": "用项羽四面楚歌之典，喻处境困迫" },
+        { "word": "侬", "reading": "nóng", "meaning": "我" },
+        { "word": "蛾眉", "reading": "é méi", "meaning": "女子的代称" },
+        { "word": "青衫湿", "reading": "qīng shān shī", "meaning": "泪湿衣襟，用白居易《琵琶行》意" }
+      ],
+      "place": { "placeName": "京师（今北京）", "lat": 39.9, "lon": 116.4, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-qiujin-01-1",
+          "type": "single",
+          "stem": "“身不得，男儿列，心却比，男儿烈”所表达的是？",
+          "options": [
+            { "key": "A", "text": "羡慕男子的生活" },
+            { "key": "B", "text": "身为女子而志向、气概胜过男子" },
+            { "key": "C", "text": "抱怨自己生为女儿身便无用" },
+            { "key": "D", "text": "希望改换性别" }
+          ],
+          "answer": "B",
+          "analysis": "身与心对举，一“不得”一“却比”，气概逼人，是全词的骨。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-qiujin-01-2",
+          "type": "judge",
+          "stem": "“苦将侬、强派作蛾眉，殊未屑”写不甘被拘限于女子身份。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“强派”是被迫，“未屑”是不屑，愤激之气溢于言表。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "qiujin-02",
+      "title": "对酒",
+      "author": "秋瑾",
+      "year": 1905,
+      "yearLabel": "光绪三十一年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "不惜千金买宝刀，貂裘换酒也堪豪。",
+        "一腔热血勤珍重，洒去犹能化碧涛。"
+      ],
+      "background": "秋瑾在日本时与友人饮酒赋诗而作。诗中用李白“五花马、千金裘，呼儿将出换美酒”之意，而气象更烈。",
+      "appreciation": "首句写豪：不惜千金去买一把宝刀。买刀不为玩赏，是为用。次句更豪：拿貂裘去换酒，也算得豪举——李白换酒是潇洒，秋瑾换酒是决绝。后两句忽然一转，语重心长：“一腔热血勤珍重，洒去犹能化碧涛。”要好好珍惜这一腔热血，将来洒出去，还能化作碧色的波涛。用苌弘化碧之典，把血写成不肯消散的东西。前两句是豪气，后两句是信念；豪而不狂，烈而有守。三十三岁就义的她，写这话时已把自己交给了将来。",
+      "glossary": [
+        { "word": "貂裘", "reading": "diāo qiú", "meaning": "貂皮衣，极贵重" },
+        { "word": "堪豪", "reading": "kān háo", "meaning": "算得上豪举" },
+        { "word": "珍重", "reading": "zhēn zhòng", "meaning": "珍惜保重" },
+        { "word": "碧涛", "reading": "bì tāo", "meaning": "碧色的波涛，用苌弘血化碧之典" }
+      ],
+      "place": { "placeName": "东京（今日本东京）", "lat": 35.68, "lon": 139.76, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "qiujin-01" },
+      "questions": [
+        {
+          "questionId": "q-qiujin-02-1",
+          "type": "single",
+          "stem": "“一腔热血勤珍重，洒去犹能化碧涛”所表达的是？",
+          "options": [
+            { "key": "A", "text": "劝人爱惜身体，不要冒险" },
+            { "key": "B", "text": "珍重热血是为了将来为理想抛洒，信念不灭" },
+            { "key": "C", "text": "描写海涛的颜色" },
+            { "key": "D", "text": "感叹生命短暂" }
+          ],
+          "answer": "B",
+          "analysis": "“珍重”非为苟全，而是留待大用；化碧用苌弘之典，言死而不灭。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-qiujin-02-2",
+          "type": "judge",
+          "stem": "“貂裘换酒也堪豪”化用李白诗句，而气概更为决绝。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "李白换酒见潇洒，秋瑾换酒见孤注一掷的豪烈，同典而异趣。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

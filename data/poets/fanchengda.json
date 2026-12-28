@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "poetId": "fanchengda",
+    "name": "范成大",
+    "reading": "fàn chéng dà",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1126,
+    "deathYear": 1193,
+    "intro": "字致能，号石湖居士，平江吴县人。官至参知政事，曾使金不屈。晚年退居石湖，作《四时田园杂兴》六十首，为古代田园诗的集大成之作。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《石湖居士诗集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "fanchengda-01",
+      "title": "四时田园杂兴（昼出耘田夜绩麻）",
+      "author": "范成大",
+      "year": 1186,
+      "yearLabel": "淳熙十三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "昼出耘田夜绩麻，村庄儿女各当家。",
+        "童孙未解供耕织，也傍桑阴学种瓜。"
+      ],
+      "background": "范成大晚年退居石湖，作《四时田园杂兴》六十首，分春日、晚春、夏日、秋日、冬日五组。此为夏日组之一，写农家男女老幼各司其事的日常。",
+      "appreciation": "首句以“昼”“夜”对举，白天出去耘田，夜里在家搓麻线，一日之内没有闲时。次句总说：“村庄儿女各当家”，男子有男子的活，女子有女子的活，各有担当。后两句转到小孩：还不懂耕织的孙儿，也在桑树阴下学着种瓜。“未解”与“也傍”之间有一层意思——他们并非被支使，而是看着大人做，自己就学起来了。这一笔最妙：写劳动而不觉苦，写童年而不觉戏，农村生活的秩序与生气都在其中。",
+      "glossary": [
+        { "word": "耘田", "reading": "yún tián", "meaning": "在田间除草" },
+        { "word": "绩麻", "reading": "jì má", "meaning": "把麻线搓接成绳" },
+        { "word": "各当家", "reading": "gè dāng jiā", "meaning": "各人担起一家的活计" },
+        { "word": "未解", "reading": "wèi jiě", "meaning": "不懂得" },
+        { "word": "供", "reading": "gòng", "meaning": "从事、担当" },
+        { "word": "桑阴", "reading": "sāng yīn", "meaning": "桑树的树荫" }
+      ],
+      "place": { "placeName": "石湖（今江苏苏州）", "lat": 31.25, "lon": 120.55, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-fanchengda-01-1",
+          "type": "single",
+          "stem": "“童孙未解供耕织，也傍桑阴学种瓜”表现了什么？",
+          "options": [
+            { "key": "A", "text": "农村儿童被强迫劳动" },
+            { "key": "B", "text": "儿童在劳动氛围中自然仿效，见农村生活的生机与传承" },
+            { "key": "C", "text": "农家的孩子无事可做" },
+            { "key": "D", "text": "诗人对儿童顽皮的批评" }
+          ],
+          "answer": "B",
+          "analysis": "“学”字是关键：非被迫而是模仿，劳动的习惯在一代代模仿中传下去。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-fanchengda-01-2",
+          "type": "judge",
+          "stem": "“昼出耘田夜绩麻”以昼夜对举，写农事之繁忙。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "昼与夜相连，中间不留空隙，正是农忙时节的实况。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "fanchengda-02",
+      "title": "州桥",
+      "author": "范成大",
+      "year": 1170,
+      "yearLabel": "乾道六年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "州桥南北是天街，父老年年等驾回。",
+        "忍泪失声询使者：几时真有六军来？"
+      ],
+      "background": "乾道六年，范成大奉命使金，途经故都汴京。州桥在汴京天街之上，为当年繁华之地。诗人见遗民翘望王师，作此诗记其情。",
+      "appreciation": "首句写地：州桥南北就是当年的天街，一句便把读者带回旧都。次句写人：父老年年在此等候皇帝的车驾回来。一个“年年”写尽了无望中的盼望。后两句是对话：他们忍着泪、泣不成声地问宋使——“几时真有六军来？”一个“真”字最重：从前也许听过太多空话，如今只问这一句。诗人不作议论，把问题原样留下，读来比任何议论都痛。二十八字，是一份见证。",
+      "glossary": [
+        { "word": "州桥", "reading": "zhōu qiáo", "meaning": "汴京城内天街上的名桥" },
+        { "word": "天街", "reading": "tiān jiē", "meaning": "京城的中轴大街" },
+        { "word": "驾", "reading": "jià", "meaning": "皇帝的车驾，此指宋帝" },
+        { "word": "失声", "reading": "shī shēng", "meaning": "泣不成声" },
+        { "word": "六军", "reading": "liù jūn", "meaning": "天子的军队，此指宋军" }
+      ],
+      "place": { "placeName": "州桥（今河南开封）", "lat": 34.79, "lon": 114.31, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "fanchengda-01" },
+      "questions": [
+        {
+          "questionId": "q-fanchengda-02-1",
+          "type": "single",
+          "stem": "“几时真有六军来”中“真”字的意味是？",
+          "options": [
+            { "key": "A", "text": "只是语气助词，无实义" },
+            { "key": "B", "text": "含多年的盼望与屡屡落空，故只求一个“真”字" },
+            { "key": "C", "text": "表示怀疑宋军的力量" },
+            { "key": "D", "text": "强调六军人数众多" }
+          ],
+          "answer": "B",
+          "analysis": "“真”字背后是无数次的空闻，问得越短，痛得越深。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-fanchengda-02-2",
+          "type": "judge",
+          "stem": "全诗以遗民的口吻直接发问作结，诗人不加议论。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "把问话原样录下，让读者自听其声，比议论更有力量。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

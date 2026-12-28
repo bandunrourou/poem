@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "poetId": "huangjingren",
+    "name": "黄景仁",
+    "reading": "huáng jǐng rén",
+    "dynasty": "清",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1749,
+    "deathYear": 1783,
+    "intro": "字汉镛，一字仲则，号鹿菲子，武进人。家贫早孤，一生潦倒，奔走四方，三十五岁卒于运城。诗学李白、李商隐而自出机杼，凄怆清苦，为清代第一伤心人。有《两当轩集》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《两当轩集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "huangjingren-01",
+      "title": "绮怀（其十五）",
+      "author": "黄景仁",
+      "year": 1776,
+      "yearLabel": "乾隆四十一年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "几回花下坐吹箫，银汉红墙入望遥。",
+        "似此星辰非昨夜，为谁风露立中宵。",
+        "缠绵思尽抽残茧，宛转心伤剥后蕉。",
+        "三五年时三五月，可怜杯酒不曾消。"
+      ],
+      "background": "《绮怀》十六首为追忆少年恋情之作，此其十五。所忆者相传为表妹，诗中不着一人，只写星辰、风露、残茧、后蕉，凄婉入骨。",
+      "appreciation": "首联写旧事：曾几回在花下坐着吹箫，那时银河与红墙看去都还远——一切尚有余地。颔联最著名：“似此星辰非昨夜，为谁风露立中宵。”星辰还是那星辰，夜已不是那夜；那么我今夜立在风露里，究竟为谁？一问而全诗的孤清都出来了。颈联两个比喻：思如抽残的茧，愈抽愈尽；心如剥后的蕉，愈剥愈伤。尾联回到十五年前：那时十五岁，十五的月，可怜一杯酒到现在也没能消去那点愁。时间之久，愁之深，全在“不曾消”三字。",
+      "glossary": [
+        { "word": "绮怀", "reading": "qǐ huái", "meaning": "美丽的情思，此指对往昔恋情之忆" },
+        { "word": "银汉", "reading": "yín hàn", "meaning": "银河" },
+        { "word": "中宵", "reading": "zhōng xiāo", "meaning": "半夜" },
+        { "word": "残茧", "reading": "cán jiǎn", "meaning": "将抽尽的蚕茧，喻思绪殆尽" },
+        { "word": "剥后蕉", "reading": "bāo hòu jiāo", "meaning": "层层剥开后的芭蕉心，喻心伤之深" },
+        { "word": "三五年时", "reading": "sān wǔ nián shí", "meaning": "十五岁时" }
+      ],
+      "place": { "placeName": "武进（今江苏常州）", "lat": 31.78, "lon": 119.95, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-huangjingren-01-1",
+          "type": "single",
+          "stem": "“似此星辰非昨夜，为谁风露立中宵”所写的情境是？",
+          "options": [
+            { "key": "A", "text": "夜观天象，研究星辰" },
+            { "key": "B", "text": "物是人非而痴立终夜，写无可告语的深情" },
+            { "key": "C", "text": "抱怨夜里风露太冷" },
+            { "key": "D", "text": "与友人夜谈至天明" }
+          ],
+          "answer": "B",
+          "analysis": "星辰如旧而夜已不同，“为谁”一问，孤痴之状毕现。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-huangjingren-01-2",
+          "type": "judge",
+          "stem": "“缠绵思尽抽残茧，宛转心伤剥后蕉”以两个比喻写思之将尽与心之重伤。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "茧抽至残则思尽，蕉剥至心则伤深；喻体皆取“层层耗尽”之意。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "huangjingren-02",
+      "title": "别老母",
+      "author": "黄景仁",
+      "year": 1774,
+      "yearLabel": "乾隆三十九年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "搴帷拜母河梁去，白发愁看泪眼枯。",
+        "惨惨柴门风雪夜，此时有子不如无。"
+      ],
+      "background": "乾隆三十九年冬，黄景仁为谋生计离家远行，与老母诀别而作。诗极短而极痛，为古代别母诗中最沉痛的一首。",
+      "appreciation": "首句写别：掀起车帷，向母亲拜别，就要渡过河梁去了。“搴帷”这个动作很实，是临行前最后一眼。次句写母：满头白发，愁看着儿子，眼泪已经哭干了——“枯”字比“流”更痛，哭到无泪。后两句一转写景写心：风雪之夜，柴门惨惨；此时有个儿子，还不如没有。这一句近乎自责到残忍：养儿本为防老，如今反要老母为自己担忧。二十八字，无一典故，字字见血。",
+      "glossary": [
+        { "word": "搴帷", "reading": "qiān wéi", "meaning": "掀起车上的帷幕" },
+        { "word": "河梁", "reading": "hé liáng", "meaning": "河上的桥，古人送别之地" },
+        { "word": "泪眼枯", "reading": "lèi yǎn kū", "meaning": "眼泪流尽，眼眶干枯" },
+        { "word": "惨惨", "reading": "cǎn cǎn", "meaning": "昏暗凄惨的样子" },
+        { "word": "柴门", "reading": "chái mén", "meaning": "柴木做的门，指贫寒之家" }
+      ],
+      "place": { "placeName": "武进（今江苏常州）", "lat": 31.78, "lon": 119.95, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "huangjingren-01" },
+      "questions": [
+        {
+          "questionId": "q-huangjingren-02-1",
+          "type": "single",
+          "stem": "“此时有子不如无”所表达的情感是？",
+          "options": [
+            { "key": "A", "text": "怨恨母亲偏心" },
+            { "key": "B", "text": "自责无力奉养，反使老母忧苦" },
+            { "key": "C", "text": "认为自己不该出生" },
+            { "key": "D", "text": "抱怨家贫无以为生" }
+          ],
+          "answer": "B",
+          "analysis": "有子而不能养、反使母忧，故出此极痛之语，是自责而非怨人。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-huangjingren-02-2",
+          "type": "judge",
+          "stem": "“泪眼枯”比“泪眼流”更能写出母亲悲痛之久与深。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "哭到无泪，是悲痛至极；一字之别，深浅悬殊。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

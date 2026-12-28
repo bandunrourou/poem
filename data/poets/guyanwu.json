@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "poetId": "guyanwu",
+    "name": "顾炎武",
+    "reading": "gù yán wǔ",
+    "dynasty": "明末清初",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1613,
+    "deathYear": 1682,
+    "intro": "初名绛，字宁人，号亭林，昆山人。明亡后遍游北方，结纳豪杰，图谋恢复。为清初三大儒之一，倡“经世致用”“天下兴亡，匹夫有责”。有《亭林诗文集》《日知录》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《亭林诗文集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "guyanwu-01",
+      "title": "精卫",
+      "author": "顾炎武",
+      "year": 1650,
+      "yearLabel": "顺治七年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "万事有不平，尔何空自苦。",
+        "长将一寸身，衔木到终古？",
+        "我愿平东海，身沉心不改。",
+        "大海无平期，我心无绝时。",
+        "呜呼！君不见西山衔木众鸟多，鹊来燕去自成窠。"
+      ],
+      "background": "精卫填海是《山海经》中的故事：炎帝少女溺死东海，化为精卫，衔木石以填海。顾炎武借以自誓，表明抗清之志不因事不可为而止。",
+      "appreciation": "开头是设问，也是旁人的话：天下不平的事多了，你何必白白受苦？拿一寸之身，衔木到永远？接着是精卫的回答：“我愿平东海，身沉心不改。”——身体沉下去，心不改；“大海无平期，我心无绝时。”——海填不平，我的心也不绝。四句斩钉截铁，是全诗骨干。末句一转，忽然愤激：“君不见西山衔木众鸟多，鹊来燕去自成窠。”衔木的鸟多得很，可鹊燕各去筑自己的窠。骂的是那些只顾自家的人。以精卫自任，以鹊燕讥人，志节与愤慨俱在。",
+      "glossary": [
+        { "word": "精卫", "reading": "jīng wèi", "meaning": "神话中衔木填海的鸟" },
+        { "word": "尔", "reading": "ěr", "meaning": "你，指精卫" },
+        { "word": "一寸身", "reading": "yī cùn shēn", "meaning": "极小的身躯" },
+        { "word": "终古", "reading": "zhōng gǔ", "meaning": "永远" },
+        { "word": "窠", "reading": "kē", "meaning": "鸟巢" }
+      ],
+      "place": { "placeName": "昆山（今江苏昆山）", "lat": 31.39, "lon": 120.98, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-guyanwu-01-1",
+          "type": "single",
+          "stem": "末句“鹊来燕去自成窠”讽刺的是？",
+          "options": [
+            { "key": "A", "text": "鸟儿筑巢的本能" },
+            { "key": "B", "text": "那些只顾自家、不肯为天下事出力的人" },
+            { "key": "C", "text": "自然界的忙碌景象" },
+            { "key": "D", "text": "精卫填海的无用" }
+          ],
+          "answer": "B",
+          "analysis": "众鸟衔木而不填海，各成其窠，正喻趋利自保之辈；与精卫对照。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-guyanwu-01-2",
+          "type": "judge",
+          "stem": "“大海无平期，我心无绝时”以海之难平反衬心之不改。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "明知事不可为而志不改，正是此诗的精神所在。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "guyanwu-02",
+      "title": "海上（其一）",
+      "author": "顾炎武",
+      "year": 1658,
+      "yearLabel": "顺治十五年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "日入空山海气侵，秋光万里自登临。",
+        "十年天地干戈老，四海苍生痛哭深。",
+        "水涌神山来白鸟，云浮仙阙见黄金。",
+        "此中何处无人世，只恐难酬壮士心。"
+      ],
+      "background": "顾炎武于顺治年间屡至海上，联络抗清力量。此诗登临海畔而作，写十年战乱、生民涂炭，末联自问壮志能否得酬。",
+      "appreciation": "首联写登临：日落空山，海气侵人，万里秋光之中独自登高。一个“自”字，见其孤。颔联是全诗的骨：“十年天地干戈老，四海苍生痛哭深。”十年战乱，连天地都老了；四海之内，百姓哭得深。前句写时间之久，后句写空间之广，一“老”一“深”，字极重。颈联转写海上奇景：水涌神山，白鸟飞来；云浮仙阙，黄金可见——海上仙山之说。尾联一收：这样的地方难道没有人间？只怕难以酬答壮士之心。仙境虽好，壮士不甘，志士之怀，尽在末句。",
+      "glossary": [
+        { "word": "海气侵", "reading": "hǎi qì qīn", "meaning": "海上雾气逼人" },
+        { "word": "干戈老", "reading": "gān gē lǎo", "meaning": "战乱长久，连天地都老了" },
+        { "word": "苍生", "reading": "cāng shēng", "meaning": "百姓" },
+        { "word": "神山", "reading": "shén shān", "meaning": "传说海上三神山" },
+        { "word": "仙阙", "reading": "xiān què", "meaning": "仙人的宫阙" },
+        { "word": "酬", "reading": "chóu", "meaning": "实现、报答" }
+      ],
+      "place": { "placeName": "东海之滨（今江苏、山东沿海）", "lat": 34.5, "lon": 119.5, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "guyanwu-01" },
+      "questions": [
+        {
+          "questionId": "q-guyanwu-02-1",
+          "type": "single",
+          "stem": "“十年天地干戈老，四海苍生痛哭深”的表达特点是？",
+          "options": [
+            { "key": "A", "text": "以轻巧的比喻写眼前小景" },
+            { "key": "B", "text": "时间与空间对举，以“老”“深”二字写战乱之久与民痛之重" },
+            { "key": "C", "text": "只写自然景物的变化" },
+            { "key": "D", "text": "以典故堆叠取胜" }
+          ],
+          "answer": "B",
+          "analysis": "十年对四海，一纵一横；干戈“老”、痛哭“深”，字字沉重。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-guyanwu-02-2",
+          "type": "judge",
+          "stem": "尾联以海上仙境为问，归结于“难酬壮士心”，见志士不甘遁世。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "仙境虽美，而壮士之志在人间；一结便把全诗挽回到现实。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

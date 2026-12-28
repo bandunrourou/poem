@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "poetId": "qinguan",
+    "name": "秦观",
+    "reading": "qín guān",
+    "dynasty": "北宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1049,
+    "deathYear": 1100,
+    "intro": "字少游，号淮海居士，高邮人。苏门四学士之一。词情韵兼胜，语工而入律，被誉为“词家正宗”，有《淮海居士长短句》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "词据《淮海居士长短句》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "qinguan-01",
+      "title": "鹊桥仙（纤云弄巧）",
+      "author": "秦观",
+      "year": 1090,
+      "yearLabel": "约元祐年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "纤云弄巧，飞星传恨，银汉迢迢暗度。",
+        "金风玉露一相逢，便胜却人间无数。",
+        "柔情似水，佳期如梦，忍顾鹊桥归路。",
+        "两情若是久长时，又岂在朝朝暮暮。"
+      ],
+      "background": "咏七夕牛郎织女事。旧诗词写七夕多叹会少离多，秦观此词独翻新意，以一年一会的深情胜过朝夕相守，成为七夕词的绝唱。",
+      "appreciation": "上片写相会：纤云弄巧，飞星传恨，银河迢迢而暗渡。“金风玉露一相逢，便胜却人间无数”——秋风白露中的一次相逢，胜过凡间无数次的厮守。这是翻案之笔，把“少”写成了“多”。下片写别：柔情似水，佳期如梦，怎忍回头看那鹊桥归路。三句写尽留恋，末句忽然一转：“两情若是久长时，又岂在朝朝暮暮。”不作悲语，而以道理相慰。此词语淡而味厚，把爱情从相聚的欢愉提升到了相知的恒久。",
+      "glossary": [
+        { "word": "纤云弄巧", "reading": "xiān yún nòng qiǎo", "meaning": "轻云变幻出巧妙的花样，暗用织女巧手" },
+        { "word": "飞星", "reading": "fēi xīng", "meaning": "流星，指牵牛织女二星" },
+        { "word": "银汉", "reading": "yín hàn", "meaning": "银河" },
+        { "word": "金风玉露", "reading": "jīn fēng yù lù", "meaning": "秋风白露，指七夕时节" },
+        { "word": "忍顾", "reading": "rěn gù", "meaning": "怎忍回头看" }
+      ],
+      "place": { "placeName": "汴京（今河南开封）", "lat": 34.8, "lon": 114.3, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-qinguan-01-1",
+          "type": "single",
+          "stem": "“两情若是久长时，又岂在朝朝暮暮”所表达的态度是？",
+          "options": [
+            { "key": "A", "text": "抱怨相聚太少，终归绝望" },
+            { "key": "B", "text": "以深情之久长超越朝夕相守，翻出新意" },
+            { "key": "C", "text": "认为朝夕相处才是真情" },
+            { "key": "D", "text": "劝人不要相信爱情" }
+          ],
+          "answer": "B",
+          "analysis": "旧调多写离恨，此句以理相慰，把爱情的尺度从时间长短改为是否久长。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-qinguan-01-2",
+          "type": "judge",
+          "stem": "“金风玉露一相逢，便胜却人间无数”以少胜多，是全词的翻案之笔。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "一年一会而胜过人间无数，正为末句的“岂在朝朝暮暮”张本。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "qinguan-02",
+      "title": "浣溪沙（漠漠轻寒上小楼）",
+      "author": "秦观",
+      "year": 1095,
+      "yearLabel": "约绍圣年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "漠漠轻寒上小楼，晓阴无赖似穷秋。淡烟流水画屏幽。",
+        "自在飞花轻似梦，无边丝雨细如愁。宝帘闲挂小银钩。"
+      ],
+      "background": "秦观晚年屡遭贬谪，词境由绮丽转为凄清。此词写春寒中的闲愁，不着一“愁”字而愁思满纸，被推为婉约词的典范。",
+      "appreciation": "起句“漠漠轻寒上小楼”，寒是无形的，却会“上”楼，一句便把它写活了。次句怨天：“晓阴无赖似穷秋”，春日的阴天竟像深秋，情绪已经不对。第三句转到室内：画屏上淡烟流水，幽静得有些空。下片两个比喻最见功力：“自在飞花轻似梦，无边丝雨细如愁。”通常是以具体喻抽象，这里却倒过来，说飞花像梦一样轻，丝雨像愁一样细——本体与喻体互换，反而更空灵。末句“宝帘闲挂小银钩”，一个“闲”字，把整日的无事与无聊都挂在那里了。",
+      "glossary": [
+        { "word": "漠漠", "reading": "mò mò", "meaning": "弥漫、密布的样子" },
+        { "word": "无赖", "reading": "wú lài", "meaning": "这里指惹人厌、无可奈何" },
+        { "word": "穷秋", "reading": "qióng qiū", "meaning": "深秋" },
+        { "word": "宝帘", "reading": "bǎo lián", "meaning": "华美的帘子" },
+        { "word": "银钩", "reading": "yín gōu", "meaning": "银制的帘钩" }
+      ],
+      "place": { "placeName": "处州（今浙江丽水）", "lat": 28.45, "lon": 119.92, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "qinguan-01" },
+      "questions": [
+        {
+          "questionId": "q-qinguan-02-1",
+          "type": "single",
+          "stem": "“自在飞花轻似梦，无边丝雨细如愁”的写法特点是？",
+          "options": [
+            { "key": "A", "text": "以抽象喻具体，本体与喻体倒置" },
+            { "key": "B", "text": "直抒胸臆，不用比喻" },
+            { "key": "C", "text": "以典故堆砌取胜" },
+            { "key": "D", "text": "用夸张写风雨之大" }
+          ],
+          "answer": "A",
+          "analysis": "梦与愁本虚，飞花丝雨本实；以实比虚，反觉空灵，是秦观的独造。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-qinguan-02-2",
+          "type": "judge",
+          "stem": "全词不出现“愁”字以外的情绪词直说，愁思全靠景与喻体透出。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "F",
+          "analysis": "词中“细如愁”已明点“愁”字，其余则借轻寒、晓阴、闲帘烘托。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

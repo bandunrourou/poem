@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "poetId": "yuanhongdao",
+    "name": "袁宏道",
+    "reading": "yuán hóng dào",
+    "dynasty": "明",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1568,
+    "deathYear": 1610,
+    "intro": "字中郎，号石公，公安人。万历进士，官至吏部郎中。与兄宗道、弟中道并称“三袁”，为公安派领袖，倡“独抒性灵，不拘格套”，反对拟古。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《袁中郎全集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "yuanhongdao-01",
+      "title": "横塘渡",
+      "author": "袁宏道",
+      "year": 1597,
+      "yearLabel": "约万历年间",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "横塘渡，临水步。",
+        "郎西来，妾东去。",
+        "妾非倡家女，红楼大姓妇。",
+        "吹花误唾郎，感郎千金顾。",
+        "妾家住虹桥，朱门十字路。",
+        "认取辛夷花，莫过杨柳树。"
+      ],
+      "background": "此为拟乐府之作，写江南水边一次偶遇。袁宏道力主“独抒性灵”，此篇学六朝民歌而口吻清新，是公安派诗风的样本。",
+      "appreciation": "开篇四句三字一顿：“横塘渡，临水步。郎西来，妾东去。”像民歌的起腔，人物与方向一句便清楚。接着女子自陈身份：“妾非倡家女，红楼大姓妇。”——先把话说明，才说下文，这是民歌的爽利。中间两句是本事的核心：“吹花误唾郎，感郎千金顾。”吹花时无意唾着了对方，承他一顾，遂生感激。末四句交代住处：家在虹桥朱门十字路，认那株辛夷花便是，不要走过杨柳树。一句一句都是家常话，而路怎么走、人怎么等，全在里面。语言极浅，情意极真，正是“性灵”二字。",
+      "glossary": [
+        { "word": "横塘", "reading": "héng táng", "meaning": "苏州一带的地名，亦泛指水塘堤岸" },
+        { "word": "步", "reading": "bù", "meaning": "水边停船的埠头" },
+        { "word": "倡家女", "reading": "chāng jiā nǚ", "meaning": "乐妓人家的女子" },
+        { "word": "唾", "reading": "tuò", "meaning": "吐唾沫，此指吹花时溅落" },
+        { "word": "千金顾", "reading": "qiān jīn gù", "meaning": "极可珍贵的看一眼" },
+        { "word": "辛夷", "reading": "xīn yí", "meaning": "木兰一类的花树" }
+      ],
+      "place": { "placeName": "横塘（今江苏苏州）", "lat": 31.28, "lon": 120.6, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-yuanhongdao-01-1",
+          "type": "single",
+          "stem": "此诗的语言风格是？",
+          "options": [
+            { "key": "A", "text": "典雅凝重，多用典故" },
+            { "key": "B", "text": "浅近如口语，节奏近民歌，情意真切" },
+            { "key": "C", "text": "晦涩难解，意象密集" },
+            { "key": "D", "text": "宏阔雄壮，气象盛大" }
+          ],
+          "answer": "B",
+          "analysis": "三字句起腔、自陈家世、指点路径，全是家常口吻，正是公安派“性灵”的表现。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuanhongdao-01-2",
+          "type": "judge",
+          "stem": "末四句交代住处以“认取辛夷花”为记，含盼对方来访之意。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ]
+          ,
+          "answer": "T",
+          "analysis": "详说门第与路径，还指明标识，正是委婉相约，不着一“约”字。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "poetId": "zhangyanghao",
+    "name": "张养浩",
+    "reading": "zhāng yǎng hào",
+    "dynasty": "元",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1270,
+    "deathYear": 1329,
+    "intro": "字希孟，号云庄，济南人。官至礼部尚书、参议中书省事，后辞官归隐。天历二年关中大旱，应召赴任途中赈灾，积劳而卒。散曲多写归隐与怀古，沉郁苍凉。",
+    "packVersion": "1.0.0",
+    "sourceNote": "曲据《全元散曲》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zhangyanghao-01",
+      "title": "山坡羊·潼关怀古",
+      "author": "张养浩",
+      "year": 1329,
+      "yearLabel": "天历二年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "峰峦如聚，波涛如怒，山河表里潼关路。",
+        "望西都，意踌躇。",
+        "伤心秦汉经行处，宫阙万间都做了土。",
+        "兴，百姓苦；亡，百姓苦。"
+      ],
+      "background": "天历二年，关中大旱，饥民相食。张养浩已辞官归隐，应召出任陕西行台中丞，赴任途经潼关而作。到官四月，赈饥葬死，昼夜劳瘁，竟卒于任。",
+      "appreciation": "首两句用两个比喻起势：峰峦如聚，是山在攒动；波涛如怒，是水在咆哮。“聚”“怒”二字把山河写成了有情绪的活物，潼关之险与人心之激荡同时出来。第三句点地：“山河表里潼关路”，外有黄河、内有华山，自古兵家必争。中段转入怀古：望长安而踌躇，秦汉的宫阙万间都成了土。结句最重：“兴，百姓苦；亡，百姓苦。”历来怀古多叹王朝兴替，此曲独看见兴替之下始终受苦的百姓。六字一断，千古无此沉痛。",
+      "glossary": [
+        { "word": "山坡羊", "reading": "shān pō yáng", "meaning": "曲牌名，属中吕宫" },
+        { "word": "山河表里", "reading": "shān hé biǎo lǐ", "meaning": "外有黄河、内有华山，形容地势险要" },
+        { "word": "西都", "reading": "xī dū", "meaning": "长安，汉唐旧都" },
+        { "word": "踌躇", "reading": "chóu chú", "meaning": "心绪徘徊、感慨不已" },
+        { "word": "宫阙", "reading": "gōng què", "meaning": "宫殿" }
+      ],
+      "place": { "placeName": "潼关（今陕西潼关）", "lat": 34.55, "lon": 110.25, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-zhangyanghao-01-1",
+          "type": "single",
+          "stem": "“兴，百姓苦；亡，百姓苦”的深刻之处在于？",
+          "options": [
+            { "key": "A", "text": "只感叹王朝兴亡无常" },
+            { "key": "B", "text": "超越兴亡之叹，指出无论兴亡，受苦的总是百姓" },
+            { "key": "C", "text": "赞美帝王的功业" },
+            { "key": "D", "text": "描写潼关的地势险要" }
+          ],
+          "answer": "B",
+          "analysis": "一般怀古止于兴亡之感，此曲把目光落到百姓身上，故为千古名句。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhangyanghao-01-2",
+          "type": "judge",
+          "stem": "“峰峦如聚，波涛如怒”以“聚”“怒”二字把山河写得气势飞动。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "山如聚集、水如发怒，皆为拟人之笔，一起笔便有雷霆之势。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "zhangyanghao-02",
+      "title": "山坡羊·骊山怀古",
+      "author": "张养浩",
+      "year": 1329,
+      "yearLabel": "天历二年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "骊山四顾，阿房一炬，当时奢侈今何处？",
+        "只见草萧疏，水萦纡。",
+        "至今遗恨迷烟树。",
+        "列国周齐秦汉楚。",
+        "赢，都变做了土；输，都变做了土。"
+      ],
+      "background": "与《潼关怀古》同为赴陕赈灾途中所作。骊山在临潼，秦始皇陵与阿房宫故址所在。此曲以秦之奢亡为鉴。",
+      "appreciation": "起句两个动作：“骊山四顾”是看，“阿房一炬”是想——项羽一把火烧了阿房宫。第三句一问：当时的奢侈如今在哪里？答句只有六个字：“只见草萧疏，水萦纡。”草稀水曲，荒凉之极。接着“至今遗恨迷烟树”，恨在烟树之中，说不清也看不透。末段忽然放开：列国周齐秦汉楚，多少霸主。收句与《潼关怀古》同一机杼：“赢，都变做了土；输，都变做了土。”胜败同归，唯土长存。冷峻到近乎无情，而正因无情才见清醒。",
+      "glossary": [
+        { "word": "骊山", "reading": "lí shān", "meaning": "在今陕西临潼，秦始皇陵所在" },
+        { "word": "阿房一炬", "reading": "ē páng yī jù", "meaning": "项羽焚烧阿房宫事" },
+        { "word": "萧疏", "reading": "xiāo shū", "meaning": "稀落、荒凉" },
+        { "word": "萦纡", "reading": "yíng yū", "meaning": "曲折回绕" },
+        { "word": "遗恨", "reading": "yí hèn", "meaning": "留下来的怨恨、遗憾" }
+      ],
+      "place": { "placeName": "骊山（今陕西临潼）", "lat": 34.36, "lon": 109.22, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "zhangyanghao-01" },
+      "questions": [
+        {
+          "questionId": "q-zhangyanghao-02-1",
+          "type": "single",
+          "stem": "“赢，都变做了土；输，都变做了土”表达的是？",
+          "options": [
+            { "key": "A", "text": "对胜负的强烈执着" },
+            { "key": "B", "text": "胜负同归于尽的虚无与对争霸的冷峻否定" },
+            { "key": "C", "text": "赞美赢家的功业" },
+            { "key": "D", "text": "惋惜土地荒芜" }
+          ],
+          "answer": "B",
+          "analysis": "输赢两说而结语相同，等于取消了争霸的意义，冷峻而清醒。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhangyanghao-02-2",
+          "type": "judge",
+          "stem": "“当时奢侈今何处”以问句领起，下句以荒凉实景作答。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "一问“何处”，答以“草萧疏，水萦纡”，繁华尽成荒草，正合怀古之旨。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

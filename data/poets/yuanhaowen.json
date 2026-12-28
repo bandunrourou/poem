@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "poetId": "yuanhaowen",
+    "name": "元好问",
+    "reading": "yuán hào wèn",
+    "dynasty": "金末元初",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1190,
+    "deathYear": 1257,
+    "intro": "字裕之，号遗山，太原秀容人。金兴定五年进士，官至尚书省左司员外郎。金亡不仕，以诗文存故国文献，为金元之际文坛盟主，有《遗山集》《中州集》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "词据《遗山乐府》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "yuanhaowen-01",
+      "title": "摸鱼儿·雁丘词",
+      "author": "元好问",
+      "year": 1205,
+      "yearLabel": "泰和五年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "问世间情为何物，直教生死相许。",
+        "天南地北双飞客，老翅几回寒暑。",
+        "欢乐趣，离别苦，就中更有痴儿女。",
+        "君应有语：渺万里层云，千山暮雪，只影向谁去？",
+        "横汾路，寂寞当年箫鼓，荒烟依旧平楚。",
+        "招魂楚些何嗟及，山鬼暗啼风雨。",
+        "天也妒，未信与，莺儿燕子俱黄土。",
+        "千秋万古，为留待骚人，狂歌痛饮，来访雁丘处。"
+      ],
+      "background": "泰和五年，元好问赴并州应试，途遇捕雁者：一雁被网杀，另一雁悲鸣不去，投地而死。诗人买雁葬于汾水边，立石为“雁丘”，作此词。",
+      "appreciation": "起句劈空一问：“问世间情为何物，直教生死相许。”问得极大，也极重，后世传诵不绝。接着写雁：天南地北双飞，双翅已老，不知过了几度寒暑。到“只影向谁去”，孤雁无伴，唯有赴死——这是对前问的回答。下片转写雁丘：当年汾水横渡，箫鼓喧阗，如今荒烟平野。招魂已不及，山鬼暗啼。末句寄望千秋之后，有诗人来此狂歌痛饮。一篇写鸟，而人事尽在其中，是金词第一名篇。",
+      "glossary": [
+        { "word": "直教", "reading": "zhí jiào", "meaning": "竟使、简直让" },
+        { "word": "生死相许", "reading": "shēng sǐ xiāng xǔ", "meaning": "以生死相托付" },
+        { "word": "只影", "reading": "zhī yǐng", "meaning": "孤单的身影" },
+        { "word": "平楚", "reading": "píng chǔ", "meaning": "平远的树林" },
+        { "word": "楚些", "reading": "chǔ suò", "meaning": "《楚辞·招魂》句尾用“些”字，故称招魂之辞" },
+        { "word": "骚人", "reading": "sāo rén", "meaning": "诗人" }
+      ],
+      "place": { "placeName": "雁丘（今山西太原汾水边）", "lat": 37.87, "lon": 112.55, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-yuanhaowen-01-1",
+          "type": "single",
+          "stem": "“问世间情为何物，直教生死相许”在词中的作用是？",
+          "options": [
+            { "key": "A", "text": "只是开头的一句设问，与后文无关" },
+            { "key": "B", "text": "劈空而起，以问立骨，全篇皆在回答这一问" },
+            { "key": "C", "text": "表示诗人不相信世间有真情" },
+            { "key": "D", "text": "写捕雁者的疑问" }
+          ],
+          "answer": "B",
+          "analysis": "孤雁殉情即是回答；下片再以雁丘之景与千秋之思回应此问。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuanhaowen-01-2",
+          "type": "judge",
+          "stem": "“渺万里层云，千山暮雪，只影向谁去”设想孤雁失伴后的处境。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“君应有语”以下是代雁立言，写其无处可去，遂以身殉。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "yuanhaowen-02",
+      "title": "同儿辈赋未开海棠",
+      "author": "元好问",
+      "year": 1250,
+      "yearLabel": "约海迷失后年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "枝间新绿一重重，小蕾深藏数点红。",
+        "爱惜芳心莫轻吐，且教桃李闹春风。"
+      ],
+      "background": "金亡之后，元好问隐居不仕，以著述终老。此诗为与子侄辈同题赋海棠之作，借未开之花寄寓持守之意。",
+      "appreciation": "前两句写花：枝间新绿一层又一层，小小的花蕾深藏在叶里，只透出几点红。“深藏”二字最见态度——不肯先出头。后两句是嘱咐：爱惜你的芳心，不要轻易吐露，且让桃李去春风里热闹罢。说花，其实是说人：乱世之后，与其争春，不如守拙。二十八字，语气极温和，而骨力极硬。元好问晚年诗多沉郁，此篇却以平淡出之，反而更耐咀嚼。",
+      "glossary": [
+        { "word": "儿辈", "reading": "ér bèi", "meaning": "子侄辈" },
+        { "word": "小蕾", "reading": "xiǎo lěi", "meaning": "未开的花苞" },
+        { "word": "芳心", "reading": "fāng xīn", "meaning": "花心，喻人的心志" },
+        { "word": "轻吐", "reading": "qīng tǔ", "meaning": "轻易地开放、吐露" }
+      ],
+      "place": { "placeName": "秀容（今山西忻州）", "lat": 38.42, "lon": 112.73, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "yuanhaowen-01" },
+      "questions": [
+        {
+          "questionId": "q-yuanhaowen-02-1",
+          "type": "single",
+          "stem": "“爱惜芳心莫轻吐，且教桃李闹春风”的寓意是？",
+          "options": [
+            { "key": "A", "text": "劝人及时行乐，莫负春光" },
+            { "key": "B", "text": "以海棠之含藏不露，喻守拙自持、不与人争" },
+            { "key": "C", "text": "抱怨桃李花开得太早" },
+            { "key": "D", "text": "说明海棠不如桃李好看" }
+          ],
+          "answer": "B",
+          "analysis": "嘱花“莫轻吐”，让桃李去“闹”，正是不肯争先的自守之意。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuanhaowen-02-2",
+          "type": "judge",
+          "stem": "“小蕾深藏数点红”中的“深藏”写出海棠含苞未放的姿态。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "花蕾藏于重重新绿之间，仅透数点红色，正是未开之态。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}
