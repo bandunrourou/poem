@@ -120,6 +120,14 @@ function bindPageWheel() {
     if (state.guideOpen || state.worksOpen) return;
     const idx = pages.indexOf(state.screen);
     if (idx < 0) return;
+    // 诗人名片区可滚动时，滚轮优先滚名片；滚到边界才翻页
+    const list = e.target && e.target.closest ? e.target.closest('.cards') : null;
+    if (list && list.scrollHeight > list.clientHeight + 1) {
+      const dy = e.deltaY || 0;
+      const atTop = list.scrollTop <= 0;
+      const atBottom = list.scrollTop + list.clientHeight >= list.scrollHeight - 1;
+      if (dy && !(dy < 0 && atTop) && !(dy > 0 && atBottom)) return;
+    }
     if (e.preventDefault) e.preventDefault();
     const now = Date.now();
     if (now - wheelLock < 650) return;
