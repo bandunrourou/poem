@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "poetId": "wangji",
+    "name": "王绩",
+    "reading": "wáng jì",
+    "dynasty": "唐（初唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 590,
+    "deathYear": 644,
+    "intro": "字无功，自号东皋子，绛州龙门人。隋末为秘书省正字，唐初待诏门下省，因嗜酒不理事务，自求为太乐丞，不久弃官归隐。诗风疏淡质朴，是初唐少见的隐逸诗人。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wangji-01",
+      "title": "野望",
+      "author": "王绩",
+      "year": 620,
+      "yearLabel": "约武德三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "东皋薄暮望，徙倚欲何依。",
+        "树树皆秋色，山山唯落晖。",
+        "牧人驱犊返，猎马带禽归。",
+        "相顾无相识，长歌怀采薇。"
+      ],
+      "background": "约武德三年（620年），天下初定，王绩弃官归绛州龙门，隐居东皋。薄暮时分他登高远望，树树秋色，山山落晖，牧人驱犊而归，猎者带禽而返，人人各有所归，而自己四顾无相识者。心境是乱世之后不肯再入仕途的孤高。",
+      "appreciation": "首联以“徙倚欲何依”五字定下全篇的彷徨。“树树皆秋色，山山唯落晖”是名句：两个“皆”与“唯”把秋色与落日铺满天地，静得不见一人。颈联忽然有了人声——牧人归、猎马返，人人各归其所。尾联一转，“相顾无相识”，热闹都与他无关，只能长歌以怀采薇之志。以景之阔衬人之孤。",
+      "glossary": [
+        {
+          "word": "东皋",
+          "reading": "dōng gāo",
+          "meaning": "王绩隐居之地，在今山西河津"
+        },
+        {
+          "word": "徙倚",
+          "reading": "xǐ yǐ",
+          "meaning": "徘徊、来回走动"
+        },
+        {
+          "word": "采薇",
+          "reading": "cǎi wēi",
+          "meaning": "《诗经》中伯夷叔齐隐居采薇事，喻隐逸之志"
+        }
+      ],
+      "place": {
+        "placeName": "东皋（今山西河津）",
+        "lat": 35.6,
+        "lon": 110.71,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-wangji-01-1",
+          "type": "single",
+          "stem": "“相顾无相识，长歌怀采薇”表达的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "乡邻都不认识诗人，感到生疏"
+            },
+            {
+              "key": "B",
+              "text": "众人各有所归而自己独立无偶，遂以隐逸自许"
+            },
+            {
+              "key": "C",
+              "text": "诗人刚刚迁居此地"
+            },
+            {
+              "key": "D",
+              "text": "怀念远方从军的友人"
+            }
+          ],
+          "answer": "B",
+          "analysis": "牧人猎者各归其处，唯诗人无所依，故以采薇之志自明。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

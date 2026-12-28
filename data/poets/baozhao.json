@@ -13,7 +13,12 @@
     "sourceNote": "诗据《乐府诗集》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+    "weijin": {
+      "name": "魏晋",
+      "yearStart": 220,
+      "yearEnd": 589,
+      "mapPeriod": "weijin"
+    }
   },
   "acts": [
     {
@@ -31,26 +36,62 @@
         "酌酒以自宽，举杯断绝歌路难。",
         "心非木石岂无感？吞声踯躅不敢言。"
       ],
-      "background": "《拟行路难》十八首是鲍照拟乐府旧题之作，多写寒门才士的抑塞。此篇以泻水四方起兴，说人生贵贱如水流向，本由门第而定，故有“安能行叹复坐愁”的强自宽解。",
+      "background": "约元嘉二十七年（450年），鲍照三十七岁。这年北魏太武帝大举南侵，江淮之间兵火连年；鲍照出身寒微，献诗言志而不获重用，辗转于诸王幕府。诗以“泻水置平地，各自东西南北流”起，写“心非木石岂无感，吞声踯躅不敢言”——寒士的不平，压在二十八字里。",
       "appreciation": "前四句以水泻平地、随势分流，喻人生命运早由出身决定，故作旷达语；五、六句借酒与歌自解，而“举杯断绝”四字已见歌不成声；末二句翻进一层——“心非木石岂无感”承认有感，“吞声踯躅不敢言”则道出不敢言，强忍之痛比放声痛哭更深，是全诗最沉处。",
       "glossary": [
-        { "word": "泻水", "reading": "xiè shuǐ", "meaning": "把水倾倒出来" },
-        { "word": "自宽", "reading": "zì kuān", "meaning": "自我宽解" },
-        { "word": "断绝", "reading": "duàn jué", "meaning": "歌声中断" },
-        { "word": "踯躅", "reading": "zhí zhú", "meaning": "徘徊不前" }
+        {
+          "word": "泻水",
+          "reading": "xiè shuǐ",
+          "meaning": "把水倾倒出来"
+        },
+        {
+          "word": "自宽",
+          "reading": "zì kuān",
+          "meaning": "自我宽解"
+        },
+        {
+          "word": "断绝",
+          "reading": "duàn jué",
+          "meaning": "歌声中断"
+        },
+        {
+          "word": "踯躅",
+          "reading": "zhí zhú",
+          "meaning": "徘徊不前"
+        }
       ],
-      "place": { "placeName": "建康（南京）", "lat": 32.06, "lon": 118.8, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "建康（南京）",
+        "lat": 32.06,
+        "lon": 118.8,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-baozhao-01-1",
           "type": "single",
           "stem": "“心非木石岂无感？吞声踯躅不敢言”表达的是？",
           "options": [
-            { "key": "A", "text": "心如木石，已无所感" },
-            { "key": "B", "text": "有满腔悲愤却不敢言说，强忍更见沉痛" },
-            { "key": "C", "text": "对命运心悦诚服" },
-            { "key": "D", "text": "因醉酒而语无伦次" }
+            {
+              "key": "A",
+              "text": "心如木石，已无所感"
+            },
+            {
+              "key": "B",
+              "text": "有满腔悲愤却不敢言说，强忍更见沉痛"
+            },
+            {
+              "key": "C",
+              "text": "对命运心悦诚服"
+            },
+            {
+              "key": "D",
+              "text": "因醉酒而语无伦次"
+            }
           ],
           "answer": "B",
           "analysis": "先说岂无感，再说不敢言，情感的出口被堵死，故比放声痛哭更压抑。",
@@ -62,7 +103,16 @@
           "questionId": "q-baozhao-01-2",
           "type": "judge",
           "stem": "“泻水置平地，各自东西南北流”是以水势分流比喻人生贵贱由门第而定。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "水落地即随地势分流，正如人之出处早由家世决定，故下文有“人生亦有命”之叹。",
           "source": "自编",
@@ -88,26 +138,62 @@
         "弄儿床前戏，看妇机中织。",
         "自古圣贤尽贫贱，何况我辈孤且直！"
       ],
-      "background": "此篇写仕途失意而归家：对案不食、拔剑击柱，是抑塞之极的动作；中段转写还家奉亲、弄儿看妇的日常，末以“圣贤尽贫贱”自解，愤语而出以旷达。",
+      "background": "约孝建二年（455年前后），鲍照四十二岁。宋室内部猜忌日深，他曾为临川王刘义庆、始兴王刘濬僚属，几度随府浮沉。诗写“对案不能食，拔剑击柱长叹息”，末以“自古圣贤尽贫贱，何况我辈孤且直”自解——愤激而仍不肯屈。",
       "appreciation": "起手两个动作——“不能食”“拔剑击柱”，不用一字说愁而愁已迸裂；“丈夫生世会几时”一问，把个人失意提升为对生命短促的焦灼。中段笔调忽转平缓，奉亲、弄儿、看妇，全是人间温软，愈见其不得已而退。末句“何况我辈孤且直”把“孤”“直”二字掷出，是自嘲亦是自许，骨力极硬。",
       "glossary": [
-        { "word": "案", "reading": "àn", "meaning": "食案，小桌" },
-        { "word": "蹀躞", "reading": "dié xiè", "meaning": "小步徘徊，此指屈身随人" },
-        { "word": "垂羽翼", "reading": "chuí yǔ yì", "meaning": "垂下翅膀，喻不得伸展" },
-        { "word": "孤且直", "reading": "gū qiě zhí", "meaning": "门第孤寒而性情刚直" }
+        {
+          "word": "案",
+          "reading": "àn",
+          "meaning": "食案，小桌"
+        },
+        {
+          "word": "蹀躞",
+          "reading": "dié xiè",
+          "meaning": "小步徘徊，此指屈身随人"
+        },
+        {
+          "word": "垂羽翼",
+          "reading": "chuí yǔ yì",
+          "meaning": "垂下翅膀，喻不得伸展"
+        },
+        {
+          "word": "孤且直",
+          "reading": "gū qiě zhí",
+          "meaning": "门第孤寒而性情刚直"
+        }
       ],
-      "place": { "placeName": "建康（南京）", "lat": 32.06, "lon": 118.8, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "baozhao-01" },
+      "place": {
+        "placeName": "建康（南京）",
+        "lat": 32.06,
+        "lon": 118.8,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "baozhao-01"
+      },
       "questions": [
         {
           "questionId": "q-baozhao-02-1",
           "type": "single",
           "stem": "“对案不能食，拔剑击柱长叹息”所用的手法是？",
           "options": [
-            { "key": "A", "text": "借景抒情" },
-            { "key": "B", "text": "以连续的动作细节外化内心抑塞" },
-            { "key": "C", "text": "用典寄托" },
-            { "key": "D", "text": "以议论说理" }
+            {
+              "key": "A",
+              "text": "借景抒情"
+            },
+            {
+              "key": "B",
+              "text": "以连续的动作细节外化内心抑塞"
+            },
+            {
+              "key": "C",
+              "text": "用典寄托"
+            },
+            {
+              "key": "D",
+              "text": "以议论说理"
+            }
           ],
           "answer": "B",
           "analysis": "不能食、拔剑、击柱、叹息，四个动作连缀而下，情绪全由动作见出，不着一个愁字。",
@@ -119,7 +205,16 @@
           "questionId": "q-baozhao-02-2",
           "type": "judge",
           "stem": "“自古圣贤尽贫贱，何况我辈孤且直”既是自嘲，也含自许之意。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "以圣贤贫贱自比，表面自解，实则以“孤且直”自许，愤意仍在其中。",
           "source": "自编",

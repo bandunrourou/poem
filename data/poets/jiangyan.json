@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "poetId": "jiangyan",
+    "name": "江淹",
+    "reading": "jiāng yān",
+    "dynasty": "南朝·梁",
+    "era": "weijin",
+    "mapPeriod": "weijin",
+    "birthYear": 444,
+    "deathYear": 505,
+    "intro": "字文通，济阳考城人。历仕宋、齐、梁三朝，官至金紫光禄大夫。少有才名，晚年诗文少进，世称“江郎才尽”。《恨赋》《别赋》为六朝抒情小赋名篇。",
+    "packVersion": "1.0.0",
+    "sourceNote": "作品原文据通行本（公版）整理，长篇标注节选；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
+  },
+  "eraMap": {
+    "weijin": {
+      "name": "魏晋",
+      "yearStart": 220,
+      "yearEnd": 589,
+      "mapPeriod": "weijin"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "jiangyan-01",
+      "title": "别赋（节选）",
+      "author": "江淹",
+      "year": 470,
+      "yearLabel": "约宋明帝泰始年间",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "黯然销魂者，唯别而已矣！",
+        "况秦吴兮绝国，复燕宋兮千里。",
+        "或春苔兮始生，乍秋风兮暂起。",
+        "是以行子肠断，百感凄恻。",
+        "风萧萧而异响，云漫漫而奇色。",
+        "舟凝滞于水滨，车逶迟于山侧。",
+        "居人愁卧，怳若有亡。",
+        "知离梦之踯躅，意别魂之飞扬。"
+      ],
+      "background": "约泰始年间（470年前后），江淹二十七岁。此期他任建平王刘景素幕僚，因事被贬为吴兴（浦城）令；仕途受挫，遂作《别赋》。写“黯然销魂者，唯别而已矣”，历举富贵、任侠、从军、绝国、伉俪、方外诸别——江郎才思，全在铺排之间。",
+      "appreciation": "首句直接立论：“黯然销魂者，唯别而已矣！”一句定调，气力极大。以下不写人，先写地——秦吴绝国，燕宋千里，是以空间之远写别之难；再写时——春苔始生，秋风暂起，是以节候之变写别之易感。然后落到行者与居人两端：行者肠断，居人愁卧，一往一留，各有其苦。“风萧萧而异响，云漫漫而奇色”，风还是风，云还是云，只因将别，声色皆变，是极细的心理描写。",
+      "glossary": [
+        {
+          "word": "黯然",
+          "reading": "àn rán",
+          "meaning": "心神沮丧的样子"
+        },
+        {
+          "word": "销魂",
+          "reading": "xiāo hún",
+          "meaning": "魂魄离散，形容极度悲伤"
+        },
+        {
+          "word": "绝国",
+          "reading": "jué guó",
+          "meaning": "极远的邦国"
+        },
+        {
+          "word": "逶迟",
+          "reading": "wēi chí",
+          "meaning": "迟缓前行的样子"
+        },
+        {
+          "word": "怳",
+          "reading": "huǎng",
+          "meaning": "同“恍”，恍惚"
+        }
+      ],
+      "place": {
+        "placeName": "建康（今江苏南京）",
+        "lat": 32.06,
+        "lon": 118.79,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-jiangyan-01-1",
+          "type": "single",
+          "stem": "《别赋》开篇“黯然销魂者，唯别而已矣”在全文中的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "单纯描写眼前景物"
+            },
+            {
+              "key": "B",
+              "text": "总起全篇，确立“别”为赋之主旨"
+            },
+            {
+              "key": "C",
+              "text": "交代写作年月"
+            },
+            {
+              "key": "D",
+              "text": "引出人物对话"
+            }
+          ],
+          "answer": "B",
+          "analysis": "一句立论，下文诸种离别皆由此生发，是总纲所在。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-jiangyan-01-2",
+          "type": "judge",
+          "stem": "“风萧萧而异响，云漫漫而奇色”写景中含离别者的主观感受，是情景相生之笔。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "风声云色因情而变，景语即情语，正是六朝赋的细密处。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "jiangyan-02",
+      "title": "恨赋（节选）",
+      "author": "江淹",
+      "year": 472,
+      "yearLabel": "约泰始末年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "试望平原，蔓草萦骨，拱木敛魂。",
+        "人生到此，天道宁论！",
+        "于是仆本恨人，心惊不已。",
+        "直念古者，伏恨而死。",
+        "至如秦帝按剑，诸侯西驰；削平天下，同文共规。",
+        "华山为城，紫渊为池。雄图既溢，武力未毕。",
+        "一旦魂断，宫车晚出。"
+      ],
+      "background": "约泰始末年（472年前后），江淹二十九岁。他自贬所还京，目睹宋室宗亲相残、大臣诛戮，作《恨赋》以写古今抱恨之人：帝王、列侯、名将、美人、高士，“自古皆有死，莫不饮恨而吞声”。",
+      "appreciation": "起处一句“试望平原”，便把镜头推向旷野：蔓草萦骨，拱木敛魂，死者无名，而生者有望。“人生到此，天道宁论”一问，是替千古抱恨者发声，也是全篇的枢纽。以下转出“仆本恨人”，由客观之野入主观之心。秦皇一节最见笔力：按剑西驰、削平天下、同文共规、华山为城、紫渊为池，极写雄图；而收束只用“一旦魂断，宫车晚出”八字，功业与死亡一撞，恨意顿生。",
+      "glossary": [
+        {
+          "word": "拱木",
+          "reading": "gǒng mù",
+          "meaning": "两手合抱的大树，此指墓木"
+        },
+        {
+          "word": "恨人",
+          "reading": "hèn rén",
+          "meaning": "抱恨之人"
+        },
+        {
+          "word": "同文共规",
+          "reading": "tóng wén gòng guī",
+          "meaning": "统一文字与法度"
+        },
+        {
+          "word": "宫车晚出",
+          "reading": "gōng chē wǎn chū",
+          "meaning": "讳称帝王死亡"
+        }
+      ],
+      "place": {
+        "placeName": "建康（今江苏南京）",
+        "lat": 32.06,
+        "lon": 118.79,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "jiangyan-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-jiangyan-02-1",
+          "type": "single",
+          "stem": "“一旦魂断，宫车晚出”紧接秦皇雄图之后，其效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "赞颂秦皇功业"
+            },
+            {
+              "key": "B",
+              "text": "以极盛转至极衰，凸现“伏恨而死”"
+            },
+            {
+              "key": "C",
+              "text": "交代秦朝制度"
+            },
+            {
+              "key": "D",
+              "text": "描写宫廷生活"
+            }
+          ],
+          "answer": "B",
+          "analysis": "前极写雄图，后八字收之，盛衰一撞，赋旨“伏恨”遂出。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-jiangyan-02-2",
+          "type": "judge",
+          "stem": "“人生到此，天道宁论”以反问出之，寄寓对命运不公的愤慨。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "荒野白骨在前，故有此问，是替千古失意者鸣不平。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

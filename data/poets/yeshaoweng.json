@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "poetId": "yeshaoweng",
+    "name": "叶绍翁",
+    "reading": "yè shào wēng",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1194,
+    "deathYear": 1269,
+    "intro": "字嗣宗，号靖逸，处州龙泉人。江湖诗派名家，长期隐居钱塘、西湖之畔，与葛天民等唱和。诗多写田园小景与客中情思，语浅而味长，七绝尤工。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "yeshaoweng-01",
+      "title": "夜书所见",
+      "author": "叶绍翁",
+      "year": 1225,
+      "yearLabel": "约宝庆元年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "萧萧梧叶送寒声，江上秋风动客情。",
+        "知有儿童挑促织，夜深篱落一灯明。"
+      ],
+      "background": "约宝庆元年（1225年），叶绍翁三十余岁，客游江上，秋夜泊舟。梧桐叶在风里萧萧作响，送来寒意，江上秋风一动，客心便乱。他忽然看见远处篱落间一盏灯还亮着，知道那是孩子在夜里捉蟋蟀。心境是客中的孤寂，被这一点灯火照暖了一下。",
+      "appreciation": "前两句写声与情：梧叶萧萧是声，“动客情”是情，一“送”一“动”，秋意便从外面走进了心里。后两句忽然转出一点暖色——夜深篱落，一灯独明，那是儿童在挑促织。诗人不写自己如何思乡，只写别人的孩子，正是“客”字最痛处：别人家有这样的夜，他没有。",
+      "glossary": [
+        {
+          "word": "萧萧",
+          "reading": "xiāo xiāo",
+          "meaning": "风吹梧叶的声音"
+        },
+        {
+          "word": "挑促织",
+          "reading": "tiǎo cù zhī",
+          "meaning": "用细枝拨弄蟋蟀，儿童游戏"
+        },
+        {
+          "word": "篱落",
+          "reading": "lí luò",
+          "meaning": "篱笆"
+        }
+      ],
+      "place": {
+        "placeName": "钱塘江畔（今浙江杭州）",
+        "lat": 30.22,
+        "lon": 120.2,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-yeshaoweng-01-1",
+          "type": "single",
+          "stem": "“知有儿童挑促织，夜深篱落一灯明”的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写乡村儿童生活富足"
+            },
+            {
+              "key": "B",
+              "text": "以他人之乐反衬客中孤寂，暖色中更见清冷"
+            },
+            {
+              "key": "C",
+              "text": "说明诗人也想去捉蟋蟀"
+            },
+            {
+              "key": "D",
+              "text": "表现秋夜很长"
+            }
+          ],
+          "answer": "B",
+          "analysis": "不写自己的乡思，只写别人家的灯火，反衬最有力。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "yeshaoweng-02",
+      "title": "游园不值",
+      "author": "叶绍翁",
+      "year": 1230,
+      "yearLabel": "约绍定三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "应怜屐齿印苍苔，小扣柴扉久不开。",
+        "春色满园关不住，一枝红杏出墙来。"
+      ],
+      "background": "约绍定三年（1230年）春，叶绍翁访友于临安郊外。园门紧闭，久扣不开，他猜想主人是怕来访者的木屐踩坏了满园青苔。正要转身，却见一枝红杏探出墙头。心境是访人不遇的遗憾，忽然被春色补偿。",
+      "appreciation": "前两句写“不值”：一“怜”一“扣”，把访者的郑重与主人的惜苔都写出来，园门未开而园中的精致已可想象。后两句忽然一翻——“春色满园关不住，一枝红杏出墙来”。门关得住人，关不住春；一枝伸出墙外的红杏，把整个园子的春色都带了出来。以小见大，以虚写实，是宋诗理趣的典范。",
+      "glossary": [
+        {
+          "word": "不值",
+          "reading": "bù zhí",
+          "meaning": "没有遇到，指主人不在"
+        },
+        {
+          "word": "屐齿",
+          "reading": "jī chǐ",
+          "meaning": "木屐底下的齿"
+        },
+        {
+          "word": "柴扉",
+          "reading": "chái fēi",
+          "meaning": "柴门"
+        }
+      ],
+      "place": {
+        "placeName": "临安（今浙江杭州）",
+        "lat": 30.25,
+        "lon": 120.16,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "yeshaoweng-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-yeshaoweng-02-1",
+          "type": "single",
+          "stem": "“春色满园关不住，一枝红杏出墙来”的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写杏花开得比别的花早"
+            },
+            {
+              "key": "B",
+              "text": "以出墙的一枝写关不住的满园春色，以小见大"
+            },
+            {
+              "key": "C",
+              "text": "说明园主人不在家"
+            },
+            {
+              "key": "D",
+              "text": "表现墙头很高"
+            }
+          ],
+          "answer": "B",
+          "analysis": "门能关人不能关春，一枝之“出”即满园之“满”。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

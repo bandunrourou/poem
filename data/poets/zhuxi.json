@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "poetId": "zhuxi",
+    "name": "朱熹",
+    "reading": "zhū xī",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1130,
+    "deathYear": 1200,
+    "intro": "字元晦，号晦庵，徽州婺源人。南宋理学集大成者，官至焕章阁待制，晚年退居建阳考亭讲学。诗文亦自成一家，说理诗清浅而有味，有《朱子语类》《晦庵集》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zhuxi-01",
+      "title": "春日",
+      "author": "朱熹",
+      "year": 1180,
+      "yearLabel": "约淳熙七年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "胜日寻芳泗水滨，无边光景一时新。",
+        "等闲识得东风面，万紫千红总是春。"
+      ],
+      "background": "约淳熙七年（1180年），朱熹五十一岁，讲学闽中。泗水在山东，其时已沦于金，他终身未得亲至；诗中的“寻芳泗水滨”，实是追想孔门旧地。晴日寻春，无边光景一时都新；随处识得东风面目，万紫千红无非一个春字。心境是理学家眼中的万物一体。",
+      "appreciation": "首句点“泗水滨”，把一次游春系在孔子讲学之地。次句“一时新”，写春到之骤。后两句是全诗的理：“等闲识得东风面，万紫千红总是春”——不必逐枝逐朵去认，东风的面目就在万紫千红里。表面是游春，内里是悟道，宋诗以理入景，此为最自然的一首。",
+      "glossary": [
+        {
+          "word": "胜日",
+          "reading": "shèng rì",
+          "meaning": "天气晴好的日子"
+        },
+        {
+          "word": "寻芳",
+          "reading": "xún fāng",
+          "meaning": "游春赏花"
+        },
+        {
+          "word": "等闲",
+          "reading": "děng xián",
+          "meaning": "寻常、随便"
+        }
+      ],
+      "place": {
+        "placeName": "泗水（今山东曲阜一带）",
+        "lat": 35.6,
+        "lon": 116.99,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-zhuxi-01-1",
+          "type": "single",
+          "stem": "此诗表面写游春，实则寄寓的意思是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "泗水风光甲于天下"
+            },
+            {
+              "key": "B",
+              "text": "由万紫千红识得东风，喻万物同出一理"
+            },
+            {
+              "key": "C",
+              "text": "劝人及时游春"
+            },
+            {
+              "key": "D",
+              "text": "怀念北方故土"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“万紫千红总是春”即理一分殊之意，故为理学家传诵。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "zhuxi-02",
+      "title": "观书有感（其一）",
+      "author": "朱熹",
+      "year": 1196,
+      "yearLabel": "约庆元二年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "半亩方塘一鉴开，天光云影共徘徊。",
+        "问渠那得清如许？为有源头活水来。"
+      ],
+      "background": "约庆元二年（1196年），朱熹六十七岁，退居建阳考亭讲学，庆元党禁方起，其学被斥为“伪学”。他日对门前半亩方塘读书：水面如镜，天光云影在其中徘徊；塘水为何这样清？因为有源头活水不断流来。心境是逆境中的自持。",
+      "appreciation": "前两句写塘：一鉴开，是说水面像刚打开的镜子；天光云影共徘徊，写水中之天。后两句发问：“问渠那得清如许？”随即自答：“为有源头活水来。”问与答都很平常，而理在其中——书读得通，只因源头不断。全篇不着一“书”字，题目却叫“观书有感”，正是宋诗以景寓理的法子。",
+      "glossary": [
+        {
+          "word": "一鉴开",
+          "reading": "yī jiàn kāi",
+          "meaning": "像一面镜子打开，喻水面澄明"
+        },
+        {
+          "word": "渠",
+          "reading": "qú",
+          "meaning": "它，指方塘"
+        },
+        {
+          "word": "如许",
+          "reading": "rú xǔ",
+          "meaning": "这样、如此"
+        }
+      ],
+      "place": {
+        "placeName": "考亭（今福建南平建阳）",
+        "lat": 27.33,
+        "lon": 118.12,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "zhuxi-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-zhuxi-02-1",
+          "type": "single",
+          "stem": "“问渠那得清如许？为有源头活水来”所喻之理是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "池塘必须常有新水注入"
+            },
+            {
+              "key": "B",
+              "text": "读书须不断汲取新知，方能心明理通"
+            },
+            {
+              "key": "C",
+              "text": "做人要饮水思源"
+            },
+            {
+              "key": "D",
+              "text": "写景须有活气"
+            }
+          ],
+          "answer": "B",
+          "analysis": "题目“观书有感”已点明：塘之清如心之明，源头即读书。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "zhuxi-03",
+      "title": "观书有感（其二）",
+      "author": "朱熹",
+      "year": 1196,
+      "yearLabel": "约庆元二年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "昨夜江边春水生，蒙冲巨舰一毛轻。",
+        "向来枉费推移力，此日中流自在行。"
+      ],
+      "background": "约庆元二年（1196年），朱熹六十七岁，讲学考亭。春汛一到，江面顿宽，搁浅的巨舰忽然轻如一毛；从前多少人推它不动，今日它在江心自在而行。心境是读书既通之后的那种顺遂。",
+      "appreciation": "前两句是一幅奇景：春水一生，蒙冲巨舰竟轻如一根羽毛。后两句是一段回顾：向来白费了许多推挽之力，今日却在中流自在而行。全诗写的是水，说的是读书——功夫未到时寸步难行，一旦豁然，便举重若轻。与“源头活水”一首合看，正是为学两境。",
+      "glossary": [
+        {
+          "word": "蒙冲",
+          "reading": "méng chōng",
+          "meaning": "古代一种蒙覆牛皮的战船"
+        },
+        {
+          "word": "推移",
+          "reading": "tuī yí",
+          "meaning": "推拉移动"
+        },
+        {
+          "word": "中流",
+          "reading": "zhōng liú",
+          "meaning": "江心水流之中"
+        }
+      ],
+      "place": {
+        "placeName": "考亭（今福建南平建阳）",
+        "lat": 27.33,
+        "lon": 118.12,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "zhuxi-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-zhuxi-03-1",
+          "type": "judge",
+          "stem": "“向来枉费推移力，此日中流自在行”以行舟喻为学：功夫到时，举重若轻。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "春水喻学力既足，巨舰喻难读之书，一“自在”见豁然之境。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

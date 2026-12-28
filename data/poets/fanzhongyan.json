@@ -13,7 +13,12 @@
     "sourceNote": "诗词据《范文正公集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
   },
   "acts": [
     {
@@ -29,26 +34,62 @@
         "江上往来人，但爱鲈鱼美。",
         "君看一叶舟，出没风波里。"
       ],
-      "background": "范仲淹知苏州时作。松江鲈鱼为吴中名味，世人只知其美，不问捕者之苦，诗人因以二十字为渔人写照。",
+      "background": "约景祐三年（1036年），范仲淹四十八岁。这年他因论事忤宰相吕夷简，被贬知饶州，后移知苏州；此诗约作于江上往来之际。鲈鱼之美人人皆知，而“出没风波里”的一叶舟少有人看——先忧后乐之语，此时已见端绪。",
       "appreciation": "前两句写吃鱼的人：江上来来往往，只为鲈鱼味美。一个“但”字下得冷静——他们所爱的只是味道，不曾想过味道从何而来。后两句忽然把镜头推向江心：你看那一叶小舟，在风浪里时隐时现。全诗不着一字议论，只把“吃鱼的人”与“捕鱼的人”并排放着，一岸一江、一安一险，读来自明。后来“先忧后乐”的胸怀，在这二十字里已见雏形。",
       "glossary": [
-        { "word": "但爱", "reading": "dàn ài", "meaning": "只喜爱" },
-        { "word": "鲈鱼", "reading": "lú yú", "meaning": "松江所产名鱼，味极鲜美" },
-        { "word": "一叶舟", "reading": "yī yè zhōu", "meaning": "形容小船轻薄如一片树叶" },
-        { "word": "出没", "reading": "chū mò", "meaning": "时隐时现" }
+        {
+          "word": "但爱",
+          "reading": "dàn ài",
+          "meaning": "只喜爱"
+        },
+        {
+          "word": "鲈鱼",
+          "reading": "lú yú",
+          "meaning": "松江所产名鱼，味极鲜美"
+        },
+        {
+          "word": "一叶舟",
+          "reading": "yī yè zhōu",
+          "meaning": "形容小船轻薄如一片树叶"
+        },
+        {
+          "word": "出没",
+          "reading": "chū mò",
+          "meaning": "时隐时现"
+        }
       ],
-      "place": { "placeName": "松江（今上海一带）", "lat": 31.0, "lon": 121.2, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "松江（今上海一带）",
+        "lat": 31,
+        "lon": 121.2,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-fanzhongyan-01-1",
           "type": "single",
           "stem": "本诗的主旨是？",
           "options": [
-            { "key": "A", "text": "赞美鲈鱼味美，劝人品尝" },
-            { "key": "B", "text": "由食鱼之美想到渔人风波之苦，寄寓对劳者的同情" },
-            { "key": "C", "text": "描写江上风浪之大" },
-            { "key": "D", "text": "抒发自己漂泊江湖的感慨" }
+            {
+              "key": "A",
+              "text": "赞美鲈鱼味美，劝人品尝"
+            },
+            {
+              "key": "B",
+              "text": "由食鱼之美想到渔人风波之苦，寄寓对劳者的同情"
+            },
+            {
+              "key": "C",
+              "text": "描写江上风浪之大"
+            },
+            {
+              "key": "D",
+              "text": "抒发自己漂泊江湖的感慨"
+            }
           ],
           "answer": "B",
           "analysis": "吃鱼者只知其味，捕鱼者出没风浪；两幅画面对照，同情自见，不用议论。",
@@ -60,7 +101,16 @@
           "questionId": "q-fanzhongyan-01-2",
           "type": "judge",
           "stem": "“但爱鲈鱼美”的“但”字含轻微的批评意味。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "“但”是“只”，点出食客只见其味、不见其苦，语淡而意存褒贬。",
           "source": "自编",
@@ -84,27 +134,67 @@
         "浊酒一杯家万里，燕然未勒归无计。",
         "羌管悠悠霜满地，人不寐，将军白发征夫泪。"
       ],
-      "background": "范仲淹任陕西经略安抚副使、知延州，主持西北防务，抵御西夏。此词写边塞秋景与守边将士的心事，是宋代最早的边塞词，一变花间绮靡之风。",
+      "background": "庆历元年（1041年），范仲淹五十三岁，任陕西经略安抚副使，主持对西夏防务。边地秋来雁去、角声四起，他守边三年，号令严明，羌人称为“龙图老子”；而“浊酒一杯家万里，燕然未勒归无计”，将军白发、征夫泪，是守边人的实感。",
       "appreciation": "上片写景，句句是“异”：秋来风景与中原不同，大雁南飞毫无留恋，四面边声随号角而起，千山之中长烟落日、孤城紧闭。一个“闭”字，写尽了边地的紧张与孤绝。下片写情：一杯浊酒想家万里，可是“燕然未勒”，功业未成，归期无计——这句是全词的骨。末尾霜满地、羌管悠悠、人不能寐，将军白了头，征夫落了泪。写景苍凉，写情沉痛，而其中自有一股不肯退的担当。宋人评此词“穷塞主之词”，正见其真切。",
       "glossary": [
-        { "word": "衡阳雁去", "reading": "héng yáng yàn qù", "meaning": "雁南飞至衡阳回雁峰而止，此指雁无留意" },
-        { "word": "边声", "reading": "biān shēng", "meaning": "边地的风声、马嘶、号角等声响" },
-        { "word": "千嶂", "reading": "qiān zhàng", "meaning": "重重叠叠的山峰" },
-        { "word": "燕然未勒", "reading": "yān rán wèi lè", "meaning": "东汉窦宪破匈奴，登燕然山刻石记功而还；此指功业未成" },
-        { "word": "羌管", "reading": "qiāng guǎn", "meaning": "羌笛" }
+        {
+          "word": "衡阳雁去",
+          "reading": "héng yáng yàn qù",
+          "meaning": "雁南飞至衡阳回雁峰而止，此指雁无留意"
+        },
+        {
+          "word": "边声",
+          "reading": "biān shēng",
+          "meaning": "边地的风声、马嘶、号角等声响"
+        },
+        {
+          "word": "千嶂",
+          "reading": "qiān zhàng",
+          "meaning": "重重叠叠的山峰"
+        },
+        {
+          "word": "燕然未勒",
+          "reading": "yān rán wèi lè",
+          "meaning": "东汉窦宪破匈奴，登燕然山刻石记功而还；此指功业未成"
+        },
+        {
+          "word": "羌管",
+          "reading": "qiāng guǎn",
+          "meaning": "羌笛"
+        }
       ],
-      "place": { "placeName": "延州（今陕西延安）", "lat": 36.6, "lon": 109.5, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "fanzhongyan-01" },
+      "place": {
+        "placeName": "延州（今陕西延安）",
+        "lat": 36.6,
+        "lon": 109.5,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "fanzhongyan-01"
+      },
       "questions": [
         {
           "questionId": "q-fanzhongyan-02-1",
           "type": "single",
           "stem": "“燕然未勒归无计”表达的心情是？",
           "options": [
-            { "key": "A", "text": "思念家乡，决意归去" },
-            { "key": "B", "text": "功业未成，故虽思归而不能归" },
-            { "key": "C", "text": "对朝廷不给粮饷的怨愤" },
-            { "key": "D", "text": "对边地风光的喜爱" }
+            {
+              "key": "A",
+              "text": "思念家乡，决意归去"
+            },
+            {
+              "key": "B",
+              "text": "功业未成，故虽思归而不能归"
+            },
+            {
+              "key": "C",
+              "text": "对朝廷不给粮饷的怨愤"
+            },
+            {
+              "key": "D",
+              "text": "对边地风光的喜爱"
+            }
           ],
           "answer": "B",
           "analysis": "用窦宪刻石燕然之典，功未成则归无计，思乡与责任两难，正是守边人的心境。",
@@ -116,7 +206,16 @@
           "questionId": "q-fanzhongyan-02-2",
           "type": "judge",
           "stem": "“长烟落日孤城闭”的“闭”字，写出边城戒备森严、气氛紧张的形势。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "城门早闭，是战事在前；一“闭”字使苍茫之景带上肃杀之气。",
           "source": "自编",

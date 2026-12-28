@@ -13,7 +13,12 @@
     "sourceNote": "诗据《高太史大全集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
   },
   "acts": [
     {
@@ -29,26 +34,62 @@
         "渡水复渡水，看花还看花。",
         "春风江上路，不觉到君家。"
       ],
-      "background": "胡隐君是高启友人，隐居不仕。此诗写往访途中的愉悦，“复”“还”两字相叠，写出路远而不觉其远。",
+      "background": "约至正年间（1360年前后），高启二十四岁。元末兵乱，他隐居吴淞江畔青丘，自号“青丘子”，与张羽、杨基等唱和，为“吴中四杰”之首。此诗写访友途中所见：渡水复渡水，看花还看花，“春风江上路，不觉到君家”。乱世中的一段闲静。",
       "appreciation": "前两句连用两个“复”两个“还”：渡了一条水又一条水，看了一处花又一处花。叠字成句，节奏轻快，路虽长而心不倦。后两句一转：春风满江，一路行来，不知不觉就到了你家。全诗最妙在“不觉”——不是路近，是心快；不是不觉累，是沿途太好了。二十字，无一难字，读来如春风拂面。明人评高启诗“如大江无风，波浪自涌”，此篇可证其小体亦有逸气。",
       "glossary": [
-        { "word": "隐君", "reading": "yǐn jūn", "meaning": "对隐居者的尊称" },
-        { "word": "复", "reading": "fù", "meaning": "又、再" },
-        { "word": "还", "reading": "hái", "meaning": "又、仍然" },
-        { "word": "不觉", "reading": "bù jué", "meaning": "不知不觉之间" }
+        {
+          "word": "隐君",
+          "reading": "yǐn jūn",
+          "meaning": "对隐居者的尊称"
+        },
+        {
+          "word": "复",
+          "reading": "fù",
+          "meaning": "又、再"
+        },
+        {
+          "word": "还",
+          "reading": "hái",
+          "meaning": "又、仍然"
+        },
+        {
+          "word": "不觉",
+          "reading": "bù jué",
+          "meaning": "不知不觉之间"
+        }
       ],
-      "place": { "placeName": "长洲（今江苏苏州）", "lat": 31.3, "lon": 120.6, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "长洲（今江苏苏州）",
+        "lat": 31.3,
+        "lon": 120.6,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-gaoqi-01-1",
           "type": "single",
           "stem": "“不觉到君家”中的“不觉”表现了什么？",
           "options": [
-            { "key": "A", "text": "路途很近，不需费力" },
-            { "key": "B", "text": "沿途景色宜人，心情愉悦，故不觉得路远" },
-            { "key": "C", "text": "诗人迷路了，偶然走到" },
-            { "key": "D", "text": "友人相迎，故未觉察" }
+            {
+              "key": "A",
+              "text": "路途很近，不需费力"
+            },
+            {
+              "key": "B",
+              "text": "沿途景色宜人，心情愉悦，故不觉得路远"
+            },
+            {
+              "key": "C",
+              "text": "诗人迷路了，偶然走到"
+            },
+            {
+              "key": "D",
+              "text": "友人相迎，故未觉察"
+            }
           ],
           "answer": "B",
           "analysis": "渡水看花一路轻快，主观之“不觉”正写客观之路长与心境之欢。",
@@ -60,7 +101,16 @@
           "questionId": "q-gaoqi-01-2",
           "type": "judge",
           "stem": "前两句“复”“还”叠用，形成轻快的节奏，暗示路程反复而不觉其远。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "叠字成句，有民歌般的回环感，路远而成趣。",
           "source": "自编",
@@ -84,28 +134,72 @@
         "寒依疏影萧萧竹，春掩残香漠漠苔。",
         "自去何郎无好咏，东风愁寂几回开。"
       ],
-      "background": "高启作《梅花》九首，此为其一，是明人咏梅诗中最著名的一篇，颔联尤为传诵。",
+      "background": "约至正末年（1365年前后），高启二十九岁。张士诚据吴，他避居不出；朱元璋势力渐盛，江南士人多被征召。此首咏梅：“雪满山中高士卧，月明林下美人来”，以梅自况，孤高自许。",
       "appreciation": "首联先抬高：这样的琼玉之姿本该长在瑶台仙苑，谁把它栽遍了江南？一问而抬到极处。颔联两个比喻成了名句：“雪满山中高士卧，月明林下美人来。”上句以高士比梅之孤洁，下句以美人比梅之清艳；一在雪中，一在月下，都是最清绝的时刻。颈联写环境：寒气依着疏影，旁边是萧萧的竹；春来掩了残香，底下是漠漠的苔。竹与苔都是清冷之物，愈衬梅之幽独。尾联用何逊咏梅之典，叹知音既去，梅开几回也无人赏。诗至此，人与梅已不分。",
       "glossary": [
-        { "word": "琼姿", "reading": "qióng zī", "meaning": "如玉的姿容" },
-        { "word": "瑶台", "reading": "yáo tái", "meaning": "神话中神仙居处" },
-        { "word": "高士", "reading": "gāo shì", "meaning": "品格高洁的隐士" },
-        { "word": "萧萧", "reading": "xiāo xiāo", "meaning": "竹叶摇动之声" },
-        { "word": "漠漠", "reading": "mò mò", "meaning": "密布、弥漫的样子" },
-        { "word": "何郎", "reading": "hé láng", "meaning": "南朝何逊，有《咏早梅》诗" }
+        {
+          "word": "琼姿",
+          "reading": "qióng zī",
+          "meaning": "如玉的姿容"
+        },
+        {
+          "word": "瑶台",
+          "reading": "yáo tái",
+          "meaning": "神话中神仙居处"
+        },
+        {
+          "word": "高士",
+          "reading": "gāo shì",
+          "meaning": "品格高洁的隐士"
+        },
+        {
+          "word": "萧萧",
+          "reading": "xiāo xiāo",
+          "meaning": "竹叶摇动之声"
+        },
+        {
+          "word": "漠漠",
+          "reading": "mò mò",
+          "meaning": "密布、弥漫的样子"
+        },
+        {
+          "word": "何郎",
+          "reading": "hé láng",
+          "meaning": "南朝何逊，有《咏早梅》诗"
+        }
       ],
-      "place": { "placeName": "苏州邓尉山（今江苏苏州）", "lat": 31.25, "lon": 120.35, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "gaoqi-01" },
+      "place": {
+        "placeName": "苏州邓尉山（今江苏苏州）",
+        "lat": 31.25,
+        "lon": 120.35,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "gaoqi-01"
+      },
       "questions": [
         {
           "questionId": "q-gaoqi-02-1",
           "type": "single",
           "stem": "“雪满山中高士卧，月明林下美人来”所用的手法是？",
           "options": [
-            { "key": "A", "text": "以典故直陈梅的来历" },
-            { "key": "B", "text": "以高士、美人为喻，写梅之孤洁清艳" },
-            { "key": "C", "text": "实写山中有高士与美人" },
-            { "key": "D", "text": "夸张写雪与月之大" }
+            {
+              "key": "A",
+              "text": "以典故直陈梅的来历"
+            },
+            {
+              "key": "B",
+              "text": "以高士、美人为喻，写梅之孤洁清艳"
+            },
+            {
+              "key": "C",
+              "text": "实写山中有高士与美人"
+            },
+            {
+              "key": "D",
+              "text": "夸张写雪与月之大"
+            }
           ],
           "answer": "B",
           "analysis": "两句皆喻体，一取其清，一取其艳，梅之品格与风神俱在。",
@@ -117,7 +211,16 @@
           "questionId": "q-gaoqi-02-2",
           "type": "judge",
           "stem": "尾联借何逊咏梅之典，叹知音难遇、梅开无赏。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "何逊之后无好咏，则东风中的梅只好“愁寂”而开，怜梅即自怜。",
           "source": "自编",

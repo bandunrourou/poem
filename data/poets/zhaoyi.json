@@ -13,7 +13,12 @@
     "sourceNote": "诗据《瓯北集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
   },
   "acts": [
     {
@@ -29,27 +34,67 @@
         "李杜诗篇万口传，至今已觉不新鲜。",
         "江山代有才人出，各领风骚数百年。"
       ],
-      "background": "赵翼作《论诗》五首，主张文学当随时代而变，反对拟古。此为其二，最为传诵。",
+      "background": "约乾隆年间（1780年前后），赵翼五十四岁。他早年入值军机、出任知府，后辞官主讲安定书院，与袁枚、蒋士铨并称“江右三大家”。论诗绝句：“李杜诗篇万口传，至今已觉不新鲜。江山代有才人出，各领风骚数百年。”",
       "appreciation": "首二句敢于说大话：李白杜甫的诗篇，人人传诵，可到了今天，已经不新鲜了。这不是贬李杜，是说文学不能只学李杜。后两句一转，气象顿开：“江山代有才人出，各领风骚数百年。”每一个时代都有自己的才人，各自开一代风气，管他几百年。“代有”二字最要紧——不是今不如古，是各有一时。此诗以议论为诗而不觉其枯，因为气足、话狠、理正，是清诗中最有胆气的一篇。",
       "glossary": [
-        { "word": "李杜", "reading": "lǐ dù", "meaning": "李白与杜甫" },
-        { "word": "万口传", "reading": "wàn kǒu chuán", "meaning": "人人传诵" },
-        { "word": "代有", "reading": "dài yǒu", "meaning": "每一代都有" },
-        { "word": "才人", "reading": "cái rén", "meaning": "有才华的人" },
-        { "word": "风骚", "reading": "fēng sāo", "meaning": "《国风》与《离骚》，代指文学统绪与文坛领袖地位" }
+        {
+          "word": "李杜",
+          "reading": "lǐ dù",
+          "meaning": "李白与杜甫"
+        },
+        {
+          "word": "万口传",
+          "reading": "wàn kǒu chuán",
+          "meaning": "人人传诵"
+        },
+        {
+          "word": "代有",
+          "reading": "dài yǒu",
+          "meaning": "每一代都有"
+        },
+        {
+          "word": "才人",
+          "reading": "cái rén",
+          "meaning": "有才华的人"
+        },
+        {
+          "word": "风骚",
+          "reading": "fēng sāo",
+          "meaning": "《国风》与《离骚》，代指文学统绪与文坛领袖地位"
+        }
       ],
-      "place": { "placeName": "安定书院（今江苏扬州）", "lat": 32.39, "lon": 119.42, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "安定书院（今江苏扬州）",
+        "lat": 32.39,
+        "lon": 119.42,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-zhaoyi-01-1",
           "type": "single",
           "stem": "“江山代有才人出，各领风骚数百年”所表达的主张是？",
           "options": [
-            { "key": "A", "text": "李杜之后再无好诗" },
-            { "key": "B", "text": "文学当随时代而变，每个时代都有自己的杰出作者" },
-            { "key": "C", "text": "作诗必须模仿李杜" },
-            { "key": "D", "text": "诗人应当隐居江山之间" }
+            {
+              "key": "A",
+              "text": "李杜之后再无好诗"
+            },
+            {
+              "key": "B",
+              "text": "文学当随时代而变，每个时代都有自己的杰出作者"
+            },
+            {
+              "key": "C",
+              "text": "作诗必须模仿李杜"
+            },
+            {
+              "key": "D",
+              "text": "诗人应当隐居江山之间"
+            }
           ],
           "answer": "B",
           "analysis": "“代有”否定今不如古，主创新而反拟古，是赵翼论诗的核心。",
@@ -61,7 +106,16 @@
           "questionId": "q-zhaoyi-01-2",
           "type": "judge",
           "stem": "“至今已觉不新鲜”意在贬低李杜的艺术成就。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "F",
           "analysis": "诗人承认李杜“万口传”，只是说不可一味因袭；此为反拟古，非贬李杜。",
           "source": "自编",
@@ -83,27 +137,67 @@
         "峭寒催换木棉裘，倚杖郊原作近游。",
         "最是秋风管闲事，红他枫叶白人头。"
       ],
-      "background": "赵翼晚年退居乡里，秋日郊行而作。诗以谐趣写迟暮之感，是清诗中“以俏皮写沉痛”的名篇。",
+      "background": "约乾隆末年（1790年前后），赵翼六十四岁，归居常州。野步所见：峭寒催换木棉裘，倚杖郊原作近游；“最是秋风管闲事，红他枫叶白人头。”以谐语写迟暮，是他晚年诗的本色。",
       "appreciation": "首句写寒：一阵峭寒催人换上棉袍。次句写行：拄着杖到郊外作一次近游——只敢“近游”，人已老。后两句最妙：“最是秋风管闲事，红他枫叶白人头。”怪秋风多管闲事，把枫叶染红了，也把人头染白了。枫叶红是美事，人头白是衰事，偏用一个“他”字并在一处，说得轻描淡写，读来却心里一沉。以诙谐写迟暮，比直说“老了”更耐咀嚼。",
       "glossary": [
-        { "word": "峭寒", "reading": "qiào hán", "meaning": "料峭的寒气" },
-        { "word": "木棉裘", "reading": "mù mián qiú", "meaning": "木棉絮的冬衣" },
-        { "word": "倚杖", "reading": "yǐ zhàng", "meaning": "拄着拐杖" },
-        { "word": "郊原", "reading": "jiāo yuán", "meaning": "城郊的原野" },
-        { "word": "管闲事", "reading": "guǎn xián shì", "meaning": "多管不相干的事" }
+        {
+          "word": "峭寒",
+          "reading": "qiào hán",
+          "meaning": "料峭的寒气"
+        },
+        {
+          "word": "木棉裘",
+          "reading": "mù mián qiú",
+          "meaning": "木棉絮的冬衣"
+        },
+        {
+          "word": "倚杖",
+          "reading": "yǐ zhàng",
+          "meaning": "拄着拐杖"
+        },
+        {
+          "word": "郊原",
+          "reading": "jiāo yuán",
+          "meaning": "城郊的原野"
+        },
+        {
+          "word": "管闲事",
+          "reading": "guǎn xián shì",
+          "meaning": "多管不相干的事"
+        }
       ],
-      "place": { "placeName": "阳湖（今江苏常州）", "lat": 31.78, "lon": 119.95, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "zhaoyi-01" },
+      "place": {
+        "placeName": "阳湖（今江苏常州）",
+        "lat": 31.78,
+        "lon": 119.95,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "zhaoyi-01"
+      },
       "questions": [
         {
           "questionId": "q-zhaoyi-02-1",
           "type": "single",
           "stem": "“红他枫叶白人头”的妙处是？",
           "options": [
-            { "key": "A", "text": "只是写秋天颜色的变化" },
-            { "key": "B", "text": "以同一“他”字并写枫红与头白，用诙谐语写迟暮之感" },
-            { "key": "C", "text": "说明秋风能染发" },
-            { "key": "D", "text": "抱怨秋风太凉" }
+            {
+              "key": "A",
+              "text": "只是写秋天颜色的变化"
+            },
+            {
+              "key": "B",
+              "text": "以同一“他”字并写枫红与头白，用诙谐语写迟暮之感"
+            },
+            {
+              "key": "C",
+              "text": "说明秋风能染发"
+            },
+            {
+              "key": "D",
+              "text": "抱怨秋风太凉"
+            }
           ],
           "answer": "B",
           "analysis": "红白同出一“他”之手，美事与衰事并置，语轻而意重。",
@@ -115,7 +209,16 @@
           "questionId": "q-zhaoyi-02-2",
           "type": "judge",
           "stem": "“最是秋风管闲事”把秋风拟人，含埋怨而又自嘲的口吻。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "怪秋风多事，其实是自叹年华，语带诙谐而情味深长。",
           "source": "自编",

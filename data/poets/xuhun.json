@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "poetId": "xuhun",
+    "name": "许浑",
+    "reading": "xǔ hún",
+    "dynasty": "唐（晚唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 791,
+    "deathYear": 858,
+    "intro": "字用晦，润州丹阳人。大和六年进士，历官当涂尉、监察御史、睦州司马、郢州刺史。诗工七律，多写登临怀古，句法圆熟，“山雨欲来风满楼”为千古名句。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "xuhun-01",
+      "title": "咸阳城东楼",
+      "author": "许浑",
+      "year": 849,
+      "yearLabel": "约大中三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "一上高城万里愁，蒹葭杨柳似汀洲。",
+        "溪云初起日沉阁，山雨欲来风满楼。",
+        "鸟下绿芜秦苑夕，蝉鸣黄叶汉宫秋。",
+        "行人莫问当年事，故国东来渭水流。"
+      ],
+      "background": "约大中三年（849年），许浑五十八岁，官监察御史，往来关中。他登上咸阳东楼远眺：溪云初起，夕阳沉入寺阁，风声满楼，山雨将至；秦苑汉宫都已荒芜，只有鸟下绿芜、蝉鸣黄叶。晚唐国势颓而下僚无位，心境是登高者的苍茫。",
+      "appreciation": "首联以“万里愁”三字压顶，蒹葭杨柳本江南之景，却出现在关中秋色里，乡思与怀古一并涌上。颔联是名句：“溪云初起日沉阁，山雨欲来风满楼”，写的是眼前天象，读来却像在说时局——风雨将至，先满楼的风。颈联以秦苑、汉宫对举，绿芜黄叶之间全是废墟。尾联以渭水长流收束：人事皆非，而水自东流。",
+      "glossary": [
+        {
+          "word": "汀洲",
+          "reading": "tīng zhōu",
+          "meaning": "水中小洲，多生蒹葭"
+        },
+        {
+          "word": "溪云",
+          "reading": "xī yún",
+          "meaning": "溪谷间升起的云气"
+        },
+        {
+          "word": "绿芜",
+          "reading": "lǜ wú",
+          "meaning": "丛生的绿草"
+        }
+      ],
+      "place": {
+        "placeName": "咸阳城东楼（今陕西咸阳）",
+        "lat": 34.33,
+        "lon": 108.71,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-xuhun-01-1",
+          "type": "single",
+          "stem": "“山雨欲来风满楼”一句的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写山雨到来之前的自然风势，兼有世事变幻的象征意味"
+            },
+            {
+              "key": "B",
+              "text": "说明东楼地势高，风很大"
+            },
+            {
+              "key": "C",
+              "text": "描写诗人登楼时的寒冷"
+            },
+            {
+              "key": "D",
+              "text": "表现咸阳城建筑宏伟"
+            }
+          ],
+          "answer": "A",
+          "analysis": "写景而含象征，故后人借以喻大变将至。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

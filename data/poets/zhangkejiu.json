@@ -1,0 +1,223 @@
+{
+  "meta": {
+    "poetId": "zhangkejiu",
+    "name": "张可久",
+    "reading": "zhāng kě jiǔ",
+    "dynasty": "元",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1270,
+    "deathYear": 1348,
+    "intro": "字小山，庆元（今浙江宁波）人。曾任路吏、桐庐典史、昆山幕僚，仕途不得意，晚年久居西湖。专力散曲，存小令八百余首，为元代散曲清丽派代表。",
+    "packVersion": "1.0.0",
+    "sourceNote": "作品原文据通行本（公版）整理，长篇标注节选；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zhangkejiu-01",
+      "title": "卖花声·怀古",
+      "author": "张可久",
+      "year": 1330,
+      "yearLabel": "约元文宗至顺年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "美人自刎乌江岸，战火曾烧赤壁山，将军空老玉门关。",
+        "伤心秦汉，生民涂炭，读书人一声长叹。"
+      ],
+      "background": "约至顺年间（1330年前后），张可久六十岁。他一生只做过路吏、首领官等微职，晚年隐居杭州，专作散曲。此曲历数阿房、铜雀、金谷，“伤心秦汉经行处，宫阙万间都做了土”，与张养浩怀古同一感慨，而更见冷峻。",
+      "appreciation": "前三句鼎足对，一句一典：乌江自刎、赤壁鏖兵、玉门老将，皆秦汉以来战争之典型。三句不着一字议论，只把三幅血火图景并置，已是万千枯骨。第四句“伤心秦汉”一转，把镜头从英雄拉到“生民涂炭”——史书写的多是帝王将相，散曲偏要为百姓一哭。末句“读书人一声长叹”，叹得无力，也叹得清醒：一介书生，只能叹。",
+      "glossary": [
+        {
+          "word": "美人自刎乌江岸",
+          "reading": "měi rén zì wěn wū jiāng àn",
+          "meaning": "指虞姬垓下别项羽事，一说指项羽自刎乌江"
+        },
+        {
+          "word": "赤壁山",
+          "reading": "chì bì shān",
+          "meaning": "赤壁之战战场，在今湖北赤壁"
+        },
+        {
+          "word": "玉门关",
+          "reading": "yù mén guān",
+          "meaning": "汉时边关，在今甘肃敦煌西北"
+        },
+        {
+          "word": "生民涂炭",
+          "reading": "shēng mín tú tàn",
+          "meaning": "百姓陷于泥涂炭火，喻极苦"
+        }
+      ],
+      "place": {
+        "placeName": "杭州（今浙江杭州）",
+        "lat": 30.25,
+        "lon": 120.16,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-zhangkejiu-01-1",
+          "type": "single",
+          "stem": "此曲前三句连用三处史事，其用意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "赞颂英雄功业"
+            },
+            {
+              "key": "B",
+              "text": "以战争图景引出对生民涂炭的悲慨"
+            },
+            {
+              "key": "C",
+              "text": "考订地理沿革"
+            },
+            {
+              "key": "D",
+              "text": "抒发个人功名之志"
+            }
+          ],
+          "answer": "B",
+          "analysis": "三典并置只为蓄势，一转“伤心秦汉”，落点在百姓之苦，不在英雄之名。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhangkejiu-01-2",
+          "type": "judge",
+          "stem": "“读书人一声长叹”以极轻之笔收束极重之悲，是元散曲常见的冷峻笔法。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "千言万语化作一叹，轻笔收重悲，愈觉沉痛。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "zhangkejiu-02",
+      "title": "人月圆·山中书事",
+      "author": "张可久",
+      "year": 1340,
+      "yearLabel": "约至正初年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "兴亡千古繁华梦，诗眼倦天涯。",
+        "孔林乔木，吴宫蔓草，楚庙寒鸦。",
+        "数间茅舍，藏书万卷，投老村家。",
+        "山中何事？松花酿酒，春水煎茶。"
+      ],
+      "background": "约至正初年（1340年前后），张可久七十岁，隐于杭州山中。曲写千古兴亡如梦，而山中何事？“松花酿酒，春水煎茶”。元末乱象已萌，他退到一杯茶里。",
+      "appreciation": "起句“兴亡千古繁华梦”，一句压尽千古；“诗眼倦天涯”，是看了太多而倦，不是不曾看。中三句以孔林、吴宫、楚庙并举：圣人之林只剩乔木，霸主之宫只剩蔓草，神庙只剩寒鸦——三种繁华，三种荒凉，皆以乔木、蔓草、寒鸦三物轻轻点出，不著议论而兴亡自见。下片转写己身：茅舍数间，藏书万卷，投老村家。“山中何事”一问，答以松花酿酒、春水煎茶，极淡极闲，而淡处正是伤心处。",
+      "glossary": [
+        {
+          "word": "诗眼",
+          "reading": "shī yǎn",
+          "meaning": "诗人的眼光、见识"
+        },
+        {
+          "word": "孔林",
+          "reading": "kǒng lín",
+          "meaning": "孔子墓地，在今山东曲阜"
+        },
+        {
+          "word": "吴宫",
+          "reading": "wú gōng",
+          "meaning": "春秋吴国宫苑遗址，在今苏州"
+        },
+        {
+          "word": "投老",
+          "reading": "tóu lǎo",
+          "meaning": "到老、终老"
+        }
+      ],
+      "place": {
+        "placeName": "杭州（今浙江杭州）",
+        "lat": 30.25,
+        "lon": 120.16,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "zhangkejiu-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-zhangkejiu-02-1",
+          "type": "single",
+          "stem": "“孔林乔木，吴宫蔓草，楚庙寒鸦”三句的表达效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "记录游览路线"
+            },
+            {
+              "key": "B",
+              "text": "以三处遗迹的荒凉并举，暗写兴亡"
+            },
+            {
+              "key": "C",
+              "text": "单纯描写动植物"
+            },
+            {
+              "key": "D",
+              "text": "夸耀博学"
+            }
+          ],
+          "answer": "B",
+          "analysis": "三处圣地霸业皆归荒草寒鸦，不著议论而兴亡之感自出。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhangkejiu-02-2",
+          "type": "judge",
+          "stem": "末二句“松花酿酒，春水煎茶”以闲淡之笔写归隐之乐，其中亦含看破世事的无奈。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "极闲淡处正见无可如何，元散曲归隐主题多有此底色。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

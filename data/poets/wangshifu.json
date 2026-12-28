@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "poetId": "wangshifu",
+    "name": "王实甫",
+    "reading": "wáng shí fǔ",
+    "dynasty": "元",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1260,
+    "deathYear": 1336,
+    "intro": "名德信，字实甫，大都人，生卒年约1260—1336。元杂剧代表作家，所作杂剧十四种，今存《西厢记》《丽春堂》《破窑记》等，《西厢记》被推为“天下夺魁”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "作品原文据通行本（公版）整理，长篇标注节选；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wangshifu-01",
+      "title": "西厢记·长亭送别【端正好】",
+      "author": "王实甫",
+      "year": 1300,
+      "yearLabel": "约元成宗年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "碧云天，黄花地，西风紧，北雁南飞。",
+        "晓来谁染霜林醉？总是离人泪。"
+      ],
+      "background": "约元成宗年间（1300年前后），王实甫四十一岁，活动于大都。他仕途失意，混迹书会，以《西厢记》写张生与崔莺莺私订终身、长亭送别。此曲写暮秋天气：“碧云天，黄花地，西风紧，北雁南飞”，离愁从景中来。",
+      "appreciation": "五句写景，全是离人眼中之景：碧云、黄花、西风、北雁，色彩由高而低，由远而近，秋气渐紧。“北雁南飞”暗含雁足传书之意，也暗写人不如雁——雁尚能归，人却远去。末二句翻空一问：“晓来谁染霜林醉？”霜林本自红，偏说是泪染；说是“醉”，又是愁极之态。景语皆情语，遂为曲中绝唱。",
+      "glossary": [
+        {
+          "word": "碧云",
+          "reading": "bì yún",
+          "meaning": "青蓝色的云，秋日天色"
+        },
+        {
+          "word": "黄花",
+          "reading": "huáng huā",
+          "meaning": "菊花"
+        },
+        {
+          "word": "霜林",
+          "reading": "shuāng lín",
+          "meaning": "经霜的树林，此指枫林"
+        },
+        {
+          "word": "醉",
+          "reading": "zuì",
+          "meaning": "形容枫叶红如醉颜"
+        }
+      ],
+      "place": {
+        "placeName": "蒲州（今山西永济）",
+        "lat": 34.87,
+        "lon": 110.45,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-wangshifu-01-1",
+          "type": "single",
+          "stem": "“晓来谁染霜林醉？总是离人泪”运用的主要手法是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "化用经史典故"
+            },
+            {
+              "key": "B",
+              "text": "以设问加移情，将霜林之红归因于离人泪"
+            },
+            {
+              "key": "C",
+              "text": "严格对偶"
+            },
+            {
+              "key": "D",
+              "text": "以数字夸张"
+            }
+          ],
+          "answer": "B",
+          "analysis": "设问自答，把自然之色说成泪染，情移于物，遂觉满林皆泪。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangshifu-01-2",
+          "type": "judge",
+          "stem": "【端正好】以碧云、黄花、西风、北雁等意象，写尽送别时的秋气与离情。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "意象皆秋，声色俱冷，离情即寓其中。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "wangshifu-02",
+      "title": "西厢记·长亭送别【滚绣球】",
+      "author": "王实甫",
+      "year": 1300,
+      "yearLabel": "约元成宗年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "恨相见得迟，怨归去得疾。",
+        "柳丝长玉骢难系，恨不倩疏林挂住斜晖。",
+        "马儿迍迍的行，车儿快快的随，却告了相思回避，破题儿又早别离。",
+        "听得道一声“去也”，松了金钏；",
+        "遥望见十里长亭，减了玉肌。此恨谁知！"
+      ],
+      "background": "约元成宗年间（1300年前后），王实甫四十一岁。【滚绣球】承【端正好】而来：恨相见得迟，怨归去得疾，柳丝难系玉骢，疏林挂住斜晖——“遍人间烦恼填胸臆，量这些大小车儿如何载得起”。",
+      "appreciation": "起两句把“迟”与“疾”对举，一恨一怨，时间的错位即情的错位。柳丝本可系马，却“难系”；斜晖本不可挂，却“恨不倩疏林挂住”——明知不可而偏要，痴语最见深情。“马儿迍迍的行，车儿快快的随”，一慢一快，是希望路长；“听得道一声‘去也’，松了金钏”，是闻声而人瘦；“减了玉肌”，是远望而魂销。以身体之变化写心理之剧痛，是元曲本色当行的写法。",
+      "glossary": [
+        {
+          "word": "玉骢",
+          "reading": "yù cōng",
+          "meaning": "毛色青白相间的马，此指张生所乘之马"
+        },
+        {
+          "word": "倩",
+          "reading": "qiàn",
+          "meaning": "请、央求"
+        },
+        {
+          "word": "迍迍",
+          "reading": "zhūn zhūn",
+          "meaning": "慢慢腾腾的样子"
+        },
+        {
+          "word": "破题儿",
+          "reading": "pò tí ér",
+          "meaning": "头一遭、第一次"
+        },
+        {
+          "word": "金钏",
+          "reading": "jīn chuàn",
+          "meaning": "金镯"
+        }
+      ],
+      "place": {
+        "placeName": "蒲州（今山西永济）",
+        "lat": 34.87,
+        "lon": 110.45,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "wangshifu-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangshifu-02-1",
+          "type": "single",
+          "stem": "“柳丝长玉骢难系，恨不倩疏林挂住斜晖”表现的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "对旅途安全的担忧"
+            },
+            {
+              "key": "B",
+              "text": "欲留不能的痴想与不舍"
+            },
+            {
+              "key": "C",
+              "text": "对天气的抱怨"
+            },
+            {
+              "key": "D",
+              "text": "对马匹的挑剔"
+            }
+          ],
+          "answer": "B",
+          "analysis": "系马、挂日皆不可能之事，偏要如此，正见留人之痴与不舍之深。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangshifu-02-2",
+          "type": "judge",
+          "stem": "“松了金钏”“减了玉肌”以形体的消瘦写离别之苦。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "闻声而钏松，远望而肌减，以身体变化写心理剧痛，是元曲本色。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "hulingneng",
+    "name": "胡令能",
+    "reading": "hú lìng néng",
+    "dynasty": "唐（中唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 770,
+    "deathYear": 824,
+    "intro": "圃田（今河南郑州）人。家贫，少为工匠，人称“胡钉铰”。相传梦人剖腹纳一卷书，遂能吟诗，语多浅近自然，存诗仅四首。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版），生卒年据通行说法推定；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "hulingneng-01",
+      "title": "小儿垂钓",
+      "author": "胡令能",
+      "year": 810,
+      "yearLabel": "约元和五年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "蓬头稚子学垂纶，侧坐莓苔草映身。",
+        "路人借问遥招手，怕得鱼惊不应人。"
+      ],
+      "background": "约元和五年（810年），胡令能四十岁上下，居圃田乡间，以钉铰为业而好吟诗。他在溪边看见一个头发蓬乱的小孩学钓鱼，侧坐在莓苔上，草丛遮住半个身子；有路人远远问路，孩子只摇手不应。心境是旁观者的莞尔。",
+      "appreciation": "前两句写形：蓬头、侧坐、莓苔、草映身，都是不修饰的实景，孩子的专注已经写在姿态里。后两句写神：路人借问，孩子不敢出声，只远远摇手——不是不懂礼貌，是“怕得鱼惊”。一个动作把童心的认真写活了。全诗不着一“可爱”，而可爱自见。",
+      "glossary": [
+        {
+          "word": "稚子",
+          "reading": "zhì zǐ",
+          "meaning": "幼小的孩子"
+        },
+        {
+          "word": "垂纶",
+          "reading": "chuí lún",
+          "meaning": "钓鱼。纶，钓丝"
+        },
+        {
+          "word": "借问",
+          "reading": "jiè wèn",
+          "meaning": "向人打听、问路"
+        }
+      ],
+      "place": {
+        "placeName": "圃田（今河南郑州）",
+        "lat": 34.75,
+        "lon": 113.62,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-hulingneng-01-1",
+          "type": "single",
+          "stem": "“遥招手”而“不应人”的原因是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "孩子怕生，不敢与陌生人说话"
+            },
+            {
+              "key": "B",
+              "text": "怕出声惊走鱼，写出垂钓的专注与童心的认真"
+            },
+            {
+              "key": "C",
+              "text": "孩子在向路人指路"
+            },
+            {
+              "key": "D",
+              "text": "孩子正在打瞌睡"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“怕得鱼惊”四字点破，动作虽小而神情毕现。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "poetId": "meicheng",
+    "name": "枚乘",
+    "reading": "méi chéng",
+    "dynasty": "西汉",
+    "era": "qinhan",
+    "mapPeriod": "qinhan",
+    "birthYear": -210,
+    "deathYear": -140,
+    "intro": "字叔，淮阴人，生年不详。初为吴王刘濞郎中，谏阻谋反不听，去而之梁，为梁孝王文学侍从。所作《七发》设七事以启太子，开汉大赋之体，为“七体”之祖。",
+    "packVersion": "1.0.0",
+    "sourceNote": "作品原文据通行本（公版）整理，长篇标注节选；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
+  },
+  "eraMap": {
+    "qinhan": {
+      "name": "秦汉",
+      "yearStart": -221,
+      "yearEnd": 220,
+      "mapPeriod": "qinhan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "meicheng-01",
+      "title": "七发（节选）",
+      "author": "枚乘",
+      "year": -150,
+      "yearLabel": "约汉景帝中元年间",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "楚太子有疾，而吴客往问之，曰：“伏闻太子玉体不安，亦少间乎？”",
+        "客曰：“今太子之病，可无药石针刺灸疗而已，可以要言妙道说而去也。”",
+        "“龙门之桐，高百尺而无枝。中郁结之轮菌，根扶疏以分离。”",
+        "“上有千仞之峰，下临百丈之溪。湍流遡波，又澹淡之。”",
+        "“飞鸟闻之，翕翼而不能去；野兽闻之，垂耳而不能行。”"
+      ],
+      "background": "约汉景帝中元年间（前150年前后），枚乘约六十岁。他先后为吴王刘濞、梁孝王刘武文学侍从；吴王谋反时他曾上书谏阻不听，遂去吴游梁。《七发》假设楚太子有疾，吴客以七事启发之，此段写广陵观涛：“沌沌浑浑，状如奔马。”",
+      "appreciation": "起笔是一问一答，如医案：客问疾，太子称“惫”。吴客不施药石，先断病源——久耽安乐，日夜无极，富贵之病，非药可治。此论一出，赋的骨架已立。“龙门之桐”一段最见铺陈之妙：写桐生于千仞之峰、百丈之溪之间，烈风飞雪激之，雷霆霹雳感之，故其材可以为琴；琴成而歌，飞鸟翕翼，野兽垂耳。由木而琴，由琴而声，由声而感物，层层推去，正是汉赋“推类而言、极丽靡之辞”的开山手法。",
+      "glossary": [
+        {
+          "word": "少间",
+          "reading": "shǎo jiàn",
+          "meaning": "稍愈、好转"
+        },
+        {
+          "word": "要言妙道",
+          "reading": "yào yán miào dào",
+          "meaning": "精要之言、高妙之理"
+        },
+        {
+          "word": "轮菌",
+          "reading": "lún jūn",
+          "meaning": "盘曲的样子"
+        },
+        {
+          "word": "翕翼",
+          "reading": "xī yì",
+          "meaning": "收拢翅膀"
+        }
+      ],
+      "place": {
+        "placeName": "梁园（今河南商丘）",
+        "lat": 34.41,
+        "lon": 115.65,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-meicheng-01-1",
+          "type": "single",
+          "stem": "《七发》中吴客为楚太子治病，最终奏效的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "药石针灸"
+            },
+            {
+              "key": "B",
+              "text": "音乐与饮食"
+            },
+            {
+              "key": "C",
+              "text": "田猎与观涛"
+            },
+            {
+              "key": "D",
+              "text": "要言妙道"
+            }
+          ],
+          "answer": "D",
+          "analysis": "前六事皆不能起太子，唯以要言妙道说之，太子汗出而愈。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-meicheng-01-2",
+          "type": "judge",
+          "stem": "《七发》以主客问答铺陈七事，被视为汉大赋的形成标志与“七体”之祖。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "其铺陈层次与问答格局为后世大赋所祖，仿作者众，遂成“七体”。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "poetId": "zhudunru",
+    "name": "朱敦儒",
+    "reading": "zhū dūn rú",
+    "dynasty": "两宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1081,
+    "deathYear": 1159,
+    "intro": "字希真，号岩壑，洛阳人。早年隐居不仕，靖康之乱后南渡，绍兴年间以荐入朝，官至鸿胪少卿，后罢归。词风旷逸，南渡后多悲慨，有《樵歌》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zhudunru-01",
+      "title": "相见欢",
+      "author": "朱敦儒",
+      "year": 1128,
+      "yearLabel": "约建炎二年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "金陵城上西楼，倚清秋。",
+        "万里夕阳垂地大江流。",
+        "中原乱，簪缨散，几时收？",
+        "试倩悲风吹泪过扬州。"
+      ],
+      "background": "约建炎二年（1128年），朱敦儒四十七岁，避乱南渡至金陵。他登上城西楼，倚栏望秋：万里夕阳垂地，大江东流；中原已乱，衣冠散尽，不知何日能收。他请悲风把眼泪吹过扬州去。心境是南渡之初的痛切。",
+      "appreciation": "上片只写登楼所见：一“倚”字见其久立，夕阳垂地、大江东流，气象极阔而心事极重。下片三个短句如鼓点：“中原乱，簪缨散，几时收？”——由景入事，由事入问，一问比一问急。结句“试倩悲风吹泪过扬州”，把泪托付给风，是无力者的最后一点倔强。",
+      "glossary": [
+        {
+          "word": "簪缨",
+          "reading": "zān yīng",
+          "meaning": "贵族的冠饰，代指士大夫"
+        },
+        {
+          "word": "倩",
+          "reading": "qìng",
+          "meaning": "请、央求"
+        },
+        {
+          "word": "扬州",
+          "reading": "yáng zhōu",
+          "meaning": "当时抗金前线重镇"
+        }
+      ],
+      "place": {
+        "placeName": "金陵（今江苏南京）",
+        "lat": 32.06,
+        "lon": 118.8,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-zhudunru-01-1",
+          "type": "single",
+          "stem": "“试倩悲风吹泪过扬州”一句表达的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "诗人想托风把眼泪吹干"
+            },
+            {
+              "key": "B",
+              "text": "身不能至前线，只能托风送泪，见其悲愤无力"
+            },
+            {
+              "key": "C",
+              "text": "说明扬州离金陵很近"
+            },
+            {
+              "key": "D",
+              "text": "描写秋风的寒冷"
+            }
+          ],
+          "answer": "B",
+          "analysis": "泪不能自达，而托之悲风，正是南渡士人的共同心境。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

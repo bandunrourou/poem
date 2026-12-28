@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "poetId": "changjian",
+    "name": "常建",
+    "reading": "cháng jiàn",
+    "dynasty": "唐（盛唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 708,
+    "deathYear": 765,
+    "intro": "长安人。开元十五年与王昌龄同榜进士，仕途失意，长期漫游山水。诗以山水寺观为多，意境清幽，殷璠《河岳英灵集》以其为首。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "changjian-01",
+      "title": "题破山寺后禅院",
+      "author": "常建",
+      "year": 735,
+      "yearLabel": "约开元二十三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "清晨入古寺，初日照高林。",
+        "曲径通幽处，禅房花木深。",
+        "山光悦鸟性，潭影空人心。",
+        "万籁此俱寂，但余钟磬音。"
+      ],
+      "background": "约开元二十三年（735年），常建登第已近十年而官位不显，漫游江南，至常熟破山寺。清晨入寺，初日照林，曲径深处的禅房藏在花木之中；山光使鸟性欢悦，潭影使人心空明。万籁俱寂之际，只余钟磬一声。心境是由失意转出的澄静。",
+      "appreciation": "全诗如一次缓步深入的游览。首联写入门时的光，颔联写路径的曲折与禅房的深藏，“曲径通幽”四字后来成了成语。颈联由景及心：山光悦鸟，潭影空人，物我两忘。尾联以声收静：万籁俱寂而钟磬有余音，静得更彻底。写禅院而不谈禅理，禅意自在。",
+      "glossary": [
+        {
+          "word": "破山寺",
+          "reading": "pò shān sì",
+          "meaning": "即兴福寺，在今江苏常熟虞山"
+        },
+        {
+          "word": "禅房",
+          "reading": "chán fáng",
+          "meaning": "僧人坐禅的房舍"
+        },
+        {
+          "word": "万籁",
+          "reading": "wàn lài",
+          "meaning": "自然界的各种声响"
+        }
+      ],
+      "place": {
+        "placeName": "破山寺（今江苏常熟）",
+        "lat": 31.65,
+        "lon": 120.75,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-changjian-01-1",
+          "type": "single",
+          "stem": "“曲径通幽处，禅房花木深”为人称道，主要因为？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写清了寺庙的方位与规模"
+            },
+            {
+              "key": "B",
+              "text": "以曲折的路径与深藏的花木写出幽深之境"
+            },
+            {
+              "key": "C",
+              "text": "说明花木品种繁多"
+            },
+            {
+              "key": "D",
+              "text": "表现僧人的生活清苦"
+            }
+          ],
+          "answer": "B",
+          "analysis": "不直说幽静，而由路径之曲、花木之深让人一步步走进幽处。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "luyue",
+    "name": "卢钺",
+    "reading": "lú yuè",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1190,
+    "deathYear": 1260,
+    "intro": "字威节，号梅坡，一作卢梅坡。南宋后期人，生平事迹多不可考。以《雪梅》二首知名，咏梅而善议论，为后世家喻户晓。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版），生卒年据通行说法推定；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "luyue-01",
+      "title": "雪梅",
+      "author": "卢钺",
+      "year": 1230,
+      "yearLabel": "约绍定三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "梅雪争春未肯降，骚人阁笔费评章。",
+        "梅须逊雪三分白，雪却输梅一段香。"
+      ],
+      "background": "约绍定三年（1230年），卢钺四十岁上下，冬日庭中梅开遇雪。梅与雪都占尽春色，谁也不肯相让；诗人提笔欲评，却迟迟不能下断。心境是赏玩中的一点睿智：论白论香，各有胜负。",
+      "appreciation": "首句把梅雪写成两个争春的人，“未肯降”三字一派孩子气。次句写诗人自己：搁笔费评章——评不出高下，正是此诗的眼。后两句给出答案：论白，梅让雪三分；论香，雪输梅一段。不判胜负，只说各有所长。咏物诗写到议论而不枯，正因这议论是从赏玩中长出来的。",
+      "glossary": [
+        {
+          "word": "降",
+          "reading": "xiáng",
+          "meaning": "服输、认输"
+        },
+        {
+          "word": "阁笔",
+          "reading": "gé bǐ",
+          "meaning": "搁笔，停下不写"
+        },
+        {
+          "word": "评章",
+          "reading": "píng zhāng",
+          "meaning": "评议、品第"
+        }
+      ],
+      "place": {
+        "placeName": "临安（今浙江杭州）",
+        "lat": 30.25,
+        "lon": 120.16,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-luyue-01-1",
+          "type": "single",
+          "stem": "“梅须逊雪三分白，雪却输梅一段香”所讲的道理是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "梅花不如雪花洁白"
+            },
+            {
+              "key": "B",
+              "text": "梅雪各有短长，不可一概而论"
+            },
+            {
+              "key": "C",
+              "text": "雪比梅更值得欣赏"
+            },
+            {
+              "key": "D",
+              "text": "诗人最终判定梅花第一"
+            }
+          ],
+          "answer": "B",
+          "analysis": "各有所长、各有所短，是宋诗常见的理趣。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

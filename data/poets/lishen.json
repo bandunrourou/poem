@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "poetId": "lishen",
+    "name": "李绅",
+    "reading": "lǐ shēn",
+    "dynasty": "唐（中唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 772,
+    "deathYear": 846,
+    "intro": "字公垂，无锡人。元和元年进士，与元稹、白居易交游，是新乐府运动的先驱，所作《新题乐府》二十首为元白所推。官至宰相，晚年拜尚书右仆射，封赵国公。早年所作《悯农》二首，千古传诵。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "lishen-01",
+      "title": "悯农（其一）",
+      "author": "李绅",
+      "year": 799,
+      "yearLabel": "约贞元十五年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "春种一粒粟，秋收万颗子。",
+        "四海无闲田，农夫犹饿死。"
+      ],
+      "background": "约贞元十五年（799年），李绅二十七岁，尚未及第，客游江南，亲见农人终岁劳苦而不得食。他写下《悯农》二首，此其一。春种一粒，秋收万颗，天下没有一寸闲田，而种田人仍然饿死。心境是对世道的质问，语气比同情更冷。",
+      "appreciation": "前两句是极言其丰：一粒粟变万颗子，几乎把土地的慷慨写到极点。第三句再推一层：四海之内没有闲田，耕作不可谓不勤。第四句忽然一转——“农夫犹饿死”。前三句越写丰足，末句越见荒唐。不解释原因，不加议论，只把事实摆出来，质问之力全在“犹”字。",
+      "glossary": [
+        {
+          "word": "粟",
+          "reading": "sù",
+          "meaning": "谷子，泛指粮食"
+        },
+        {
+          "word": "四海",
+          "reading": "sì hǎi",
+          "meaning": "天下、全国"
+        },
+        {
+          "word": "犹",
+          "reading": "yóu",
+          "meaning": "仍然、还"
+        }
+      ],
+      "place": {
+        "placeName": "无锡（今江苏无锡）",
+        "lat": 31.57,
+        "lon": 120.3,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-lishen-01-1",
+          "type": "single",
+          "stem": "“四海无闲田，农夫犹饿死”主要运用了什么手法？",
+          "options": [
+            {
+              "key": "A",
+              "text": "以丰收之景反衬农人之死，前后对比强烈"
+            },
+            {
+              "key": "B",
+              "text": "直接议论，斥责农夫懒惰"
+            },
+            {
+              "key": "C",
+              "text": "夸张描写天灾人祸"
+            },
+            {
+              "key": "D",
+              "text": "借农事比喻仕途"
+            }
+          ],
+          "answer": "A",
+          "analysis": "前三句极写丰足，末句一转，愈丰愈见荒唐，“犹”字最重。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "lishen-02",
+      "title": "悯农（其二）",
+      "author": "李绅",
+      "year": 799,
+      "yearLabel": "约贞元十五年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "锄禾日当午，汗滴禾下土。",
+        "谁知盘中餐，粒粒皆辛苦。"
+      ],
+      "background": "约贞元十五年（799年），李绅二十七岁，客游江南，见农人正午锄禾，汗珠落进土里。他写下此诗，与“春种一粒粟”一首同为《悯农》。心境是把最寻常的一餐饭，与最辛苦的一滴汗对起来看。",
+      "appreciation": "前两句只写一个画面：日正当午，农人锄禾，汗一滴一滴落进禾下的土里。不写苦，苦在“日当午”与“汗滴”之间。后两句忽然发问：“谁知盘中餐，粒粒皆辛苦。”“谁知”二字是问，也是叹——盘中每一粒米，都曾是一滴汗。二十字说尽惜物与悯人，故成为蒙童第一课。",
+      "glossary": [
+        {
+          "word": "锄禾",
+          "reading": "chú hé",
+          "meaning": "给禾苗锄草松土"
+        },
+        {
+          "word": "日当午",
+          "reading": "rì dāng wǔ",
+          "meaning": "太阳正当中午"
+        },
+        {
+          "word": "皆",
+          "reading": "jiē",
+          "meaning": "都、全是"
+        }
+      ],
+      "place": {
+        "placeName": "无锡（今江苏无锡）",
+        "lat": 31.57,
+        "lon": 120.3,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "lishen-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-lishen-02-1",
+          "type": "single",
+          "stem": "“谁知盘中餐，粒粒皆辛苦”的表达效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "以设问把饭食与汗水对应，劝人惜物悯农"
+            },
+            {
+              "key": "B",
+              "text": "说明粮食来之不易，是因为天灾频繁"
+            },
+            {
+              "key": "C",
+              "text": "描写农人吃饭时的情景"
+            },
+            {
+              "key": "D",
+              "text": "表现诗人的饥饿之感"
+            }
+          ],
+          "answer": "A",
+          "analysis": "“谁知”是问，“粒粒”是实，二十字而成千古训诫。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -13,7 +13,12 @@
     "sourceNote": "诗据《于忠肃集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
   },
   "acts": [
     {
@@ -29,27 +34,67 @@
         "千锤万凿出深山，烈火焚烧若等闲。",
         "粉骨碎身浑不怕，要留清白在人间。"
       ],
-      "background": "相传为于谦青年时所作。诗人以石灰自喻：石灰经千锤万凿、烈火焚烧、粉骨碎身，方得一身清白，正合其一生行事。",
+      "background": "约宣德初年（1426年），于谦二十九岁。这年他由御史出按江西，平反冤狱数百；此前永乐年间他已以敢言著称。诗以石灰自喻：“千锤万凿出深山，烈火焚烧若等闲。粉骨碎身浑不怕，要留清白在人间。”二十八字，是他一生的自期。",
       "appreciation": "四句写石灰的一生：先从深山中被千锤万凿采出，再入窑受烈火焚烧而“若等闲”，最后粉骨碎身，只剩一色清白。“千锤万凿”“烈火焚烧”“粉骨碎身”三重磨难层层加码，而石灰始终从容。末句“要留清白在人间”一语双关：石灰之白，人之清白。诗人不说自己要如何，只说石灰要留清白；而读者都明白这是自誓。于谦后来蒙冤而死，此诗遂成其一生注脚。",
       "glossary": [
-        { "word": "千锤万凿", "reading": "qiān chuí wàn záo", "meaning": "无数次锤打开凿，形容开采艰难" },
-        { "word": "等闲", "reading": "děng xián", "meaning": "平常、轻易" },
-        { "word": "粉骨碎身", "reading": "fěn gǔ suì shēn", "meaning": "身体粉碎，喻牺牲" },
-        { "word": "浑", "reading": "hún", "meaning": "全、简直" },
-        { "word": "清白", "reading": "qīng bái", "meaning": "石灰之洁白，喻人的清正无污" }
+        {
+          "word": "千锤万凿",
+          "reading": "qiān chuí wàn záo",
+          "meaning": "无数次锤打开凿，形容开采艰难"
+        },
+        {
+          "word": "等闲",
+          "reading": "děng xián",
+          "meaning": "平常、轻易"
+        },
+        {
+          "word": "粉骨碎身",
+          "reading": "fěn gǔ suì shēn",
+          "meaning": "身体粉碎，喻牺牲"
+        },
+        {
+          "word": "浑",
+          "reading": "hún",
+          "meaning": "全、简直"
+        },
+        {
+          "word": "清白",
+          "reading": "qīng bái",
+          "meaning": "石灰之洁白，喻人的清正无污"
+        }
       ],
-      "place": { "placeName": "钱塘（今浙江杭州）", "lat": 30.27, "lon": 120.16, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "钱塘（今浙江杭州）",
+        "lat": 30.27,
+        "lon": 120.16,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-yuqian-01-1",
           "type": "single",
           "stem": "“要留清白在人间”中的“清白”含义是？",
           "options": [
-            { "key": "A", "text": "仅指石灰的颜色洁白" },
-            { "key": "B", "text": "双关石灰之白与人格的清白正直" },
-            { "key": "C", "text": "指家境清贫" },
-            { "key": "D", "text": "指天色明净" }
+            {
+              "key": "A",
+              "text": "仅指石灰的颜色洁白"
+            },
+            {
+              "key": "B",
+              "text": "双关石灰之白与人格的清白正直"
+            },
+            {
+              "key": "C",
+              "text": "指家境清贫"
+            },
+            {
+              "key": "D",
+              "text": "指天色明净"
+            }
           ],
           "answer": "B",
           "analysis": "咏物诗贵在双关：物性之白即人品之清，托物言志正在此处。",
@@ -61,7 +106,16 @@
           "questionId": "q-yuqian-01-2",
           "type": "judge",
           "stem": "诗中“千锤万凿”“烈火焚烧”“粉骨碎身”三重磨难层层递进。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "由开采到焚烧到粉碎，磨难一层重于一层，愈见其从容之可贵。",
           "source": "自编",
@@ -85,27 +139,67 @@
         "活水源流随处满，东风花柳逐时新。",
         "金鞍玉勒寻芳客，未信我庐别有春。"
       ],
-      "background": "于谦公务之暇喜读书，此诗写读书之乐。以“故人”喻书，以“活水”“东风”喻书中生意，是明人读书诗中的名篇。",
+      "background": "约正统年间（1440年前后），于谦四十三岁。此期他巡抚河南、山西，前后十九年，轻骑遍行所部，赈灾治河；朝中宦官王振用事，他不肯附势。诗写观书之乐：“书卷多情似故人，晨昏忧乐每相亲。”武将文臣之中，他是少见的读书人。",
       "appreciation": "首联最亲切：书卷多情，像老朋友一样，早晚忧乐都与它相对。“多情”二字把书写活了。颔联写读时的痛快：一眼直下三千字，胸中不留一点尘渣——读书读到痛快处，心里是干净的。颈联两个比喻：书如活水，流到哪儿哪儿满；又如东风，吹得花柳时时新。前者言其不竭，后者言其常新。尾联一收：那些骑着金鞍玉勒去寻芳的人，不信我的茅屋里另有一个春天。骄傲而不张扬，是读书人最好的姿态。",
       "glossary": [
-        { "word": "晨昏", "reading": "chén hūn", "meaning": "早晚" },
-        { "word": "相亲", "reading": "xiāng qīn", "meaning": "相亲近" },
-        { "word": "胸次", "reading": "xiōng cì", "meaning": "胸中、心怀" },
-        { "word": "活水", "reading": "huó shuǐ", "meaning": "有源头、流动不息的水，喻书中义理" },
-        { "word": "金鞍玉勒", "reading": "jīn ān yù lè", "meaning": "华贵的马鞍与嚼口，指富贵出游者" }
+        {
+          "word": "晨昏",
+          "reading": "chén hūn",
+          "meaning": "早晚"
+        },
+        {
+          "word": "相亲",
+          "reading": "xiāng qīn",
+          "meaning": "相亲近"
+        },
+        {
+          "word": "胸次",
+          "reading": "xiōng cì",
+          "meaning": "胸中、心怀"
+        },
+        {
+          "word": "活水",
+          "reading": "huó shuǐ",
+          "meaning": "有源头、流动不息的水，喻书中义理"
+        },
+        {
+          "word": "金鞍玉勒",
+          "reading": "jīn ān yù lè",
+          "meaning": "华贵的马鞍与嚼口，指富贵出游者"
+        }
       ],
-      "place": { "placeName": "京师（今北京）", "lat": 39.9, "lon": 116.4, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "yuqian-01" },
+      "place": {
+        "placeName": "京师（今北京）",
+        "lat": 39.9,
+        "lon": 116.4,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "yuqian-01"
+      },
       "questions": [
         {
           "questionId": "q-yuqian-02-1",
           "type": "single",
           "stem": "“活水源流随处满，东风花柳逐时新”比喻的是？",
           "options": [
-            { "key": "A", "text": "春天景色的美好" },
-            { "key": "B", "text": "书中义理如活水不竭、如东风常新" },
-            { "key": "C", "text": "读书使人贫困" },
-            { "key": "D", "text": "农田灌溉的便利" }
+            {
+              "key": "A",
+              "text": "春天景色的美好"
+            },
+            {
+              "key": "B",
+              "text": "书中义理如活水不竭、如东风常新"
+            },
+            {
+              "key": "C",
+              "text": "读书使人贫困"
+            },
+            {
+              "key": "D",
+              "text": "农田灌溉的便利"
+            }
           ],
           "answer": "B",
           "analysis": "活水言其源远流长，东风言其日日常新，两喻皆指读书所得。",
@@ -117,7 +211,16 @@
           "questionId": "q-yuqian-02-2",
           "type": "judge",
           "stem": "尾联以富贵出游者“未信”作结，含自得而不张扬之意。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "他人不信我屋有春，正说明此乐不足为外人道，自得之情在言外。",
           "source": "自编",

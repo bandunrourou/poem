@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "poetId": "kongshangren",
+    "name": "孔尚任",
+    "reading": "kǒng shàng rèn",
+    "dynasty": "清",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1648,
+    "deathYear": 1718,
+    "intro": "字聘之，又字季重，号东塘，山东曲阜人，孔子六十四代孙。国子监生，曾任户部员外郎。作传奇《桃花扇》，与洪昇《长生殿》并称，时人有“南洪北孔”之目。",
+    "packVersion": "1.0.0",
+    "sourceNote": "作品原文据通行本（公版）整理，长篇标注节选；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "kongshangren-01",
+      "title": "桃花扇·余韵·哀江南【折桂令】",
+      "author": "孔尚任",
+      "year": 1699,
+      "yearLabel": "康熙三十八年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "问秦淮旧日窗寮，破纸迎风，坏槛当潮，目断魂消。",
+        "当年粉黛，何处笙箫？",
+        "罢灯船端阳不闹，收酒旗重九无聊。",
+        "白鸟飘飘，绿水滔滔，嫩黄花有些蝶飞，新红叶无个人瞧。"
+      ],
+      "background": "康熙三十八年（1699年），孔尚任五十二岁。他自康熙二十四年被召讲经、擢国子监博士，后赴淮扬治河，亲历南明故地、访遗民旧闻；此年《桃花扇》三易稿而成，一时王公缙绅莫不借抄。【折桂令】写苏昆生重到南京，见残军废垒、瘦马空壕。",
+      "appreciation": "起句“问秦淮旧日窗寮”，一问便见今昔。破纸迎风、坏槛当潮，是眼前实景；“目断魂消”，是心中实感。当年粉黛、何处笙箫，两句一顿，繁华尽在追问中消失。“罢灯船端阳不闹，收酒旗重九无聊”，以两个节令写全城之冷：端午无灯船，重九无酒旗，热闹是被抽走的，不是没有。末四句纯用景物：白鸟、绿水、嫩黄的花、新红的叶，色愈鲜而人愈稀，“无个人瞧”四字，把一座空城写绝。",
+      "glossary": [
+        {
+          "word": "窗寮",
+          "reading": "chuāng liáo",
+          "meaning": "窗子。寮，小屋"
+        },
+        {
+          "word": "粉黛",
+          "reading": "fěn dài",
+          "meaning": "搽粉画眉，代指歌女"
+        },
+        {
+          "word": "灯船",
+          "reading": "dēng chuán",
+          "meaning": "秦淮河上张灯的游船"
+        },
+        {
+          "word": "酒旗",
+          "reading": "jiǔ qí",
+          "meaning": "酒家的招子"
+        }
+      ],
+      "place": {
+        "placeName": "南京秦淮河（今江苏南京）",
+        "lat": 32.06,
+        "lon": 118.79,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-kongshangren-01-1",
+          "type": "single",
+          "stem": "“嫩黄花有些蝶飞，新红叶无个人瞧”两句的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写秋景明媚，心情愉悦"
+            },
+            {
+              "key": "B",
+              "text": "以色彩鲜丽之景反衬人事萧条"
+            },
+            {
+              "key": "C",
+              "text": "说明游人众多"
+            },
+            {
+              "key": "D",
+              "text": "单纯记录物候"
+            }
+          ],
+          "answer": "B",
+          "analysis": "花红叶新而无人看，景愈鲜则城愈空，是以丽景写荒凉。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-kongshangren-01-2",
+          "type": "judge",
+          "stem": "《哀江南》借苏昆生重游南京所见，抒写南明覆亡的故国之思。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "全套以北曲写残破金陵，兴亡之感尽在其中。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "kongshangren-02",
+      "title": "桃花扇·余韵·哀江南【离亭宴带歇指煞】",
+      "author": "孔尚任",
+      "year": 1699,
+      "yearLabel": "康熙三十八年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "俺曾见金陵玉殿莺啼晓，秦淮水榭花开早，谁知道容易冰消！",
+        "眼看他起朱楼，眼看他宴宾客，眼看他楼塌了！",
+        "这青苔碧瓦堆，俺曾睡风流觉，将五十年兴亡看饱。",
+        "残山梦最真，旧境丢难掉，不信这舆图换稿！",
+        "诌一套《哀江南》，放悲声唱到老。"
+      ],
+      "background": "康熙三十八年（1699年），孔尚任五十二岁，《桃花扇》成。此曲为《余韵·哀江南》收尾：“眼见他起朱楼，眼见他宴宾客，眼见他楼塌了。”兴亡之感，全在今昔对照之间；次年他即以“疑有讥讽”罢官。",
+      "appreciation": "“俺曾见”三字，是亲历者的口气，非史家旁观。“金陵玉殿”“秦淮水榭”，一殿一榭，一晨一春，写尽当日之盛；“谁知道容易冰消”，一转即空。三句“眼看他”，层层递进：起楼、宴客、楼塌，繁华的三段式在一口气里走完，遂成千古名句。“这青苔碧瓦堆”与“睡风流觉”相撞，是身世与废墟的对视。“不信这舆图换稿”，是不肯信，也是不敢信。末以“诌一套《哀江南》，放悲声唱到老”作结，把个人的悲声唱成一代的挽歌。",
+      "glossary": [
+        {
+          "word": "水榭",
+          "reading": "shuǐ xiè",
+          "meaning": "临水的台榭"
+        },
+        {
+          "word": "冰消",
+          "reading": "bīng xiāo",
+          "meaning": "如冰融化，喻迅速消歇"
+        },
+        {
+          "word": "舆图换稿",
+          "reading": "yú tú huàn gǎo",
+          "meaning": "地图换了底稿，指改朝换代"
+        },
+        {
+          "word": "诌",
+          "reading": "zhōu",
+          "meaning": "编造、随口唱出"
+        }
+      ],
+      "place": {
+        "placeName": "南京（今江苏南京）",
+        "lat": 32.06,
+        "lon": 118.79,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "kongshangren-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-kongshangren-02-1",
+          "type": "single",
+          "stem": "“眼看他起朱楼，眼看他宴宾客，眼看他楼塌了”三句的表达效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "铺陈建筑过程"
+            },
+            {
+              "key": "B",
+              "text": "以三句排比浓缩由盛转衰的全过程，见兴亡之速"
+            },
+            {
+              "key": "C",
+              "text": "细致描写宴会场面"
+            },
+            {
+              "key": "D",
+              "text": "严格记录史实"
+            }
+          ],
+          "answer": "B",
+          "analysis": "三句一气，起、宴、塌，盛衰全过程压缩于排比之中，故觉其速。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-kongshangren-02-2",
+          "type": "judge",
+          "stem": "“不信这舆图换稿”写出遗民面对改朝换代时的不肯置信。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "地图都换了底稿，仍不肯信，正见遗民之痛。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

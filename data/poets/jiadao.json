@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "jiadao",
+    "name": "贾岛",
+    "reading": "jiǎ dǎo",
+    "dynasty": "唐（中唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 779,
+    "deathYear": 843,
+    "intro": "字浪仙，范阳人。早年为僧，法名无本，后还俗应举，屡试不第。晚年为长江主簿，世称“贾长江”。作诗苦吟，“推敲”典故即出于他，与孟郊并称“郊寒岛瘦”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "jiadao-01",
+      "title": "寻隐者不遇",
+      "author": "贾岛",
+      "year": 810,
+      "yearLabel": "约元和五年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "松下问童子，言师采药去。",
+        "只在此山中，云深不知处。"
+      ],
+      "background": "约元和五年（810年），贾岛三十余岁，尚未得第，往来长安、终南之间，常访僧道隐者。这一日他入山访一位隐者，松下只遇童子：师父采药去了，就在此山中，云深不知处。心境是访而不遇的怅然，也有一份对深山高人的向往。",
+      "appreciation": "二十字里藏了三番问答：问师何在，答采药去；问往何处，答只在此山中；问何处可寻，答云深不知处。诗人的问句全被省去，只留答语，读者却能听见那一问一答。三句层层递进，把“不遇”写得越来越远，最后落在“云深不知处”五个字上——人未至，而山的深、云的渺、隐者的高，全出来了。",
+      "glossary": [
+        {
+          "word": "隐者",
+          "reading": "yǐn zhě",
+          "meaning": "隐居不仕的人"
+        },
+        {
+          "word": "童子",
+          "reading": "tóng zǐ",
+          "meaning": "未成年的仆从或弟子"
+        },
+        {
+          "word": "云深",
+          "reading": "yún shēn",
+          "meaning": "云雾深处"
+        }
+      ],
+      "place": {
+        "placeName": "终南山（今陕西西安南）",
+        "lat": 33.98,
+        "lon": 108.9,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-jiadao-01-1",
+          "type": "single",
+          "stem": "这首诗写“不遇”，主要靠什么手法？",
+          "options": [
+            {
+              "key": "A",
+              "text": "以童子的三句答语暗示三番问答，问句全省略"
+            },
+            {
+              "key": "B",
+              "text": "直接抒发寻访不遇的失望"
+            },
+            {
+              "key": "C",
+              "text": "细致描写山中景物的变化"
+            },
+            {
+              "key": "D",
+              "text": "用对比写出隐者的清贫"
+            }
+          ],
+          "answer": "A",
+          "analysis": "问在言外，答在言中，二十字而三人声口俱在。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

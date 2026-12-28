@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "zhaoshixiu",
+    "name": "赵师秀",
+    "reading": "zhào shī xiù",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1170,
+    "deathYear": 1219,
+    "intro": "字紫芝，号灵秀，温州永嘉人。“永嘉四灵”之首。绍熙元年进士，曾任上元主簿、筠州推官。诗宗晚唐贾岛、姚合，刻意苦吟，句法清圆，有《清苑斋集》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zhaoshixiu-01",
+      "title": "约客",
+      "author": "赵师秀",
+      "year": 1210,
+      "yearLabel": "约嘉定三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "黄梅时节家家雨，青草池塘处处蛙。",
+        "有约不来过夜半，闲敲棋子落灯花。"
+      ],
+      "background": "约嘉定三年（1210年），赵师秀四十岁，闲居永嘉。黄梅时节，家家都在雨里，青草池塘处处蛙声；他与人有约，等到夜半仍不见来，只把棋子闲敲，灯花一段段落下。心境是等待中的清寂，并不焦躁。",
+      "appreciation": "前两句写声：雨声家家，蛙声处处，两个叠字把梅雨之夜写得又闷又闹。第三句点出人事：“有约不来过夜半”——一“过”字见其等了很久。末句最妙：“闲敲棋子落灯花”，人不来，他不怒不睡，只敲棋子；灯花落下，时间便有了声音。以动作写心境，是四灵最擅长的细处。",
+      "glossary": [
+        {
+          "word": "黄梅时节",
+          "reading": "huáng méi shí jié",
+          "meaning": "江南梅子黄熟时的雨季"
+        },
+        {
+          "word": "灯花",
+          "reading": "dēng huā",
+          "meaning": "灯芯烧成的花状灰烬"
+        },
+        {
+          "word": "闲敲",
+          "reading": "xián qiāo",
+          "meaning": "无事而随意敲击"
+        }
+      ],
+      "place": {
+        "placeName": "永嘉（今浙江温州）",
+        "lat": 28.03,
+        "lon": 120.7,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-zhaoshixiu-01-1",
+          "type": "single",
+          "stem": "“闲敲棋子落灯花”表现的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "诗人棋艺高超，独自钻研"
+            },
+            {
+              "key": "B",
+              "text": "等客不至而以敲棋遣夜，清寂而不焦躁"
+            },
+            {
+              "key": "C",
+              "text": "灯花落下是吉兆"
+            },
+            {
+              "key": "D",
+              "text": "诗人已经睡着了"
+            }
+          ],
+          "answer": "B",
+          "analysis": "不写心绪，只写一个动作，等待的长与静便都在其中。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

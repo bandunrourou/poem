@@ -13,7 +13,12 @@
     "sourceNote": "原文据《史记》《文选》通行本（公版）；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
   },
   "eraMap": {
-    "qinhan": { "name": "秦汉", "yearStart": -221, "yearEnd": 220, "mapPeriod": "qinhan" }
+    "qinhan": {
+      "name": "秦汉",
+      "yearStart": -221,
+      "yearEnd": 220,
+      "mapPeriod": "qinhan"
+    }
   },
   "acts": [
     {
@@ -33,26 +38,62 @@
         "「然则何乐？」对曰：「仆乐齐王之欲夸仆以车骑之众，",
         "而仆对以云梦之事也。」"
       ],
-      "background": "相如事梁孝王，与邹阳、枚乘等游于梁园，作《子虚赋》，借楚使子虚夸耀云梦之猎，铺陈苑囿之盛。此赋后为汉武帝所称赏，相如由此得召。",
+      "background": "约汉景帝中元年间（前150年前后），司马相如约三十岁。他以赀为郎，事景帝为武骑常侍，非其所好，遂称病去官，客游梁国，与邹阳、枚乘同舍。《子虚赋》设子虚、乌有先生、亡是公三人相难，此段写云梦之泽的宏阔。",
       "appreciation": "节选以主客问答起笔，借“仆乐齐王之欲夸仆以车骑之众，而仆对以云梦之事”一句转出铺陈：以虚对实、以楚对齐，夸饰之中暗含讽谏，是汉大赋“劝百讽一”体制的典型开端。",
       "glossary": [
-        { "word": "子虚", "reading": "zǐ xū", "meaning": "赋中虚构人物，意为“虚言”" },
-        { "word": "乌有先生", "reading": "wū yǒu xiān sheng", "meaning": "虚构人物，意为“本无此人”" },
-        { "word": "田", "reading": "tián", "meaning": "通“畋”，打猎" },
-        { "word": "云梦", "reading": "yún mèng", "meaning": "楚国大泽，在今湖北境内" }
+        {
+          "word": "子虚",
+          "reading": "zǐ xū",
+          "meaning": "赋中虚构人物，意为“虚言”"
+        },
+        {
+          "word": "乌有先生",
+          "reading": "wū yǒu xiān sheng",
+          "meaning": "虚构人物，意为“本无此人”"
+        },
+        {
+          "word": "田",
+          "reading": "tián",
+          "meaning": "通“畋”，打猎"
+        },
+        {
+          "word": "云梦",
+          "reading": "yún mèng",
+          "meaning": "楚国大泽，在今湖北境内"
+        }
       ],
-      "place": { "placeName": "梁园（睢阳）", "lat": 34.41, "lon": 115.65, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "梁园（睢阳）",
+        "lat": 34.41,
+        "lon": 115.65,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-simaxiangru-01-1",
           "type": "single",
           "stem": "《子虚赋》中“子虚”“乌有先生”这类人名的作用是？",
           "options": [
-            { "key": "A", "text": "记录真实的楚国使者" },
-            { "key": "B", "text": "表明人物虚构，借以设问铺陈" },
-            { "key": "C", "text": "标示作者的化名" },
-            { "key": "D", "text": "影射当时权贵" }
+            {
+              "key": "A",
+              "text": "记录真实的楚国使者"
+            },
+            {
+              "key": "B",
+              "text": "表明人物虚构，借以设问铺陈"
+            },
+            {
+              "key": "C",
+              "text": "标示作者的化名"
+            },
+            {
+              "key": "D",
+              "text": "影射当时权贵"
+            }
           ],
           "answer": "B",
           "analysis": "“子虚”即虚言，“乌有先生”即本无此人，“亡是公”即无是公，皆为假托之名，用以展开问答与铺陈。",
@@ -64,7 +105,16 @@
           "questionId": "q-simaxiangru-01-2",
           "type": "judge",
           "stem": "《子虚赋》是汉大赋的代表作之一。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "《子虚赋》《上林赋》铺陈苑囿田猎、体制宏大，是汉大赋的典范之作。",
           "source": "自编",
@@ -90,26 +140,62 @@
         "将琴代语兮，聊写衷肠。",
         "何时见许兮，慰我彷徨。"
       ],
-      "background": "相如失官归成都，家贫，应临邛令王吉之邀赴临邛。卓王孙宴客，相如鼓琴，以《凤求凰》挑动新寡的卓文君，文君夜奔相如，遂成千古佳话。",
+      "background": "约汉景帝中元年间（前143年前后），司马相如约三十七岁。他归成都家贫，赴临邛依友人王吉，于卓王孙宴上以琴挑其女文君，歌曰“凤兮凤兮归故乡，遨游四海求其凰”。文君夜奔，二人驰归成都，当垆卖酒。",
       "appreciation": "以“凤”自喻、以“凰”喻所思，通篇楚骚句式，一唱三叹。“一日不见兮，思之如狂”直写痴情，“将琴代语兮，聊写衷肠”点明以琴传意，是古代情诗中最著名的琴歌。",
       "glossary": [
-        { "word": "凤", "reading": "fèng", "meaning": "雄鸟，诗中自喻" },
-        { "word": "凰", "reading": "huáng", "meaning": "雌鸟，喻所思之人" },
-        { "word": "东墙", "reading": "dōng qiáng", "meaning": "代指邻家、所慕之处" },
-        { "word": "彷徨", "reading": "páng huáng", "meaning": "心神不定、无所依托" }
+        {
+          "word": "凤",
+          "reading": "fèng",
+          "meaning": "雄鸟，诗中自喻"
+        },
+        {
+          "word": "凰",
+          "reading": "huáng",
+          "meaning": "雌鸟，喻所思之人"
+        },
+        {
+          "word": "东墙",
+          "reading": "dōng qiáng",
+          "meaning": "代指邻家、所慕之处"
+        },
+        {
+          "word": "彷徨",
+          "reading": "páng huáng",
+          "meaning": "心神不定、无所依托"
+        }
       ],
-      "place": { "placeName": "临邛（邛崃）", "lat": 30.41, "lon": 103.46, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "simaxiangru-01" },
+      "place": {
+        "placeName": "临邛（邛崃）",
+        "lat": 30.41,
+        "lon": 103.46,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "simaxiangru-01"
+      },
       "questions": [
         {
           "questionId": "q-simaxiangru-02-1",
           "type": "single",
           "stem": "“将琴代语兮，聊写衷肠”表明诗人借什么传达情意？",
           "options": [
-            { "key": "A", "text": "书信" },
-            { "key": "B", "text": "琴声" },
-            { "key": "C", "text": "诗赋" },
-            { "key": "D", "text": "媒人" }
+            {
+              "key": "A",
+              "text": "书信"
+            },
+            {
+              "key": "B",
+              "text": "琴声"
+            },
+            {
+              "key": "C",
+              "text": "诗赋"
+            },
+            {
+              "key": "D",
+              "text": "媒人"
+            }
           ],
           "answer": "B",
           "analysis": "“琴”即琴声，相如于宴上鼓琴寄意，故后世称此篇为琴歌。",
@@ -121,7 +207,16 @@
           "questionId": "q-simaxiangru-02-2",
           "type": "judge",
           "stem": "《凤求凰》相传是司马相如为卓文君所弹的琴歌。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "据《史记·司马相如列传》所载临邛鼓琴事，后世传此琴歌为相如挑动文君之作。",
           "source": "自编",
@@ -145,26 +240,62 @@
         "言我朝往而暮来兮，饮食乐而忘人。",
         "心慊移而不省故兮，交得意而相亲。"
       ],
-      "background": "陈皇后失宠被废，退居长门宫，愁闷悲思，奉黄金百斤求相如作赋以解悲愁。相如遂作《长门赋》，写弃妇独居之苦。",
+      "background": "元光五年（前130年），司马相如约五十岁，为郎官。陈皇后失宠，退居长门宫，奉黄金百斤求他为解悲愁之辞；赋成以献，写“夫何一佳人兮，步逍遥以自虞”。相传皇后读之而復幸，后世遂以“长门”为失宠之典。",
       "appreciation": "节选以“步逍遥以自虞”写徘徊自遣，继以“形枯槁而独居”写憔悴，再以“心慊移而不省故”写君心他属。层层写怨而不露怨语，开后世“宫怨”一体。",
       "glossary": [
-        { "word": "长门", "reading": "cháng mén", "meaning": "汉宫名，陈皇后被废后所居" },
-        { "word": "逾佚", "reading": "yú yì", "meaning": "散失、恍惚" },
-        { "word": "慊", "reading": "qiàn", "meaning": "不满、怨恨" },
-        { "word": "省故", "reading": "xǐng gù", "meaning": "顾念旧情" }
+        {
+          "word": "长门",
+          "reading": "cháng mén",
+          "meaning": "汉宫名，陈皇后被废后所居"
+        },
+        {
+          "word": "逾佚",
+          "reading": "yú yì",
+          "meaning": "散失、恍惚"
+        },
+        {
+          "word": "慊",
+          "reading": "qiàn",
+          "meaning": "不满、怨恨"
+        },
+        {
+          "word": "省故",
+          "reading": "xǐng gù",
+          "meaning": "顾念旧情"
+        }
       ],
-      "place": { "placeName": "长门宫（长安）", "lat": 34.27, "lon": 108.94, "approx": false },
-      "trajectory": { "order": 3, "prevActId": "simaxiangru-02" },
+      "place": {
+        "placeName": "长门宫（长安）",
+        "lat": 34.27,
+        "lon": 108.94,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "simaxiangru-02"
+      },
       "questions": [
         {
           "questionId": "q-simaxiangru-03-1",
           "type": "single",
           "stem": "《长门赋》所写的主要情感是？",
           "options": [
-            { "key": "A", "text": "游子思乡" },
-            { "key": "B", "text": "弃妇幽居的哀怨" },
-            { "key": "C", "text": "壮士报国" },
-            { "key": "D", "text": "隐者闲适" }
+            {
+              "key": "A",
+              "text": "游子思乡"
+            },
+            {
+              "key": "B",
+              "text": "弃妇幽居的哀怨"
+            },
+            {
+              "key": "C",
+              "text": "壮士报国"
+            },
+            {
+              "key": "D",
+              "text": "隐者闲适"
+            }
           ],
           "answer": "B",
           "analysis": "全篇写陈皇后被废后独处长门、形容枯槁、君恩不复的哀怨，是宫怨题材的名篇。",
@@ -176,7 +307,16 @@
           "questionId": "q-simaxiangru-03-2",
           "type": "judge",
           "stem": "《长门赋》相传是奉陈皇后之请而作。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "据赋序，陈皇后被废居长门宫，奉黄金百斤求相如为文以悟主上，相如遂作此赋。",
           "source": "自编",

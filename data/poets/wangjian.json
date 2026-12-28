@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "wangjian",
+    "name": "王建",
+    "reading": "wáng jiàn",
+    "dynasty": "唐（中唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 767,
+    "deathYear": 830,
+    "intro": "字仲初，颍川人。出身寒微，进士及第后久沉下僚，官终陕州司马。与张籍并称“张王”，乐府诗多写民间疾苦与风俗，语言浅近而刻画入微，有《宫词》百首。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wangjian-01",
+      "title": "十五夜望月",
+      "author": "王建",
+      "year": 813,
+      "yearLabel": "约元和八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "中庭地白树栖鸦，冷露无声湿桂花。",
+        "今夜月明人尽望，不知秋思落谁家。"
+      ],
+      "background": "约元和八年（813年），王建四十余岁，久居长安而官位不显，中秋之夜独坐中庭。月光把地面照得泛白，乌鸦栖在树上，冷露无声地打湿了桂花；天下人今夜都在望月，他忽发一问：这满地的秋思，究竟落在谁家。心境是客中的清冷，也是对人间离合的体谅。",
+      "appreciation": "前两句只写所见所感：地白是月光，树栖鸦是静，冷露湿桂是无声的凉，三样物象把中秋夜深写得可触。后两句忽然由一己推开去：“今夜月明人尽望”，一笔扫过天下望月之人；“不知秋思落谁家”，不问自己，反问苍茫。以问作结，愁绪便不落在一人身上，反而更重。",
+      "glossary": [
+        {
+          "word": "十五夜",
+          "reading": "shí wǔ yè",
+          "meaning": "农历八月十五中秋之夜"
+        },
+        {
+          "word": "地白",
+          "reading": "dì bái",
+          "meaning": "月光照地，一片白色"
+        },
+        {
+          "word": "秋思",
+          "reading": "qiū sī",
+          "meaning": "秋日的思绪，此指中秋思亲之情"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-wangjian-01-1",
+          "type": "single",
+          "stem": "“不知秋思落谁家”以问句作结的好处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "使诗人对谁在思亲产生疑问"
+            },
+            {
+              "key": "B",
+              "text": "把一己之思推及天下，愁绪更显深长"
+            },
+            {
+              "key": "C",
+              "text": "说明中秋之夜家家欢乐"
+            },
+            {
+              "key": "D",
+              "text": "留下悬念，让读者猜谜"
+            }
+          ],
+          "answer": "B",
+          "analysis": "由“人尽望”到“落谁家”，愁思不再专属一人，反使诗意更厚。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

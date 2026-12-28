@@ -13,7 +13,12 @@
     "sourceNote": "词据《白石道人歌曲》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
   },
   "acts": [
     {
@@ -35,28 +40,72 @@
         "二十四桥仍在，波心荡、冷月无声。",
         "念桥边红药，年年知为谁生。"
       ],
-      "background": "淳熙三年冬至，姜夔过扬州。此城昔为繁华都会，经金兵两次南侵后残破不堪。词人夜雪初霁，望满目荒凉，自度此曲，千岩老人以为有《黍离》之悲。",
+      "background": "淳熙三年（1176年），姜夔二十二岁。他自汉阳东下过扬州；此时距金主亮南侵已十五年，城中荒草、废池乔木，“二十四桥仍在，波心荡、冷月无声”。词前小序记其“黍离之悲”，自度此曲，少年而具老成之音。",
       "appreciation": "上片写所见：本是小序中“名都”“佳处”，入眼却是“尽荠麦青青”——春风十里之地，长满了野生的荠菜麦子。接着一句最沉痛：“废池乔木，犹厌言兵。”池废树老，尚且厌说兵事，何况人。黄昏清角吹寒，寒与空城相叠。下片借杜牧翻案：纵有“豆蔻”“青楼”那样的好句，重到此处也难写深情——因为无从写起。二十四桥仍在，只有波心冷月无声。末句问桥边红药：年年为谁而开？花不知，人自知。全词以“空”字为骨，清空而沉痛。",
       "glossary": [
-        { "word": "淮左", "reading": "huái zuǒ", "meaning": "淮东，扬州所在" },
-        { "word": "竹西", "reading": "zhú xī", "meaning": "扬州竹西亭，风景佳处" },
-        { "word": "春风十里", "reading": "chūn fēng shí lǐ", "meaning": "用杜牧“春风十里扬州路”句，指昔日繁华" },
-        { "word": "胡马窥江", "reading": "hú mǎ kuī jiāng", "meaning": "指金兵南侵至长江一带" },
-        { "word": "清角", "reading": "qīng jiǎo", "meaning": "凄清的号角声" },
-        { "word": "红药", "reading": "hóng yào", "meaning": "红色的芍药花，扬州名花" }
+        {
+          "word": "淮左",
+          "reading": "huái zuǒ",
+          "meaning": "淮东，扬州所在"
+        },
+        {
+          "word": "竹西",
+          "reading": "zhú xī",
+          "meaning": "扬州竹西亭，风景佳处"
+        },
+        {
+          "word": "春风十里",
+          "reading": "chūn fēng shí lǐ",
+          "meaning": "用杜牧“春风十里扬州路”句，指昔日繁华"
+        },
+        {
+          "word": "胡马窥江",
+          "reading": "hú mǎ kuī jiāng",
+          "meaning": "指金兵南侵至长江一带"
+        },
+        {
+          "word": "清角",
+          "reading": "qīng jiǎo",
+          "meaning": "凄清的号角声"
+        },
+        {
+          "word": "红药",
+          "reading": "hóng yào",
+          "meaning": "红色的芍药花，扬州名花"
+        }
       ],
-      "place": { "placeName": "扬州（今江苏扬州）", "lat": 32.39, "lon": 119.42, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "扬州（今江苏扬州）",
+        "lat": 32.39,
+        "lon": 119.42,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-jiangkui-01-1",
           "type": "single",
           "stem": "“废池乔木，犹厌言兵”的表达效果是？",
           "options": [
-            { "key": "A", "text": "写池树荒废，需人修整" },
-            { "key": "B", "text": "以池树“厌言兵”拟人，加倍写出战乱创伤之深" },
-            { "key": "C", "text": "说明当地人喜欢谈论战事" },
-            { "key": "D", "text": "描写扬州园林的景物之美" }
+            {
+              "key": "A",
+              "text": "写池树荒废，需人修整"
+            },
+            {
+              "key": "B",
+              "text": "以池树“厌言兵”拟人，加倍写出战乱创伤之深"
+            },
+            {
+              "key": "C",
+              "text": "说明当地人喜欢谈论战事"
+            },
+            {
+              "key": "D",
+              "text": "描写扬州园林的景物之美"
+            }
           ],
           "answer": "B",
           "analysis": "连无知之池树都厌闻兵事，则人之痛可知；此所谓“加倍”写法。",
@@ -68,7 +117,16 @@
           "questionId": "q-jiangkui-01-2",
           "type": "judge",
           "stem": "词中借杜牧典故，是以昔日扬州之盛反衬今日之衰。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "杜牧笔下扬州极盛，而今“重到须惊”，今昔对照，黍离之悲自见。",
           "source": "自编",
@@ -90,26 +148,62 @@
         "自作新词韵最娇，小红低唱我吹箫。",
         "曲终过尽松陵路，回首烟波十四桥。"
       ],
-      "background": "绍熙二年除夕，姜夔自石湖范成大家归湖州，范成大将歌女小红赠之。过吴江垂虹桥时，小红唱曲，白石吹箫相和，遂成此诗。",
+      "background": "绍熙二年（1191年）除夕，姜夔三十六岁。他自范成大石湖别业归湖州，范成大将歌妓小红赠之；雪后过垂虹桥，小红低唱他新作的《暗香》《疏影》。“曲终过尽松陵路，回首烟波十四桥”，清寒中有暖意。",
       "appreciation": "四句如一幅小画。首句自得：新填的词韵最娇；次句写人：小红低声唱，我吹箫相和。一唱一吹，两个人都在这“娇”韵里。第三句忽然把时间推过去：一曲终了，船已过尽松陵的路。末句回头：烟波之中，十四桥都过去了。妙在不说留恋而留恋自见——回头一望，走过的桥都化在烟里；也不必说欢愉，欢愉已在“低唱”“吹箫”四字中。姜夔诗清苦，此篇却轻快，是他少见的温软之作。",
       "glossary": [
-        { "word": "垂虹", "reading": "chuí hóng", "meaning": "垂虹桥，在吴江，宋时名桥" },
-        { "word": "小红", "reading": "xiǎo hóng", "meaning": "范成大所赠歌女" },
-        { "word": "松陵", "reading": "sōng líng", "meaning": "吴江的旧称" },
-        { "word": "十四桥", "reading": "shí sì qiáo", "meaning": "指垂虹桥一带的诸桥" }
+        {
+          "word": "垂虹",
+          "reading": "chuí hóng",
+          "meaning": "垂虹桥，在吴江，宋时名桥"
+        },
+        {
+          "word": "小红",
+          "reading": "xiǎo hóng",
+          "meaning": "范成大所赠歌女"
+        },
+        {
+          "word": "松陵",
+          "reading": "sōng líng",
+          "meaning": "吴江的旧称"
+        },
+        {
+          "word": "十四桥",
+          "reading": "shí sì qiáo",
+          "meaning": "指垂虹桥一带的诸桥"
+        }
       ],
-      "place": { "placeName": "垂虹桥（今江苏吴江）", "lat": 31.16, "lon": 120.63, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "jiangkui-01" },
+      "place": {
+        "placeName": "垂虹桥（今江苏吴江）",
+        "lat": 31.16,
+        "lon": 120.63,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "jiangkui-01"
+      },
       "questions": [
         {
           "questionId": "q-jiangkui-02-1",
           "type": "single",
           "stem": "“回首烟波十四桥”一句的意味是？",
           "options": [
-            { "key": "A", "text": "抱怨水路难行" },
-            { "key": "B", "text": "回望来路，留恋与惆怅都在烟波之中" },
-            { "key": "C", "text": "夸耀自己走过许多桥" },
-            { "key": "D", "text": "写桥多而船不能过" }
+            {
+              "key": "A",
+              "text": "抱怨水路难行"
+            },
+            {
+              "key": "B",
+              "text": "回望来路，留恋与惆怅都在烟波之中"
+            },
+            {
+              "key": "C",
+              "text": "夸耀自己走过许多桥"
+            },
+            {
+              "key": "D",
+              "text": "写桥多而船不能过"
+            }
           ],
           "answer": "B",
           "analysis": "曲终、路尽而回头一望，欢愉已过，唯余烟波；不言情而情自深。",
@@ -121,7 +215,16 @@
           "questionId": "q-jiangkui-02-2",
           "type": "judge",
           "stem": "此诗写吹箫唱曲之乐，语言轻快，与《扬州慢》的清冷沉痛不同。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "一篇纪胜事，一篇伤乱后，同一作者而笔调迥异，正见其能。",
           "source": "自编",

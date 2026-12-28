@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "lulun",
+    "name": "卢纶",
+    "reading": "lú lún",
+    "dynasty": "唐（中唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 739,
+    "deathYear": 799,
+    "intro": "字允言，河中蒲人。“大历十才子”之一，屡试不第，后由宰相元载荐为阌乡尉，官至检校户部郎中。曾佐浑瑊幕府，边塞诗写得雄健，《塞下曲》六首最著。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "lulun-01",
+      "title": "塞下曲",
+      "author": "卢纶",
+      "year": 785,
+      "yearLabel": "约贞元初年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "月黑雁飞高，单于夜遁逃。",
+        "欲将轻骑逐，大雪满弓刀。"
+      ],
+      "background": "约贞元初年（785年前后），卢纶在河中节度使浑瑊幕中参赞军务，亲见边地行军之状。这一夜月黑无光，雁群惊起高飞，敌军首领趁夜遁走；我军点轻骑欲追，出营时大雪已落满弓刀。他写下这一幕，笔下有实战的寒气。心境是幕僚的振奋与对边士的敬重。",
+      "appreciation": "四句一气贯下，像一段军报。首句写“月黑”与“雁飞高”——无光而雁惊，正见有人夜行；次句方才点破：单于遁逃。第三句写我方反应，“欲将轻骑逐”，一个“欲”字把出兵前的紧张定住；末句忽然不写追，只写“大雪满弓刀”——雪落弓刀，寒光一片，军威与苦寒尽在其中。留白处最见笔力。",
+      "glossary": [
+        {
+          "word": "单于",
+          "reading": "chán yú",
+          "meaning": "匈奴君主的称号，此借指敌军首领"
+        },
+        {
+          "word": "轻骑",
+          "reading": "qīng qí",
+          "meaning": "轻装疾行的骑兵"
+        },
+        {
+          "word": "弓刀",
+          "reading": "gōng dāo",
+          "meaning": "弓与刀，代指兵器"
+        }
+      ],
+      "place": {
+        "placeName": "河中（今山西永济）",
+        "lat": 34.9,
+        "lon": 110.43,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-lulun-01-1",
+          "type": "single",
+          "stem": "“大雪满弓刀”一句的好处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "说明雪下得很大，行军困难"
+            },
+            {
+              "key": "B",
+              "text": "不写追击而写雪落兵器，以景收束，寒气与军威俱见"
+            },
+            {
+              "key": "C",
+              "text": "表现将士们衣着单薄"
+            },
+            {
+              "key": "D",
+              "text": "暗示追击已经失败"
+            }
+          ],
+          "answer": "B",
+          "analysis": "若写追击便落俗套；只写雪满弓刀，留白处正是诗眼。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "poetId": "tangxianzu",
+    "name": "汤显祖",
+    "reading": "tāng xiǎn zǔ",
+    "dynasty": "明",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1550,
+    "deathYear": 1616,
+    "intro": "字义仍，号海若、若士，江西临川人。万历进士，官至遂昌知县，因不附权贵而罢归。作《紫钗记》《牡丹亭》《南柯记》《邯郸记》，合称“临川四梦”，《牡丹亭》最著。",
+    "packVersion": "1.0.0",
+    "sourceNote": "作品原文据通行本（公版）整理，长篇标注节选；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "tangxianzu-01",
+      "title": "牡丹亭·惊梦·皂罗袍",
+      "author": "汤显祖",
+      "year": 1598,
+      "yearLabel": "万历二十六年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "原来姹紫嫣红开遍，似这般都付与断井颓垣。",
+        "良辰美景奈何天，赏心乐事谁家院！",
+        "朝飞暮卷，云霞翠轩；雨丝风片，烟波画船——",
+        "锦屏人忒看的这韶光贱！"
+      ],
+      "background": "万历二十六年（1598年），汤显祖四十九岁。这年他弃官归临川，筑玉茗堂；此前因上《论辅臣科臣疏》贬徐闻典史，又忤权贵而不得志。《牡丹亭》成于本年，写杜丽娘梦遇柳梦梅、情至而生死。【皂罗袍】一支，写尽深闺春色无人见。",
+      "appreciation": "“原来”二字最重——深闺女子初见春色，一惊一叹，都在此二字中。姹紫嫣红开遍，却付与断井颓垣：花愈盛，园愈败，美与荒废相撞，遂生“良辰美景奈何天”之问。“赏心乐事谁家院”，是问春，也是问己：这样的良辰，究竟属于谁家？以下“朝飞暮卷，云霞翠轩；雨丝风片，烟波画船”四句，把园外远景一齐收入眼底，境界忽然开阔。结句“锦屏人忒看的这韶光贱”，是自责，也是自伤：屏风后的人，把大好春光看得太轻贱了。",
+      "glossary": [
+        {
+          "word": "姹紫嫣红",
+          "reading": "chà zǐ yān hóng",
+          "meaning": "形容花色艳丽多彩"
+        },
+        {
+          "word": "断井颓垣",
+          "reading": "duàn jǐng tuí yuán",
+          "meaning": "废井与塌墙，指荒废的园子"
+        },
+        {
+          "word": "锦屏人",
+          "reading": "jǐn píng rén",
+          "meaning": "深闺中的人，此指杜丽娘自己"
+        },
+        {
+          "word": "忒",
+          "reading": "tuī",
+          "meaning": "太、过于"
+        }
+      ],
+      "place": {
+        "placeName": "临川（今江西抚州）",
+        "lat": 27.98,
+        "lon": 116.36,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-tangxianzu-01-1",
+          "type": "single",
+          "stem": "“原来姹紫嫣红开遍，似这般都付与断井颓垣”中“原来”一词的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "表示时间先后"
+            },
+            {
+              "key": "B",
+              "text": "写初见春色的惊异，并暗含青春被辜负之叹"
+            },
+            {
+              "key": "C",
+              "text": "表示转折关系"
+            },
+            {
+              "key": "D",
+              "text": "引出下文议论"
+            }
+          ],
+          "answer": "B",
+          "analysis": "一见一惊，春色与荒园相撞，青春虚度之感由此而生。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-tangxianzu-01-2",
+          "type": "judge",
+          "stem": "“锦屏人忒看的这韶光贱”是杜丽娘的自责之语，也含自伤之情。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "深闺之人辜负春光，自责之中正是自伤。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "tangxianzu-02",
+      "title": "牡丹亭·惊梦·好姐姐",
+      "author": "汤显祖",
+      "year": 1598,
+      "yearLabel": "万历二十六年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "遍青山啼红了杜鹃，荼蘼外烟丝醉软。",
+        "牡丹虽好，他春归怎占的先！",
+        "闲凝眄，生生燕语明如剪，呖呖莺歌溜的圆。"
+      ],
+      "background": "万历二十六年（1598年），汤显祖四十九岁，《牡丹亭·惊梦》中【好姐姐】紧承【皂罗袍】：遍青山啼红了杜鹃，荼䕷外烟丝醉软。春色如许而人不得游，一支曲把“情”与“理”的对峙唱到极处。",
+      "appreciation": "“啼红了杜鹃”把鹃啼与花色合为一事：鸟声似乎把山都啼红了。“荼蘼外烟丝醉软”，荼蘼是春末之花，烟丝柔软如醉，春已将尽而人未觉。牡丹虽好，偏在春归时开，故问“怎占的先”——问的是花，怨的是自己：纵有倾国之姿，也赶不上最好的年华。“生生燕语明如剪，呖呖莺歌溜的圆”，以“剪”“圆”状声，燕语清脆如剪，莺歌流转如珠，声色俱到，愈见园中之热闹，愈显闺中之寂寞。",
+      "glossary": [
+        {
+          "word": "杜鹃",
+          "reading": "dù juān",
+          "meaning": "杜鹃花，相传为杜鹃鸟啼血所化"
+        },
+        {
+          "word": "荼蘼",
+          "reading": "tú mí",
+          "meaning": "蔷薇科花，春末开放，开则春尽"
+        },
+        {
+          "word": "凝眄",
+          "reading": "níng miǎn",
+          "meaning": "凝目斜视"
+        },
+        {
+          "word": "呖呖",
+          "reading": "lì lì",
+          "meaning": "形容鸟鸣圆润清亮"
+        }
+      ],
+      "place": {
+        "placeName": "临川（今江西抚州）",
+        "lat": 27.98,
+        "lon": 116.36,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "tangxianzu-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-tangxianzu-02-1",
+          "type": "single",
+          "stem": "“牡丹虽好，他春归怎占的先”一句表面问花，实则？",
+          "options": [
+            {
+              "key": "A",
+              "text": "议论花木品第高下"
+            },
+            {
+              "key": "B",
+              "text": "感叹自身青春将逝、美好难逢其时"
+            },
+            {
+              "key": "C",
+              "text": "说明花期常识"
+            },
+            {
+              "key": "D",
+              "text": "称赞牡丹为花王"
+            }
+          ],
+          "answer": "B",
+          "analysis": "花王开在春末，正如佳人误了年华，问花即问己。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-tangxianzu-02-2",
+          "type": "judge",
+          "stem": "“生生燕语明如剪，呖呖莺歌溜的圆”以“剪”“圆”状声，是通感手法的运用。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "以视觉之形写听觉之声，声色相通，愈见园中热闹。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

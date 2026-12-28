@@ -13,7 +13,12 @@
     "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -29,27 +34,67 @@
         "千山鸟飞绝，万径人踪灭。",
         "孤舟蓑笠翁，独钓寒江雪。"
       ],
-      "background": "永贞革新失败后，柳宗元被贬为永州司马，居所荒僻，心情孤寂。此诗写雪江独钓，二十字如一幅水墨，是唐人五绝中最冷的一首。",
+      "background": "约元和元年（806年），柳宗元三十四岁。永贞元年（805年）他参与王叔文革新，事败后被贬为永州司马，这年携家至永州，居龙兴寺，母病、屋漏、水土不服。此诗写千山鸟绝、万径人踪灭，孤舟蓑笠翁独钓寒江雪——二十字是他自己的画像：孤绝而不肯降志。",
       "appreciation": "前两句把世界清空：千山之中没有一只飞鸟，万条路上没有一个脚印。“绝”与“灭”两个动词下得极狠，天地间一切活物与痕迹都被抹去。后两句在这彻底的空白里放上一个人：一叶孤舟，一个披蓑戴笠的老翁，独自在寒江上垂钓。愈是背景空无一物，这个“独”字愈有分量。妙在末句的“雪”不在天上落，而在江上钓——老翁钓的不是鱼，是这一江的雪。或说他钓的是自己的孤傲：天下皆无，我自在此。四句二十字，前两句是广角，后两句是特写，冷到极处，也静到极处。",
       "glossary": [
-        { "word": "绝", "reading": "jué", "meaning": "断绝、没有" },
-        { "word": "万径", "reading": "wàn jìng", "meaning": "千万条小路" },
-        { "word": "人踪", "reading": "rén zōng", "meaning": "人的脚印" },
-        { "word": "蓑笠", "reading": "suō lì", "meaning": "蓑衣与斗笠，渔人雨雪时所穿" },
-        { "word": "翁", "reading": "wēng", "meaning": "老人" }
+        {
+          "word": "绝",
+          "reading": "jué",
+          "meaning": "断绝、没有"
+        },
+        {
+          "word": "万径",
+          "reading": "wàn jìng",
+          "meaning": "千万条小路"
+        },
+        {
+          "word": "人踪",
+          "reading": "rén zōng",
+          "meaning": "人的脚印"
+        },
+        {
+          "word": "蓑笠",
+          "reading": "suō lì",
+          "meaning": "蓑衣与斗笠，渔人雨雪时所穿"
+        },
+        {
+          "word": "翁",
+          "reading": "wēng",
+          "meaning": "老人"
+        }
       ],
-      "place": { "placeName": "永州（今湖南永州）", "lat": 26.42, "lon": 111.6, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "永州（今湖南永州）",
+        "lat": 26.42,
+        "lon": 111.6,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-liuzongyuan-01-1",
           "type": "single",
           "stem": "“千山鸟飞绝，万径人踪灭”对后两句的作用是？",
           "options": [
-            { "key": "A", "text": "交代雪下得很大，道路难行" },
-            { "key": "B", "text": "以极度的空寂作背景，反衬孤舟独钓的形象" },
-            { "key": "C", "text": "写永州荒凉，百姓稀少" },
-            { "key": "D", "text": "为下文的垂钓提供场地说明" }
+            {
+              "key": "A",
+              "text": "交代雪下得很大，道路难行"
+            },
+            {
+              "key": "B",
+              "text": "以极度的空寂作背景，反衬孤舟独钓的形象"
+            },
+            {
+              "key": "C",
+              "text": "写永州荒凉，百姓稀少"
+            },
+            {
+              "key": "D",
+              "text": "为下文的垂钓提供场地说明"
+            }
           ],
           "answer": "B",
           "analysis": "天地皆空而后一翁独在，空白愈彻底，“独”字愈有力量，此为烘托之法。",
@@ -61,7 +106,16 @@
           "questionId": "q-liuzongyuan-01-2",
           "type": "judge",
           "stem": "“独钓寒江雪”中的老翁形象，可视为诗人孤高不屈的自况。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "被贬之后的孤寂与不肯降志的傲气，都凝在这一个独钓的身影里，历来公认有自寓之意。",
           "source": "自编",
@@ -84,27 +138,67 @@
         "烟销日出不见人，欸乃一声山水绿。",
         "回看天际下中流，岩上无心云相逐。"
       ],
-      "background": "此诗作于永州，写渔翁一天的起居：夜宿西岩，晨起汲湘水、燃楚竹，日出后不见其人，只闻一声桨橹，山水顿绿。苏轼曾评末二句“虽不必亦可”，可见其妙。",
+      "background": "约元和四年（809年），柳宗元三十七岁，贬永州已四年。他寄居冉溪，自号“八愚”，与渔樵为邻。此诗写渔翁夜宿西岩、晓汲湘水、烟销日出，末句“回看天际下中流，岩上无心云相逐”。贬谪中的山水，成了他安顿自己的地方。",
       "appreciation": "首句点“夜”，次句点“晓”：汲的是清湘之水，烧的是楚地之竹，两样物事都带着地方色彩，也带着清苦的气息。第三句忽然转：烟散日出，人却不见了——不是消失，是划船走了。第四句是千古名句：“欸乃一声山水绿。”桨声一响，山水忽然绿了。绿本是颜色，此刻却像是被那一声摇出来的；声音与颜色打通，是全诗最奇的一笔。末两句写渔翁回望天际，顺流而下，只见岩上白云无心相逐。“无心”二字出自陶渊明，把渔翁的自在与云的自在合成一体。人影已远，只剩云在追，余韵悠然。",
       "glossary": [
-        { "word": "西岩", "reading": "xī yán", "meaning": "西山崖壁，在永州" },
-        { "word": "清湘", "reading": "qīng xiāng", "meaning": "清澈的湘江水" },
-        { "word": "楚竹", "reading": "chǔ zhú", "meaning": "楚地所产之竹，此指以竹为薪" },
-        { "word": "欸乃", "reading": "ǎi nǎi", "meaning": "摇橹声，一说船夫号子" },
-        { "word": "无心", "reading": "wú xīn", "meaning": "自然而然、无所企求" }
+        {
+          "word": "西岩",
+          "reading": "xī yán",
+          "meaning": "西山崖壁，在永州"
+        },
+        {
+          "word": "清湘",
+          "reading": "qīng xiāng",
+          "meaning": "清澈的湘江水"
+        },
+        {
+          "word": "楚竹",
+          "reading": "chǔ zhú",
+          "meaning": "楚地所产之竹，此指以竹为薪"
+        },
+        {
+          "word": "欸乃",
+          "reading": "ǎi nǎi",
+          "meaning": "摇橹声，一说船夫号子"
+        },
+        {
+          "word": "无心",
+          "reading": "wú xīn",
+          "meaning": "自然而然、无所企求"
+        }
       ],
-      "place": { "placeName": "永州西山（今湖南永州）", "lat": 26.42, "lon": 111.6, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "liuzongyuan-01" },
+      "place": {
+        "placeName": "永州西山（今湖南永州）",
+        "lat": 26.42,
+        "lon": 111.6,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "liuzongyuan-01"
+      },
       "questions": [
         {
           "questionId": "q-liuzongyuan-02-1",
           "type": "single",
           "stem": "“欸乃一声山水绿”的妙处在于？",
           "options": [
-            { "key": "A", "text": "写桨声惊起了山中的鸟" },
-            { "key": "B", "text": "以声响带出色彩，仿佛山水是被这一声摇绿的" },
-            { "key": "C", "text": "说明日出之后草木才显绿" },
-            { "key": "D", "text": "表现渔翁唱歌的快乐" }
+            {
+              "key": "A",
+              "text": "写桨声惊起了山中的鸟"
+            },
+            {
+              "key": "B",
+              "text": "以声响带出色彩，仿佛山水是被这一声摇绿的"
+            },
+            {
+              "key": "C",
+              "text": "说明日出之后草木才显绿"
+            },
+            {
+              "key": "D",
+              "text": "表现渔翁唱歌的快乐"
+            }
           ],
           "answer": "B",
           "analysis": "声与色通感，一声橹响而满目皆绿，静景因声而活，是柳宗元炼句的极致。",
@@ -116,7 +210,16 @@
           "questionId": "q-liuzongyuan-02-2",
           "type": "judge",
           "stem": "末句“岩上无心云相逐”以云之无心，映衬渔翁自在无求的心境。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "云本无心而自相追逐，与渔翁之悠然同一意趣，物我两忘，余味在言外。",
           "source": "自编",

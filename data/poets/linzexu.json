@@ -13,7 +13,12 @@
     "sourceNote": "诗据《云左山房诗钞》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
   },
   "acts": [
     {
@@ -31,28 +36,72 @@
         "谪居正是君恩厚，养拙刚于戍卒宜。",
         "戏与山妻谈故事，试吟断送老头皮。"
       ],
-      "background": "鸦片战争后，林则徐被革职遣戍伊犁。道光二十二年自西安启程，口占二诗示家人。此为其二，“苟利国家生死以”一联传诵百代。",
+      "background": "道光二十二年（1842年），林则徐五十八岁。鸦片战争起，他被革职查办，遣戍伊犁；赴戍途中口占示家人：“苟利国家生死以，岂因祸福避趋之。”此时他已年近六十，而意气不改。",
       "appreciation": "首联自道：能力微薄而责任重大，久已精神疲敝；再竭尽这衰朽之身，必定支撑不住。语极谦抑。颔联忽然立起：“苟利国家生死以，岂因祸福避趋之。”只要于国家有利，生死都可以交付，岂能因祸福而趋避。两句是全诗之骨，也是林则徐一生的写照。颈联自解：贬谪正是君恩深厚，养拙正合做戍卒。这话半是自嘲，半是坦然。尾联以谐语收：跟老妻讲个故事——杨璞因诗“断送老头皮”，我也试试。以戏语写沉重，愈见其胸次。",
       "glossary": [
-        { "word": "戍", "reading": "shù", "meaning": "戍守边疆，此指遣戍伊犁" },
-        { "word": "口占", "reading": "kǒu zhàn", "meaning": "不起草稿，随口吟成" },
-        { "word": "生死以", "reading": "shēng sǐ yǐ", "meaning": "把生死都交付出去“以”为用" },
-        { "word": "避趋", "reading": "bì qū", "meaning": "躲避与趋就" },
-        { "word": "养拙", "reading": "yǎng zhuō", "meaning": "守拙自处，不逞才" },
-        { "word": "断送老头皮", "reading": "duàn sòng lǎo tóu pí", "meaning": "宋人杨璞妻语，戏指因诗得祸" }
+        {
+          "word": "戍",
+          "reading": "shù",
+          "meaning": "戍守边疆，此指遣戍伊犁"
+        },
+        {
+          "word": "口占",
+          "reading": "kǒu zhàn",
+          "meaning": "不起草稿，随口吟成"
+        },
+        {
+          "word": "生死以",
+          "reading": "shēng sǐ yǐ",
+          "meaning": "把生死都交付出去“以”为用"
+        },
+        {
+          "word": "避趋",
+          "reading": "bì qū",
+          "meaning": "躲避与趋就"
+        },
+        {
+          "word": "养拙",
+          "reading": "yǎng zhuō",
+          "meaning": "守拙自处，不逞才"
+        },
+        {
+          "word": "断送老头皮",
+          "reading": "duàn sòng lǎo tóu pí",
+          "meaning": "宋人杨璞妻语，戏指因诗得祸"
+        }
       ],
-      "place": { "placeName": "西安（今陕西西安）", "lat": 34.27, "lon": 108.95, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "西安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-linzexu-01-1",
           "type": "single",
           "stem": "“苟利国家生死以，岂因祸福避趋之”所表现的是？",
           "options": [
-            { "key": "A", "text": "对贬谪的不满与怨望" },
-            { "key": "B", "text": "以国家利益为重、不计个人祸福生死的襟怀" },
-            { "key": "C", "text": "明哲保身、趋利避害" },
-            { "key": "D", "text": "对家人的歉疚" }
+            {
+              "key": "A",
+              "text": "对贬谪的不满与怨望"
+            },
+            {
+              "key": "B",
+              "text": "以国家利益为重、不计个人祸福生死的襟怀"
+            },
+            {
+              "key": "C",
+              "text": "明哲保身、趋利避害"
+            },
+            {
+              "key": "D",
+              "text": "对家人的歉疚"
+            }
           ],
           "answer": "B",
           "analysis": "“苟利国家”是前提，“生死以”是决绝；两句一正一反，气节凛然。",
@@ -64,7 +113,16 @@
           "questionId": "q-linzexu-01-2",
           "type": "judge",
           "stem": "尾联以“断送老头皮”的谐语作结，化沉重为旷达。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "以戏语自解，正见其胸次开阔，愈显前联之气度。",
           "source": "自编",
@@ -88,28 +146,72 @@
         "天山巉削摩肩立，瀚海苍茫入望迷。",
         "谁道崤函千古险，回看只见一丸泥。"
       ],
-      "background": "道光二十二年，林则徐遣戍伊犁，出嘉峪关时作。诗人远望关塞，气象雄阔，末联以崤函相比，见西北之壮。",
+      "background": "道光二十二年（1842年），林则徐五十八岁，出嘉峪关赴伊犁。关城雄峙、大漠无极，他写“长城饮马寒宵月，古戍盘雕大漠风”；虽为谪臣，笔下仍是经营西北的胸襟。后在戍所垦田水利，归国后仍主战。",
       "appreciation": "首联写关：百尺严关，划开天之西界；万里征人，在此驻马。一“界”字写关之险要，“万里”写身之远。颔联写远景：飞阁遥遥连着秦地的树，缭绕的城垣斜压着陇上的云——“压”字把墙写得有重量。颈联再放开：天山险峭，摩肩而立；瀚海苍茫，望而迷目。两句一近一远，一峻一茫，气象极壮。尾联一收：“谁道崤函千古险，回看只见一丸泥。”人说崤函千古之险，回头看来不过一丸泥。贬崤函正为抬嘉峪关，是极有气魄的写法。",
       "glossary": [
-        { "word": "严关", "reading": "yán guān", "meaning": "险峻的关隘，指嘉峪关" },
-        { "word": "飞阁", "reading": "fēi gé", "meaning": "高耸的楼阁" },
-        { "word": "缭垣", "reading": "liáo yuán", "meaning": "环绕的城墙" },
-        { "word": "巉削", "reading": "chán xuē", "meaning": "山势险峻如刀削" },
-        { "word": "瀚海", "reading": "hàn hǎi", "meaning": "沙漠戈壁" },
-        { "word": "崤函", "reading": "xiáo hán", "meaning": "崤山与函谷关，古称天下之险" }
+        {
+          "word": "严关",
+          "reading": "yán guān",
+          "meaning": "险峻的关隘，指嘉峪关"
+        },
+        {
+          "word": "飞阁",
+          "reading": "fēi gé",
+          "meaning": "高耸的楼阁"
+        },
+        {
+          "word": "缭垣",
+          "reading": "liáo yuán",
+          "meaning": "环绕的城墙"
+        },
+        {
+          "word": "巉削",
+          "reading": "chán xuē",
+          "meaning": "山势险峻如刀削"
+        },
+        {
+          "word": "瀚海",
+          "reading": "hàn hǎi",
+          "meaning": "沙漠戈壁"
+        },
+        {
+          "word": "崤函",
+          "reading": "xiáo hán",
+          "meaning": "崤山与函谷关，古称天下之险"
+        }
       ],
-      "place": { "placeName": "嘉峪关（今甘肃嘉峪关）", "lat": 39.8, "lon": 98.23, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "linzexu-01" },
+      "place": {
+        "placeName": "嘉峪关（今甘肃嘉峪关）",
+        "lat": 39.8,
+        "lon": 98.23,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "linzexu-01"
+      },
       "questions": [
         {
           "questionId": "q-linzexu-02-1",
           "type": "single",
           "stem": "“谁道崤函千古险，回看只见一丸泥”的作用是？",
           "options": [
-            { "key": "A", "text": "否定崤函的险要，说明关塞无用" },
-            { "key": "B", "text": "以崤函作比，反衬嘉峪关之雄壮开阔" },
-            { "key": "C", "text": "写路途遥远难行" },
-            { "key": "D", "text": "感慨自己身陷边塞" }
+            {
+              "key": "A",
+              "text": "否定崤函的险要，说明关塞无用"
+            },
+            {
+              "key": "B",
+              "text": "以崤函作比，反衬嘉峪关之雄壮开阔"
+            },
+            {
+              "key": "C",
+              "text": "写路途遥远难行"
+            },
+            {
+              "key": "D",
+              "text": "感慨自己身陷边塞"
+            }
           ],
           "answer": "B",
           "analysis": "以千古之险为“一丸泥”，则眼前之关更见雄阔，是抑彼扬此之法。",
@@ -121,7 +223,16 @@
           "questionId": "q-linzexu-02-2",
           "type": "judge",
           "stem": "“缭垣斜压陇云低”中的“压”字，写出城垣高峻、气势逼人。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "一“压”字使墙垣有了重量与威势，云亦为之低。",
           "source": "自编",

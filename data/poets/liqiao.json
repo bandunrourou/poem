@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "liqiao",
+    "name": "李峤",
+    "reading": "lǐ qiáo",
+    "dynasty": "唐（初唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 645,
+    "deathYear": 714,
+    "intro": "字巨山，赵州赞皇人。二十岁进士及第，历仕高宗至玄宗五朝，官至中书令，封赵国公。与苏味道并称“苏李”，为武周朝文章四大家之一，咏物诗百二十首传诵一时。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "liqiao-01",
+      "title": "风",
+      "author": "李峤",
+      "year": 700,
+      "yearLabel": "约武周久视元年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "解落三秋叶，能开二月花。",
+        "过江千尺浪，入竹万竿斜。"
+      ],
+      "background": "约武周久视元年（700年），李峤五十五岁，官居凤阁舍人，掌朝廷制诰，是武周朝最负盛名的文士之一。这一年他写下咏物组诗中的《风》：秋日庭前落叶、春日陌上花开，皆入眼底，遂以四句短章写风。心境是从容的赏玩，也是以文字驯服无形之物的自负。",
+      "appreciation": "全诗二十字，不着一个“风”字，而风无处不在。前两句写风之于时序：能吹落深秋的黄叶，也能催开二月的春花，一“解”一“能”，风便有了意志。后两句写风之于形迹：过江则掀千尺之浪，入竹则倾万竿之身。前两句是时间的推移，后两句是空间的铺展；风本无形，诗人却用四样可见之物把它称量出来。",
+      "glossary": [
+        {
+          "word": "解落",
+          "reading": "jiě luò",
+          "meaning": "吹落、使脱落"
+        },
+        {
+          "word": "三秋",
+          "reading": "sān qiū",
+          "meaning": "秋季的第三个月，即深秋"
+        },
+        {
+          "word": "斜",
+          "reading": "xié",
+          "meaning": "倾斜，写竹被风吹伏之态"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-liqiao-01-1",
+          "type": "single",
+          "stem": "“入竹万竿斜”中“斜”字的表现力在于？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写出竹林生长的自然态势"
+            },
+            {
+              "key": "B",
+              "text": "以竹身倾伏之态侧写风的力量"
+            },
+            {
+              "key": "C",
+              "text": "说明诗人所见的竹子已经枯折"
+            },
+            {
+              "key": "D",
+              "text": "表现竹林的幽静"
+            }
+          ],
+          "answer": "B",
+          "analysis": "风不可见，见之于竹；一“斜”字把风力落在万竿竹身之上，是以形写无形。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

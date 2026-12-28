@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "linsheng",
+    "name": "林升",
+    "reading": "lín shēng",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1180,
+    "deathYear": 1250,
+    "intro": "字云友，一作梦屏，温州平阳人。南宋孝宗至宁宗时人，生平无考，仅以《题临安邸》一诗传名。此诗写南宋偏安之状，为后世讽喻诗的代表。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版），生卒年据通行说法推定；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "linsheng-01",
+      "title": "题临安邸",
+      "author": "林升",
+      "year": 1210,
+      "yearLabel": "约嘉定三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "山外青山楼外楼，西湖歌舞几时休？",
+        "暖风熏得游人醉，直把杭州作汴州。"
+      ],
+      "background": "约嘉定三年（1210年），林升三十岁上下，客居临安，题诗于旅邸壁上。南渡已八十余年，西湖边青山连着楼台，歌舞昼夜不休；暖风一吹，游人都醉了，竟把杭州当成了旧都汴州。心境是冷眼人的愤懑。",
+      "appreciation": "首句连用“山外青山楼外楼”，楼台一层套一层，写出临安的繁华无尽。次句一问“几时休”，繁华便有了罪。第三句“暖风熏得游人醉”，一“熏”一“醉”，把苟安写得像一场酣梦。末句最狠：“直把杭州作汴州”——忘了汴州已失，忘了中原未复。二十八字，是一份不客气的时评。",
+      "glossary": [
+        {
+          "word": "邸",
+          "reading": "dǐ",
+          "meaning": "旅舍、客店"
+        },
+        {
+          "word": "直把",
+          "reading": "zhí bǎ",
+          "meaning": "竟把"
+        },
+        {
+          "word": "汴州",
+          "reading": "biàn zhōu",
+          "meaning": "北宋都城汴京，今河南开封"
+        }
+      ],
+      "place": {
+        "placeName": "临安（今浙江杭州）",
+        "lat": 30.25,
+        "lon": 120.16,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-linsheng-01-1",
+          "type": "single",
+          "stem": "“直把杭州作汴州”一句的讽刺意味在于？",
+          "options": [
+            {
+              "key": "A",
+              "text": "称赞杭州比汴州更繁华"
+            },
+            {
+              "key": "B",
+              "text": "讥刺南宋君臣沉溺苟安，忘了故都沦陷"
+            },
+            {
+              "key": "C",
+              "text": "说明杭州与汴州风景相似"
+            },
+            {
+              "key": "D",
+              "text": "提醒游人不要走错地方"
+            }
+          ],
+          "answer": "B",
+          "analysis": "把临时都城当作故都，正是忘记中原的意思，讽意极重。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

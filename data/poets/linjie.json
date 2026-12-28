@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "linjie",
+    "name": "林杰",
+    "reading": "lín jié",
+    "dynasty": "唐（中唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 766,
+    "deathYear": 800,
+    "intro": "字智周，侯官（今福建福州）人。自幼能诗，五岁即出口成章，十七岁而卒，存诗二首。《乞巧》一首写七夕风俗，清丽如画。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版），生卒年据通行说法推定；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "linjie-01",
+      "title": "乞巧",
+      "author": "林杰",
+      "year": 790,
+      "yearLabel": "约贞元六年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "七夕今宵看碧霄，牵牛织女渡河桥。",
+        "家家乞巧望秋月，穿尽红丝几万条。"
+      ],
+      "background": "约贞元六年（790年），林杰二十余岁，居福州。七夕之夜，城中女儿家家陈瓜果、穿针乞巧，仰望秋月；他看见满城红丝穿尽，写下此诗。心境是对人间心愿的温厚体察。",
+      "appreciation": "首句点节令与仰望之态，“碧霄”二字把夜空写得澄澈。次句用牛女渡河的旧事，把天上的相会与人间的心愿接上。后两句最妙：“家家乞巧望秋月，穿尽红丝几万条”——不说谁巧谁拙，只写红丝穿尽几万条，那一片密密的心事便都出来了。数量之中见痴情。",
+      "glossary": [
+        {
+          "word": "乞巧",
+          "reading": "qǐ qiǎo",
+          "meaning": "七夕向织女乞求女红之巧的风俗"
+        },
+        {
+          "word": "碧霄",
+          "reading": "bì xiāo",
+          "meaning": "青碧色的天空"
+        },
+        {
+          "word": "红丝",
+          "reading": "hóng sī",
+          "meaning": "乞巧时穿针用的彩线"
+        }
+      ],
+      "place": {
+        "placeName": "侯官（今福建福州）",
+        "lat": 26.07,
+        "lon": 119.3,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-linjie-01-1",
+          "type": "single",
+          "stem": "“穿尽红丝几万条”表现的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "红丝价格便宜，家家都买得起"
+            },
+            {
+              "key": "B",
+              "text": "以穿丝之多写女儿们乞巧心愿之切"
+            },
+            {
+              "key": "C",
+              "text": "说明七夕之夜很长"
+            },
+            {
+              "key": "D",
+              "text": "写织女纺织技艺高超"
+            }
+          ],
+          "answer": "B",
+          "analysis": "不写心愿而写红丝，“几万条”里全是痴心。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

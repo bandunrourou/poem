@@ -13,7 +13,12 @@
     "sourceNote": "诗原文据《玉台新咏》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+    "weijin": {
+      "name": "魏晋",
+      "yearStart": 220,
+      "yearEnd": 589,
+      "mapPeriod": "weijin"
+    }
   },
   "acts": [
     {
@@ -43,27 +48,67 @@
         "海水梦悠悠，君愁我亦愁。",
         "南风知我意，吹梦到西洲。"
       ],
-      "background": "西洲在今长江下游一带，南朝商业发达、舟行往来频繁，男女多因行旅而别。此诗以女子口吻，从折梅寄远写到采莲、登楼、望鸿，时序由春入秋、由昼入夜，是南朝乐府中篇幅最长、结构最精的抒情诗。",
+      "background": "约梁陈之际（550年前后），乐府民歌。此曲经文人润色而成，写江南女子忆江北情郎：“采莲南塘秋，莲花过人头。”四句一换韵，蝉联而下，是南朝乐府中最婉转的长篇。",
       "appreciation": "全篇最见匠心处是“接字钩句”：上句结尾与下句开头往往同字相衔，如“树下即门前”“门中露翠钿”，“采莲南塘秋”“低头弄莲子”，“仰首望飞鸿”“鸿飞满西洲”，如同串珠，一气流转。“莲子”双关“怜子”，“莲心彻底红”以物写心，情意极深。末以“南风知我意，吹梦到西洲”作结，托梦于风，余韵悠长，为千古名句。",
       "glossary": [
-        { "word": "西洲", "reading": "xī zhōu", "meaning": "长江下游的一处洲渚，诗中男女相会之地" },
-        { "word": "鸦雏色", "reading": "yā chú sè", "meaning": "如小乌鸦羽毛般的乌黑色" },
-        { "word": "伯劳", "reading": "bó láo", "meaning": "一种鸟，古人以为其鸣则秋至" },
-        { "word": "翠钿", "reading": "cuì diàn", "meaning": "翠玉制的头饰" },
-        { "word": "莲心", "reading": "lián xīn", "meaning": "莲的胚芽，谐音“怜心”，双关相爱之心" }
+        {
+          "word": "西洲",
+          "reading": "xī zhōu",
+          "meaning": "长江下游的一处洲渚，诗中男女相会之地"
+        },
+        {
+          "word": "鸦雏色",
+          "reading": "yā chú sè",
+          "meaning": "如小乌鸦羽毛般的乌黑色"
+        },
+        {
+          "word": "伯劳",
+          "reading": "bó láo",
+          "meaning": "一种鸟，古人以为其鸣则秋至"
+        },
+        {
+          "word": "翠钿",
+          "reading": "cuì diàn",
+          "meaning": "翠玉制的头饰"
+        },
+        {
+          "word": "莲心",
+          "reading": "lián xīn",
+          "meaning": "莲的胚芽，谐音“怜心”，双关相爱之心"
+        }
       ],
-      "place": { "placeName": "西洲（长江下游）", "lat": 32.0, "lon": 118.6, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "西洲（长江下游）",
+        "lat": 32,
+        "lon": 118.6,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-xizhou-01-1",
           "type": "single",
           "stem": "“低头弄莲子，莲子清如水”中“莲子”的双关意是？",
           "options": [
-            { "key": "A", "text": "莲的果实，实写采莲之景" },
-            { "key": "B", "text": "谐音“怜子”，暗指对情郎的爱恋" },
-            { "key": "C", "text": "比喻女子心性纯洁" },
-            { "key": "D", "text": "指莲池水清可鉴" }
+            {
+              "key": "A",
+              "text": "莲的果实，实写采莲之景"
+            },
+            {
+              "key": "B",
+              "text": "谐音“怜子”，暗指对情郎的爱恋"
+            },
+            {
+              "key": "C",
+              "text": "比喻女子心性纯洁"
+            },
+            {
+              "key": "D",
+              "text": "指莲池水清可鉴"
+            }
           ],
           "answer": "B",
           "analysis": "“莲”谐“怜”，南朝乐府常用谐音双关，弄莲即弄“怜”，情意由此暗度。",
@@ -75,7 +120,16 @@
           "questionId": "q-xizhou-01-2",
           "type": "judge",
           "stem": "全诗多用上句末字与下句首字相衔的“接字”手法，使全篇流转不断。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "如“树下即门前／门中露翠钿”“仰首望飞鸿／鸿飞满西洲”，字字相钩，是此诗的结构特色。",
           "source": "自编",

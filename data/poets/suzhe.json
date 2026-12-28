@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "poetId": "suzhe",
+    "name": "苏辙",
+    "reading": "sū zhé",
+    "dynasty": "北宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1039,
+    "deathYear": 1112,
+    "intro": "字子由，号颍滨遗老，眉州眉山人。嘉祐二年与兄苏轼同榜进士，官至尚书右丞、门下侍郎。晚年退居颍昌，闭门著述。散文汪洋澹泊，为“唐宋八大家”之一。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "suzhe-01",
+      "title": "文氏外孙入村收麦",
+      "author": "苏辙",
+      "year": 1105,
+      "yearLabel": "约崇宁四年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "欲收新麦继陈谷，赖有诸孙替老人。",
+        "三夜阴霪败场圃，一竿晴日舞比邻。",
+        "急炊大饼偿饥乏，多博村酤劳苦辛。",
+        "闭廪归来真了事，赋诗怜汝足精神。"
+      ],
+      "background": "约崇宁四年（1105年），苏辙六十七岁，退居颍昌，家口众多而力田自给。新麦将收，陈谷已尽，全靠外孙文氏诸孙下村帮忙。连阴三夜几乎败了场圃，一朝晴日，邻人皆喜。他急炊大饼、多买村酒犒劳孩子，粮入仓后赋诗相赠。心境是老人的欣慰。",
+      "appreciation": "首联写事之切：新麦未收而陈谷已尽，一“赖”字见老翁之窘与诸孙之重。颔联写天时：三夜阴雨与一竿晴日对照，“舞比邻”三字把乡邻的欢喜写活。颈联写犒劳：大饼、村酒，都是农家常物，而“急”“多”二字见其心意。尾联“闭廪归来真了事”，一句俗语收得踏实，末句转为怜爱，慈祥之态可掬。",
+      "glossary": [
+        {
+          "word": "阴霪",
+          "reading": "yīn yín",
+          "meaning": "久雨"
+        },
+        {
+          "word": "场圃",
+          "reading": "cháng pǔ",
+          "meaning": "打谷晒粮的场地"
+        },
+        {
+          "word": "村酤",
+          "reading": "cūn gū",
+          "meaning": "乡村自酿的酒"
+        }
+      ],
+      "place": {
+        "placeName": "颍昌（今河南许昌）",
+        "lat": 34.03,
+        "lon": 113.85,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-suzhe-01-1",
+          "type": "single",
+          "stem": "“三夜阴霪败场圃，一竿晴日舞比邻”所用的手法是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "夸张写出雨量之大"
+            },
+            {
+              "key": "B",
+              "text": "以阴雨与晴日的对照写农家的忧喜"
+            },
+            {
+              "key": "C",
+              "text": "比喻仕途的起伏"
+            },
+            {
+              "key": "D",
+              "text": "描写乡村的景色优美"
+            }
+          ],
+          "answer": "B",
+          "analysis": "三日阴雨与一竿晴日相对，农事之忧喜尽在其中。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

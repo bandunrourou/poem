@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "yushinan",
+    "name": "虞世南",
+    "reading": "yú shì nán",
+    "dynasty": "唐（初唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 558,
+    "deathYear": 638,
+    "intro": "字伯施，越州余姚人。历仕陈、隋、唐三朝，入唐为秦王府记室，官至秘书监，封永兴县公。太宗称其“五绝”：德行、忠直、博学、文词、书翰。书法与欧阳询、褚遂良、薛稷并称初唐四家。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "yushinan-01",
+      "title": "蝉",
+      "author": "虞世南",
+      "year": 628,
+      "yearLabel": "约贞观二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "垂緌饮清露，流响出疏桐。",
+        "居高声自远，非是藉秋风。"
+      ],
+      "background": "约贞观二年（628年），虞世南七十一岁，官秘书监，参预机要，太宗常称其德行、忠直、博学、文词、书翰为“五绝”。夏日庭中蝉鸣，他取蝉之饮露、栖高、声远，写成一绝。心境是老者自持的清正：不倚权势，而声名自远。",
+      "appreciation": "前两句写蝉之形与声：垂着触须吸饮清露，鸣声从高疏的梧桐间流出。“清露”写其洁，“疏桐”写其高。后两句忽然翻出一层议论：它声音传得远，是因为站得高，并非借了秋风之力。咏蝉而实自道——立身既高且洁，何须凭藉外物。唐人咏蝉三绝中，此首最见从容。",
+      "glossary": [
+        {
+          "word": "緌",
+          "reading": "ruí",
+          "meaning": "古代冠缨下垂的部分，此喻蝉的触须"
+        },
+        {
+          "word": "流响",
+          "reading": "liú xiǎng",
+          "meaning": "连续不断的鸣声"
+        },
+        {
+          "word": "藉",
+          "reading": "jiè",
+          "meaning": "凭借、依靠"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-yushinan-01-1",
+          "type": "single",
+          "stem": "“居高声自远，非是藉秋风”的言外之意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "蝉的鸣声本就很响"
+            },
+            {
+              "key": "B",
+              "text": "立身高洁者自能声名远播，不必凭借外力"
+            },
+            {
+              "key": "C",
+              "text": "秋风一过蝉声便止"
+            },
+            {
+              "key": "D",
+              "text": "劝人不要攀附权贵以求名声"
+            }
+          ],
+          "answer": "B",
+          "analysis": "由物及人，是全诗的托物言志处：所恃者在高与洁，不在外物。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

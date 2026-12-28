@@ -13,7 +13,12 @@
     "sourceNote": "歌辞据《汉书·外戚传》（公版）；背景与讲解为编者整理；题目编者编写。"
   },
   "eraMap": {
-    "qinhan": { "name": "秦汉", "yearStart": -221, "yearEnd": 220, "mapPeriod": "qinhan" }
+    "qinhan": {
+      "name": "秦汉",
+      "yearStart": -221,
+      "yearEnd": 220,
+      "mapPeriod": "qinhan"
+    }
   },
   "acts": [
     {
@@ -30,26 +35,62 @@
         "一顾倾人城，再顾倾人国。",
         "宁不知倾城与倾国？佳人难再得。"
       ],
-      "background": "据《汉书·外戚传》，李延年侍汉武帝起舞，歌此曲。武帝叹曰：“善！世岂有此人乎？”平阳公主遂进言其妹，即后来的李夫人。一首歌辞，成就一段宫廷因缘。",
+      "background": "元狩年间（前120年前后），李延年约三十岁。他坐法受腐刑，入宫为狗监，后以善歌得幸；一次侍上起舞而歌“北方有佳人，绝世而独立，一顾倾人城，再顾倾人国”，汉武帝叹曰世间岂有此人，平阳公主遂进其妹，即李夫人。",
       "appreciation": "全篇不写容貌一笔，只写“一顾”“再顾”的效力——顾盼之间可以倾覆城国，美便在于这不可抵御的力量。“宁不知”一句反问最妙：明知倾城倾国有祸，仍道“佳人难再得”，把好色之心与无可奈何一并说尽，故“倾国倾城”后世专用为绝色之喻。",
       "glossary": [
-        { "word": "绝世", "reading": "jué shì", "meaning": "冠绝当代，举世无双" },
-        { "word": "顾", "reading": "gù", "meaning": "回望、顾盼" },
-        { "word": "倾城", "reading": "qīng chéng", "meaning": "使全城人倾倒，极言其美" },
-        { "word": "宁不知", "reading": "nìng bù zhī", "meaning": "难道不知道" }
+        {
+          "word": "绝世",
+          "reading": "jué shì",
+          "meaning": "冠绝当代，举世无双"
+        },
+        {
+          "word": "顾",
+          "reading": "gù",
+          "meaning": "回望、顾盼"
+        },
+        {
+          "word": "倾城",
+          "reading": "qīng chéng",
+          "meaning": "使全城人倾倒，极言其美"
+        },
+        {
+          "word": "宁不知",
+          "reading": "nìng bù zhī",
+          "meaning": "难道不知道"
+        }
       ],
-      "place": { "placeName": "长安（西安）", "lat": 34.27, "lon": 108.94, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "长安（西安）",
+        "lat": 34.27,
+        "lon": 108.94,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-liyannian-01-1",
           "type": "single",
           "stem": "《佳人歌》写美人的主要手法是？",
           "options": [
-            { "key": "A", "text": "正面细描眉眼衣饰" },
-            { "key": "B", "text": "侧面虚写其顾盼足以倾覆城国" },
-            { "key": "C", "text": "以花鸟比喻容貌" },
-            { "key": "D", "text": "借他人之口议论" }
+            {
+              "key": "A",
+              "text": "正面细描眉眼衣饰"
+            },
+            {
+              "key": "B",
+              "text": "侧面虚写其顾盼足以倾覆城国"
+            },
+            {
+              "key": "C",
+              "text": "以花鸟比喻容貌"
+            },
+            {
+              "key": "D",
+              "text": "借他人之口议论"
+            }
           ],
           "answer": "B",
           "analysis": "通篇不着一笔容貌，只写“一顾”“再顾”的效果，是以效果写美人的虚笔。",
@@ -61,7 +102,16 @@
           "questionId": "q-liyannian-01-2",
           "type": "judge",
           "stem": "“倾城倾国”原指因女色而使城国倾覆，后世多用来形容女子极美。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "语出此歌，本含祸国之戒，后渐成绝色之誉，词义由贬转褒。",
           "source": "自编",

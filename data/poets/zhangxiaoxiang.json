@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "poetId": "zhangxiaoxiang",
+    "name": "张孝祥",
+    "reading": "zhāng xiào xiáng",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1132,
+    "deathYear": 1170,
+    "intro": "字安国，号于湖居士，历阳乌江人。绍兴二十四年状元，因上书为岳飞辨冤而忤秦桧。官至荆南湖北路安抚使，年三十八而卒。词风豪迈，上承苏轼，有《于湖词》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zhangxiaoxiang-01",
+      "title": "念奴娇·过洞庭",
+      "author": "张孝祥",
+      "year": 1166,
+      "yearLabel": "乾道二年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "洞庭青草，近中秋、更无一点风色。",
+        "玉鉴琼田三万顷，着我扁舟一叶。",
+        "素月分辉，明河共影，表里俱澄澈。",
+        "悠然心会，妙处难与君说。",
+        "应念岭表经年，孤光自照，肝胆皆冰雪。",
+        "短发萧骚襟袖冷，稳泛沧浪空阔。",
+        "尽挹西江，细斟北斗，万象为宾客。",
+        "扣舷独啸，不知今夕何夕。"
+      ],
+      "background": "乾道二年（1166年）中秋前夕，张孝祥三十五岁，因谗言罢静江府任，北归过洞庭。湖面无一点风，三万顷如琼田玉镜，只载他扁舟一叶；素月分辉，银河共影，上下一片澄澈。他自念岭外经年，肝胆如冰雪，遂扣舷独啸。心境是被罢之后的磊落。",
+      "appreciation": "上片写湖：无风、无尘，玉鉴琼田与一叶扁舟，大小相形而不觉其小；“表里俱澄澈”五字，既写水天，也写心。下片写人：“孤光自照，肝胆皆冰雪”，被谗而自明。“尽挹西江，细斟北斗，万象为宾客”——以江水为酒，以北斗为勺，以万物为客，豪气到极处。“不知今夕何夕”收得浑然，是东坡一路的家法。",
+      "glossary": [
+        {
+          "word": "玉鉴琼田",
+          "reading": "yù jiàn qióng tián",
+          "meaning": "如玉的镜、如琼的田，喻湖面澄明"
+        },
+        {
+          "word": "岭表",
+          "reading": "lǐng biǎo",
+          "meaning": "五岭以南，指作者任职的静江府"
+        },
+        {
+          "word": "挹",
+          "reading": "yì",
+          "meaning": "舀取"
+        }
+      ],
+      "place": {
+        "placeName": "洞庭湖（今湖南岳阳）",
+        "lat": 29.4,
+        "lon": 112.9,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-zhangxiaoxiang-01-1",
+          "type": "single",
+          "stem": "“表里俱澄澈”在词中的含义是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写湖水清澈见底"
+            },
+            {
+              "key": "B",
+              "text": "既写水天之澄明，也写自己心迹之清白"
+            },
+            {
+              "key": "C",
+              "text": "说明天气很冷"
+            },
+            {
+              "key": "D",
+              "text": "赞美洞庭湖物产丰富"
+            }
+          ],
+          "answer": "B",
+          "analysis": "景之澄澈与心之澄澈合一，是此词的关键。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhangxiaoxiang-01-2",
+          "type": "judge",
+          "stem": "“尽挹西江，细斟北斗，万象为宾客”以江为酒、以斗为勺、以万物为客，见其胸襟之豪。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "此三句是全词最见气魄处，承苏轼《赤壁赋》一路。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

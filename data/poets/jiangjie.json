@@ -1,0 +1,227 @@
+{
+  "meta": {
+    "poetId": "jiangjie",
+    "name": "蒋捷",
+    "reading": "jiǎng jié",
+    "dynasty": "南宋末—元",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1245,
+    "deathYear": 1305,
+    "intro": "字胜欲，号竹山，阳羡（今江苏宜兴）人。宋末咸淳十年进士，宋亡不仕，隐居竹山。词风清峻，与周密、王沂孙、张炎并称“宋末四大家”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "作品原文据通行本（公版）整理，长篇标注节选；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "jiangjie-01",
+      "title": "一剪梅·舟过吴江",
+      "author": "蒋捷",
+      "year": 1276,
+      "yearLabel": "德祐二年（临安降元）",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "一片春愁待酒浇。",
+        "江上舟摇，楼上帘招。",
+        "秋娘渡与泰娘桥，风又飘飘，雨又萧萧。",
+        "何日归家洗客袍？",
+        "银字笙调，心字香烧。",
+        "流光容易把人抛，红了樱桃，绿了芭蕉。"
+      ],
+      "background": "德祐二年（1276年），蒋捷三十二岁。这年正月临安降元，他流亡于吴江舟中，春愁待酒浇，江上舟摇、楼上帘招；“流光容易把人抛，红了樱桃，绿了芭蕉”。国破身漂，笔下仍是江南春色，愈见其痛。",
+      "appreciation": "全词以“春愁”起，以“流光”结。上片写舟行所见：江上舟摇，楼上帘招，一近一远；“风又飘飘，雨又萧萧”叠字写尽漂泊之苦。下片写归思：洗客袍、调笙、烧香，皆是家中旧事，而“何日”二字无着。结三句最奇：不说人老，只说樱桃红了、芭蕉绿了，颜色一变，时光已去，是把无形之流逝写成可见之颜色。",
+      "glossary": [
+        {
+          "word": "吴江",
+          "reading": "wú jiāng",
+          "meaning": "今江苏苏州吴江区一带"
+        },
+        {
+          "word": "秋娘渡、泰娘桥",
+          "reading": "qiū niáng dù、tài niáng qiáo",
+          "meaning": "吴江地名，以唐时歌女之名命名"
+        },
+        {
+          "word": "银字笙",
+          "reading": "yín zì shēng",
+          "meaning": "管上以银字标示音高的笙"
+        },
+        {
+          "word": "心字香",
+          "reading": "xīn zì xiāng",
+          "meaning": "制成心字形的香"
+        }
+      ],
+      "place": {
+        "placeName": "吴江（今江苏苏州吴江）",
+        "lat": 31.16,
+        "lon": 120.63,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-jiangjie-01-1",
+          "type": "single",
+          "stem": "“红了樱桃，绿了芭蕉”的表达效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "单纯描写初夏景物"
+            },
+            {
+              "key": "B",
+              "text": "以颜色的变化写时光流逝"
+            },
+            {
+              "key": "C",
+              "text": "说明江南物产丰盛"
+            },
+            {
+              "key": "D",
+              "text": "衬托作者心情愉快"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“红”“绿”由形容词转为动词，颜色一变，时节已换，流光之速可感可见。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-jiangjie-01-2",
+          "type": "judge",
+          "stem": "“风又飘飘，雨又萧萧”用叠字写风雨，兼写漂泊飘零之感。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "叠字摹声，风雨连绵，正与舟中漂泊之心相应。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "jiangjie-02",
+      "title": "虞美人·听雨",
+      "author": "蒋捷",
+      "year": 1290,
+      "yearLabel": "约至元二十七年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "少年听雨歌楼上，红烛昏罗帐。",
+        "壮年听雨客舟中，江阔云低、断雁叫西风。",
+        "而今听雨僧庐下，鬓已星星也。",
+        "悲欢离合总无情，一任阶前、点滴到天明。"
+      ],
+      "background": "约至元二十七年（1290年），蒋捷四十六岁。宋亡后他隐居竹山，不肯仕元，人称“竹山先生”。词以三场雨写一生：少年歌楼、壮年客舟、而今僧庐，“悲欢离合总无情，一任阶前、点滴到天明”。",
+      "appreciation": "同是听雨，三处场景判然不同：歌楼红烛，是少年不知愁；客舟江阔云低，是壮年奔波，断雁西风，家国俱失；僧庐鬓白，是老年枯坐，万念俱灰。“鬓已星星也”五字，一生已尽。结句“悲欢离合总无情”，看似勘破，实为无可奈何；“一任阶前、点滴到天明”，雨不管人，人亦不管雨，枯寂之中仍有不尽的夜。",
+      "glossary": [
+        {
+          "word": "断雁",
+          "reading": "duàn yàn",
+          "meaning": "失群的孤雁"
+        },
+        {
+          "word": "星星",
+          "reading": "xīng xīng",
+          "meaning": "形容鬓发花白"
+        },
+        {
+          "word": "僧庐",
+          "reading": "sēng lú",
+          "meaning": "僧舍"
+        },
+        {
+          "word": "一任",
+          "reading": "yī rèn",
+          "meaning": "听凭、任由"
+        }
+      ],
+      "place": {
+        "placeName": "宜兴（今江苏宜兴）",
+        "lat": 31.36,
+        "lon": 119.82,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "jiangjie-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-jiangjie-02-1",
+          "type": "single",
+          "stem": "这首词的结构特点是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "以“听雨”为线索，写人生三个阶段"
+            },
+            {
+              "key": "B",
+              "text": "按春夏秋时序写景"
+            },
+            {
+              "key": "C",
+              "text": "以人物对话展开"
+            },
+            {
+              "key": "D",
+              "text": "通篇议论"
+            }
+          ],
+          "answer": "A",
+          "analysis": "三幅“听雨”图各系一个人生阶段，线索单一而境界三变。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-jiangjie-02-2",
+          "type": "judge",
+          "stem": "“一任阶前、点滴到天明”表现的是心如止水后的听任与无奈。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "不睡、不听、不问，任雨自滴，正见枯寂中的无可奈何。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

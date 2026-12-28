@@ -13,7 +13,12 @@
     "sourceNote": "曲据《元曲选》及散曲通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
   },
   "acts": [
     {
@@ -30,26 +35,62 @@
         "凭阑袖拂杨花雪。",
         "溪又斜，山又遮，人去也。"
       ],
-      "background": "此为元人小令，写女子送别后的相思。关汉卿以杂剧名家而小令亦极本色，此曲被誉为“本色当行”的代表。",
+      "background": "约至元年间（1270年前后），关汉卿三十七岁，居大都，为玉京书会才人。此曲写别后相思：自送别，心难舍，凭阑袖拂杨花雪；“溪又斜，山又遮，人去也”。元曲本色，语浅而情长。",
       "appreciation": "开头三句几乎是口语：“自送别，心难舍，一点相思几时绝？”不用典、不雕饰，把人心里最直白的一句话说尽。第四句忽转为景：倚着栏杆，衣袖拂去如雪的杨花——“杨花雪”既写物，也写时节，也写着衣上拂不尽的思绪。末三句最妙：“溪又斜，山又遮，人去也。”溪水斜去，山又遮望，最后三个字忽然落下：“人去也。”三个短句一路走远，读到最后，人真的不在了。散曲之妙，正在这口语的节奏里。",
       "glossary": [
-        { "word": "四块玉", "reading": "sì kuài yù", "meaning": "曲牌名，属南吕宫" },
-        { "word": "凭阑", "reading": "píng lán", "meaning": "倚着栏杆" },
-        { "word": "杨花雪", "reading": "yáng huā xuě", "meaning": "杨柳飞絮如雪" },
-        { "word": "斜", "reading": "xié", "meaning": "指溪流斜曲流去" }
+        {
+          "word": "四块玉",
+          "reading": "sì kuài yù",
+          "meaning": "曲牌名，属南吕宫"
+        },
+        {
+          "word": "凭阑",
+          "reading": "píng lán",
+          "meaning": "倚着栏杆"
+        },
+        {
+          "word": "杨花雪",
+          "reading": "yáng huā xuě",
+          "meaning": "杨柳飞絮如雪"
+        },
+        {
+          "word": "斜",
+          "reading": "xié",
+          "meaning": "指溪流斜曲流去"
+        }
       ],
-      "place": { "placeName": "大都（今北京）", "lat": 39.9, "lon": 116.4, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "大都（今北京）",
+        "lat": 39.9,
+        "lon": 116.4,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-guanhanqing-01-1",
           "type": "single",
           "stem": "“溪又斜，山又遮，人去也”的表达效果是？",
           "options": [
-            { "key": "A", "text": "以三个短句层层推远，末句短促收束，愈见人去之空" },
-            { "key": "B", "text": "只是交代地理方位" },
-            { "key": "C", "text": "说明送别时天气不好" },
-            { "key": "D", "text": "用对偶写山水之美" }
+            {
+              "key": "A",
+              "text": "以三个短句层层推远，末句短促收束，愈见人去之空"
+            },
+            {
+              "key": "B",
+              "text": "只是交代地理方位"
+            },
+            {
+              "key": "C",
+              "text": "说明送别时天气不好"
+            },
+            {
+              "key": "D",
+              "text": "用对偶写山水之美"
+            }
           ],
           "answer": "A",
           "analysis": "溪斜、山遮，视线一路被断；“人去也”三字顿落，情绪随之到底。",
@@ -61,7 +102,16 @@
           "questionId": "q-guanhanqing-01-2",
           "type": "judge",
           "stem": "此曲语言口语化、少用典故，是元散曲“本色”的典型。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "“心难舍”“人去也”皆近口语，而节奏与情味俱足，故称本色当行。",
           "source": "自编",
@@ -84,28 +134,72 @@
         "恁子弟每谁教你钻入他锄不断、斫不下、解不开、顿不脱、慢腾腾千层锦套头。",
         "我玩的是梁园月，饮的是东京酒，赏的是洛阳花，攀的是章台柳。"
       ],
-      "background": "此为关汉卿散曲套数《南吕·一枝花·不伏老》的尾曲，自述书会才人的生活与性情。元初文人仕途阻绝，多混迹于勾栏瓦舍，此曲即其自画像。",
+      "background": "约至元年间（1275年前后），关汉卿四十二岁。他终身不仕，混迹勾栏瓦舍，与珠帘秀等艺人往来，作杂剧六十余种。“我是个蒸不烂、煮不熟、捶不匾、炒不爆、响珰珰一粒铜豌豆”，是他对世俗鄙薄最痛快的回答。",
       "appreciation": "开篇一串排比最惊人：“蒸不烂、煮不熟、捶不匾、炒不爆、响珰珰一粒铜豌豆。”五重否定，一层硬似一层，把自己写成了一颗砸不烂的豆子。第二句转而对“子弟每”说：谁让你们钻进那锄不断、斫不下、解不开、顿不脱的千层锦套头——又一串排比，说尽了风月场中的纠缠。第三句忽然转雅：梁园月、东京酒、洛阳花、章台柳，四样都是极盛之物，一路排开，气派极大。元代散曲的泼辣、豪宕、无所忌惮，在此曲中到了极处。",
       "glossary": [
-        { "word": "匾", "reading": "biǎn", "meaning": "同“扁”，压扁" },
-        { "word": "响珰珰", "reading": "xiǎng dāng dāng", "meaning": "形容坚硬有声" },
-        { "word": "恁", "reading": "nèn", "meaning": "你们、这般" },
-        { "word": "子弟每", "reading": "zǐ dì měi", "meaning": "子弟们，“每”即“们”" },
-        { "word": "梁园", "reading": "liáng yuán", "meaning": "汉梁孝王兔园，泛指名胜" },
-        { "word": "章台柳", "reading": "zhāng tái liǔ", "meaning": "汉长安章台街的柳，后指妓馆" }
+        {
+          "word": "匾",
+          "reading": "biǎn",
+          "meaning": "同“扁”，压扁"
+        },
+        {
+          "word": "响珰珰",
+          "reading": "xiǎng dāng dāng",
+          "meaning": "形容坚硬有声"
+        },
+        {
+          "word": "恁",
+          "reading": "nèn",
+          "meaning": "你们、这般"
+        },
+        {
+          "word": "子弟每",
+          "reading": "zǐ dì měi",
+          "meaning": "子弟们，“每”即“们”"
+        },
+        {
+          "word": "梁园",
+          "reading": "liáng yuán",
+          "meaning": "汉梁孝王兔园，泛指名胜"
+        },
+        {
+          "word": "章台柳",
+          "reading": "zhāng tái liǔ",
+          "meaning": "汉长安章台街的柳，后指妓馆"
+        }
       ],
-      "place": { "placeName": "大都（今北京）", "lat": 39.9, "lon": 116.4, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "guanhanqing-01" },
+      "place": {
+        "placeName": "大都（今北京）",
+        "lat": 39.9,
+        "lon": 116.4,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "guanhanqing-01"
+      },
       "questions": [
         {
           "questionId": "q-guanhanqing-02-1",
           "type": "single",
           "stem": "“蒸不烂、煮不熟、捶不匾、炒不爆……一粒铜豌豆”主要表现的是？",
           "options": [
-            { "key": "A", "text": "作者善于烹调" },
-            { "key": "B", "text": "以五重否定和排比，写自己倔强不屈、百折不断的性情" },
-            { "key": "C", "text": "说明铜豌豆坚硬不能食用" },
-            { "key": "D", "text": "描写厨房中的劳作" }
+            {
+              "key": "A",
+              "text": "作者善于烹调"
+            },
+            {
+              "key": "B",
+              "text": "以五重否定和排比，写自己倔强不屈、百折不断的性情"
+            },
+            {
+              "key": "C",
+              "text": "说明铜豌豆坚硬不能食用"
+            },
+            {
+              "key": "D",
+              "text": "描写厨房中的劳作"
+            }
           ],
           "answer": "B",
           "analysis": "连用否定与排比，把“硬”写到极处，是自我写照的豪语。",
@@ -117,7 +211,16 @@
           "questionId": "q-guanhanqing-02-2",
           "type": "judge",
           "stem": "此曲语言泼辣豪宕，多用排比与俚语，体现元散曲的市井气息。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "“铜豌豆”“锦套头”皆当时市井语，一连串排比更见散曲本色。",
           "source": "自编",

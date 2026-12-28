@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "leizhen",
+    "name": "雷震",
+    "reading": "léi zhèn",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1180,
+    "deathYear": 1240,
+    "intro": "南宋诗人，生平事迹不详，仅存《村晚》一诗。诗写乡村晚景，牧童短笛，天真自然，为后世童蒙必读。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版），生卒年无考，按南宋中期推定；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "leizhen-01",
+      "title": "村晚",
+      "author": "雷震",
+      "year": 1210,
+      "yearLabel": "约南宋中期",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "草满池塘水满陂，山衔落日浸寒漪。",
+        "牧童归去横牛背，短笛无腔信口吹。"
+      ],
+      "background": "约南宋中期（13世纪初），雷震乡居。夏日傍晚，池塘水满，草色连岸；远山衔住落日，山影浸在微凉的水波里。牧童骑牛归家，横坐牛背，信口吹着没有腔调的短笛。心境是旁观者的闲适。",
+      "appreciation": "前两句写景：草满、水满，一“满”字两用，写足夏日的盛；山“衔”落日，“浸”寒漪，两个动词把静景写活。后两句写人：牧童“横牛背”三字见其随意，“短笛无腔信口吹”更见天真——不吹曲调，只吹心意。全诗无一句抒情，而田园之乐自足。",
+      "glossary": [
+        {
+          "word": "陂",
+          "reading": "bēi",
+          "meaning": "池塘"
+        },
+        {
+          "word": "衔",
+          "reading": "xián",
+          "meaning": "含，此写落日被山口含住"
+        },
+        {
+          "word": "无腔",
+          "reading": "wú qiāng",
+          "meaning": "没有曲调"
+        }
+      ],
+      "place": {
+        "placeName": "临安（今浙江杭州）",
+        "lat": 30.25,
+        "lon": 120.16,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-leizhen-01-1",
+          "type": "single",
+          "stem": "“短笛无腔信口吹”表现牧童怎样的情态？",
+          "options": [
+            {
+              "key": "A",
+              "text": "吹笛技艺不精，正在练习"
+            },
+            {
+              "key": "B",
+              "text": "随意自在、无所用心的天真"
+            },
+            {
+              "key": "C",
+              "text": "心中忧愁，借笛排遣"
+            },
+            {
+              "key": "D",
+              "text": "招呼同伴回家"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“无腔”“信口”都是不讲究，正见其自在。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

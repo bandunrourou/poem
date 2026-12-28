@@ -13,7 +13,12 @@
     "sourceNote": "诗据《板桥集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
   },
   "acts": [
     {
@@ -29,27 +34,67 @@
         "咬定青山不放松，立根原在破岩中。",
         "千磨万击还坚劲，任尔东西南北风。"
       ],
-      "background": "此为题画诗，题自作墨竹。竹生于破岩之中而不屈，郑燮以之自况，也是他最负盛名的一首。",
+      "background": "约乾隆年间（1750年前后），郑燮五十八岁，任潍县知县。他画竹数十年，主张“胸有成竹”而又“胸无成竹”；诗题竹石：“咬定青山不放松，立根原在破岩中。千磨万击还坚劲，任尔东西南北风。”",
       "appreciation": "首句一个“咬”字最狠：竹根咬住青山，不肯放松。竹本无齿，“咬”是把竹写成了有意志的东西。次句说明根扎在哪里——破岩之中，不是沃土，偏在石缝。三四句放开：“千磨万击还坚劲，任尔东西南北风。”受尽折磨打击，还是那样坚硬挺拔；风从哪边来，随它。全诗二十八字，句句都在写竹，句句都在写人。郑燮为官刚直、罢官不屈，此诗便是他的自画像。",
       "glossary": [
-        { "word": "咬定", "reading": "yǎo dìng", "meaning": "紧紧咬住不放" },
-        { "word": "立根", "reading": "lì gēn", "meaning": "扎根" },
-        { "word": "破岩", "reading": "pò yán", "meaning": "破裂的岩石" },
-        { "word": "坚劲", "reading": "jiān jìng", "meaning": "坚韧刚劲" },
-        { "word": "任尔", "reading": "rèn ěr", "meaning": "任凭你" }
+        {
+          "word": "咬定",
+          "reading": "yǎo dìng",
+          "meaning": "紧紧咬住不放"
+        },
+        {
+          "word": "立根",
+          "reading": "lì gēn",
+          "meaning": "扎根"
+        },
+        {
+          "word": "破岩",
+          "reading": "pò yán",
+          "meaning": "破裂的岩石"
+        },
+        {
+          "word": "坚劲",
+          "reading": "jiān jìng",
+          "meaning": "坚韧刚劲"
+        },
+        {
+          "word": "任尔",
+          "reading": "rèn ěr",
+          "meaning": "任凭你"
+        }
       ],
-      "place": { "placeName": "潍县（今山东潍坊）", "lat": 36.7, "lon": 119.1, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "潍县（今山东潍坊）",
+        "lat": 36.7,
+        "lon": 119.1,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-zhengxie-01-1",
           "type": "single",
           "stem": "“咬定青山不放松”中“咬”字的表达效果是？",
           "options": [
-            { "key": "A", "text": "写竹根被岩石夹住" },
-            { "key": "B", "text": "把竹拟人化，写出其执拗不移的意志" },
-            { "key": "C", "text": "说明竹有虫咬的痕迹" },
-            { "key": "D", "text": "只为押韵" }
+            {
+              "key": "A",
+              "text": "写竹根被岩石夹住"
+            },
+            {
+              "key": "B",
+              "text": "把竹拟人化，写出其执拗不移的意志"
+            },
+            {
+              "key": "C",
+              "text": "说明竹有虫咬的痕迹"
+            },
+            {
+              "key": "D",
+              "text": "只为押韵"
+            }
           ],
           "answer": "B",
           "analysis": "竹本无齿，“咬”字赋予其意志，一字而定全诗之骨。",
@@ -61,7 +106,16 @@
           "questionId": "q-zhengxie-01-2",
           "type": "judge",
           "stem": "此诗咏竹而实自况，托物言志之意十分明显。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "竹之坚劲与人之刚直相合，题画诗常借物见志。",
           "source": "自编",
@@ -83,28 +137,72 @@
         "衙斋卧听萧萧竹，疑是民间疾苦声。",
         "些小吾曹州县吏，一枝一叶总关情。"
       ],
-      "background": "郑燮任潍县知县时，山东连年灾荒，他开仓赈济，屡次上请缓征。此诗题画竹赠上司包括，以竹声比民苦，是古代官箴诗中极著名的一篇。",
+      "background": "乾隆十七年（1752年），郑燮六十岁，潍县知县任上。这年山东大饥，他开仓赈贷、捐俸修城，触忤上官；画竹题赠巡抚包括，写下“衙斋卧听萧萧竹，疑是民间疾苦声”。两年后他罢官归扬州卖画。",
       "appreciation": "首句写夜：在衙署的书斋里躺着，听窗外竹叶萧萧。次句一转：“疑是民间疾苦声。”听见风声竹声，竟疑心是百姓在诉苦——这一“疑”字，见其心里装的什么。三四句谦而后重：“些小吾曹州县吏”——我们这些小小的州县官；“一枝一叶总关情”——竹子的每一枝每一叶，都关着我们的情。以竹之枝叶比民之疾苦，小官而有大担。二十八字，字字恳切，后世州县衙门常悬此诗。",
       "glossary": [
-        { "word": "衙斋", "reading": "yá zhāi", "meaning": "官署中的书斋" },
-        { "word": "萧萧", "reading": "xiāo xiāo", "meaning": "竹叶摇动的声音" },
-        { "word": "疾苦", "reading": "jí kǔ", "meaning": "痛苦、困苦" },
-        { "word": "些小", "reading": "xiē xiǎo", "meaning": "微小" },
-        { "word": "吾曹", "reading": "wú cáo", "meaning": "我们这些人" },
-        { "word": "年伯", "reading": "nián bó", "meaning": "对父辈同年中试者的尊称" }
+        {
+          "word": "衙斋",
+          "reading": "yá zhāi",
+          "meaning": "官署中的书斋"
+        },
+        {
+          "word": "萧萧",
+          "reading": "xiāo xiāo",
+          "meaning": "竹叶摇动的声音"
+        },
+        {
+          "word": "疾苦",
+          "reading": "jí kǔ",
+          "meaning": "痛苦、困苦"
+        },
+        {
+          "word": "些小",
+          "reading": "xiē xiǎo",
+          "meaning": "微小"
+        },
+        {
+          "word": "吾曹",
+          "reading": "wú cáo",
+          "meaning": "我们这些人"
+        },
+        {
+          "word": "年伯",
+          "reading": "nián bó",
+          "meaning": "对父辈同年中试者的尊称"
+        }
       ],
-      "place": { "placeName": "潍县县署（今山东潍坊）", "lat": 36.71, "lon": 119.1, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "zhengxie-01" },
+      "place": {
+        "placeName": "潍县县署（今山东潍坊）",
+        "lat": 36.71,
+        "lon": 119.1,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "zhengxie-01"
+      },
       "questions": [
         {
           "questionId": "q-zhengxie-02-1",
           "type": "single",
           "stem": "“疑是民间疾苦声”中的“疑”字表现了什么？",
           "options": [
-            { "key": "A", "text": "诗人听觉不准，听错了" },
-            { "key": "B", "text": "时时以民为念，听风听竹都想到百姓" },
-            { "key": "C", "text": "怀疑有人在衙门外哭诉" },
-            { "key": "D", "text": "害怕夜间有盗贼" }
+            {
+              "key": "A",
+              "text": "诗人听觉不准，听错了"
+            },
+            {
+              "key": "B",
+              "text": "时时以民为念，听风听竹都想到百姓"
+            },
+            {
+              "key": "C",
+              "text": "怀疑有人在衙门外哭诉"
+            },
+            {
+              "key": "D",
+              "text": "害怕夜间有盗贼"
+            }
           ],
           "answer": "B",
           "analysis": "风声本非人声，而一听即想到民苦，正见其心之所系。",
@@ -116,7 +214,16 @@
           "questionId": "q-zhengxie-02-2",
           "type": "judge",
           "stem": "“一枝一叶总关情”以竹之枝叶比喻百姓疾苦，语浅而意重。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "枝叶之细即民瘼之细，无一不关情，是小吏自警之语。",
           "source": "自编",

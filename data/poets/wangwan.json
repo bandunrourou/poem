@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "poetId": "wangwan",
+    "name": "王湾",
+    "reading": "wáng wān",
+    "dynasty": "唐（初唐—盛唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 693,
+    "deathYear": 751,
+    "intro": "洛阳人。先天年间进士及第，开元初为荥阳主簿，后参与校理群书，官终洛阳尉。存诗十首，《次北固山下》一首足以名家，张说曾手题于政事堂，令文士取为楷式。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wangwan-01",
+      "title": "次北固山下",
+      "author": "王湾",
+      "year": 713,
+      "yearLabel": "约开元元年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "客路青山外，行舟绿水前。",
+        "潮平两岸阔，风正一帆悬。",
+        "海日生残夜，江春入旧年。",
+        "乡书何处达？归雁洛阳边。"
+      ],
+      "background": "约开元元年（713年），王湾二十岁，往来吴楚之间，舟行至润州北固山下泊宿。岁末年初，江潮初平，日出于残夜之中，春意已入旧年之尾；他北望故乡洛阳，欲寄家书而无由。心境是由壮阔江景生出的一点乡愁。",
+      "appreciation": "首联以“客路”“行舟”点明漂泊，青山绿水本是乐景，着一“客”字便有了羁旅之感。颔联写江面开阔、一帆端悬，是盛唐人才有的阔大气象。颈联最负盛名：残夜未尽而海日已生，旧年未除而江春已入——写时序交替不写“将”与“来”，只写“生”与“入”，把时间的推移写得有生命。尾联收于归雁与乡书，壮阔之后忽转柔乡。",
+      "glossary": [
+        {
+          "word": "次",
+          "reading": "cì",
+          "meaning": "停宿、住宿"
+        },
+        {
+          "word": "风正",
+          "reading": "fēng zhèng",
+          "meaning": "风向顺正"
+        },
+        {
+          "word": "残夜",
+          "reading": "cán yè",
+          "meaning": "夜将尽未尽之时"
+        }
+      ],
+      "place": {
+        "placeName": "北固山（今江苏镇江）",
+        "lat": 32.21,
+        "lon": 119.42,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwan-01-1",
+          "type": "single",
+          "stem": "“海日生残夜，江春入旧年”一联的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写海上日出与江边春色的美丽"
+            },
+            {
+              "key": "B",
+              "text": "以“生”“入”二字写时序交替，景中含理"
+            },
+            {
+              "key": "C",
+              "text": "说明诗人夜里睡不着觉"
+            },
+            {
+              "key": "D",
+              "text": "暗示新年已过，春天来得早"
+            }
+          ],
+          "answer": "B",
+          "analysis": "残夜与旧年将尽，而日与春已至；不着“将”“来”而时序自明，故被张说取为楷式。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwan-01-2",
+          "type": "judge",
+          "stem": "“乡书何处达？归雁洛阳边”以雁足传书的旧典收束全诗，把壮阔江景收回到一点乡思。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "前六句气象阔大，尾联忽然落回家书与归雁，是唐人羁旅诗常见的收法。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

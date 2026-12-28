@@ -13,7 +13,12 @@
     "sourceNote": "诗赋据《文选》所录（公版），《登楼赋》为节选；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+    "weijin": {
+      "name": "魏晋",
+      "yearStart": 220,
+      "yearEnd": 589,
+      "mapPeriod": "weijin"
+    }
   },
   "acts": [
     {
@@ -37,27 +42,67 @@
         "南登霸陵岸，回首望长安。",
         "悟彼下泉人，喟然伤心肝。"
       ],
-      "background": "初平三年（192年），董卓部将李傕、郭汜攻陷长安，关中大乱。王粲时年十六，离京南下投荆州刘表，途中目睹饥妇弃子之状，作《七哀诗》三首，此为其一。",
+      "background": "初平三年（192年），王粲十六岁。这年董卓被诛，李傕、郭汜攻陷长安，关中大乱；王粲自长安南奔荆州依刘表，途中所见“白骨蔽平原”“饥妇人弃子草间”。十七岁前的王粲，已把乱世写进诗里。",
       "appreciation": "开篇四句以史笔叙乱，交代去国之由；“白骨蔽平原”五字立起全篇的荒残底色。中段写饥妇弃子，只录其一句自白——“未知身死处，何能两相完”，便使议论全废而惨状自明。末登霸陵回望长安，以《下泉》思治之典收束，个人之悲遂与天下同悲。",
       "glossary": [
-        { "word": "西京", "reading": "xī jīng", "meaning": "长安，东汉故都" },
-        { "word": "豺虎", "reading": "chái hǔ", "meaning": "喻李傕、郭汜等残暴军阀" },
-        { "word": "荆蛮", "reading": "jīng mán", "meaning": "指荆州，古人以“蛮”称南方" },
-        { "word": "霸陵", "reading": "bà líng", "meaning": "汉文帝陵，在长安东" },
-        { "word": "下泉", "reading": "xià quán", "meaning": "《诗经·曹风·下泉》，写乱世思治" }
+        {
+          "word": "西京",
+          "reading": "xī jīng",
+          "meaning": "长安，东汉故都"
+        },
+        {
+          "word": "豺虎",
+          "reading": "chái hǔ",
+          "meaning": "喻李傕、郭汜等残暴军阀"
+        },
+        {
+          "word": "荆蛮",
+          "reading": "jīng mán",
+          "meaning": "指荆州，古人以“蛮”称南方"
+        },
+        {
+          "word": "霸陵",
+          "reading": "bà líng",
+          "meaning": "汉文帝陵，在长安东"
+        },
+        {
+          "word": "下泉",
+          "reading": "xià quán",
+          "meaning": "《诗经·曹风·下泉》，写乱世思治"
+        }
       ],
-      "place": { "placeName": "长安（西安）", "lat": 34.27, "lon": 108.94, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "长安（西安）",
+        "lat": 34.27,
+        "lon": 108.94,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-wangcan-01-1",
           "type": "single",
           "stem": "“路有饥妇人，抱子弃草间”一段的写法特点是？",
           "options": [
-            { "key": "A", "text": "议论为主，直接斥责军阀" },
-            { "key": "B", "text": "以具体场景与人物自白实录惨状，不加评说" },
-            { "key": "C", "text": "用典故比附，含蓄不露" },
-            { "key": "D", "text": "以夸张想象渲染" }
+            {
+              "key": "A",
+              "text": "议论为主，直接斥责军阀"
+            },
+            {
+              "key": "B",
+              "text": "以具体场景与人物自白实录惨状，不加评说"
+            },
+            {
+              "key": "C",
+              "text": "用典故比附，含蓄不露"
+            },
+            {
+              "key": "D",
+              "text": "以夸张想象渲染"
+            }
           ],
           "answer": "B",
           "analysis": "诗人只写所见与所听，让饥妇自道其苦，事实本身即是最有力的控诉。",
@@ -69,7 +114,16 @@
           "questionId": "q-wangcan-01-2",
           "type": "judge",
           "stem": "“悟彼下泉人，喟然伤心肝”借《诗经》之典表达对太平之世的想望。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "《下泉》为乱世思明王之作，王粲登岸回望而悟其心，故喟然伤心。",
           "source": "自编",
@@ -96,27 +150,67 @@
         "华实蔽野，黍稷盈畴。",
         "虽信美而非吾土兮，曾何足以少留！"
       ],
-      "background": "王粲南依刘表，久不见用，登当阳城楼而作此赋。全篇写楼所见之美与归乡之思，末归于“信美而非吾土”，是建安抒情小赋的名篇，与《七哀诗》同为乱世士人之心声。",
+      "background": "约建安十年（205年前后），王粲二十九岁，客居荆州。他依刘表十余年而不见重用，登当阳城楼而作赋：“虽信美而非吾土兮，曾何足以少留。”思乡与不遇，是建安文人共同的处境。",
       "appreciation": "先铺陈楼之形势与四望之富——“挟”“倚”“背”“临”四个动词把漳、沮、广陆、沃流一一安顿，气象开阔；“华实蔽野，黍稷盈畴”八字写尽荆州之殷。而愈美愈见非我所有，故末句陡然转折，以“曾何足以少留”一喝收住，前面所有铺陈都成了思乡的反衬，此为赋中“欲抑先扬”的典范。",
       "glossary": [
-        { "word": "寡仇", "reading": "guǎ chóu", "meaning": "少有能与之相比的" },
-        { "word": "清漳", "reading": "qīng zhāng", "meaning": "漳水" },
-        { "word": "沮", "reading": "jū", "meaning": "沮水，与漳水汇于当阳附近" },
-        { "word": "皋隰", "reading": "gāo xí", "meaning": "水边低湿之地" },
-        { "word": "昭丘", "reading": "zhāo qiū", "meaning": "楚昭王墓，在当阳" }
+        {
+          "word": "寡仇",
+          "reading": "guǎ chóu",
+          "meaning": "少有能与之相比的"
+        },
+        {
+          "word": "清漳",
+          "reading": "qīng zhāng",
+          "meaning": "漳水"
+        },
+        {
+          "word": "沮",
+          "reading": "jū",
+          "meaning": "沮水，与漳水汇于当阳附近"
+        },
+        {
+          "word": "皋隰",
+          "reading": "gāo xí",
+          "meaning": "水边低湿之地"
+        },
+        {
+          "word": "昭丘",
+          "reading": "zhāo qiū",
+          "meaning": "楚昭王墓，在当阳"
+        }
       ],
-      "place": { "placeName": "当阳（麦城）", "lat": 30.82, "lon": 111.79, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "wangcan-01" },
+      "place": {
+        "placeName": "当阳（麦城）",
+        "lat": 30.82,
+        "lon": 111.79,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "wangcan-01"
+      },
       "questions": [
         {
           "questionId": "q-wangcan-02-1",
           "type": "single",
           "stem": "“虽信美而非吾土兮，曾何足以少留”在赋中的作用是？",
           "options": [
-            { "key": "A", "text": "赞美荆州风景冠绝天下" },
-            { "key": "B", "text": "以转折收束，将前面铺陈之美反衬为思乡之情" },
-            { "key": "C", "text": "劝刘表迁都" },
-            { "key": "D", "text": "写自己决意隐居" }
+            {
+              "key": "A",
+              "text": "赞美荆州风景冠绝天下"
+            },
+            {
+              "key": "B",
+              "text": "以转折收束，将前面铺陈之美反衬为思乡之情"
+            },
+            {
+              "key": "C",
+              "text": "劝刘表迁都"
+            },
+            {
+              "key": "D",
+              "text": "写自己决意隐居"
+            }
           ],
           "answer": "B",
           "analysis": "前文愈写其美，此处愈见“非吾土”之痛，欲抑先扬，是全赋情感的收束点。",
@@ -128,7 +222,16 @@
           "questionId": "q-wangcan-02-2",
           "type": "judge",
           "stem": "《登楼赋》作于王粲客居荆州、依附刘表而不得志之时。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "王粲避乱依刘表于荆州，久不被重用，登当阳城楼而赋，故有思归之叹。",
           "source": "自编",

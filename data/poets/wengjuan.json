@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "wengjuan",
+    "name": "翁卷",
+    "reading": "wēng juǎn",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1163,
+    "deathYear": 1245,
+    "intro": "字续古，一字灵舒，温州乐清人。“永嘉四灵”之一，一生布衣，往来江湖间。诗宗晚唐，工于写景，语言清瘦，多写田园与行旅，有《西岩集》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wengjuan-01",
+      "title": "乡村四月",
+      "author": "翁卷",
+      "year": 1210,
+      "yearLabel": "约嘉定三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "绿遍山原白满川，子规声里雨如烟。",
+        "乡村四月闲人少，才了蚕桑又插田。"
+      ],
+      "background": "约嘉定三年（1210年），翁卷四十七岁，游于浙东乡间。四月江南，山原皆绿，水光满川，子规声里细雨如烟；村里没有闲人，才收完蚕桑，又忙着插秧。心境是对农家辛劳的平实体察。",
+      "appreciation": "首句以“绿”“白”两色概括山原与水田，一句之内境界全出。次句以子规声与如烟细雨添上声色，江南四月便有了湿润的气息。后两句转为叙事：“闲人少”三字一顿，“才了蚕桑又插田”紧接——一件未完一件又起。不写苦而忙自见，是宋人写田园的常法。",
+      "glossary": [
+        {
+          "word": "山原",
+          "reading": "shān yuán",
+          "meaning": "山陵与平原"
+        },
+        {
+          "word": "子规",
+          "reading": "zǐ guī",
+          "meaning": "杜鹃鸟，啼声凄切"
+        },
+        {
+          "word": "才了",
+          "reading": "cái liǎo",
+          "meaning": "刚刚做完"
+        }
+      ],
+      "place": {
+        "placeName": "温州（今浙江温州）",
+        "lat": 28,
+        "lon": 120.7,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-wengjuan-01-1",
+          "type": "single",
+          "stem": "“才了蚕桑又插田”表现的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "农家的农活种类很多"
+            },
+            {
+              "key": "B",
+              "text": "乡村四月农事相接、无片刻之闲"
+            },
+            {
+              "key": "C",
+              "text": "诗人不熟悉农事"
+            },
+            {
+              "key": "D",
+              "text": "蚕桑与插秧在同一块田里"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“才……又……”两个虚词，把忙碌写得接连不断。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "zhengsixiao",
+    "name": "郑思肖",
+    "reading": "zhèng sī xiào",
+    "dynasty": "宋末元初",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1241,
+    "deathYear": 1318,
+    "intro": "字忆翁，号所南，福州连江人。宋末太学生，宋亡后隐居苏州，坐卧必南向，自号“所南”，誓不仕元。善画墨兰，入元后画兰不画土根，寓国土沦亡之意。诗多故国之思。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zhengsixiao-01",
+      "title": "寒菊",
+      "author": "郑思肖",
+      "year": 1290,
+      "yearLabel": "约至元二十七年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "花开不并百花丛，独立疏篱趣未穷。",
+        "宁可枝头抱香死，何曾吹落北风中。"
+      ],
+      "background": "约至元二十七年（1290年），郑思肖五十岁，宋亡已十余年，隐居苏州，坐卧必南向。秋日疏篱间菊开独盛，不与众花同时；他看这花宁在枝头抱香而枯，也不肯被北风吹落。心境是亡国遗民的决绝。",
+      "appreciation": "首句写菊之孤：不与百花同开。次句写菊之趣：独立疏篱，其趣无穷。后两句是全诗的骨：“宁可枝头抱香死，何曾吹落北风中。”——一个“宁可”，一个“何曾”，把不肯屈服的姿态写得斩截。北风既是秋风，也是元人之风；咏菊至此，已是自誓。",
+      "glossary": [
+        {
+          "word": "并",
+          "reading": "bìng",
+          "meaning": "同、一起"
+        },
+        {
+          "word": "疏篱",
+          "reading": "shū lí",
+          "meaning": "稀疏的篱笆"
+        },
+        {
+          "word": "抱香",
+          "reading": "bào xiāng",
+          "meaning": "带着香气，指花在枝头枯死而不落"
+        }
+      ],
+      "place": {
+        "placeName": "苏州（今江苏苏州）",
+        "lat": 31.3,
+        "lon": 120.62,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-zhengsixiao-01-1",
+          "type": "single",
+          "stem": "“宁可枝头抱香死，何曾吹落北风中”借菊所表达的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "赞美菊花耐寒"
+            },
+            {
+              "key": "B",
+              "text": "以菊自誓，宁守节而死，不肯屈事新朝"
+            },
+            {
+              "key": "C",
+              "text": "感叹秋天花木凋零"
+            },
+            {
+              "key": "D",
+              "text": "劝人爱惜花草"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“北风”兼指元人，咏物之中全是气节。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

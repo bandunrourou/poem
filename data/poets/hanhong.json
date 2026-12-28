@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "hanhong",
+    "name": "韩翃",
+    "reading": "hán hóng",
+    "dynasty": "唐（中唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 719,
+    "deathYear": 788,
+    "intro": "字君平，南阳人。天宝十三载进士，“大历十才子”之一。官至中书舍人，德宗时因《寒食》诗见赏，时人称为“韩翃驾部”。诗风华丽清婉，多写送别与宫苑。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "hanhong-01",
+      "title": "寒食",
+      "author": "韩翃",
+      "year": 776,
+      "yearLabel": "约大历十一年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "春城无处不飞花，寒食东风御柳斜。",
+        "日暮汉宫传蜡烛，轻烟散入五侯家。"
+      ],
+      "background": "约大历十一年（776年），韩翃在长安，官职闲冷，以诗名游于公卿间。寒食禁火之日，长安满城飞花，御柳在东风里斜垂；入夜宫中传出蜡烛，轻烟先入近臣之家。他写这一幕，笔下是节令风物，也是当时权势的次序。心境是旁观者的清醒与一点婉讽。",
+      "appreciation": "前两句铺节令：满城飞花，东风御柳，只一“飞”字便见春之烂漫。后两句转写日暮后的宫中：寒食本应禁火，而宫中特赐蜡烛，轻烟一缕缕先散入“五侯”之家。全诗不着议论，讽意却在“传”与“散入”二字里——皇恩先到权贵门。中唐宦官与近臣之势，尽在一缕轻烟中。",
+      "glossary": [
+        {
+          "word": "寒食",
+          "reading": "hán shí",
+          "meaning": "清明前一二日，旧俗禁火冷食"
+        },
+        {
+          "word": "御柳",
+          "reading": "yù liǔ",
+          "meaning": "皇宫御苑中的柳树"
+        },
+        {
+          "word": "五侯",
+          "reading": "wǔ hóu",
+          "meaning": "汉成帝时同日封侯的五家外戚，此借指显贵近臣"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-hanhong-01-1",
+          "type": "single",
+          "stem": "“日暮汉宫传蜡烛，轻烟散入五侯家”的用意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写宫中节令习俗的热闹"
+            },
+            {
+              "key": "B",
+              "text": "借赐烛先入权贵之家，暗讽皇恩偏私"
+            },
+            {
+              "key": "C",
+              "text": "说明寒食禁火已被废止"
+            },
+            {
+              "key": "D",
+              "text": "表现诗人夜宿宫中的见闻"
+            }
+          ],
+          "answer": "B",
+          "analysis": "寒食禁火而宫中赐烛，烟先入五侯之家；不着一字议论，讽意自见。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -13,7 +13,12 @@
     "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
   },
   "acts": [
     {
@@ -37,28 +42,72 @@
         "人生如此自可乐，岂必局束为人鞿。",
         "嗟哉吾党二三子，安得至老不更归。"
       ],
-      "background": "贞元十七年，韩愈弃官闲居洛阳，与友人游惠林寺，宿于寺中，次日出山而作。诗以首二字为题，取游记笔法，是“以文为诗”的代表作。",
+      "background": "约贞元十七年（801年），韩愈三十四岁。这年他闲居洛阳，与友人游惠林寺，夜宿山寺，见山石荦确、芭蕉栀子在墙，遂作此诗。此时他倡古文、斥佛老，屡试礼部而不得志；“人生如此自可乐，岂必局束为人鞿”，是他在仕途困顿中的一次放怀。",
       "appreciation": "全诗按时间顺序写一夜一日的游踪，像一篇游记：黄昏到寺，见蝙蝠乱飞；升堂坐阶，见芭蕉叶大、栀子花肥；僧人夸壁画，举火一照却看不清；铺床置饭，粗食也吃得饱；夜深虫声俱绝，清月入窗；天明独行，山雾里上下穿行；山红涧碧，松枥粗至十围；赤足踏石，水声风声扑面。最后两句忽然议论：人生如此便可乐，何必受人束缚？——前面一路的山水都成了这句的注脚。此诗句句押韵，句式长短错落，把散文的叙述与诗的韵律合在一起，字句间有一种不加修饰的野气，正是韩愈“以文为诗”的标本。",
       "glossary": [
-        { "word": "荦确", "reading": "luò què", "meaning": "山石险峻不平的样子" },
-        { "word": "疏粝", "reading": "shū lì", "meaning": "粗糙的饭食" },
-        { "word": "烟霏", "reading": "yān fēi", "meaning": "云雾弥漫" },
-        { "word": "枥", "reading": "lì", "meaning": "同“栎”，落叶乔木" },
-        { "word": "十围", "reading": "shí wéi", "meaning": "形容树干极粗。两臂合抱为一围" },
-        { "word": "鞿", "reading": "jī", "meaning": "马缰绳，喻受人牵制束缚" }
+        {
+          "word": "荦确",
+          "reading": "luò què",
+          "meaning": "山石险峻不平的样子"
+        },
+        {
+          "word": "疏粝",
+          "reading": "shū lì",
+          "meaning": "粗糙的饭食"
+        },
+        {
+          "word": "烟霏",
+          "reading": "yān fēi",
+          "meaning": "云雾弥漫"
+        },
+        {
+          "word": "枥",
+          "reading": "lì",
+          "meaning": "同“栎”，落叶乔木"
+        },
+        {
+          "word": "十围",
+          "reading": "shí wéi",
+          "meaning": "形容树干极粗。两臂合抱为一围"
+        },
+        {
+          "word": "鞿",
+          "reading": "jī",
+          "meaning": "马缰绳，喻受人牵制束缚"
+        }
       ],
-      "place": { "placeName": "惠林寺（洛阳北）", "lat": 34.62, "lon": 112.45, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "惠林寺（洛阳北）",
+        "lat": 34.62,
+        "lon": 112.45,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-hanyu-01-1",
           "type": "single",
           "stem": "本诗在写法上最突出的特点是？",
           "options": [
-            { "key": "A", "text": "以游记笔法按时间顺序叙事，以文为诗" },
-            { "key": "B", "text": "通篇对仗工整，严守律诗格律" },
-            { "key": "C", "text": "全用典故，含蓄不露" },
-            { "key": "D", "text": "以议论为主，几乎不写景" }
+            {
+              "key": "A",
+              "text": "以游记笔法按时间顺序叙事，以文为诗"
+            },
+            {
+              "key": "B",
+              "text": "通篇对仗工整，严守律诗格律"
+            },
+            {
+              "key": "C",
+              "text": "全用典故，含蓄不露"
+            },
+            {
+              "key": "D",
+              "text": "以议论为主，几乎不写景"
+            }
           ],
           "answer": "A",
           "analysis": "从黄昏到天明，一路写来如游记；句式散文化而句句用韵，正是韩愈“以文为诗”的代表。",
@@ -70,7 +119,16 @@
           "questionId": "q-hanyu-01-2",
           "type": "judge",
           "stem": "“人生如此自可乐，岂必局束为人鞿”由山水转入议理，是全文的归宿。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "前文极写山寺之乐，此句点破：如此便足可乐，何必受人羁束，景语遂成议论之根。",
           "source": "自编",
@@ -82,6 +140,174 @@
     {
       "actNo": 2,
       "actId": "hanyu-02",
+      "title": "晚春",
+      "author": "韩愈",
+      "year": 816,
+      "yearLabel": "约元和十一年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "草树知春不久归，百般红紫斗芳菲。",
+        "杨花榆荚无才思，惟解漫天作雪飞。"
+      ],
+      "background": "约元和十一年（816年），韩愈四十九岁，在长安任职。暮春时节，草木争艳，杨花榆荚无花可斗，只纷纷飘落如雪。他看这一场春末的喧闹，笔下有调侃，也有自嘲。心境是老去之人对春光的一点留恋。",
+      "appreciation": "首句把草树写成有知觉的：它们知道春天快要走了。次句“百般红紫斗芳菲”，一个“斗”字写尽暮春的争先。后两句忽然转向杨花榆荚——“无才思”，看似贬语，却让它们“惟解漫天作雪飞”，别有一种不顾一切的热闹。以无才者作结，反见万物各有其春。",
+      "glossary": [
+        {
+          "word": "不久归",
+          "reading": "bù jiǔ guī",
+          "meaning": "即将归去，指春将尽"
+        },
+        {
+          "word": "榆荚",
+          "reading": "yú jiá",
+          "meaning": "榆树的果实，形似小钱"
+        },
+        {
+          "word": "才思",
+          "reading": "cái sī",
+          "meaning": "才情思致"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "hanyu-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-hanyu-02-1",
+          "type": "single",
+          "stem": "“杨花榆荚无才思，惟解漫天作雪飞”所用手法是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "直斥杨花榆荚无用"
+            },
+            {
+              "key": "B",
+              "text": "以拟人与戏谑之笔，写无花者亦自有其春"
+            },
+            {
+              "key": "C",
+              "text": "描写暮春天气寒冷"
+            },
+            {
+              "key": "D",
+              "text": "赞美杨花洁白如雪"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“无才思”是调侃，“作雪飞”却是生机，谐趣中见理。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "hanyu-03",
+      "title": "左迁至蓝关示侄孙湘",
+      "author": "韩愈",
+      "year": 819,
+      "yearLabel": "元和十四年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "一封朝奏九重天，夕贬潮州路八千。",
+        "欲为圣明除弊事，肯将衰朽惜残年！",
+        "云横秦岭家何在？雪拥蓝关马不前。",
+        "知汝远来应有意，好收吾骨瘴江边。"
+      ],
+      "background": "元和十四年（819年）正月，韩愈五十二岁，上《论佛骨表》谏迎佛骨，触怒宪宗，当日贬为潮州刺史。他出长安南行，至蓝关遇雪，侄孙韩湘赶来相随。朝奏夕贬，家在山南而身向岭南；他自知此去瘴江，或不复还。心境是孤忠者的决绝。",
+      "appreciation": "首联以“朝”“夕”对举，一奏一贬之间只有半日，写得极陡。颔联直陈心迹：为了替朝廷除弊，岂肯顾惜残年——这是全诗最硬的一联。颈联忽然转入景：云横秦岭，家已不见；雪拥蓝关，马不肯前。景之阻与心之决相对。尾联把后事托付侄孙，“好收吾骨瘴江边”，话说得平静，反而更重。",
+      "glossary": [
+        {
+          "word": "左迁",
+          "reading": "zuǒ qiān",
+          "meaning": "降职贬官"
+        },
+        {
+          "word": "九重天",
+          "reading": "jiǔ chóng tiān",
+          "meaning": "指皇帝所居的深宫"
+        },
+        {
+          "word": "瘴江",
+          "reading": "zhàng jiāng",
+          "meaning": "南方多瘴气之水，指潮州一带"
+        }
+      ],
+      "place": {
+        "placeName": "蓝关（今陕西蓝田）",
+        "lat": 34.15,
+        "lon": 109.32,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "hanyu-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-hanyu-03-1",
+          "type": "single",
+          "stem": "“云横秦岭家何在？雪拥蓝关马不前”一联的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写旅途天气恶劣，行进困难"
+            },
+            {
+              "key": "B",
+              "text": "以景之阻隔写心之决绝，家国两难尽在其中"
+            },
+            {
+              "key": "C",
+              "text": "说明诗人后悔上表"
+            },
+            {
+              "key": "D",
+              "text": "描写秦岭雪景的壮美"
+            }
+          ],
+          "answer": "B",
+          "analysis": "云横、雪拥是路之阻，而“家何在”是心之痛，景情相生。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-hanyu-03-2",
+          "type": "judge",
+          "stem": "“欲为圣明除弊事，肯将衰朽惜残年”以反问语气表明虽贬不悔的心志。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“肯将”即“岂肯”，是全诗最硬的一联。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "hanyu-04",
       "title": "早春呈水部张十八员外",
       "author": "韩愈",
       "year": 823,
@@ -92,27 +318,67 @@
         "天街小雨润如酥，草色遥看近却无。",
         "最是一年春好处，绝胜烟柳满皇都。"
       ],
-      "background": "韩愈时任吏部侍郎，邀友人张籍（排行十八，任水部员外郎）同游，张籍以年老事忙辞谢，韩愈便写此诗相赠，写长安早春的草色。",
+      "background": "长庆三年（823年），韩愈五十六岁，任吏部侍郎。这年早春，他邀水部员外郎张籍同游，写长安小雨后“草色遥看近却无”的初春——最是一年春好处。历经贬潮州、平镇州之乱，晚年的韩愈笔下有难得的从容。",
       "appreciation": "首句写雨：天街上的小雨润得像酥油，一个“酥”字把春雨写得可触可感。次句最见观察之细：远远望去，地上已有一层草色；走近去看，却又什么都没有——这是早春独有的景象，草芽刚出，稀得看不见，却足以把大地染绿。这一句几乎是口语，却说出了画工画不出的东西。后两句作比较：一年之中最好的春色就在此刻，远胜过烟柳满城的暮春。理由不必说——因为早春的绿是“无”中的“有”，是最难得的一点生机。",
       "glossary": [
-        { "word": "天街", "reading": "tiān jiē", "meaning": "京城长安的街道" },
-        { "word": "酥", "reading": "sū", "meaning": "酥油，喻春雨的润泽细腻" },
-        { "word": "遥看", "reading": "yáo kàn", "meaning": "远远地看" },
-        { "word": "绝胜", "reading": "jué shèng", "meaning": "远远胜过" },
-        { "word": "皇都", "reading": "huáng dū", "meaning": "京城，指长安" }
+        {
+          "word": "天街",
+          "reading": "tiān jiē",
+          "meaning": "京城长安的街道"
+        },
+        {
+          "word": "酥",
+          "reading": "sū",
+          "meaning": "酥油，喻春雨的润泽细腻"
+        },
+        {
+          "word": "遥看",
+          "reading": "yáo kàn",
+          "meaning": "远远地看"
+        },
+        {
+          "word": "绝胜",
+          "reading": "jué shèng",
+          "meaning": "远远胜过"
+        },
+        {
+          "word": "皇都",
+          "reading": "huáng dū",
+          "meaning": "京城，指长安"
+        }
       ],
-      "place": { "placeName": "长安（今陕西西安）", "lat": 34.27, "lon": 108.95, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "hanyu-01" },
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "hanyu-03"
+      },
       "questions": [
         {
-          "questionId": "q-hanyu-02-1",
+          "questionId": "q-hanyu-04-1",
           "type": "single",
           "stem": "“草色遥看近却无”写出早春草色的什么特点？",
           "options": [
-            { "key": "A", "text": "草已长高，近看反而杂乱" },
-            { "key": "B", "text": "草芽初生、稀疏难辨，远看却连成一片淡绿" },
-            { "key": "C", "text": "草色枯黄，远看近看都一样" },
-            { "key": "D", "text": "草被小雨打湿，近看才见" }
+            {
+              "key": "A",
+              "text": "草已长高，近看反而杂乱"
+            },
+            {
+              "key": "B",
+              "text": "草芽初生、稀疏难辨，远看却连成一片淡绿"
+            },
+            {
+              "key": "C",
+              "text": "草色枯黄，远看近看都一样"
+            },
+            {
+              "key": "D",
+              "text": "草被小雨打湿，近看才见"
+            }
           ],
           "answer": "B",
           "analysis": "远看有、近看无，正是早春草芽极细极稀的实况，也是此句被称为“画不成”的原因。",
@@ -121,10 +387,19 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-hanyu-02-2",
+          "questionId": "q-hanyu-04-2",
           "type": "judge",
           "stem": "诗人认为早春胜于暮春，是因为早春之景更为繁盛浓艳。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "F",
           "analysis": "早春之美恰在稀疏初生、若有若无，是“无”中之“有”，与暮春的浓艳相反。",
           "source": "改编",

@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "poetId": "hezhu",
+    "name": "贺铸",
+    "reading": "hè zhù",
+    "dynasty": "北宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1052,
+    "deathYear": 1125,
+    "intro": "字方回，号庆湖遗老，卫州人。宋太祖孝惠皇后族孙，曾任泗州、太平州通判，晚年退居苏州横塘。词兼婉约豪放，有《东山词》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "作品原文据通行本（公版）整理，长篇标注节选；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "hezhu-01",
+      "title": "青玉案·凌波不过横塘路",
+      "author": "贺铸",
+      "year": 1100,
+      "yearLabel": "约元符三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "凌波不过横塘路，但目送、芳尘去。",
+        "锦瑟华年谁与度？",
+        "月桥花院，琐窗朱户，只有春知处。",
+        "飞云冉冉蘅皋暮，彩笔新题断肠句。",
+        "试问闲愁都几许？",
+        "一川烟草，满城风絮，梅子黄时雨。"
+      ],
+      "background": "约元符三年（1100年），贺铸四十九岁，退居苏州横塘。他出身宋宗室而仕途沉沦，人称“贺梅子”即由此词。写美人不过横塘，只留“一川烟草，满城风絮，梅子黄时雨”——三句叠写闲愁，宋人叹为绝唱。",
+      "appreciation": "起句用曹植《洛神赋》“凌波微步”之典，写女子步履轻盈，却“不过横塘路”，只可远观。“锦瑟华年谁与度”一问，由人及己，寂寞顿生。“月桥花院，琐窗朱户”是想象她所居，“只有春知处”则连想象也无凭。下片以“彩笔”自嘲：能写断肠句，不能解断肠事。结处连下三喻——烟草、风絮、梅雨，皆迷蒙无尽之物，愁遂有形、有色、有节候，被誉为喻愁绝唱。",
+      "glossary": [
+        {
+          "word": "凌波",
+          "reading": "líng bō",
+          "meaning": "形容女子步履轻盈，如行水上"
+        },
+        {
+          "word": "横塘",
+          "reading": "héng táng",
+          "meaning": "苏州西南水塘，贺铸晚年居处"
+        },
+        {
+          "word": "蘅皋",
+          "reading": "héng gāo",
+          "meaning": "长着香草的水边高地"
+        },
+        {
+          "word": "一川",
+          "reading": "yī chuān",
+          "meaning": "一片、满地"
+        }
+      ],
+      "place": {
+        "placeName": "苏州横塘（今江苏苏州）",
+        "lat": 31.3,
+        "lon": 120.6,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-hezhu-01-1",
+          "type": "single",
+          "stem": "“试问闲愁都几许？一川烟草，满城风絮，梅子黄时雨”三句的共同特点是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "以数字夸张写愁之多"
+            },
+            {
+              "key": "B",
+              "text": "连用三个比喻写愁的迷蒙无尽"
+            },
+            {
+              "key": "C",
+              "text": "依次写春夏秋三季"
+            },
+            {
+              "key": "D",
+              "text": "堆砌典故"
+            }
+          ],
+          "answer": "B",
+          "analysis": "烟草、风絮、梅雨皆弥漫难收之物，愁遂无处不在、无时可尽。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-hezhu-01-2",
+          "type": "judge",
+          "stem": "贺铸因此词末句而被时人称为“贺梅子”。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“梅子黄时雨”一句传诵一时，时人遂以“贺梅子”称之。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -13,7 +13,12 @@
     "sourceNote": "原文据《己亥杂诗》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
   },
   "eraMap": {
-    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
   },
   "acts": [
     {
@@ -29,25 +34,57 @@
         "浩荡离愁白日斜，吟鞭东指即天涯。",
         "落红不是无情物，化作春泥更护花。"
       ],
-      "background": "道光十九年（1839年），龚自珍因屡遭排挤，辞官南归，自京乘马出都，一路吟咏成《己亥杂诗》三百一十五首。此为第五首，写离京时的复杂心绪。",
+      "background": "道光十九年（1839年），龚自珍四十八岁。这年四月他因忤权贵、得罪上司，辞去礼部主事，仓皇南下归杭州；七月再北上迎家眷，往返九千里，途中作《己亥杂诗》三百十五首。此首写离京：“落红不是无情物，化作春泥更护花。”",
       "appreciation": "前两句以“浩荡”状离愁之深、以“白日斜”写日暮途远，“吟鞭东指”见去意之决；后两句忽翻新意：落花化泥，仍护新花，以物自喻，写去位而不忘家国、愿养后进之心，遂成千古名句。",
       "glossary": [
-        { "word": "吟鞭", "reading": "yín biān", "meaning": "诗人的马鞭，挥鞭而吟" },
-        { "word": "东指", "reading": "dōng zhǐ", "meaning": "指向东方，指离京南归之路" },
-        { "word": "落红", "reading": "luò hóng", "meaning": "落花" }
+        {
+          "word": "吟鞭",
+          "reading": "yín biān",
+          "meaning": "诗人的马鞭，挥鞭而吟"
+        },
+        {
+          "word": "东指",
+          "reading": "dōng zhǐ",
+          "meaning": "指向东方，指离京南归之路"
+        },
+        {
+          "word": "落红",
+          "reading": "luò hóng",
+          "meaning": "落花"
+        }
       ],
-      "place": { "placeName": "京师（北京）", "lat": 39.9, "lon": 116.4, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "京师（北京）",
+        "lat": 39.9,
+        "lon": 116.4,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-gongzizhen-01-1",
           "type": "single",
           "stem": "“落红不是无情物，化作春泥更护花”寄托了什么？",
           "options": [
-            { "key": "A", "text": "对春景消逝的惋惜" },
-            { "key": "B", "text": "辞官仍心系家国、愿培育后进的情怀" },
-            { "key": "C", "text": "对仕途的留恋" },
-            { "key": "D", "text": "对隐居生活的向往" }
+            {
+              "key": "A",
+              "text": "对春景消逝的惋惜"
+            },
+            {
+              "key": "B",
+              "text": "辞官仍心系家国、愿培育后进的情怀"
+            },
+            {
+              "key": "C",
+              "text": "对仕途的留恋"
+            },
+            {
+              "key": "D",
+              "text": "对隐居生活的向往"
+            }
           ],
           "answer": "B",
           "analysis": "以落花自喻，虽离枝而化泥护花，正写自己虽去位仍不忘国事、甘为后继者铺路的心志。",
@@ -59,7 +96,16 @@
           "questionId": "q-gongzizhen-01-2",
           "type": "judge",
           "stem": "此诗写于龚自珍辞官离京南归途中。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "道光十九年龚自珍辞官出都，途中成《己亥杂诗》三百余首，此为离京之作。",
           "source": "自编",
@@ -81,26 +127,62 @@
         "九州生气恃风雷，万马齐喑究可哀。",
         "我劝天公重抖擞，不拘一格降人材。"
       ],
-      "background": "龚自珍南归途经镇江，见当地赛神之会，道士请他撰青词，遂借祭神之语写下此诗。表面祷神，实则是呼唤风雷、痛陈时弊的变革宣言。",
+      "background": "道光十九年（1839年），龚自珍四十八岁，南归途中。清廷困于鸦片与白银外流，士风萎靡，他早年即倡“更法”“改图”。此首以“九州生气恃风雷”起，“我劝天公重抖擞，不拘一格降人才”——一年之后鸦片战争爆发，此语竟成预言之声。",
       "appreciation": "首句以“风雷”喻巨大变革，谓九州生气全赖于此；次句“万马齐喑”写士林沉寂、言路闭塞，一“哀”字沉痛；后两句借劝天公抖擞，呼吁打破陈规、广降人材，气魄雄奇，为晚清思想解放之先声。",
       "glossary": [
-        { "word": "九州", "reading": "jiǔ zhōu", "meaning": "古分天下为九州，代指中国" },
-        { "word": "万马齐喑", "reading": "wàn mǎ qí yīn", "meaning": "所有的马都沉默不叫，喻死气沉沉的局面" },
-        { "word": "抖擞", "reading": "dǒu sǒu", "meaning": "振作、奋发" },
-        { "word": "不拘一格", "reading": "bù jū yī gé", "meaning": "不限于一种规格、方式" }
+        {
+          "word": "九州",
+          "reading": "jiǔ zhōu",
+          "meaning": "古分天下为九州，代指中国"
+        },
+        {
+          "word": "万马齐喑",
+          "reading": "wàn mǎ qí yīn",
+          "meaning": "所有的马都沉默不叫，喻死气沉沉的局面"
+        },
+        {
+          "word": "抖擞",
+          "reading": "dǒu sǒu",
+          "meaning": "振作、奋发"
+        },
+        {
+          "word": "不拘一格",
+          "reading": "bù jū yī gé",
+          "meaning": "不限于一种规格、方式"
+        }
       ],
-      "place": { "placeName": "京口（镇江）", "lat": 32.19, "lon": 119.42, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "gongzizhen-01" },
+      "place": {
+        "placeName": "京口（镇江）",
+        "lat": 32.19,
+        "lon": 119.42,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "gongzizhen-01"
+      },
       "questions": [
         {
           "questionId": "q-gongzizhen-02-1",
           "type": "single",
           "stem": "“万马齐喑究可哀”中的“万马齐喑”比喻？",
           "options": [
-            { "key": "A", "text": "战场上的肃静" },
-            { "key": "B", "text": "社会沉闷、无人敢言的局面" },
-            { "key": "C", "text": "夜行的寂静" },
-            { "key": "D", "text": "马匹病弱" }
+            {
+              "key": "A",
+              "text": "战场上的肃静"
+            },
+            {
+              "key": "B",
+              "text": "社会沉闷、无人敢言的局面"
+            },
+            {
+              "key": "C",
+              "text": "夜行的寂静"
+            },
+            {
+              "key": "D",
+              "text": "马匹病弱"
+            }
           ],
           "answer": "B",
           "analysis": "喑即缄默，万马皆默喻朝野上下噤若寒蝉，故作者以为“可哀”，正呼唤风雷之变。",
@@ -112,7 +194,16 @@
           "questionId": "q-gongzizhen-02-2",
           "type": "judge",
           "stem": "此诗借道士求撰青词之机而作，表面祭神，实为呼唤变革。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "作者自注“过镇江，见赛玉皇及风神、雷神者，祷祠万数，道士乞撰青词”，遂借题发挥，以风雷喻变革。",
           "source": "自编",

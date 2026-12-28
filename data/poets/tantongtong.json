@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "tantongtong",
+    "name": "谭嗣同",
+    "reading": "tán sì tóng",
+    "dynasty": "清",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1865,
+    "deathYear": 1898,
+    "intro": "字复生，号壮飞，湖南浏阳人。甲午战后倡新学，官候补知府，参与戊戌变法，事败被捕，与林旭等六人遇害，世称“戊戌六君子”。诗风雄健，有《莽苍苍斋诗》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "tantongtong-01",
+      "title": "潼关",
+      "author": "谭嗣同",
+      "year": 1878,
+      "yearLabel": "光绪四年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "终古高云簇此城，秋风吹散马蹄声。",
+        "河流大野犹嫌束，山入潼关不解平。"
+      ],
+      "background": "光绪四年（1878年）秋，谭嗣同十四岁，随父谭继洵赴甘肃巩秦阶道任，途经潼关。高云终古簇拥此城，秋风把马蹄声吹散；黄河奔入大野还嫌受束缚，群山入潼关便再不懂什么叫平。心境是少年人的不平之气。",
+      "appreciation": "首句“终古高云簇此城”，一“终古”便有历史之重。次句“秋风吹散马蹄声”，声被风吹散，人便显得孤单。后两句是全诗的气骨：“河流大野犹嫌束，山入潼关不解平。”——河嫌束、山不解平，写的是山河，说的是少年胸中的不平。十四岁能有此笔力，后来的戊戌之死也就有了注脚。",
+      "glossary": [
+        {
+          "word": "潼关",
+          "reading": "tóng guān",
+          "meaning": "关名，在今陕西潼关，古为秦、晋、豫要冲"
+        },
+        {
+          "word": "终古",
+          "reading": "zhōng gǔ",
+          "meaning": "自古以来"
+        },
+        {
+          "word": "不解平",
+          "reading": "bù jiě píng",
+          "meaning": "不懂得什么叫平坦"
+        }
+      ],
+      "place": {
+        "placeName": "潼关（今陕西潼关）",
+        "lat": 34.54,
+        "lon": 110.24,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-tantongtong-01-1",
+          "type": "single",
+          "stem": "“河流大野犹嫌束，山入潼关不解平”所寄托的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "描写黄河与秦岭的地势"
+            },
+            {
+              "key": "B",
+              "text": "以河山之不平写胸中郁勃不平之气"
+            },
+            {
+              "key": "C",
+              "text": "说明潼关地势险要"
+            },
+            {
+              "key": "D",
+              "text": "感叹行路艰难"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“嫌束”“不解平”都是拟人，山水之性即少年之心。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

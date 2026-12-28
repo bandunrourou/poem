@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "gaoding",
+    "name": "高鼎",
+    "reading": "gāo dǐng",
+    "dynasty": "清",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1820,
+    "deathYear": 1880,
+    "intro": "字象一，一字拙吾，浙江仁和人。咸丰年间避乱寓居江西上饶乡村，课徒为生。诗多写村居小景，语言浅近，以《村居》一首传诵。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版），生卒年据通行说法推定；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "gaoding-01",
+      "title": "村居",
+      "author": "高鼎",
+      "year": 1863,
+      "yearLabel": "约同治二年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "草长莺飞二月天，拂堤杨柳醉春烟。",
+        "儿童散学归来早，忙趁东风放纸鸢。"
+      ],
+      "background": "约同治二年（1863年），高鼎四十余岁，避乱寓居江西上饶乡村，设馆课徒。二月天暖，草长莺飞，堤上杨柳在春烟里如醉；学童散学得早，赶着东风放纸鸢。心境是乱世中的一段安宁。",
+      "appreciation": "首句“草长莺飞二月天”，一草一莺便把仲春写活。次句“拂堤杨柳醉春烟”，一“拂”一“醉”，杨柳便有了姿态。后两句转到人：儿童散学早，忙趁东风放纸鸢——“忙趁”二字最传神，孩子的急与风的好都在这两个字里。全诗一静一动，春气流动。",
+      "glossary": [
+        {
+          "word": "拂堤",
+          "reading": "fú dī",
+          "meaning": "轻拂堤岸"
+        },
+        {
+          "word": "春烟",
+          "reading": "chūn yān",
+          "meaning": "春日水汽如烟"
+        },
+        {
+          "word": "纸鸢",
+          "reading": "zhǐ yuān",
+          "meaning": "风筝"
+        }
+      ],
+      "place": {
+        "placeName": "上饶（今江西上饶）",
+        "lat": 28.45,
+        "lon": 117.94,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-gaoding-01-1",
+          "type": "single",
+          "stem": "“忙趁东风放纸鸢”的“忙趁”表现的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "孩子功课很忙"
+            },
+            {
+              "key": "B",
+              "text": "儿童急于借东风放风筝的欢快心情"
+            },
+            {
+              "key": "C",
+              "text": "东风刮得很急"
+            },
+            {
+              "key": "D",
+              "text": "春天来得很快"
+            }
+          ],
+          "answer": "B",
+          "analysis": "一“忙”一“趁”，孩子的雀跃与春风的难得同时写出。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

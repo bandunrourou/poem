@@ -13,7 +13,12 @@
     "sourceNote": "诗据《林和靖诗集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
   },
   "acts": [
     {
@@ -31,28 +36,72 @@
         "霜禽欲下先偷眼，粉蝶如知合断魂。",
         "幸有微吟可相狎，不须檀板共金尊。"
       ],
-      "background": "林逋隐居孤山，植梅三百余株，以此篇咏梅最著。“疏影”“暗香”一联被后人推为咏梅绝唱，南宋姜夔更取此二字自度《暗香》《疏影》二曲。",
+      "background": "约大中祥符年间（1010年前后），林逋四十四岁。他结庐杭州孤山，二十年不入城市，种梅养鹤，人称“梅妻鹤子”。“疏影横斜水清浅，暗香浮动月黄昏”，把梅之清瘦写绝，后世咏梅几乎无出其右。",
       "appreciation": "首联先立品格：众芳凋尽，唯梅独妍，小小园中风情尽归它一人。颔联是千古名句：“疏影横斜水清浅，暗香浮动月黄昏。”上句写形，疏影横在清浅的水上；下句写气，暗香在朦胧月色里浮动。一“疏”一“暗”，都不肯热闹，正合梅的性气；“横斜”与“浮动”又有轻盈之态。颈联用侧面写：冬禽想落下还要先偷看一眼，粉蝶若知有这种花该魂断——蝶本不见梅，偏要设想，是极妙的虚笔。尾联说：有低声吟诵相伴便好，不必檀板金樽。诗品即人品。",
       "glossary": [
-        { "word": "暄妍", "reading": "xuān yán", "meaning": "明媚艳丽" },
-        { "word": "风情", "reading": "fēng qíng", "meaning": "风光情致" },
-        { "word": "霜禽", "reading": "shuāng qín", "meaning": "冬日的禽鸟" },
-        { "word": "合", "reading": "hé", "meaning": "应当、该" },
-        { "word": "相狎", "reading": "xiāng xiá", "meaning": "相亲相近" },
-        { "word": "檀板", "reading": "tán bǎn", "meaning": "檀木拍板，歌唱时的节拍器" }
+        {
+          "word": "暄妍",
+          "reading": "xuān yán",
+          "meaning": "明媚艳丽"
+        },
+        {
+          "word": "风情",
+          "reading": "fēng qíng",
+          "meaning": "风光情致"
+        },
+        {
+          "word": "霜禽",
+          "reading": "shuāng qín",
+          "meaning": "冬日的禽鸟"
+        },
+        {
+          "word": "合",
+          "reading": "hé",
+          "meaning": "应当、该"
+        },
+        {
+          "word": "相狎",
+          "reading": "xiāng xiá",
+          "meaning": "相亲相近"
+        },
+        {
+          "word": "檀板",
+          "reading": "tán bǎn",
+          "meaning": "檀木拍板，歌唱时的节拍器"
+        }
       ],
-      "place": { "placeName": "孤山（今浙江杭州西湖）", "lat": 30.25, "lon": 120.14, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "孤山（今浙江杭州西湖）",
+        "lat": 30.25,
+        "lon": 120.14,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-linbu-01-1",
           "type": "single",
           "stem": "“疏影横斜水清浅，暗香浮动月黄昏”写梅的妙处是？",
           "options": [
-            { "key": "A", "text": "正面描写梅花的颜色与大小" },
-            { "key": "B", "text": "以形与香、水与月相衬，写梅之清疏幽淡" },
-            { "key": "C", "text": "借梅写富贵人家的园林" },
-            { "key": "D", "text": "用夸张写梅花之盛" }
+            {
+              "key": "A",
+              "text": "正面描写梅花的颜色与大小"
+            },
+            {
+              "key": "B",
+              "text": "以形与香、水与月相衬，写梅之清疏幽淡"
+            },
+            {
+              "key": "C",
+              "text": "借梅写富贵人家的园林"
+            },
+            {
+              "key": "D",
+              "text": "用夸张写梅花之盛"
+            }
           ],
           "answer": "B",
           "analysis": "影疏、香暗、水清、月黄昏，四者皆淡，合起来正是梅的神韵。",
@@ -64,7 +113,16 @@
           "questionId": "q-linbu-01-2",
           "type": "judge",
           "stem": "“粉蝶如知合断魂”是实写眼前有蝴蝶飞来。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "F",
           "analysis": "“如知”是假设，蝶在冬日本不见梅，此是虚笔设想，非实景。",
           "source": "自编",
@@ -86,27 +144,67 @@
         "吴山青，越山青，两岸青山相送迎，谁知离别情？",
         "君泪盈，妾泪盈，罗带同心结未成，江头潮已平。"
       ],
-      "background": "林逋终身不娶，而此词写男女离别，极为传神。钱塘江两岸，北为吴山，南为越山，行舟往来其间。此词为宋初小令名篇。",
+      "background": "约大中祥符年间（1015年前后），林逋四十九岁，隐居孤山。词写吴山青、越山青，两岸青山相送迎，“君泪盈，妾泪盈，罗带同心结未成”。一生不娶的隐士写离情，反而写得最真切。",
       "appreciation": "上片写山：吴山青，越山青，两岸青山送人来又迎人去。山是长久的、从容的，而人的离别只有一次，所以问“谁知离别情”——山不知，只有离人知。下片写人：君泪盈，妾泪盈，两个“泪盈”并排，是相对无言。第三句一转：“罗带同心结未成”，同心结还没打成，人就要走了。末句不写哭，只写“江头潮已平”——潮水已经涨平，船就要开了。以景收情，不着一字而别意无穷。",
       "glossary": [
-        { "word": "吴山", "reading": "wú shān", "meaning": "钱塘江北岸的山" },
-        { "word": "越山", "reading": "yuè shān", "meaning": "钱塘江南岸的山" },
-        { "word": "泪盈", "reading": "lèi yíng", "meaning": "眼泪满眶" },
-        { "word": "罗带同心结", "reading": "luó dài tóng xīn jié", "meaning": "用丝带打成心形的结，喻同心相爱" },
-        { "word": "潮已平", "reading": "cháo yǐ píng", "meaning": "潮水涨满，船可行，即分别在即" }
+        {
+          "word": "吴山",
+          "reading": "wú shān",
+          "meaning": "钱塘江北岸的山"
+        },
+        {
+          "word": "越山",
+          "reading": "yuè shān",
+          "meaning": "钱塘江南岸的山"
+        },
+        {
+          "word": "泪盈",
+          "reading": "lèi yíng",
+          "meaning": "眼泪满眶"
+        },
+        {
+          "word": "罗带同心结",
+          "reading": "luó dài tóng xīn jié",
+          "meaning": "用丝带打成心形的结，喻同心相爱"
+        },
+        {
+          "word": "潮已平",
+          "reading": "cháo yǐ píng",
+          "meaning": "潮水涨满，船可行，即分别在即"
+        }
       ],
-      "place": { "placeName": "钱塘江（今浙江杭州）", "lat": 30.2, "lon": 120.2, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "linbu-01" },
+      "place": {
+        "placeName": "钱塘江（今浙江杭州）",
+        "lat": 30.2,
+        "lon": 120.2,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "linbu-01"
+      },
       "questions": [
         {
           "questionId": "q-linbu-02-1",
           "type": "single",
           "stem": "“江头潮已平”一句的作用是？",
           "options": [
-            { "key": "A", "text": "交代潮水的自然规律" },
-            { "key": "B", "text": "以潮平船发之景收束，不言别而别意无穷" },
-            { "key": "C", "text": "说明江上风浪已息，可以游玩" },
-            { "key": "D", "text": "暗示两人将要成婚" }
+            {
+              "key": "A",
+              "text": "交代潮水的自然规律"
+            },
+            {
+              "key": "B",
+              "text": "以潮平船发之景收束，不言别而别意无穷"
+            },
+            {
+              "key": "C",
+              "text": "说明江上风浪已息，可以游玩"
+            },
+            {
+              "key": "D",
+              "text": "暗示两人将要成婚"
+            }
           ],
           "answer": "B",
           "analysis": "潮平则舟行，行则人别；以景作结，情在言外。",
@@ -118,7 +216,16 @@
           "questionId": "q-linbu-02-2",
           "type": "judge",
           "stem": "上片以青山之送迎反衬人之不能长相聚。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "山常在而能迎送，人一别即难见，故问“谁知离别情”。",
           "source": "自编",

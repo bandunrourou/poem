@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "poetId": "beichao",
+    "name": "北朝民歌",
+    "reading": "běi cháo mín gē",
+    "dynasty": "北朝",
+    "era": "weijin",
+    "mapPeriod": "weijin",
+    "birthYear": 400,
+    "deathYear": 600,
+    "intro": "北朝乐府民歌，多由鲜卑、敕勒等族歌谣译成汉语，收入《乐府诗集·杂歌谣辞》。语言质朴，气象开阔，与南朝民歌之婉转恰成对照，《敕勒歌》《木兰诗》为代表。",
+    "packVersion": "1.0.0",
+    "sourceNote": "歌辞据通行本（公版），年代为北朝通称区间；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "weijin": {
+      "name": "魏晋",
+      "yearStart": 220,
+      "yearEnd": 589,
+      "mapPeriod": "weijin"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "beichao-01",
+      "title": "敕勒歌",
+      "author": "北朝民歌",
+      "year": 546,
+      "yearLabel": "东魏武定四年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "敕勒川，阴山下。",
+        "天似穹庐，笼盖四野。",
+        "天苍苍，野茫茫，风吹草低见牛羊。"
+      ],
+      "background": "东魏武定四年（546年），高欢攻玉壁不克，士卒死者七万，军中愁沮。他令敕勒族老将斛律金唱本族歌谣，自己相和，以振士气。歌辞原是敕勒语，后译成汉语：阴山下的敕勒川，天似毡帐笼盖四野，风吹草低而见牛羊。",
+      "appreciation": "全篇只有二十七字。前两句点地：川在阴山下，一开口便是大野。“天似穹庐，笼盖四野”，以毡帐比天，是草原人的眼睛才有的比喻。后三句写色与动：天苍苍、野茫茫是空阔，“风吹草低见牛羊”一句忽然落实——风过草伏，牛羊才露出来。一“低”一“见”，静景便活了。",
+      "glossary": [
+        {
+          "word": "敕勒川",
+          "reading": "chì lè chuān",
+          "meaning": "敕勒族所居的平原，在今内蒙古一带"
+        },
+        {
+          "word": "穹庐",
+          "reading": "qióng lú",
+          "meaning": "圆顶毡帐，即蒙古包"
+        },
+        {
+          "word": "见",
+          "reading": "xiàn",
+          "meaning": "同“现”，显露"
+        }
+      ],
+      "place": {
+        "placeName": "阴山下敕勒川（今内蒙古中部）",
+        "lat": 41.2,
+        "lon": 111,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-beichao-01-1",
+          "type": "single",
+          "stem": "“风吹草低见牛羊”的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "说明草长得很高"
+            },
+            {
+              "key": "B",
+              "text": "以风过草伏而牛羊忽现，写草原的丰美与生机"
+            },
+            {
+              "key": "C",
+              "text": "写牧民在放牧"
+            },
+            {
+              "key": "D",
+              "text": "说明牛羊很怕风"
+            }
+          ],
+          "answer": "B",
+          "analysis": "一“低”一“见”，静景忽动，二十八字中最活的一笔。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "poetId": "wangguan",
+    "name": "王观",
+    "reading": "wáng guān",
+    "dynasty": "北宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1035,
+    "deathYear": 1100,
+    "intro": "字通叟，如皋人。嘉祐二年进士，官至翰林学士，因应制词忤宣仁太后被贬，自号“逐客”。词风清丽俏皮，有《冠柳集》，今存词十余首。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wangguan-01",
+      "title": "卜算子·送鲍浩然之浙东",
+      "author": "王观",
+      "year": 1080,
+      "yearLabel": "约元丰三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "水是眼波横，山是眉峰聚。",
+        "欲问行人去那边？眉眼盈盈处。",
+        "才始送春归，又送君归去。",
+        "若到江南赶上春，千万和春住。"
+      ],
+      "background": "约元丰三年（1080年），王观在汴京，友人鲍浩然将往浙东，他作词相送。江南山水本是行人去处，他偏说水是眼波、山是眉峰，行人要去的正是“眉眼盈盈处”。刚送走春天，又要送走友人。心境是送别中的俏皮与温厚。",
+      "appreciation": "上片以眉目喻山水，是词中少见的巧思：水横如眼波，山聚如眉峰，山水便有了人的神情。“眉眼盈盈处”既指浙东山水，也暗指友人所思念之人。下片写时序：“才始送春归，又送君归去”，两层送别叠在一起。结句最妙——“若到江南赶上春，千万和春住”，把春天当作可以挽留的人，嘱咐友人替自己留住它。",
+      "glossary": [
+        {
+          "word": "眼波",
+          "reading": "yǎn bō",
+          "meaning": "女子流动的目光，此喻水波"
+        },
+        {
+          "word": "眉峰",
+          "reading": "méi fēng",
+          "meaning": "眉头，此喻山峰"
+        },
+        {
+          "word": "盈盈",
+          "reading": "yíng yíng",
+          "meaning": "清澈美好的样子"
+        }
+      ],
+      "place": {
+        "placeName": "汴京（今河南开封）",
+        "lat": 34.8,
+        "lon": 114.31,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-wangguan-01-1",
+          "type": "single",
+          "stem": "“若到江南赶上春，千万和春住”的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "叮嘱友人注意天气变化"
+            },
+            {
+              "key": "B",
+              "text": "把春天当作可挽留之人，托友人替自己留住春光，情意婉转"
+            },
+            {
+              "key": "C",
+              "text": "说明江南春天比汴京早"
+            },
+            {
+              "key": "D",
+              "text": "劝友人早些回来"
+            }
+          ],
+          "answer": "B",
+          "analysis": "不直言惜别，而以“和春住”相嘱，语浅而情深。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

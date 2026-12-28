@@ -13,7 +13,12 @@
     "sourceNote": "诗据《空同集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
   },
   "acts": [
     {
@@ -31,28 +36,72 @@
         "黄尘古渡迷飞挽，白月横空冷战场。",
         "闻道朔方多勇略，只今谁是郭汾阳。"
       ],
-      "background": "此诗写边塞秋景，是明诗宗唐的代表作。弘治年间北方边患频仍，诗人登临黄河边塞，思古之良将而叹今之无人。",
+      "background": "约弘治年间（1500年前后），李梦阳二十九岁。他倡“文必秦汉、诗必盛唐”，为“前七子”领袖，此时在京师任职。诗写秋日登高：黄河水绕汉宫墙，河上秋风雁几行；“追北归来血洗箭，饮马长城窟。”边警与怀古并作。",
       "appreciation": "首联一开即阔：黄河绕着汉宫的旧墙，秋风里几行雁过。用“汉宫墙”而不用“明边墙”，一入手便有历史感。颔联两个动作相对：游子越过壕沟去追野马，将军藏好箭准备射天狼——“天狼”是星名，古人以为主兵事。颈联转入苍茫：黄尘掩了古渡，飞驰的车马也看不清；白月横空，把战场照得一片冷。尾联一收：“闻道朔方多勇略，只今谁是郭汾阳。”听说北边多勇士，可如今谁比得上郭子仪？问古之名将，实叹今之无人。气格雄浑，确是盛唐一路。",
       "glossary": [
-        { "word": "汉宫墙", "reading": "hàn gōng qiáng", "meaning": "指边地旧城墙，借汉喻古" },
-        { "word": "客子", "reading": "kè zǐ", "meaning": "旅人、游子" },
-        { "word": "韬箭", "reading": "tāo jiàn", "meaning": "把箭藏于弓袋，指备战" },
-        { "word": "天狼", "reading": "tiān láng", "meaning": "星名，古人以为主侵掠，喻敌人" },
-        { "word": "飞挽", "reading": "fēi wǎn", "meaning": "飞快运送粮草的车马" },
-        { "word": "郭汾阳", "reading": "guō fén yáng", "meaning": "唐代名将郭子仪，封汾阳王" }
+        {
+          "word": "汉宫墙",
+          "reading": "hàn gōng qiáng",
+          "meaning": "指边地旧城墙，借汉喻古"
+        },
+        {
+          "word": "客子",
+          "reading": "kè zǐ",
+          "meaning": "旅人、游子"
+        },
+        {
+          "word": "韬箭",
+          "reading": "tāo jiàn",
+          "meaning": "把箭藏于弓袋，指备战"
+        },
+        {
+          "word": "天狼",
+          "reading": "tiān láng",
+          "meaning": "星名，古人以为主侵掠，喻敌人"
+        },
+        {
+          "word": "飞挽",
+          "reading": "fēi wǎn",
+          "meaning": "飞快运送粮草的车马"
+        },
+        {
+          "word": "郭汾阳",
+          "reading": "guō fén yáng",
+          "meaning": "唐代名将郭子仪，封汾阳王"
+        }
       ],
-      "place": { "placeName": "黄河边塞（今陕西、山西一带）", "lat": 37.5, "lon": 110.5, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "黄河边塞（今陕西、山西一带）",
+        "lat": 37.5,
+        "lon": 110.5,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-limengyang-01-1",
           "type": "single",
           "stem": "尾联“闻道朔方多勇略，只今谁是郭汾阳”所抒之情是？",
           "options": [
-            { "key": "A", "text": "赞美当代名将辈出" },
-            { "key": "B", "text": "思念古代良将，感叹当今无人可当大任" },
-            { "key": "C", "text": "抱怨边地气候寒冷" },
-            { "key": "D", "text": "希望自己去做郭子仪" }
+            {
+              "key": "A",
+              "text": "赞美当代名将辈出"
+            },
+            {
+              "key": "B",
+              "text": "思念古代良将，感叹当今无人可当大任"
+            },
+            {
+              "key": "C",
+              "text": "抱怨边地气候寒冷"
+            },
+            {
+              "key": "D",
+              "text": "希望自己去做郭子仪"
+            }
           ],
           "answer": "B",
           "analysis": "问“谁是”，即是无人；借古叹今，是边塞诗的常见笔法。",
@@ -64,7 +113,16 @@
           "questionId": "q-limengyang-01-2",
           "type": "judge",
           "stem": "“白月横空冷战场”中的“冷”字，既写月色之寒，也写战场之寂。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "月白而战场冷，一字兼写景与情，是炼字的佳例。",
           "source": "自编",
@@ -86,28 +144,72 @@
         "中山孺子倚新妆，郑女燕姬独擅场。",
         "齐唱宪王春乐府，金梁桥外月如霜。"
       ],
-      "background": "汴中即开封，北宋故都。元夕即元宵。诗人见灯节歌舞之盛，末句忽转清冷，是明诗中“以丽景写哀”的名篇。",
+      "background": "正德三年（1508年），李梦阳三十七岁。此前他因弹劾宦官刘瑾下狱，赖康海营救得免；这年刘瑾势犹炽，他被迫闲居汴梁。元宵夜灯火满城，他写“中山孺子倚新妆，郑女燕姬独擅场”，热闹之下是逐臣的冷眼。",
       "appreciation": "前两句写人：中山的少年新妆而倚，郑燕的歌女独擅其场，一时人物之盛都写到了。第三句写声：一齐唱起周宪王的春乐府——宪王是明宗室，好作杂剧，汴中尤盛。三句都是热闹，灯火、歌吹、人声俱全。末句忽然一冷：“金梁桥外月如霜。”桥外的月色像霜一样白。前面越热闹，这一句越清冷；不写一句感慨，而繁华易散、故都兴亡之感全在这一片霜月中。李梦阳宗唐，此篇却有宋人笔意，是他最好的一首七绝。",
       "glossary": [
-        { "word": "汴中", "reading": "biàn zhōng", "meaning": "汴梁，今河南开封" },
-        { "word": "元夕", "reading": "yuán xī", "meaning": "元宵节" },
-        { "word": "中山孺子", "reading": "zhōng shān rú zǐ", "meaning": "中山的少年，古乐府有《中山孺子妾歌》" },
-        { "word": "擅场", "reading": "shàn chǎng", "meaning": "压倒全场，技艺出众" },
-        { "word": "宪王", "reading": "xiàn wáng", "meaning": "明周宪王朱有燉，善作杂剧" },
-        { "word": "金梁桥", "reading": "jīn liáng qiáo", "meaning": "汴京城内名桥" }
+        {
+          "word": "汴中",
+          "reading": "biàn zhōng",
+          "meaning": "汴梁，今河南开封"
+        },
+        {
+          "word": "元夕",
+          "reading": "yuán xī",
+          "meaning": "元宵节"
+        },
+        {
+          "word": "中山孺子",
+          "reading": "zhōng shān rú zǐ",
+          "meaning": "中山的少年，古乐府有《中山孺子妾歌》"
+        },
+        {
+          "word": "擅场",
+          "reading": "shàn chǎng",
+          "meaning": "压倒全场，技艺出众"
+        },
+        {
+          "word": "宪王",
+          "reading": "xiàn wáng",
+          "meaning": "明周宪王朱有燉，善作杂剧"
+        },
+        {
+          "word": "金梁桥",
+          "reading": "jīn liáng qiáo",
+          "meaning": "汴京城内名桥"
+        }
       ],
-      "place": { "placeName": "汴梁（今河南开封）", "lat": 34.79, "lon": 114.31, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "limengyang-01" },
+      "place": {
+        "placeName": "汴梁（今河南开封）",
+        "lat": 34.79,
+        "lon": 114.31,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "limengyang-01"
+      },
       "questions": [
         {
           "questionId": "q-limengyang-02-1",
           "type": "single",
           "stem": "“金梁桥外月如霜”在全诗中的作用是？",
           "options": [
-            { "key": "A", "text": "继续写灯节的热闹" },
-            { "key": "B", "text": "以清冷之景反衬前文繁华，暗含盛衰之感" },
-            { "key": "C", "text": "交代天气转寒，人们归家" },
-            { "key": "D", "text": "说明月色很美，与情感无关" }
+            {
+              "key": "A",
+              "text": "继续写灯节的热闹"
+            },
+            {
+              "key": "B",
+              "text": "以清冷之景反衬前文繁华，暗含盛衰之感"
+            },
+            {
+              "key": "C",
+              "text": "交代天气转寒，人们归家"
+            },
+            {
+              "key": "D",
+              "text": "说明月色很美，与情感无关"
+            }
           ],
           "answer": "B",
           "analysis": "三句喧腾，一句清冷；以景收束，繁华易散的感慨都在霜月之中。",
@@ -119,7 +221,16 @@
           "questionId": "q-limengyang-02-2",
           "type": "judge",
           "stem": "前两句写歌女与少年，第三句写歌声，皆为实写元宵盛况。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "人、妆、场、唱，层层铺开热闹，正为末句的冷月作反衬。",
           "source": "自编",

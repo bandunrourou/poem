@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "zhangzhihe",
+    "name": "张志和",
+    "reading": "zhāng zhì hé",
+    "dynasty": "唐（中唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 732,
+    "deathYear": 774,
+    "intro": "字子同，婺州金华人。十六岁明经及第，待诏翰林，后坐事贬官，遂不复仕，自称“烟波钓徒”，往来江湖间。工书画，善歌词，《渔歌子》五首传于日本，开文人词之先声。",
+    "packVersion": "1.0.0",
+    "sourceNote": "词据《全唐诗》所附（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zhangzhihe-01",
+      "title": "渔歌子",
+      "author": "张志和",
+      "year": 773,
+      "yearLabel": "约大历八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "西塞山前白鹭飞，桃花流水鳜鱼肥。",
+        "青箬笠，绿蓑衣，斜风细雨不须归。"
+      ],
+      "background": "约大历八年（773年），张志和四十二岁，已弃官多年，往来苕溪、霅溪之间。这年春日他往湖州访颜真卿，席间作《渔歌子》五首，此其一。西塞山前白鹭掠水，桃花落处鳜鱼正肥；他戴青箬笠、披绿蓑衣，斜风细雨里不肯归去。心境是自甘的散淡。",
+      "appreciation": "前两句写景，色彩极盛：白鹭、红桃、碧水、肥鱼，一句一幅画。后两句写人，只用“青箬笠，绿蓑衣”六字勾出一个渔父的轮廓，然后一句“斜风细雨不须归”——不是不能归，是不须归。风雨在别人是苦，在他是一份清兴；词境闲远，正为后世文人词定了一个“烟波”的调子。",
+      "glossary": [
+        {
+          "word": "西塞山",
+          "reading": "xī sāi shān",
+          "meaning": "在今浙江湖州，一说在湖北黄石"
+        },
+        {
+          "word": "鳜鱼",
+          "reading": "guì yú",
+          "meaning": "一种肉味鲜美的淡水鱼"
+        },
+        {
+          "word": "箬笠",
+          "reading": "ruò lì",
+          "meaning": "用箬竹叶编的斗笠"
+        }
+      ],
+      "place": {
+        "placeName": "西塞山（今浙江湖州）",
+        "lat": 30.87,
+        "lon": 120.09,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-zhangzhihe-01-1",
+          "type": "single",
+          "stem": "“斜风细雨不须归”中“不须归”三字表现的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "渔人收获太少不肯回家"
+            },
+            {
+              "key": "B",
+              "text": "风雨之中自有清兴，故不必归去"
+            },
+            {
+              "key": "C",
+              "text": "雨太大，回不了家"
+            },
+            {
+              "key": "D",
+              "text": "诗人不知归路"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“不须”而非“不能”，一字之别，见其自甘淡泊的心境。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

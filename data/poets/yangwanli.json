@@ -13,7 +13,12 @@
     "sourceNote": "诗据《诚斋集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
   },
   "acts": [
     {
@@ -29,26 +34,62 @@
         "泉眼无声惜细流，树阴照水爱晴柔。",
         "小荷才露尖尖角，早有蜻蜓立上头。"
       ],
-      "background": "写初夏小池的一角小景。诗人以极细的观察捕捉瞬间，是“诚斋体”最典型的代表。",
+      "background": "约乾道年间（1170年前后），杨万里四十四岁。他此前任零陵丞，师法江西诗派而后自创“诚斋体”，主张活法：眼前景、口头语。小池、细流、树阴、荷尖、蜻蜓，二十八字只写一点初夏的静，是诚斋体最讨人喜欢的一首。",
       "appreciation": "前两句各用一个“惜”“爱”，把泉眼与水、树阴与水都写成了有情的：泉眼舍不得多流，树阴偏爱晴日的柔光。写景而不说人爱，偏说物自爱，句子便活了。后两句是名句：小荷刚露尖角，蜻蜓已经立在上面。“才”与“早”两个字一紧一快，把初夏万物争先的那点生气全写出来。二十八字，写的是极小的一角，却让人觉得整个夏天都在动。杨万里善于在细处使诗有生意，此诗可作标本。",
       "glossary": [
-        { "word": "泉眼", "reading": "quán yǎn", "meaning": "泉水的出口" },
-        { "word": "惜细流", "reading": "xī xì liú", "meaning": "吝惜地让细流缓缓流出" },
-        { "word": "晴柔", "reading": "qíng róu", "meaning": "晴天柔和的光色" },
-        { "word": "尖尖角", "reading": "jiān jiān jiǎo", "meaning": "初生的荷叶卷起如尖角" }
+        {
+          "word": "泉眼",
+          "reading": "quán yǎn",
+          "meaning": "泉水的出口"
+        },
+        {
+          "word": "惜细流",
+          "reading": "xī xì liú",
+          "meaning": "吝惜地让细流缓缓流出"
+        },
+        {
+          "word": "晴柔",
+          "reading": "qíng róu",
+          "meaning": "晴天柔和的光色"
+        },
+        {
+          "word": "尖尖角",
+          "reading": "jiān jiān jiǎo",
+          "meaning": "初生的荷叶卷起如尖角"
+        }
       ],
-      "place": { "placeName": "吉水（今江西吉水）", "lat": 27.21, "lon": 115.13, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "吉水（今江西吉水）",
+        "lat": 27.21,
+        "lon": 115.13,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-yangwanli-01-1",
           "type": "single",
           "stem": "“小荷才露尖尖角，早有蜻蜓立上头”中“才”“早”的表达作用是？",
           "options": [
-            { "key": "A", "text": "说明时节尚早，景物稀少" },
-            { "key": "B", "text": "以两个时间词相接，写出新荷初生即被青睐的机趣与生机" },
-            { "key": "C", "text": "表示蜻蜓来得不是时候" },
-            { "key": "D", "text": "只为构成对仗" }
+            {
+              "key": "A",
+              "text": "说明时节尚早，景物稀少"
+            },
+            {
+              "key": "B",
+              "text": "以两个时间词相接，写出新荷初生即被青睐的机趣与生机"
+            },
+            {
+              "key": "C",
+              "text": "表示蜻蜓来得不是时候"
+            },
+            {
+              "key": "D",
+              "text": "只为构成对仗"
+            }
           ],
           "answer": "B",
           "analysis": "“才”言其新，“早”言其捷，一物初生而一物已至，夏日的活泼尽在其中。",
@@ -60,7 +101,16 @@
           "questionId": "q-yangwanli-01-2",
           "type": "judge",
           "stem": "“泉眼无声惜细流”把泉眼写得有人情，是拟人手法。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "泉本无知，“惜”字赋予其情意，与下句“爱”字同法。",
           "source": "自编",
@@ -72,6 +122,154 @@
     {
       "actNo": 2,
       "actId": "yangwanli-02",
+      "title": "稚子弄冰",
+      "author": "杨万里",
+      "year": 1180,
+      "yearLabel": "约淳熙七年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "稚子金盆脱晓冰，彩丝穿取当银铮。",
+        "敲成玉磬穿林响，忽作玻璃碎地声。"
+      ],
+      "background": "约淳熙七年（1180年），杨万里五十四岁，家居吉水。冬晨盆中结冰，孩子把整块冰脱出来，用彩丝穿过当锣敲；敲着敲着，冰碎落地，一声如玻璃迸裂。他在旁看着，写得兴致勃勃。心境是老者的童趣。",
+      "appreciation": "四句写一个完整的小故事：脱冰、穿丝、当铮、敲响、碎裂。首句“脱”字见孩子的小心，次句“当银铮”见其自得。第三句“敲成玉磬穿林响”，声音清越得传遍林间；第四句忽然一转——“忽作玻璃碎地声”，冰碎了。一个“忽”字把乐极生悲的瞬间捉住，孩子大约要哭了，而诗人只笑。",
+      "glossary": [
+        {
+          "word": "稚子",
+          "reading": "zhì zǐ",
+          "meaning": "幼童"
+        },
+        {
+          "word": "银铮",
+          "reading": "yín zhēng",
+          "meaning": "银色的锣。铮，金属乐器"
+        },
+        {
+          "word": "玻璃",
+          "reading": "bō li",
+          "meaning": "古指天然水晶一类透明物，此喻冰碎之声"
+        }
+      ],
+      "place": {
+        "placeName": "吉水（今江西吉水）",
+        "lat": 27.21,
+        "lon": 115.13,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "yangwanli-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-yangwanli-02-1",
+          "type": "single",
+          "stem": "“忽作玻璃碎地声”的“忽”字表现的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "孩子敲得太用力"
+            },
+            {
+              "key": "B",
+              "text": "冰碎于意外的瞬间，乐极忽转"
+            },
+            {
+              "key": "C",
+              "text": "天气突然变冷"
+            },
+            {
+              "key": "D",
+              "text": "诗人忽然听见别的声音"
+            }
+          ],
+          "answer": "B",
+          "analysis": "前三句一路高兴，一“忽”字便碎，转折处最见情趣。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "yangwanli-03",
+      "title": "插秧歌",
+      "author": "杨万里",
+      "year": 1184,
+      "yearLabel": "约淳熙十一年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "田夫抛秧田妇接，小儿拔秧大儿插。",
+        "笠是兜鍪蓑是甲，雨从头上湿到胛。",
+        "唤渠朝餐歇半霎，低头折腰只不答。",
+        "秧根未牢莳未匝，照管鹅儿与雏鸭。"
+      ],
+      "background": "约淳熙十一年（1184年），杨万里五十八岁，家居吉水，亲眼见农家雨中抢插。田夫抛秧、田妇接秧，小儿拔秧、大儿插秧，一家四口各有其位；斗笠当盔，蓑衣当甲，雨从头湿到肩胛。家人唤他吃早饭歇一歇，他只低头不答。心境是对农事紧张的实录与敬重。",
+      "appreciation": "首联四个动作连下，一家四口如一台机器，节奏极快。颔联忽发奇想：笠是头盔，蓑是铠甲——把农夫比作战士，雨中抢插便有了攻坚的意味。颈联写一句家常话：“唤渠朝餐歇半霎”，而“低头折腰只不答”。尾联借农夫的答语点破原因：秧根未牢，田未插遍，还要提防鹅鸭。全诗如同一段现场录音。",
+      "glossary": [
+        {
+          "word": "兜鍪",
+          "reading": "dōu móu",
+          "meaning": "古代战盔"
+        },
+        {
+          "word": "胛",
+          "reading": "jiǎ",
+          "meaning": "肩胛"
+        },
+        {
+          "word": "莳",
+          "reading": "shì",
+          "meaning": "移栽、插秧"
+        }
+      ],
+      "place": {
+        "placeName": "吉水（今江西吉水）",
+        "lat": 27.21,
+        "lon": 115.13,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "yangwanli-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-yangwanli-03-1",
+          "type": "single",
+          "stem": "“笠是兜鍪蓑是甲”所用比喻的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "说明农家缺少衣物"
+            },
+            {
+              "key": "B",
+              "text": "把雨中插秧比作披甲作战，见农事之紧张艰辛"
+            },
+            {
+              "key": "C",
+              "text": "表现农夫的威武"
+            },
+            {
+              "key": "D",
+              "text": "写雨具的样子"
+            }
+          ],
+          "answer": "B",
+          "analysis": "以战士喻农夫，一句便把抢插的分量抬起来。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "yangwanli-04",
       "title": "晓出净慈寺送林子方",
       "author": "杨万里",
       "year": 1187,
@@ -82,27 +280,67 @@
         "毕竟西湖六月中，风光不与四时同。",
         "接天莲叶无穷碧，映日荷花别样红。"
       ],
-      "background": "林子方与杨万里为友，时赴福州任职。诗人清晨自净慈寺送行，写西湖六月荷景。净慈寺在西湖南岸。",
+      "background": "淳熙十四年（1187年），杨万里六十一岁，任秘书少监，在临安。友人林子方将赴福州，他清晨出净慈寺相送，见西湖六月荷花“接天莲叶无穷碧，映日荷花别样红”。送别而不写离愁，只把一路荷色赠人。",
       "appreciation": "首句以“毕竟”二字起，语气斩截：到底是六月的西湖；次句一笔总括：风光与四时都不同。后两句便把“不同”展开：莲叶接天，是无尽的碧；荷花映日，是别样的红。“接天”与“映日”一横一纵，碧与红相映，画面极开阔而颜色极浓。寻常送别诗多写离情，此篇全写荷，只把最好的时辰与最好的景留给行人，送别之意在言外。",
       "glossary": [
-        { "word": "净慈寺", "reading": "jìng cí sì", "meaning": "西湖南岸名刹" },
-        { "word": "林子方", "reading": "lín zǐ fāng", "meaning": "作者友人，时任直阁秘书" },
-        { "word": "毕竟", "reading": "bì jìng", "meaning": "终究、到底" },
-        { "word": "四时", "reading": "sì shí", "meaning": "春夏秋冬四季" },
-        { "word": "别样", "reading": "bié yàng", "meaning": "特别、不同一般" }
+        {
+          "word": "净慈寺",
+          "reading": "jìng cí sì",
+          "meaning": "西湖南岸名刹"
+        },
+        {
+          "word": "林子方",
+          "reading": "lín zǐ fāng",
+          "meaning": "作者友人，时任直阁秘书"
+        },
+        {
+          "word": "毕竟",
+          "reading": "bì jìng",
+          "meaning": "终究、到底"
+        },
+        {
+          "word": "四时",
+          "reading": "sì shí",
+          "meaning": "春夏秋冬四季"
+        },
+        {
+          "word": "别样",
+          "reading": "bié yàng",
+          "meaning": "特别、不同一般"
+        }
       ],
-      "place": { "placeName": "净慈寺（今浙江杭州西湖）", "lat": 30.23, "lon": 120.15, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "yangwanli-01" },
+      "place": {
+        "placeName": "净慈寺（今浙江杭州西湖）",
+        "lat": 30.23,
+        "lon": 120.15,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "yangwanli-03"
+      },
       "questions": [
         {
-          "questionId": "q-yangwanli-02-1",
+          "questionId": "q-yangwanli-04-1",
           "type": "single",
           "stem": "“接天莲叶无穷碧，映日荷花别样红”在写景上的特点是？",
           "options": [
-            { "key": "A", "text": "以工笔细描单片荷叶" },
-            { "key": "B", "text": "眼界开阔、色彩浓烈，以“接天”“映日”写荷之盛" },
-            { "key": "C", "text": "以冷色调写荷的凄清" },
-            { "key": "D", "text": "借荷写人的容颜" }
+            {
+              "key": "A",
+              "text": "以工笔细描单片荷叶"
+            },
+            {
+              "key": "B",
+              "text": "眼界开阔、色彩浓烈，以“接天”“映日”写荷之盛"
+            },
+            {
+              "key": "C",
+              "text": "以冷色调写荷的凄清"
+            },
+            {
+              "key": "D",
+              "text": "借荷写人的容颜"
+            }
           ],
           "answer": "B",
           "analysis": "碧到无穷，红到别样，一纵一横撑开画面，是宏观设色之法。",
@@ -111,14 +349,169 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-yangwanli-02-2",
+          "questionId": "q-yangwanli-04-2",
           "type": "judge",
           "stem": "此诗题为送别，正文却不写离情，只写西湖荷景。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "以最美之景送人，情在景中；宋诗常有此种写法。",
           "source": "自编",
           "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "yangwanli-05",
+      "title": "宿新市徐公店",
+      "author": "杨万里",
+      "year": 1192,
+      "yearLabel": "约绍熙三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "篱落疏疏一径深，树头新绿未成阴。",
+        "儿童急走追黄蝶，飞入菜花无处寻。"
+      ],
+      "background": "约绍熙三年（1192年），杨万里六十六岁，赴建康途中宿于新市镇徐家客店。店外篱笆稀疏，一条小路伸向深处，树梢新叶未成荫；儿童追着黄蝶奔跑，蝶飞入菜花丛中，再也寻不见。心境是旅次中的一段闲趣。",
+      "appreciation": "前两句写环境：篱疏、径深、新绿未成阴，正是暮春初夏，景是静的。后两句忽然动了：儿童急走追蝶，“急走”二字见其雀跃；蝶“飞入菜花无处寻”，一黄蝶入黄菜花，颜色相同，便消失了。诗人不写孩子失望，只写无处寻，余味全在这一片黄里。",
+      "glossary": [
+        {
+          "word": "篱落",
+          "reading": "lí luò",
+          "meaning": "篱笆"
+        },
+        {
+          "word": "疏疏",
+          "reading": "shū shū",
+          "meaning": "稀疏的样子"
+        },
+        {
+          "word": "急走",
+          "reading": "jí zǒu",
+          "meaning": "快跑。走，跑"
+        }
+      ],
+      "place": {
+        "placeName": "新市（今浙江德清）",
+        "lat": 30.6,
+        "lon": 120.28,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "yangwanli-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-yangwanli-05-1",
+          "type": "single",
+          "stem": "“飞入菜花无处寻”的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "说明菜花长得很密"
+            },
+            {
+              "key": "B",
+              "text": "黄蝶与菜花同色，一入即隐，趣味全在“无处寻”"
+            },
+            {
+              "key": "C",
+              "text": "表现儿童眼神不好"
+            },
+            {
+              "key": "D",
+              "text": "写菜花田很大"
+            }
+          ],
+          "answer": "B",
+          "analysis": "同色相隐，是此诗最巧的一笔，也是宋诗善捉小景处。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 6,
+      "actId": "yangwanli-06",
+      "title": "过松源晨炊漆公店（其五）",
+      "author": "杨万里",
+      "year": 1192,
+      "yearLabel": "约绍熙三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "莫言下岭便无难，赚得行人错喜欢。",
+        "政入万山围子里，一山放出一山拦。"
+      ],
+      "background": "约绍熙三年（1192年），杨万里六十六岁，赴建康途中过松源，晨炊于漆公店。山行下岭，行人以为艰难已过，谁知刚入万山围中，一山放过又是一山拦住。心境是行旅中的顿悟，也有几分自嘲。",
+      "appreciation": "首句便是告诫：“莫言下岭便无难。”次句更妙——“赚得行人错喜欢”，一个“赚”字把山路写得像在捉弄人。后两句写实景：“政入万山围子里，一山放出一山拦。”——“放出”与“拦”两个动词，山便有了脾气。写山路而寓世理：过了此关还有彼关，故常被引作励志之语。",
+      "glossary": [
+        {
+          "word": "松源",
+          "reading": "sōng yuán",
+          "meaning": "地名，在今福建松溪一带"
+        },
+        {
+          "word": "赚",
+          "reading": "zuàn",
+          "meaning": "骗、哄"
+        },
+        {
+          "word": "政",
+          "reading": "zhèng",
+          "meaning": "同“正”，恰好"
+        }
+      ],
+      "place": {
+        "placeName": "松源（今福建松溪）",
+        "lat": 27.53,
+        "lon": 118.78,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 6,
+        "prevActId": "yangwanli-05"
+      },
+      "questions": [
+        {
+          "questionId": "q-yangwanli-06-1",
+          "type": "single",
+          "stem": "“一山放出一山拦”所寓之理是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "山路崎岖难行"
+            },
+            {
+              "key": "B",
+              "text": "困难接踵而至，过一关又有一关"
+            },
+            {
+              "key": "C",
+              "text": "山中的风景不断变化"
+            },
+            {
+              "key": "D",
+              "text": "行人迷了路"
+            }
+          ],
+          "answer": "B",
+          "analysis": "以山之“放”“拦”写事理，是诚斋体善以俗景说理处。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
           "maxScore": 10
         }
       ]

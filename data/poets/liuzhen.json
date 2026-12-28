@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "poetId": "liuzhen",
+    "name": "刘桢",
+    "reading": "liú zhēn",
+    "dynasty": "东汉",
+    "era": "weijin",
+    "mapPeriod": "weijin",
+    "birthYear": 186,
+    "deathYear": 217,
+    "intro": "字公干，东平宁阳人。“建安七子”之一，为曹操丞相掾属。五言诗气骨遒劲，钟嵘《诗品》列为上品，与曹植并称“曹刘”。有《刘公干集》辑本。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版），生卒年据通行说法推定；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "weijin": {
+      "name": "魏晋",
+      "yearStart": 220,
+      "yearEnd": 589,
+      "mapPeriod": "weijin"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "liuzhen-01",
+      "title": "赠从弟（其二）",
+      "author": "刘桢",
+      "year": 208,
+      "yearLabel": "约建安十三年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "亭亭山上松，瑟瑟谷中风。",
+        "风声一何盛，松枝一何劲。",
+        "冰霜正惨凄，终岁常端正。",
+        "岂不罹凝寒？松柏有本性。"
+      ],
+      "background": "约建安十三年（208年），刘桢二十二岁，为曹操掾属，与兄弟相勉，作《赠从弟》三首，此为其二。山上孤松亭亭而立，谷中风声瑟瑟；风愈盛而枝愈劲，冰霜惨凄而终岁端正。心境是乱世中以节自守的勉励。",
+      "appreciation": "前四句以风与松对写：“一何盛”“一何劲”，两个“一何”把对抗写得有声。五六句转写节候：冰霜惨凄，松却终岁端正。末二句一问一答：“岂不罹凝寒？松柏有本性。”——不是不知寒，而是本性如此。全篇不着一“勉”字，而赠人之意尽在其中。",
+      "glossary": [
+        {
+          "word": "亭亭",
+          "reading": "tíng tíng",
+          "meaning": "高耸挺立的样子"
+        },
+        {
+          "word": "瑟瑟",
+          "reading": "sè sè",
+          "meaning": "风声"
+        },
+        {
+          "word": "罹",
+          "reading": "lí",
+          "meaning": "遭受"
+        }
+      ],
+      "place": {
+        "placeName": "邺城（今河北临漳）",
+        "lat": 36.35,
+        "lon": 114.62,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-liuzhen-01-1",
+          "type": "single",
+          "stem": "“岂不罹凝寒？松柏有本性”的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "说明松树不怕冷"
+            },
+            {
+              "key": "B",
+              "text": "以问答点明松柏本性，寄托守节自勉之意"
+            },
+            {
+              "key": "C",
+              "text": "感叹天气严寒"
+            },
+            {
+              "key": "D",
+              "text": "劝兄弟添衣"
+            }
+          ],
+          "answer": "B",
+          "analysis": "一问一答，把咏物转为言志，是咏物诗的正法。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

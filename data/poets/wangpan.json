@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "poetId": "wangpan",
+    "name": "王磐",
+    "reading": "wáng pán",
+    "dynasty": "明",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1470,
+    "deathYear": 1530,
+    "intro": "字鸿渐，号西楼，高邮人。不应科举，筑楼高邮城西，纵情山水，工诗善画，尤精散曲。所作《西楼乐府》多讽世之作，为明代散曲大家。",
+    "packVersion": "1.0.0",
+    "sourceNote": "曲据通行本（公版），生卒年据通行说法推定；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wangpan-01",
+      "title": "朝天子·咏喇叭",
+      "author": "王磐",
+      "year": 1510,
+      "yearLabel": "约正德五年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "喇叭，唢呐，曲儿小腔儿大。",
+        "官船来往乱如麻，全仗你抬声价。",
+        "军听了军愁，民听了民怕。",
+        "那里去辨甚么真共假？",
+        "眼见的吹翻了这家，吹伤了那家，只吹的水尽鹅飞罢！"
+      ],
+      "background": "约正德五年（1510年），王磐四十岁，隐居高邮西楼。其时宦官出使、监军，所至骚扰，官船往来如麻，全靠喇叭唢呐抬声价。他写这曲讽之：军愁民怕，真假不辨，直吹到水尽鹅飞。心境是旁观者的冷笑。",
+      "appreciation": "起句六个字点出物性：“曲儿小腔儿大”——曲子短而腔调大，正是宦官的写照，一句已是全篇之眼。“全仗你抬声价”揭破声威的来源。中段“军听了军愁，民听了民怕”，两个短句如鼓点，把威压写足。“那里去辨甚么真共假”一转，讽意更进。结三句层层加码：吹翻这家、吹伤那家、吹到水尽鹅飞，散曲的痛快尽在于此。",
+      "glossary": [
+        {
+          "word": "朝天子",
+          "reading": "cháo tiān zǐ",
+          "meaning": "曲牌名"
+        },
+        {
+          "word": "唢呐",
+          "reading": "suǒ nà",
+          "meaning": "管乐器，与喇叭同类"
+        },
+        {
+          "word": "水尽鹅飞",
+          "reading": "shuǐ jìn é fēi",
+          "meaning": "水干鹅飞，比喻被搜刮净尽"
+        }
+      ],
+      "place": {
+        "placeName": "高邮（今江苏高邮）",
+        "lat": 32.78,
+        "lon": 119.44,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-wangpan-01-1",
+          "type": "single",
+          "stem": "“曲儿小腔儿大”表面写喇叭，实则讥刺的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "乐工技艺不精"
+            },
+            {
+              "key": "B",
+              "text": "宦官本事小而声势大"
+            },
+            {
+              "key": "C",
+              "text": "官船装饰华美"
+            },
+            {
+              "key": "D",
+              "text": "军中号令混乱"
+            }
+          ],
+          "answer": "B",
+          "analysis": "一句双关：曲小腔大，正是宦官的写照。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangpan-01-2",
+          "type": "judge",
+          "stem": "结尾“只吹的水尽鹅飞罢”以夸张写尽搜刮之酷，讽意比前文更进一层。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "由“吹翻”“吹伤”到“水尽鹅飞”，层层加码，是散曲惯用的痛快手法。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

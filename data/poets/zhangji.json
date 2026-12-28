@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "zhangji",
+    "name": "张继",
+    "reading": "zhāng jì",
+    "dynasty": "唐（中唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 715,
+    "deathYear": 779,
+    "intro": "字懿孙，襄州人。天宝十二载进士，曾任检校祠部员外郎、洪州盐铁判官。存诗不足五十首，多写羁旅登临，气格清迥，《枫桥夜泊》一首使寒山寺千古知名。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zhangji-01",
+      "title": "枫桥夜泊",
+      "author": "张继",
+      "year": 756,
+      "yearLabel": "约至德元载",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "月落乌啼霜满天，江枫渔火对愁眠。",
+        "姑苏城外寒山寺，夜半钟声到客船。"
+      ],
+      "background": "约至德元载（756年），安史之乱起，士人多避地江南，张继亦在流寓之中。深秋夜泊姑苏城外枫桥，月落乌啼，霜气满天，江枫渔火明灭相对；他羁旅无归，欲眠不得，忽闻寒山寺半夜钟声，一舟皆寂。心境是乱世中无可告语的孤愁。",
+      "appreciation": "首句连用月落、乌啼、霜满天三样物候，不写愁而愁已满纸；次句把“江枫”“渔火”与“愁眠”对举，景与情纠缠在一起。后两句忽然有了声音：姑苏城外的寒山寺，半夜的钟声传到客船上来。全诗由视觉转入听觉，由静入动，钟声一响，夜的深与愁的重都被敲得更实。",
+      "glossary": [
+        {
+          "word": "枫桥",
+          "reading": "fēng qiáo",
+          "meaning": "在苏州阊门外，因诗得名"
+        },
+        {
+          "word": "渔火",
+          "reading": "yú huǒ",
+          "meaning": "渔船上的灯火"
+        },
+        {
+          "word": "夜半钟",
+          "reading": "yè bàn zhōng",
+          "meaning": "寺院半夜敲的“无常钟”，唐时吴中寺院有此习"
+        }
+      ],
+      "place": {
+        "placeName": "枫桥（今江苏苏州）",
+        "lat": 31.3,
+        "lon": 120.62,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-zhangji-01-1",
+          "type": "single",
+          "stem": "“夜半钟声到客船”在诗中的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "交代诗人投宿的地点"
+            },
+            {
+              "key": "B",
+              "text": "以声写静，把羁旅之愁敲得更深"
+            },
+            {
+              "key": "C",
+              "text": "说明寒山寺香火很盛"
+            },
+            {
+              "key": "D",
+              "text": "表明夜已很深，诗人即将入睡"
+            }
+          ],
+          "answer": "B",
+          "analysis": "前两句一片静景，钟声一起，夜愈静而愁愈长，是以动衬静、以声写情。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

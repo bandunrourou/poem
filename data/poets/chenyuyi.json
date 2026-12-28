@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "poetId": "chenyuyi",
+    "name": "陈与义",
+    "reading": "chén yǔ yì",
+    "dynasty": "两宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1090,
+    "deathYear": 1138,
+    "intro": "字去非，号简斋，洛阳人。政和三年上舍甲科，南渡后历官中书舍人、参知政事。诗宗杜甫，靖康之乱后诗风沉郁，为江西诗派后期大家，有《简斋集》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "chenyuyi-01",
+      "title": "临江仙·夜登小阁忆洛中旧游",
+      "author": "陈与义",
+      "year": 1136,
+      "yearLabel": "约绍兴六年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "忆昔午桥桥上饮，坐中多是豪英。",
+        "长沟流月去无声。",
+        "杏花疏影里，吹笛到天明。",
+        "二十余年如一梦，此身虽在堪惊。",
+        "闲登小阁看新晴。",
+        "古今多少事，渔唱起三更。"
+      ],
+      "background": "约绍兴六年（1136年），陈与义四十七岁，退居湖州青墩，距靖康之乱已十年。夜登小阁，新晴月色，他忆起当年洛阳午桥上的聚会：座中多是豪英，长沟流月无声，杏花疏影里吹笛到天明。二十余年如一梦，身虽在而心惊。心境是劫后的苍茫。",
+      "appreciation": "上片全是回忆，却写得极清：午桥、豪英、流月、杏花、笛声，五个意象叠出一段少年繁华，“吹笛到天明”尤其不知愁。下片一转“二十余年如一梦”，从前的盛与眼前的空对上了。“此身虽在堪惊”六字最重——活着本身成了可惊之事。结句以渔唱收束，古今兴亡都付与三更的歌。",
+      "glossary": [
+        {
+          "word": "午桥",
+          "reading": "wǔ qiáo",
+          "meaning": "洛阳城南的桥，唐以来游宴之地"
+        },
+        {
+          "word": "豪英",
+          "reading": "háo yīng",
+          "meaning": "才俊之士"
+        },
+        {
+          "word": "渔唱",
+          "reading": "yú chàng",
+          "meaning": "渔人所唱的歌"
+        }
+      ],
+      "place": {
+        "placeName": "青墩（今浙江湖州）",
+        "lat": 30.87,
+        "lon": 120.09,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-chenyuyi-01-1",
+          "type": "single",
+          "stem": "“二十余年如一梦，此身虽在堪惊”表达的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "感叹时光过得快"
+            },
+            {
+              "key": "B",
+              "text": "经历国破家亡之后，幸存本身都令人心惊"
+            },
+            {
+              "key": "C",
+              "text": "说明诗人身体不好"
+            },
+            {
+              "key": "D",
+              "text": "怀念洛阳的旧居"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“堪惊”二字，是南渡一代共同的心境。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

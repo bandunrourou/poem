@@ -13,7 +13,12 @@
     "sourceNote": "诗原文据《文选》所录《咏怀》（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+    "weijin": {
+      "name": "魏晋",
+      "yearStart": 220,
+      "yearEnd": 589,
+      "mapPeriod": "weijin"
+    }
   },
   "acts": [
     {
@@ -31,26 +36,62 @@
         "孤鸿号外野，翔鸟鸣北林。",
         "徘徊将何见？忧思独伤心。"
       ],
-      "background": "《咏怀》八十二首为阮籍平生所作五言之总题，非一时一地之作。此篇居首，写夜半不寐、起坐弹琴，闻孤鸿翔鸟之声而忧思难解，是全部《咏怀》的基调所在。",
+      "background": "约嘉平二年（250年前后），阮籍四十岁。此期司马氏专政，杀戮名士，他与嵇康等游于竹林，或闭门读书、或率意独驾，途穷而哭。诗以“夜中不能寐，起坐弹鸣琴”起，“孤鸿号外野，翔鸟鸣北林”——八十二首咏怀，皆不能明言者。",
       "appreciation": "全篇只写一个不眠之夜：弹琴、月照薄帷、风动衣襟、鸿号鸟鸣，皆视听之实，而“徘徊将何见”一问，把一切景物都收进无可告语的孤独里。不说忧从何来，正是阮籍的写法——魏晋易代之际，言多即祸，故托之恍惚，愈隐约愈沉痛。",
       "glossary": [
-        { "word": "薄帷", "reading": "bó wéi", "meaning": "轻薄的帐幔" },
-        { "word": "鉴", "reading": "jiàn", "meaning": "照" },
-        { "word": "号", "reading": "háo", "meaning": "鸣叫，声音凄长" },
-        { "word": "北林", "reading": "běi lín", "meaning": "北面的树林，《诗经》有“郁彼北林”，此兼含忧思之意" }
+        {
+          "word": "薄帷",
+          "reading": "bó wéi",
+          "meaning": "轻薄的帐幔"
+        },
+        {
+          "word": "鉴",
+          "reading": "jiàn",
+          "meaning": "照"
+        },
+        {
+          "word": "号",
+          "reading": "háo",
+          "meaning": "鸣叫，声音凄长"
+        },
+        {
+          "word": "北林",
+          "reading": "běi lín",
+          "meaning": "北面的树林，《诗经》有“郁彼北林”，此兼含忧思之意"
+        }
       ],
-      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "洛阳",
+        "lat": 34.62,
+        "lon": 112.45,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-ruanji-01-1",
           "type": "single",
           "stem": "“孤鸿号外野，翔鸟鸣北林”所起的作用是？",
           "options": [
-            { "key": "A", "text": "点明时令为秋" },
-            { "key": "B", "text": "以鸟之失所烘托诗人孤独无依的心境" },
-            { "key": "C", "text": "写野外狩猎的场面" },
-            { "key": "D", "text": "比喻友人离散" }
+            {
+              "key": "A",
+              "text": "点明时令为秋"
+            },
+            {
+              "key": "B",
+              "text": "以鸟之失所烘托诗人孤独无依的心境"
+            },
+            {
+              "key": "C",
+              "text": "写野外狩猎的场面"
+            },
+            {
+              "key": "D",
+              "text": "比喻友人离散"
+            }
           ],
           "answer": "B",
           "analysis": "孤鸿、翔鸟皆失其群而哀鸣，正与夜中不寐之人相映，景中有人。",
@@ -62,7 +103,16 @@
           "questionId": "q-ruanji-01-2",
           "type": "judge",
           "stem": "《咏怀》八十二首多隐约其辞，与阮籍身处魏晋易代、惧祸自全的处境有关。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "钟嵘称其“言在耳目之内，情寄八荒之表”，正因时世险恶，故托兴隐晦。",
           "source": "自编",
@@ -88,27 +138,67 @@
         "千秋万岁后，荣名安所之。",
         "乃悟羡门子，噭噭今自蚩。"
       ],
-      "background": "此篇回顾少时志学、以颜回闵子自期，而终见丘墓蔽冈、荣名无归，遂悟神仙之不足恃，自笑其愚。是《咏怀》中少见的自省之作。",
+      "background": "约甘露元年（255年前后），阮籍四十五岁。这年高贵乡公曹髦立，司马氏势成；阮籍为步兵校尉，终日饮酒，口不臧否人物。诗写“开秋兆凉气，蟋蟀鸣床帷”，时序之变即是世变，而“感物怀殷忧，悄悄令心悲”。",
       "appreciation": "前四句写少年怀抱，“被褐怀珠玉”自许极高；中二句登高远望，忽见“丘墓蔽山冈”，由望而见死，情绪陡然下沉；“万代同一时”“荣名安所之”两问，把功名置于时间之外审视。末以“噭噭今自蚩”自嘲作结，悲慨而不作高调，正是阮籍式的清醒。",
       "glossary": [
-        { "word": "被褐怀珠玉", "reading": "pī hè huái zhū yù", "meaning": "身穿粗布而怀藏美玉，喻身贫而才德内蕴" },
-        { "word": "颜闵", "reading": "yán mǐn", "meaning": "颜回、闵损，孔子弟子中以德行著称者" },
-        { "word": "羡门子", "reading": "xiàn mén zǐ", "meaning": "羡门子高，传说中的仙人" },
-        { "word": "噭噭", "reading": "jiào jiào", "meaning": "哭声，此指自笑自哀之声" },
-        { "word": "蚩", "reading": "chī", "meaning": "痴愚，此指自嘲" }
+        {
+          "word": "被褐怀珠玉",
+          "reading": "pī hè huái zhū yù",
+          "meaning": "身穿粗布而怀藏美玉，喻身贫而才德内蕴"
+        },
+        {
+          "word": "颜闵",
+          "reading": "yán mǐn",
+          "meaning": "颜回、闵损，孔子弟子中以德行著称者"
+        },
+        {
+          "word": "羡门子",
+          "reading": "xiàn mén zǐ",
+          "meaning": "羡门子高，传说中的仙人"
+        },
+        {
+          "word": "噭噭",
+          "reading": "jiào jiào",
+          "meaning": "哭声，此指自笑自哀之声"
+        },
+        {
+          "word": "蚩",
+          "reading": "chī",
+          "meaning": "痴愚，此指自嘲"
+        }
       ],
-      "place": { "placeName": "尉氏（开封）", "lat": 34.4, "lon": 114.05, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "ruanji-01" },
+      "place": {
+        "placeName": "尉氏（开封）",
+        "lat": 34.4,
+        "lon": 114.05,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "ruanji-01"
+      },
       "questions": [
         {
           "questionId": "q-ruanji-02-1",
           "type": "single",
           "stem": "“丘墓蔽山冈，万代同一时”表达的意思是？",
           "options": [
-            { "key": "A", "text": "山冈上墓地众多，风景壮美" },
-            { "key": "B", "text": "无论古今贤愚，终同归于死" },
-            { "key": "C", "text": "感慨家族衰败" },
-            { "key": "D", "text": "劝人及早行乐" }
+            {
+              "key": "A",
+              "text": "山冈上墓地众多，风景壮美"
+            },
+            {
+              "key": "B",
+              "text": "无论古今贤愚，终同归于死"
+            },
+            {
+              "key": "C",
+              "text": "感慨家族衰败"
+            },
+            {
+              "key": "D",
+              "text": "劝人及早行乐"
+            }
           ],
           "answer": "B",
           "analysis": "丘墓遍山，万代同尽，故下文问“荣名安所之”，是对功名的彻底怀疑。",
@@ -120,7 +210,16 @@
           "questionId": "q-ruanji-02-2",
           "type": "judge",
           "stem": "诗末“噭噭今自蚩”是诗人自嘲少时志尚迂阔。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "既悟荣名无归、神仙难恃，回顾少年志尚遂成自笑，故曰“自蚩”。",
           "source": "自编",

@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "luoyin",
+    "name": "罗隐",
+    "reading": "luó yǐn",
+    "dynasty": "唐（晚唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 833,
+    "deathYear": 909,
+    "intro": "字昭谏，新城（今浙江富阳）人。十举进士不第，五十五岁始依钱镠，历官钱塘令、给事中。诗文多讥刺，语锋锐利，有《谗书》《甲乙集》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": {
+      "name": "隋唐",
+      "yearStart": 581,
+      "yearEnd": 907,
+      "mapPeriod": "suitang"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "luoyin-01",
+      "title": "蜂",
+      "author": "罗隐",
+      "year": 867,
+      "yearLabel": "约咸通八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "不论平地与山尖，无限风光尽被占。",
+        "采得百花成蜜后，为谁辛苦为谁甜。"
+      ],
+      "background": "约咸通八年（867年），罗隐三十五岁，屡试不第，往来长安、江东之间，潦倒失意。他看蜂：无论平地还是山尖，凡是花开之处都有它；采尽百花酿成蜜，蜜却归了别人。心境是借物自伤，也是对世间劳者的不平。",
+      "appreciation": "前两句极写蜂之勤与占尽风光：平地、山尖，无处不到。后两句忽然一问：“采得百花成蜜后，为谁辛苦为谁甜。”辛劳是蜂的，甜是别人的。这一问不点明对象，既可解作讥刺坐享其成者，也可解作诗人自伤——十举不第，辛苦半生，甜在谁手？咏物诗至此，已成议论之锋。",
+      "glossary": [
+        {
+          "word": "山尖",
+          "reading": "shān jiān",
+          "meaning": "山顶"
+        },
+        {
+          "word": "尽被占",
+          "reading": "jìn bèi zhàn",
+          "meaning": "都被它占尽"
+        },
+        {
+          "word": "甜",
+          "reading": "tián",
+          "meaning": "指蜂蜜，兼指甘美之利"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-luoyin-01-1",
+          "type": "single",
+          "stem": "“为谁辛苦为谁甜”一问的用意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "单纯询问蜂蜜的去处"
+            },
+            {
+              "key": "B",
+              "text": "借蜂喻劳者不得其获，讥刺坐享其成之人"
+            },
+            {
+              "key": "C",
+              "text": "赞美蜜蜂勤劳无私"
+            },
+            {
+              "key": "D",
+              "text": "说明养蜂人非常辛苦"
+            }
+          ],
+          "answer": "B",
+          "analysis": "咏物而言志，一问之中兼有讥世与自伤。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

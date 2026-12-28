@@ -13,7 +13,12 @@
     "sourceNote": "诗据《文选》所录《怨歌行》（公版）；背景与讲解为编者整理；题目编者编写。"
   },
   "eraMap": {
-    "qinhan": { "name": "秦汉", "yearStart": -221, "yearEnd": 220, "mapPeriod": "qinhan" }
+    "qinhan": {
+      "name": "秦汉",
+      "yearStart": -221,
+      "yearEnd": 220,
+      "mapPeriod": "qinhan"
+    }
   },
   "acts": [
     {
@@ -32,26 +37,62 @@
         "常恐秋节至，凉飙夺炎热。",
         "弃捐箧笥中，恩情中道绝。"
       ],
-      "background": "班婕妤初得汉成帝宠幸，后赵飞燕姊妹入宫，婕妤自请退居长信宫。此诗以团扇自比：夏日见重，秋来见弃，正是宫中女子荣衰无常的写照，后人遂称弃妇为“秋扇”。",
+      "background": "鸿嘉年间（前20年前后），班婕妤约二十八岁。她自汉成帝即位即为婕妤，有才学、守礼法；后赵飞燕姊妹入宫，宠倾后宫，她自请退居长信宫侍奉太后。诗以团扇自喻：“常恐秋节至，凉风夺炎热；弃捐箧笥中，恩情中道绝。”",
       "appreciation": "前四句极力写扇之美好——齐纨如霜雪、形似明月、名为合欢，愈美则愈见弃之可惜。“出入君怀袖”是得意之极，“常恐秋节至”一转，凉飙夺热、弃捐箧笥，恩情中绝。全篇不着一“怨”字，而怨在物象推移之间，含蓄深婉，为后世宫怨、咏扇诗之祖。",
       "glossary": [
-        { "word": "齐纨素", "reading": "qí wán sù", "meaning": "齐地出产的白细绢" },
-        { "word": "合欢扇", "reading": "hé huān shàn", "meaning": "一种团扇，象征和合欢乐" },
-        { "word": "凉飙", "reading": "liáng biāo", "meaning": "凉风" },
-        { "word": "箧笥", "reading": "qiè sì", "meaning": "盛放衣物的小箱子" }
+        {
+          "word": "齐纨素",
+          "reading": "qí wán sù",
+          "meaning": "齐地出产的白细绢"
+        },
+        {
+          "word": "合欢扇",
+          "reading": "hé huān shàn",
+          "meaning": "一种团扇，象征和合欢乐"
+        },
+        {
+          "word": "凉飙",
+          "reading": "liáng biāo",
+          "meaning": "凉风"
+        },
+        {
+          "word": "箧笥",
+          "reading": "qiè sì",
+          "meaning": "盛放衣物的小箱子"
+        }
       ],
-      "place": { "placeName": "长安（西安）", "lat": 34.27, "lon": 108.94, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "长安（西安）",
+        "lat": 34.27,
+        "lon": 108.94,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
           "questionId": "q-banjieyu-01-1",
           "type": "single",
           "stem": "《怨歌行》通篇的抒情方法是？",
           "options": [
-            { "key": "A", "text": "直陈心中怨恨" },
-            { "key": "B", "text": "以团扇自喻，借物之荣衰写人之宠弃" },
-            { "key": "C", "text": "借史事讽喻君王" },
-            { "key": "D", "text": "以梦境寄托情思" }
+            {
+              "key": "A",
+              "text": "直陈心中怨恨"
+            },
+            {
+              "key": "B",
+              "text": "以团扇自喻，借物之荣衰写人之宠弃"
+            },
+            {
+              "key": "C",
+              "text": "借史事讽喻君王"
+            },
+            {
+              "key": "D",
+              "text": "以梦境寄托情思"
+            }
           ],
           "answer": "B",
           "analysis": "扇夏用秋弃，与宫中女子色衰爱弛同一理路，故全篇咏扇即咏人。",
@@ -63,7 +104,16 @@
           "questionId": "q-banjieyu-01-2",
           "type": "judge",
           "stem": "后世称被弃的女子为“秋扇”，即由此诗而来。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "“常恐秋节至……弃捐箧笥中”为秋扇见捐之典，后世诗词习用。",
           "source": "自编",

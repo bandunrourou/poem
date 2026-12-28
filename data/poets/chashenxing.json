@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "chashenxing",
+    "name": "查慎行",
+    "reading": "zhā shèn xíng",
+    "dynasty": "清",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1650,
+    "deathYear": 1727,
+    "intro": "字悔余，号初白，浙江海宁人。康熙四十二年进士，官翰林院编修，后乞归。诗宗苏轼、陆游，长于白描，为清初宋诗派代表，有《敬业堂诗集》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "chashenxing-01",
+      "title": "舟夜书所见",
+      "author": "查慎行",
+      "year": 1690,
+      "yearLabel": "约康熙二十九年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "月黑见渔灯，孤光一点萤。",
+        "微微风簇浪，散作满河星。"
+      ],
+      "background": "约康熙二十九年（1690年），查慎行四十岁，客游途中夜泊舟中。月黑无光，只见远处渔灯一盏，孤零零像一点萤火；微风一起，水面皱起细浪，那一点光便散成满河星子。心境是夜泊者的静观。",
+      "appreciation": "二十字写一个由静到动的过程。前两句极静：月黑、渔灯、一点萤，光小得可怜。后两句忽动：“微微风簇浪”——“簇”字写风把水推成细纹，极准；“散作满河星”——一点光被波纹打碎，成了满河的星。由一而万，全在一个“散”字。白描至此，几乎不用形容词。",
+      "glossary": [
+        {
+          "word": "月黑",
+          "reading": "yuè hēi",
+          "meaning": "没有月亮的黑夜"
+        },
+        {
+          "word": "簇",
+          "reading": "cù",
+          "meaning": "聚拢、推起"
+        },
+        {
+          "word": "散作",
+          "reading": "sàn zuò",
+          "meaning": "散开成为"
+        }
+      ],
+      "place": {
+        "placeName": "浙江水路舟中",
+        "lat": 30.3,
+        "lon": 120.3,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-chashenxing-01-1",
+          "type": "single",
+          "stem": "“微微风簇浪，散作满河星”的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写河上星星很多"
+            },
+            {
+              "key": "B",
+              "text": "一点渔灯被细浪打碎而似满河星，由一化万"
+            },
+            {
+              "key": "C",
+              "text": "说明风很大"
+            },
+            {
+              "key": "D",
+              "text": "写夜晚的天色"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“簇”写风推水纹，“散”写光碎成星，二十字而有一部动画。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

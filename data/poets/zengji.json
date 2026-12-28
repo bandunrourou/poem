@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "poetId": "zengji",
+    "name": "曾几",
+    "reading": "zēng jǐ",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1084,
+    "deathYear": 1166,
+    "intro": "字吉甫，号茶山居士，赣州人。历官浙西提刑、秘书少监、礼部侍郎，力主抗金，忤秦桧而罢官。诗宗江西派而趋于清淡，陆游曾从其学，有《茶山集》。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zengji-01",
+      "title": "三衢道中",
+      "author": "曾几",
+      "year": 1140,
+      "yearLabel": "约绍兴十年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "梅子黄时日日晴，小溪泛尽却山行。",
+        "绿阴不减来时路，添得黄鹂四五声。"
+      ],
+      "background": "约绍兴十年（1140年），曾几五十七岁，寓居浙东。梅雨时节偏逢日日晴好，他泛舟至小溪尽头，改走山路。一路绿阴如故，又添了四五声黄鹂。心境是闲居者的轻快，全无家国之重的痕迹。",
+      "appreciation": "首句点节令，“梅子黄时”本应多雨，而“日日晴”，一喜已在句中。次句写行程：水路到尽处，改作山行。后两句写所得：“绿阴不减来时路”是旧景之好，“添得黄鹂四五声”是新得之喜。一“不减”一“添得”，把一次寻常山行写得步步有得。",
+      "glossary": [
+        {
+          "word": "三衢",
+          "reading": "sān qú",
+          "meaning": "三衢山，在今浙江衢州"
+        },
+        {
+          "word": "泛尽",
+          "reading": "fàn jìn",
+          "meaning": "乘船到了尽头"
+        },
+        {
+          "word": "黄鹂",
+          "reading": "huáng lí",
+          "meaning": "黄莺，鸣声清亮"
+        }
+      ],
+      "place": {
+        "placeName": "三衢山（今浙江衢州）",
+        "lat": 28.94,
+        "lon": 118.87,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-zengji-01-1",
+          "type": "single",
+          "stem": "“绿阴不减来时路，添得黄鹂四五声”中“不减”与“添得”的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "说明山路没有变化"
+            },
+            {
+              "key": "B",
+              "text": "以旧景之好与新声之喜相叠，写出山行的愉快"
+            },
+            {
+              "key": "C",
+              "text": "表示诗人迷失了方向"
+            },
+            {
+              "key": "D",
+              "text": "描写春天的花草"
+            }
+          ],
+          "answer": "B",
+          "analysis": "一“不减”是照应，一“添得”是惊喜，寻常山行便有了层次。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文试题与教材注释",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}
