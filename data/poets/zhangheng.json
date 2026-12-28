@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "poetId": "zhangheng",
+    "name": "张衡",
+    "reading": "zhāng héng",
+    "dynasty": "东汉",
+    "era": "qinhan",
+    "mapPeriod": "qinhan",
+    "birthYear": 78,
+    "deathYear": 139,
+    "intro": "字平子，南阳西鄂人。东汉科学家、文学家，制浑天仪与地动仪，两度任太史令，后出为河间相。《四愁诗》开七言抒情之体，《归田赋》为抒情小赋之先。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗赋据《文选》所录（公版）；背景与讲解为编者整理；题目编者编写。"
+  },
+  "eraMap": {
+    "qinhan": { "name": "秦汉", "yearStart": -221, "yearEnd": 220, "mapPeriod": "qinhan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zhangheng-01",
+      "title": "四愁诗（其一）",
+      "author": "张衡",
+      "year": 138,
+      "yearLabel": "永和三年",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "我所思兮在太山，欲往从之梁父艰。",
+        "侧身东望涕沾翰。",
+        "美人赠我金错刀，何以报之英琼瑶。",
+        "路远莫致倚逍遥，何为怀忧心烦劳。"
+      ],
+      "background": "张衡晚年出为河间相，见郡中豪强横行、政事难为，遂作《四愁诗》四章，分指太山、桂林、汉阳、雁门四地，托“美人”寄思，寓怀才不遇、欲往不能之慨。此为其一。",
+      "appreciation": "“我所思兮在太山”立意高远，而“梁父艰”三字便阻住去路，思而不可即，是政治抱负受挫的隐喻。“美人赠我金错刀”转写投赠之厚，报以琼瑶而“路远莫致”，往复之间见情意难通。四章同一结构反复咏叹，七言句式已具雏形，为七言诗之源。",
+      "glossary": [
+        { "word": "太山", "reading": "tài shān", "meaning": "泰山" },
+        { "word": "梁父", "reading": "liáng fǔ", "meaning": "泰山下的小山，此喻阻隔" },
+        { "word": "翰", "reading": "hàn", "meaning": "衣襟" },
+        { "word": "金错刀", "reading": "jīn cuò dāo", "meaning": "以黄金错饰的佩刀，贵重之物" },
+        { "word": "琼瑶", "reading": "qióng yáo", "meaning": "美玉" }
+      ],
+      "place": { "placeName": "河间（献县）", "lat": 38.44, "lon": 116.1, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-zhangheng-01-1",
+          "type": "single",
+          "stem": "“美人赠我金错刀，何以报之英琼瑶”在诗中的用意是？",
+          "options": [
+            { "key": "A", "text": "记录一次真实的赠答往来" },
+            { "key": "B", "text": "以赠报往复喻君臣知遇之难通" },
+            { "key": "C", "text": "夸耀自己收藏的珍宝" },
+            { "key": "D", "text": "写男女恋爱的欢会" }
+          ],
+          "answer": "B",
+          "analysis": "“美人”承屈原香草美人之统，喻君或知遇者；厚赠而难报，正见情意阻隔。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhangheng-01-2",
+          "type": "judge",
+          "stem": "《四愁诗》被视为七言诗发展过程中的重要作品。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "每句七字、四章往复，句法已近七言，被视为七言诗的先声。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "zhangheng-02",
+      "title": "归田赋（节选）",
+      "author": "张衡",
+      "year": 139,
+      "yearLabel": "永和四年",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "游都邑以永久，无明略以佐时；",
+        "徒临川以羡鱼，俟河清乎未期。",
+        "感蔡子之慷慨，从唐生以决疑。",
+        "谅天道之微昧，追渔父以同嬉。",
+        "超埃尘以遐逝，与世事乎长辞。"
+      ],
+      "background": "张衡晚年厌倦仕途，作《归田赋》寄归隐之思。全篇写田园之乐、弋钓之适，是汉赋由铺陈宫苑转向抒写个人情怀的转折之作，被视为抒情小赋的开端。此段为开篇。",
+      "appreciation": "起手便自省“无明略以佐时”，不作高调；“临川羡鱼”用《淮南子》语，见有志难施；“俟河清乎未期”则是对时局的判语。末以“追渔父”“超埃尘”作结，归隐不是逃世，而是在世道不可为时保全自身的选择，语气平静而决绝。",
+      "glossary": [
+        { "word": "都邑", "reading": "dū yì", "meaning": "京城" },
+        { "word": "临川羡鱼", "reading": "lín chuān xiàn yú", "meaning": "临水羡鱼，喻空有愿望而无凭借" },
+        { "word": "河清", "reading": "hé qīng", "meaning": "黄河水清，喻政治清明之时" },
+        { "word": "蔡子", "reading": "cài zǐ", "meaning": "蔡泽，战国时说客" },
+        { "word": "渔父", "reading": "yú fù", "meaning": "《楚辞·渔父》中劝屈原随世推移的隐者" }
+      ],
+      "place": { "placeName": "西鄂（南阳）", "lat": 33.2, "lon": 112.55, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "zhangheng-01" },
+      "questions": [
+        {
+          "questionId": "q-zhangheng-02-1",
+          "type": "single",
+          "stem": "《归田赋》在赋体发展史上的意义是？",
+          "options": [
+            { "key": "A", "text": "首创铺陈宫苑的大赋体制" },
+            { "key": "B", "text": "开抒情小赋之先，由铺陈转向写个人情怀" },
+            { "key": "C", "text": "确立了骈赋的对仗格律" },
+            { "key": "D", "text": "以对话体写祭祀之礼" }
+          ],
+          "answer": "B",
+          "analysis": "全篇写归隐田园之乐，篇幅短小而情志为主，与汉大赋的铺张扬厉迥异，故为抒情小赋之先。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhangheng-02-2",
+          "type": "judge",
+          "stem": "“俟河清乎未期”是说太平盛世不知何时到来。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "河清喻政治清明，句谓等待清明之世而无期，正承上文有志难施之意。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

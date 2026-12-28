@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "poetId": "xielingyun",
+    "name": "谢灵运",
+    "reading": "xiè líng yùn",
+    "dynasty": "南朝·宋",
+    "era": "weijin",
+    "mapPeriod": "weijin",
+    "birthYear": 385,
+    "deathYear": 433,
+    "intro": "小名客儿，袭封康乐公，世称谢康乐。南朝宋山水诗的开创者，遍历名山，以精细笔法写景，\"池塘生春草\"为千古名句。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《文选》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "xielingyun-01",
+      "title": "登池上楼",
+      "author": "谢灵运",
+      "year": 423,
+      "yearLabel": "景平元年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "潜虬媚幽姿，飞鸿响远音。",
+        "薄霄愧云浮，栖川怍渊沉。",
+        "进德智所拙，退耕力不任。",
+        "徇禄反穷海，卧疴对空林。",
+        "衾枕昧节候，褰开暂窥临。",
+        "倾耳聆波澜，举目眺岖嵚。",
+        "初景革绪风，新阳改故阴。",
+        "池塘生春草，园柳变鸣禽。",
+        "祁祁伤豳歌，萋萋感楚吟。",
+        "索居易永久，离群难处心。",
+        "持操岂独古，无闷征在今。"
+      ],
+      "background": "永初三年（422年），谢灵运自恃门第才望而不得权要，出为永嘉太守，郁郁不得志，遂肆意游遨。次年春卧病初起，登池上楼而作此诗，是山水诗由玄言转向写景的代表作。",
+      "appreciation": "前半写进退两难：“潜虬”喻退隐，“飞鸿”喻仕进，一“愧”一“怍”，把不甘与无力说尽；“徇禄反穷海，卧疴对空林”则落到被贬永嘉的实处。中段写登楼所见，\"池塘生春草，园柳变鸣禽\"十字不着雕琢而春意盎然，钟嵘称其“如初发芙蓉，自然可爱”。后半以《豳风》《楚辞》之典写离群之思，终归于“无闷”，是玄言的尾巴，也是时代的印记。",
+      "glossary": [
+        { "word": "潜虬", "reading": "qián qiú", "meaning": "深潜水中的无角龙，喻退隐" },
+        { "word": "薄霄", "reading": "bó xiāo", "meaning": "迫近云霄，喻仕进" },
+        { "word": "徇禄", "reading": "xùn lù", "meaning": "为求俸禄而做官" },
+        { "word": "褰开", "reading": "qiān kāi", "meaning": "掀开帷帘" },
+        { "word": "岖嵚", "reading": "qū qīn", "meaning": "山势高峻的样子" }
+      ],
+      "place": { "placeName": "永嘉（温州）", "lat": 28.0, "lon": 120.7, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-xielingyun-01-1",
+          "type": "single",
+          "stem": "\"池塘生春草，园柳变鸣禽\"一向被誉为名句，其佳处在于？",
+          "options": [
+            { "key": "A", "text": "用典精深，含义曲折" },
+            { "key": "B", "text": "不假雕琢而写出春意初动的生机" },
+            { "key": "C", "text": "对仗工整，字字有来历" },
+            { "key": "D", "text": "以夸张手法渲染春景" }
+          ],
+          "answer": "B",
+          "analysis": "池草自生、柳间鸟声已换，皆是耳目所及的自然变化，语淡而境新，故为山水诗名句。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-xielingyun-01-2",
+          "type": "judge",
+          "stem": "此诗作于谢灵运被排挤出为永嘉太守、卧病登楼之时。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "诗中\"徇禄反穷海，卧疴对空林\"正指贬守永嘉、卧病空斋之事。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "xielingyun-02",
+      "title": "石壁精舍还湖中作",
+      "author": "谢灵运",
+      "year": 425,
+      "yearLabel": "元嘉二年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "昏旦变气候，山水含清晖。",
+        "清晖能娱人，游子憺忘归。",
+        "出谷日尚早，入舟阳已微。",
+        "林壑敛暝色，云霞收夕霏。",
+        "芰荷迭映蔚，蒲稗相因依。",
+        "披拂趋南径，愉悦偃东扉。",
+        "虑澹物自轻，意惬理无违。",
+        "寄言摄生客，试用此道推。"
+      ],
+      "background": "谢灵运辞官归隐始宁，筑石壁精舍，常泛湖往来。此诗写自石壁精舍归湖的一条水路：从清晨出谷到日落入舟，一路山水清晖，末以“虑澹物轻”作结，是山水与玄理相融的典型。",
+      "appreciation": "开篇以“昏旦变气候”总领一日，“清晖”二字统摄全篇光色。\"林壑敛暝色，云霞收夕霏\"两个“敛”“收”字，把暮色渐合的过程写得极静；\"芰荷迭映蔚，蒲稗相因依\"则由远及近，写水草交映之态。末四句由景入理，谓心淡则物轻，虽带玄言气息，却是其山水诗惯常的收束方式。",
+      "glossary": [
+        { "word": "昏旦", "reading": "hūn dàn", "meaning": "黄昏与清晨，泛指一日" },
+        { "word": "憺", "reading": "dàn", "meaning": "安然、恬适" },
+        { "word": "夕霏", "reading": "xī fēi", "meaning": "傍晚的水气云霞" },
+        { "word": "芰荷", "reading": "jì hé", "meaning": "菱与荷" },
+        { "word": "摄生", "reading": "shè shēng", "meaning": "养生" }
+      ],
+      "place": { "placeName": "始宁（上虞）", "lat": 29.56, "lon": 120.86, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "xielingyun-01" },
+      "questions": [
+        {
+          "questionId": "q-xielingyun-02-1",
+          "type": "single",
+          "stem": "\"林壑敛暝色，云霞收夕霏\"中\"敛\"\"收\"二字的妙处是？",
+          "options": [
+            { "key": "A", "text": "写山林被砍伐、云霞消散" },
+            { "key": "B", "text": "把暮色渐合的静态过程写得可见可感" },
+            { "key": "C", "text": "表现游人急于归家" },
+            { "key": "D", "text": "渲染风雨将至" }
+          ],
+          "answer": "B",
+          "analysis": "暮色如被收拢入林壑、云霞如被收拾归去，动词使无形之景有了动作与层次。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-xielingyun-02-2",
+          "type": "judge",
+          "stem": "此诗以山水描写为主，末四句转入玄理，是谢灵运山水诗的常见结构。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "由景入理、以\"虑澹物轻\"收束，正是其山水诗“叙事—写景—说理”三段式的典型。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

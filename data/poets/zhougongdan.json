@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "poetId": "zhougongdan",
+    "name": "周公旦",
+    "reading": "zhōu gōng dàn",
+    "dynasty": "西周",
+    "era": "shangzhou",
+    "mapPeriod": "shangzhou",
+    "birthYear": -1080,
+    "deathYear": -1030,
+    "intro": "周文王第四子、武王之弟，名旦，封于周。摄政辅成王，制礼作乐；旧传《周颂》《小雅》中若干篇章出于其手，为礼乐诗之宗。",
+    "packVersion": "1.0.0",
+    "sourceNote": "原文据《诗经》毛传通行本（公版）；作者归属从旧说，学术界尚存异说，已在讲解中注明；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "shangzhou": { "name": "商周", "yearStart": -1600, "yearEnd": -771, "mapPeriod": "shangzhou" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zhougongdan-01",
+      "title": "诗经·周颂·清庙",
+      "author": "周公旦",
+      "year": -1040,
+      "yearLabel": "约成王初年",
+      "era": "shangzhou",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "於穆清庙，肃雍显相。",
+        "济济多士，秉文之德。",
+        "对越在天，骏奔走在庙。",
+        "不显不承，无射于人斯。"
+      ],
+      "background": "武王克商后不久去世，成王年幼，周公摄政，营洛邑、制礼乐。《清庙》为《周颂》首篇，是祭祀文王的乐歌，旧传为周公所作。",
+      "appreciation": "全诗只八句，不写祭品仪节，专写气象：先以“於穆”“肃雍”写庙之深远与助祭者之敬，再以“济济多士”写与祭群臣皆秉文王之德，末以“无射于人斯”收，谓人无厌弃之心。庄敬简质，是《颂》体诗的典范。",
+      "glossary": [
+        { "word": "於", "reading": "wū", "meaning": "叹词，表赞叹" },
+        { "word": "穆", "reading": "mù", "meaning": "深远、肃穆" },
+        { "word": "肃雍", "reading": "sù yōng", "meaning": "庄敬而和悦" },
+        { "word": "对越", "reading": "duì yuè", "meaning": "对扬、报答，此指颂扬先王德业" }
+      ],
+      "place": { "placeName": "镐京（西安）", "lat": 34.24, "lon": 108.75, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-zhougongdan-01-1",
+          "type": "single",
+          "stem": "《清庙》属于《诗经》的哪一部分？",
+          "options": [
+            { "key": "A", "text": "风" },
+            { "key": "B", "text": "雅" },
+            { "key": "C", "text": "颂" },
+            { "key": "D", "text": "楚辞" }
+          ],
+          "answer": "C",
+          "analysis": "《清庙》为《周颂》第一篇，属宗庙祭祀乐歌，故列于“颂”。",
+          "source": "改编",
+          "sourceNote": "改编自公开语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhougongdan-01-2",
+          "type": "judge",
+          "stem": "《清庙》是祭祀周文王的乐歌。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "诗中“秉文之德”“对越在天”，所颂者为文王，故为祭文王之作。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "zhougongdan-02",
+      "title": "诗经·小雅·常棣（节选）",
+      "author": "周公旦",
+      "year": -1035,
+      "yearLabel": "约成王年间",
+      "era": "shangzhou",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "常棣之华，鄂不韡韡。",
+        "凡今之人，莫如兄弟。",
+        "死丧之威，兄弟孔怀。",
+        "原隰裒矣，兄弟求矣。"
+      ],
+      "background": "旧传周公作《常棣》。武王死后，管叔、蔡叔流言作乱，周公东征平定，事后作此诗以敦宗族、明兄弟之义。作者归属旧说如此，今人或以为周室贵族所作。",
+      "appreciation": "以常棣（棠棣）花开、萼柎相承起兴，喻兄弟同根相扶；“凡今之人，莫如兄弟”一句直道其旨；后二句写死丧之变、原野之难，唯兄弟相求，把伦理之情落到生死实处。后世以“常棣”代指兄弟，即自此出。",
+      "glossary": [
+        { "word": "常棣", "reading": "cháng dì", "meaning": "棠棣，木名，花开相承，喻兄弟" },
+        { "word": "鄂不", "reading": "è fū", "meaning": "萼与柎，花萼与花托，喻兄弟相依" },
+        { "word": "韡韡", "reading": "wěi wěi", "meaning": "光明盛美的样子" },
+        { "word": "原隰", "reading": "yuán xí", "meaning": "高平之地与低湿之地，泛指原野" }
+      ],
+      "place": { "placeName": "洛邑（洛阳）", "lat": 34.62, "lon": 112.45, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "zhougongdan-01" },
+      "questions": [
+        {
+          "questionId": "q-zhougongdan-02-1",
+          "type": "single",
+          "stem": "“凡今之人，莫如兄弟”一句的意思是？",
+          "options": [
+            { "key": "A", "text": "如今的人都不如兄弟能干" },
+            { "key": "B", "text": "世上众人，没有比兄弟更亲的" },
+            { "key": "C", "text": "兄弟不如朋友可靠" },
+            { "key": "D", "text": "今人已不重兄弟之情" }
+          ],
+          "answer": "B",
+          "analysis": "“莫如”即“没有比得上”，全句谓人间亲情无过兄弟，是《常棣》一篇的主旨句。",
+          "source": "改编",
+          "sourceNote": "改编自公开语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhougongdan-02-2",
+          "type": "judge",
+          "stem": "后世以“常棣”代指兄弟，即出自此诗。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "《常棣》以棠棣花萼相承喻兄弟，后世诗文遂以“常棣”为兄弟的代称。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

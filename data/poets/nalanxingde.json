@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "poetId": "nalanxingde",
+    "name": "纳兰性德",
+    "reading": "nà lán xìng dé",
+    "dynasty": "清",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1655,
+    "deathYear": 1685,
+    "intro": "字容若，号楞伽山人，满洲正黄旗人，大学士明珠长子。词风清丽哀婉，《长相思》《浣溪沙》真挚动人，王国维称“北宋以来，一人而已”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "原文据《饮水词》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "nalanxingde-01",
+      "title": "浣溪沙·谁念西风独自凉",
+      "author": "纳兰性德",
+      "year": 1677,
+      "yearLabel": "康熙十六年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "谁念西风独自凉，萧萧黄叶闭疏窗，沉思往事立残阳。",
+        "被酒莫惊春睡重，赌书消得泼茶香，当时只道是寻常。"
+      ],
+      "background": "康熙十六年（1677年），纳兰性德的妻子卢氏病逝。此后他写下大量悼亡词，此为其中最为人称道的一首，追忆夫妻闺中读书斗茶的日常。",
+      "appreciation": "上片写眼前：西风、黄叶、疏窗、残阳，独自凝立，一片萧索；下片全为回忆：“被酒莫惊”写她体贴，“赌书泼茶”用李清照与赵明诚的典故写闺中雅趣。末句“当时只道是寻常”陡然收束，把无尽追悔压在一句平常话里，最见沉痛。",
+      "glossary": [
+        { "word": "疏窗", "reading": "shū chuāng", "meaning": "有雕花格子的窗" },
+        { "word": "被酒", "reading": "bèi jiǔ", "meaning": "醉酒、带着酒意" },
+        { "word": "赌书泼茶", "reading": "dǔ shū pō chá", "meaning": "用李清照与赵明诚赌记书事、泼茶为乐的典故，喻夫妻雅趣" }
+      ],
+      "place": { "placeName": "京师（北京）", "lat": 39.9, "lon": 116.4, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-nalanxingde-01-1",
+          "type": "single",
+          "stem": "“当时只道是寻常”一句的妙处在于？",
+          "options": [
+            { "key": "A", "text": "以平淡语写追悔，愈显沉痛" },
+            { "key": "B", "text": "说明往事琐碎无味" },
+            { "key": "C", "text": "感叹时光过得太快" },
+            { "key": "D", "text": "描写夫妻争吵" }
+          ],
+          "answer": "A",
+          "analysis": "当年以为寻常的日常，如今已成不可复得，语愈平淡，悔愈深重，是这首词最动人的一笔。",
+          "source": "改编",
+          "sourceNote": "改编自公开初中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-nalanxingde-01-2",
+          "type": "judge",
+          "stem": "这是一首悼亡词，所悼者为纳兰性德的妻子卢氏。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "卢氏于康熙十六年病逝，词中“赌书泼茶”正是追忆夫妻旧事，故为悼亡之作。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "nalanxingde-02",
+      "title": "木兰花·拟古决绝词柬友",
+      "author": "纳兰性德",
+      "year": 1680,
+      "yearLabel": "约康熙十九年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "人生若只如初见，何事秋风悲画扇。",
+        "等闲变却故人心，却道故人心易变。",
+        "骊山语罢清宵半，泪雨霖铃终不怨。",
+        "何如薄幸锦衣郎，比翼连枝当日愿。"
+      ],
+      "background": "此词题作“拟古决绝词柬友”，拟古乐府《决绝词》之体以赠友人，借男女情变写人情翻覆。纳兰交游中多有始亲终疏者，故托闺怨以寄慨。",
+      "appreciation": "首句“人生若只如初见”以假设起，一句道尽天下憾事；次句用班婕妤秋扇见捐之典，写被弃之悲；下片转用唐明皇与杨贵妃骊山、雨霖铃事，谓纵有决绝亦不怨。全篇以情语作议论，清丽而沉痛，故传诵极广。",
+      "glossary": [
+        { "word": "画扇", "reading": "huà shàn", "meaning": "用班婕妤《怨歌行》秋扇见捐之典，喻女子色衰被弃" },
+        { "word": "等闲", "reading": "děng xián", "meaning": "轻易、随随便便" },
+        { "word": "骊山", "reading": "lí shān", "meaning": "唐华清宫所在，明皇与贵妃盟誓之地" },
+        { "word": "薄幸", "reading": "bó xìng", "meaning": "薄情" }
+      ],
+      "place": { "placeName": "京师（北京）", "lat": 39.9, "lon": 116.4, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "nalanxingde-01" },
+      "questions": [
+        {
+          "questionId": "q-nalanxingde-02-1",
+          "type": "single",
+          "stem": "“何事秋风悲画扇”所用的典故出自？",
+          "options": [
+            { "key": "A", "text": "班婕妤《怨歌行》秋扇见捐" },
+            { "key": "B", "text": "卓文君《白头吟》" },
+            { "key": "C", "text": "王昭君出塞" },
+            { "key": "D", "text": "杨贵妃马嵬之死" }
+          ],
+          "answer": "A",
+          "analysis": "班婕妤失宠后作《怨歌行》，以合欢扇至秋见弃自喻，后世遂以“秋扇”喻女子被弃。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-nalanxingde-02-2",
+          "type": "judge",
+          "stem": "此词虽写男女情变，实为赠友之作，寓人情翻覆之慨。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "词题明言“拟古决绝词柬友”，借闺怨口吻写友道不终，是纳兰惯用的寄托之法。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "nalanxingde-03",
+      "title": "长相思·山一程",
+      "author": "纳兰性德",
+      "year": 1682,
+      "yearLabel": "康熙二十一年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "山一程，水一程，身向榆关那畔行，夜深千帐灯。",
+        "风一更，雪一更，聒碎乡心梦不成，故园无此声。"
+      ],
+      "background": "康熙二十一年（1682年），纳兰性德以一等侍卫扈从康熙帝东巡，出山海关祭告祖先。塞外风雪之夜，军帐连营，他思念京师故园，作此词。",
+      "appreciation": "上片“山一程，水一程”写行役之远，“夜深千帐灯”一句以万点灯火写塞外军容，极壮阔；下片“风一更，雪一更”写风雪之夜，“聒碎乡心”转出柔肠。壮景与柔情相激，正是纳兰词的独到处。",
+      "glossary": [
+        { "word": "榆关", "reading": "yú guān", "meaning": "即山海关" },
+        { "word": "那畔", "reading": "nà pàn", "meaning": "那边，指关外" },
+        { "word": "聒", "reading": "guō", "meaning": "声音嘈杂扰人" }
+      ],
+      "place": { "placeName": "山海关（榆关）", "lat": 40.01, "lon": 119.75, "approx": false },
+      "trajectory": { "order": 3, "prevActId": "nalanxingde-02" },
+      "questions": [
+        {
+          "questionId": "q-nalanxingde-03-1",
+          "type": "single",
+          "stem": "“夜深千帐灯”一句写出了什么？",
+          "options": [
+            { "key": "A", "text": "塞外军帐连绵、灯火万点的壮阔景象" },
+            { "key": "B", "text": "故园元宵的热闹" },
+            { "key": "C", "text": "边关市镇的繁华" },
+            { "key": "D", "text": "旅途客栈的冷清" }
+          ],
+          "answer": "A",
+          "analysis": "千帐连营、夜深灯明，是扈从出巡的壮观场面；以壮景反衬下片乡思之柔，对比愈显。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-nalanxingde-03-2",
+          "type": "judge",
+          "stem": "“聒碎乡心梦不成，故园无此声”写塞外风雪扰人，故园没有这般声响。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "风雪之声聒耳，搅碎思乡之梦；而故园温软无此声，一比较而乡思愈浓。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

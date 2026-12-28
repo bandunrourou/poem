@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "poetId": "caopi",
+    "name": "曹丕",
+    "reading": "cáo pī",
+    "dynasty": "三国·魏",
+    "era": "weijin",
+    "mapPeriod": "weijin",
+    "birthYear": 187,
+    "deathYear": 226,
+    "intro": "字子桓，曹操次子，即魏文帝。建安文学领袖之一，诗风清婉，长于言情，其《燕歌行》是现存最早的完整七言诗，另有《典论·论文》开文学批评之体。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《文选》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "caopi-01",
+      "title": "燕歌行（其一）",
+      "author": "曹丕",
+      "year": 215,
+      "yearLabel": "约建安二十年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "秋风萧瑟天气凉，草木摇落露为霜。",
+        "群燕辞归鹄南翔，念君客游思断肠。",
+        "慊慊思归恋故乡，君何淹留寄他方？",
+        "贱妾茕茕守空房，忧来思君不敢忘，",
+        "不觉泪下沾衣裳。",
+        "援琴鸣弦发清商，短歌微吟不能长。",
+        "明月皎皎照我床，星汉西流夜未央。",
+        "牵牛织女遥相望，尔独何辜限河梁。"
+      ],
+      "background": "《燕歌行》为乐府旧题，写妇人秋夜思念远行的丈夫。曹丕此篇作于邺城，是现存最早的完整七言诗，句句押韵、音节婉转，开七言一体之先。",
+      "appreciation": "起手以秋风、霜露、燕归三层物候层层逼近，不言思而思已满纸。“慊慊”“茕茕”叠字写孤，“援琴鸣弦”欲遣而“不能长”，愈弹愈悲。末以牛女作结，把人间之别推给天上之限，怨而不怒，余味最厚。王夫之称其“倾情倾度，倾色倾声”。",
+      "glossary": [
+        { "word": "摇落", "reading": "yáo luò", "meaning": "草木凋零" },
+        { "word": "慊慊", "reading": "qiàn qiàn", "meaning": "心中不满足、怅然的样子" },
+        { "word": "茕茕", "reading": "qióng qióng", "meaning": "孤独无依的样子" },
+        { "word": "清商", "reading": "qīng shāng", "meaning": "清商曲调，声情凄清" },
+        { "word": "河梁", "reading": "hé liáng", "meaning": "河上的桥，此指银河之隔" }
+      ],
+      "place": { "placeName": "邺城（临漳）", "lat": 36.33, "lon": 114.36, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-caopi-01-1",
+          "type": "single",
+          "stem": "《燕歌行（其一）》在诗歌史上的地位是？",
+          "options": [
+            { "key": "A", "text": "现存最早的完整七言诗" },
+            { "key": "B", "text": "第一首五言叙事诗" },
+            { "key": "C", "text": "最早的山水诗" },
+            { "key": "D", "text": "最早的咏物赋" }
+          ],
+          "answer": "A",
+          "analysis": "全篇句句七言、句句押韵、结构完整，是现存最早的完整七言诗，故文学史地位特殊。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-caopi-01-2",
+          "type": "judge",
+          "stem": "诗末以牵牛织女“限河梁”作结，是以天上之别喻人间之思。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "牛女隔河相望而不得会，正与思妇远别同构，故以问语收束，情更深长。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "caopi-02",
+      "title": "杂诗二首（其一）",
+      "author": "曹丕",
+      "year": 218,
+      "yearLabel": "约建安二十三年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "西北有浮云，亭亭如车盖。",
+        "惜哉时不遇，适与飘风会。",
+        "吹我东南行，行行至吴会。",
+        "吴会非我乡，安得久留滞？",
+        "弃置勿复陈，客子常畏人。"
+      ],
+      "background": "《杂诗二首》写游子漂泊之感。此篇以浮云自比：本欲静处，却被飘风吹至东南吴会，异乡不可久留，又不敢向人诉说，是建安士人流徙心态的缩影。",
+      "appreciation": "通篇咏云而实写人，“亭亭如车盖”见其初志之高，“适与飘风会”则是身不由己；“行行至吴会”一句叠字带出行程之远。“安得久留滞”是自问，“客子常畏人”是自答，五字写尽羁旅者的谨小与辛酸，收得极冷。",
+      "glossary": [
+        { "word": "亭亭", "reading": "tíng tíng", "meaning": "高远耸立的样子" },
+        { "word": "飘风", "reading": "piāo fēng", "meaning": "旋风、暴风" },
+        { "word": "吴会", "reading": "wú kuài", "meaning": "吴郡与会稽郡，泛指东南之地" },
+        { "word": "弃置勿复陈", "reading": "qì zhì wù fù chén", "meaning": "丢开不再说了，乐府常用的收束套语" }
+      ],
+      "place": { "placeName": "邺城（临漳）", "lat": 36.33, "lon": 114.36, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "caopi-01" },
+      "questions": [
+        {
+          "questionId": "q-caopi-02-1",
+          "type": "single",
+          "stem": "“西北有浮云，亭亭如车盖”在全诗中的作用是？",
+          "options": [
+            { "key": "A", "text": "单纯写景，与下文无关" },
+            { "key": "B", "text": "以浮云起兴自比，引出漂泊身世" },
+            { "key": "C", "text": "比喻朋友的富贵" },
+            { "key": "D", "text": "写天气将雨" }
+          ],
+          "answer": "B",
+          "analysis": "下文“吹我东南行”直承浮云而言，可见云即诗人自况，起兴而兼比。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-caopi-02-2",
+          "type": "judge",
+          "stem": "“客子常畏人”写出游子在异乡谨小慎微、不敢诉说的处境。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "畏人即畏祸、畏轻贱，五字写尽羁旅者的孤弱，是全诗最沉痛处。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "poetId": "xinqiji",
+    "name": "辛弃疾",
+    "reading": "xīn qì jí",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1140,
+    "deathYear": 1207,
+    "intro": "字幼安，号稼轩，济南历城人。生于金人占领区，二十二岁率众南归。以豪气入词，志在恢复，《破阵子》《永遇乐》慷慨激越，与苏轼并称“苏辛”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "原文据《稼轩长短句》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "xinqiji-01",
+      "title": "青玉案·元夕",
+      "author": "辛弃疾",
+      "year": 1174,
+      "yearLabel": "淳熙元年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "东风夜放花千树。更吹落、星如雨。",
+        "宝马雕车香满路。",
+        "凤箫声动，玉壶光转，一夜鱼龙舞。",
+        "蛾儿雪柳黄金缕。笑语盈盈暗香去。",
+        "众里寻他千百度。",
+        "蓦然回首，那人却在，灯火阑珊处。"
+      ],
+      "background": "淳熙元年（1174年）元宵，辛弃疾在南宋都城临安观灯。时南渡已四十余年，朝廷苟安，词人壮志难酬，遂于繁华灯市之中写一独立幽人，寄自家襟抱。",
+      "appreciation": "上片极写元夕之盛：花千树、星如雨、宝马雕车、鱼龙夜舞，声光色一时并起；下片写游女笑语暗香而过，皆为衬笔。末三句陡然一转，于“灯火阑珊处”寻得那人，繁华尽处见孤高，故王国维借以喻治学第三境。",
+      "glossary": [
+        { "word": "花千树", "reading": "huā qiān shù", "meaning": "形容元夕灯火如千树花开" },
+        { "word": "玉壶", "reading": "yù hú", "meaning": "指月亮，一说指玉制的灯" },
+        { "word": "蛾儿雪柳", "reading": "é ér xuě liǔ", "meaning": "宋代妇女元宵所戴的头上饰物" },
+        { "word": "阑珊", "reading": "lán shān", "meaning": "零落、将尽" }
+      ],
+      "place": { "placeName": "临安（杭州）", "lat": 30.25, "lon": 120.16, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-xinqiji-01-1",
+          "type": "single",
+          "stem": "“蓦然回首，那人却在，灯火阑珊处”中的“那人”寄托了什么？",
+          "options": [
+            { "key": "A", "text": "对佳人的爱慕" },
+            { "key": "B", "text": "不逐繁华、自甘寂寞的高洁人格" },
+            { "key": "C", "text": "对元宵盛况的赞美" },
+            { "key": "D", "text": "对失去亲人的哀悼" }
+          ],
+          "answer": "B",
+          "analysis": "众人皆在灯火盛处，唯此人独立于阑珊冷落之地，正是词人不肯趋附、自守其志的写照。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-xinqiji-01-2",
+          "type": "judge",
+          "stem": "词的上片极写元宵繁华，是为下片“那人”的孤高作反衬。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "上片愈热闹，则“灯火阑珊处”愈冷清，反衬愈显，正是此词结构之妙。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "xinqiji-02",
+      "title": "西江月·夜行黄沙道中",
+      "author": "辛弃疾",
+      "year": 1181,
+      "yearLabel": "淳熙八年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "明月别枝惊鹊，清风半夜鸣蝉。",
+        "稻花香里说丰年，听取蛙声一片。",
+        "七八个星天外，两三点雨山前。",
+        "旧时茅店社林边，路转溪桥忽见。"
+      ],
+      "background": "淳熙八年（1181年），辛弃疾被劾罢官，退居上饶带湖。夏夜行于黄沙岭道中，见月、闻蝉、嗅稻香，写下这首清丽的小令。",
+      "appreciation": "上片以月、鹊、风、蝉、稻香、蛙声写夏夜之清与丰年之喜，视听嗅并用；下片以“七八个星”“两三点雨”写天象之变，末以“路转溪桥忽见”一转，茅店忽现，惊喜自出，全词轻快如行旅小记。",
+      "glossary": [
+        { "word": "别枝", "reading": "bié zhī", "meaning": "斜出的树枝，一说指月光别枝而照" },
+        { "word": "社林", "reading": "shè lín", "meaning": "土地庙周围的树林" },
+        { "word": "见", "reading": "xiàn", "meaning": "通“现”，显现" }
+      ],
+      "place": { "placeName": "上饶（黄沙岭）", "lat": 28.45, "lon": 117.94, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "xinqiji-01" },
+      "questions": [
+        {
+          "questionId": "q-xinqiji-02-1",
+          "type": "single",
+          "stem": "“稻花香里说丰年，听取蛙声一片”主要写了什么？",
+          "options": [
+            { "key": "A", "text": "夏夜蛙声扰人" },
+            { "key": "B", "text": "稻花飘香、蛙声一片中预兆丰年的喜悦" },
+            { "key": "C", "text": "农人夜耕的辛苦" },
+            { "key": "D", "text": "词人夜不能寐的愁思" }
+          ],
+          "answer": "B",
+          "analysis": "稻花香与蛙声皆是丰年之兆，“说丰年”三字把景语化作人情，喜悦自在其中。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-xinqiji-02-2",
+          "type": "judge",
+          "stem": "“路转溪桥忽见”的“见”同“现”，写茅店忽然出现。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“见”读 xiàn，通“现”；转过溪桥而旧日茅店忽在眼前，正是夜行人的惊喜。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "xinqiji-03",
+      "title": "永遇乐·京口北固亭怀古",
+      "author": "辛弃疾",
+      "year": 1205,
+      "yearLabel": "开禧元年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "千古江山，英雄无觅，孙仲谋处。",
+        "舞榭歌台，风流总被，雨打风吹去。",
+        "斜阳草树，寻常巷陌，人道寄奴曾住。",
+        "想当年，金戈铁马，气吞万里如虎。",
+        "元嘉草草，封狼居胥，赢得仓皇北顾。",
+        "四十三年，望中犹记，烽火扬州路。",
+        "可堪回首，佛狸祠下，一片神鸦社鼓。",
+        "凭谁问：廉颇老矣，尚能饭否？"
+      ],
+      "background": "开禧元年（1205年），六十六岁的辛弃疾任镇江知府，登北固亭北望。时韩侂胄谋北伐而轻率寡谋，词人既盼恢复，又忧草草用兵，遂借京口旧事抒怀。",
+      "appreciation": "全篇连缀孙权、刘裕、刘义隆、拓跋焘、廉颇五事：赞孙权、刘裕之雄，讥元嘉草草之败，痛佛狸祠下神鸦社鼓之民忘故国，末以廉颇自况，问“尚能饭否”。用典密而不堆，豪壮中藏忧愤，为豪放词压卷。",
+      "glossary": [
+        { "word": "寄奴", "reading": "jì nú", "meaning": "南朝宋武帝刘裕的小名" },
+        { "word": "元嘉草草", "reading": "yuán jiā cǎo cǎo", "meaning": "指宋文帝刘义隆元嘉年间草率北伐而败" },
+        { "word": "佛狸祠", "reading": "bì lí cí", "meaning": "北魏太武帝拓跋焘（小名佛狸）所建祠庙" },
+        { "word": "神鸦社鼓", "reading": "shén yā shè gǔ", "meaning": "祠前啄食祭品的乌鸦与社日的鼓声，写百姓已安于异族统治" }
+      ],
+      "place": { "placeName": "京口（镇江）", "lat": 32.19, "lon": 119.42, "approx": false },
+      "trajectory": { "order": 3, "prevActId": "xinqiji-02" },
+      "questions": [
+        {
+          "questionId": "q-xinqiji-03-1",
+          "type": "single",
+          "stem": "“凭谁问：廉颇老矣，尚能饭否？”表达了什么？",
+          "options": [
+            { "key": "A", "text": "对年老体衰的感叹" },
+            { "key": "B", "text": "以廉颇自比，盼被起用、报效国家" },
+            { "key": "C", "text": "对廉颇的批评" },
+            { "key": "D", "text": "对饮食起居的关切" }
+          ],
+          "answer": "B",
+          "analysis": "廉颇老而尚能饭，赵王终不能用；词人借以自况，既见报国之志，也含无人相问的悲慨。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-xinqiji-03-2",
+          "type": "judge",
+          "stem": "词中“元嘉草草”一句，借刘义隆草率北伐失败的史事，暗讽当时轻言用兵者。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "元嘉北伐欲“封狼居胥”而终致“仓皇北顾”，词人正以此告诫韩侂胄不可草草用兵。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

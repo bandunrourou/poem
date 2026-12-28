@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "poetId": "caiyan",
+    "name": "蔡琰",
+    "reading": "cài yǎn",
+    "dynasty": "东汉末",
+    "era": "qinhan",
+    "mapPeriod": "qinhan",
+    "birthYear": 177,
+    "deathYear": 249,
+    "intro": "字文姬，陈留圉人，蔡邕之女。博学有才辩，通音律。汉末为胡骑所掠，入南匈奴十二年，曹操以金璧赎归，作《悲愤诗》《胡笳十八拍》述其遭遇。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《后汉书·列女传》所载《悲愤诗》与通行《胡笳十八拍》本（公版），均为节选；背景与讲解为编者整理。"
+  },
+  "eraMap": {
+    "qinhan": { "name": "秦汉", "yearStart": -221, "yearEnd": 220, "mapPeriod": "qinhan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "caiyan-01",
+      "title": "胡笳十八拍（第一拍）",
+      "author": "蔡琰",
+      "year": 207,
+      "yearLabel": "建安十二年",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "我生之初尚无为，我生之后汉祚衰。",
+        "天不仁兮降乱离，地不仁兮使我逢此时。",
+        "干戈日寻兮道路危，民卒流亡兮共哀悲。",
+        "烟尘蔽野兮胡虏盛，志意乖兮节义亏。",
+        "对殊俗兮非我宜，遭恶辱兮当告谁。",
+        "笳一会兮琴一拍，心愤怨兮无人知。"
+      ],
+      "background": "蔡琰于汉末战乱中被掳入南匈奴，居胡地十二年，生二子。此组歌辞共十八拍，以胡笳声写去国离乡之痛，第一拍追述生逢乱世、被掠入胡的缘起。",
+      "appreciation": "开篇以“我生之初”“我生之后”对举，把个人命运系于汉祚盛衰，一起便有史笔之重。“天不仁兮”“地不仁兮”呼天责地，悲愤无所告诉；“笳一会兮琴一拍”则把乐器之声与心曲合为一事，声即情，情即声。",
+      "glossary": [
+        { "word": "汉祚", "reading": "hàn zuò", "meaning": "汉朝的国运" },
+        { "word": "干戈日寻", "reading": "gān gē rì xún", "meaning": "战事接连不断" },
+        { "word": "殊俗", "reading": "shū sú", "meaning": "异族的风俗" },
+        { "word": "节义亏", "reading": "jié yì kuī", "meaning": "节操有亏，指失身异域" },
+        { "word": "笳", "reading": "jiā", "meaning": "胡笳，北方民族的管乐器" }
+      ],
+      "place": { "placeName": "南匈奴（内蒙古中南部）", "lat": 40.8, "lon": 111.7, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-caiyan-01-1",
+          "type": "single",
+          "stem": "“天不仁兮降乱离，地不仁兮使我逢此时”表达的情感是？",
+          "options": [
+            { "key": "A", "text": "对天地自然的赞美" },
+            { "key": "B", "text": "呼天责地、无处告诉的悲愤" },
+            { "key": "C", "text": "对胡地风光的喜爱" },
+            { "key": "D", "text": "对归汉的期待" }
+          ],
+          "answer": "B",
+          "analysis": "以“不仁”责天地，正是悲愤至极而无处申诉的写法，与“当告谁”呼应。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-caiyan-01-2",
+          "type": "judge",
+          "stem": "“笳一会兮琴一拍”以胡笳与琴的声曲起兴，写心曲无人可知。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "一拍胡笳即一段心曲，乐器与情绪合一，故接以“心愤怨兮无人知”。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "caiyan-02",
+      "title": "悲愤诗（节选）",
+      "author": "蔡琰",
+      "year": 208,
+      "yearLabel": "建安十三年",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "汉季失权柄，董卓乱天常。",
+        "志欲图篡弑，先害诸贤良。",
+        "逼迫迁旧邦，拥主以自强。",
+        "海内兴义师，欲共讨不祥。",
+        "卓众来东下，金甲耀日光。",
+        "平土人脆弱，来兵皆胡羌。",
+        "猎野围城邑，所向悉破亡。",
+        "斩截无孑遗，尸骸相撑拒。",
+        "马边悬男头，马后载妇女。",
+        "长驱西入关，迥路险且阻。"
+      ],
+      "background": "《悲愤诗》为蔡琰归汉后追述所历之作，是中国诗歌史上第一首长篇自传体五言叙事诗。此段写董卓乱政、关东义师起兵、卓众东下劫掠的惨状，正是她被捕的缘由。",
+      "appreciation": "起手四句以史笔定乱源，不回避董卓之恶；“金甲耀日光”与“平土人脆弱”一强一弱对写，见屠戮之易；“马边悬男头，马后载妇女”十字，把战乱中的屠杀与掳掠并置成一个凝固的画面，杜甫“杀人亦有限，列国自有疆”一路写实精神皆可溯此。",
+      "glossary": [
+        { "word": "汉季", "reading": "hàn jì", "meaning": "汉朝末年" },
+        { "word": "天常", "reading": "tiān cháng", "meaning": "纲常伦理" },
+        { "word": "孑遗", "reading": "jié yí", "meaning": "残存者" },
+        { "word": "撑拒", "reading": "chēng jù", "meaning": "尸体交错支撑，形容死伤之多" },
+        { "word": "迥路", "reading": "jiǒng lù", "meaning": "遥远的道路" }
+      ],
+      "place": { "placeName": "陈留圉县（杞县）", "lat": 34.55, "lon": 114.6, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "caiyan-01" },
+      "questions": [
+        {
+          "questionId": "q-caiyan-02-1",
+          "type": "single",
+          "stem": "“马边悬男头，马后载妇女”两句的表达效果是？",
+          "options": [
+            { "key": "A", "text": "夸张渲染，重在辞采" },
+            { "key": "B", "text": "以对举的实景直写屠戮与掳掠，触目惊心" },
+            { "key": "C", "text": "描写军旅行军的整齐" },
+            { "key": "D", "text": "以乐景写哀情" }
+          ],
+          "answer": "B",
+          "analysis": "男头悬马边、妇女载马后，一杀一掳并列成画，不着一字议论而惨状自现。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-caiyan-02-2",
+          "type": "judge",
+          "stem": "《悲愤诗》被视为中国第一首长篇自传体五言叙事诗。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "全篇以自身遭际为线，叙汉末战乱至归汉再嫁，长达百餘句，为自传体五言叙事之始。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

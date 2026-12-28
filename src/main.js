@@ -6,7 +6,8 @@ import { createMapView } from './mapview.js';
 const api = createApi();
 const storage = createStorage();
 const app = document.getElementById('app');
-const POET_ID = 'libai';
+// 当前诗卷：由卷首三名片传入，展卷时切换
+let POET_ID = 'libai';
 
 const state = {
   screen: 'loading',
@@ -72,14 +73,12 @@ function litActNos() {
   return (state.save && state.save.acts ? state.save.acts : []).filter(a => a.cleared).map(a => a.actNo);
 }
 
-function topbar(title) {
-  const badge = state.online
-    ? '<span class="badge badge-online">在线</span>'
-    : '<span class="badge badge-offline">离线模式（评分/同步暂缓）</span>';
+function topbar(title, extraBtn) {
   return '<div class="topbar">'
     + '<button class="brand brand-link" data-act="home" title="返回卷首页">诗云 · 诗人诗境舆图</button>'
     + '<div class="tb-mid">' + esc(title || '') + '</div>'
-    + '<div class="tb-right"><button class="tb-guide" data-act="guide">玩法指南</button>' + badge + '</div></div>';
+    + '<div class="tb-right"><button class="tb-guide" data-act="guide">玩法指南</button>'
+    + (extraBtn || '') + '</div></div>';
 }
 
 function bindCommon() {
@@ -87,6 +86,8 @@ function bindCommon() {
   if (homeBtn) homeBtn.addEventListener('click', renderHomeCover);
   const guideBtn = app.querySelector('[data-act="guide"]');
   if (guideBtn) guideBtn.addEventListener('click', () => showGuide(0));
+  const bookBtn = app.querySelector('[data-act="to-book"]');
+  if (bookBtn) bookBtn.addEventListener('click', renderPoemBook);
   const prevBtn = app.querySelector('[data-act="page-prev"]');
   if (prevBtn) prevBtn.addEventListener('click', () => {
     if (state.screen === 'home-how') renderHomeCover();
@@ -156,7 +157,7 @@ const GUIDE_PAGES = [
     kicker: '引导 3 / 3 · 成绩与离线',
     title: '结算、存档与离线',
     body: '单幕得分 = 背诵正确率 × 权重 + 阅读得分 × 权重，卷末给出要旨与名句。进度自动保存在本机浏览器，重新打开游戏仍可「续卷」。',
-    tips: ['后端服务可达时为在线模式，走服务端判分', '后端未启动也可离线游玩，阅读与键盘背诵均完整可用', '想从头再来，可在诗册页点「重开诗谱」清除本机进度']
+    tips: ['后端服务可达时走进服务端判分，否则自动使用同源的本地校验', '后端未启动也可离线游玩，阅读与键盘背诵均完整可用', '想从头再来，清除浏览器中本站点的存储数据即可']
   }
 ];
 
@@ -384,7 +385,7 @@ function renderPoemBook() {
   const worksInfo = anthologyMap();
   let cards = '';
   for (const p of list) {
-    const avail = p.status === 'available' && p.poetId === POET_ID;
+    const avail = p.status === 'available' && !!p.poetId;
     const w = worksInfo[p.name] || { works: [] };
     const tb = w.works.filter(x => x.textbook).length;
     const meta = w.works.length
@@ -397,16 +398,9 @@ function renderPoemBook() {
       + '<div class="pc-intro">' + esc(p.intro) + '</div>'
       + '<div class="pc-meta">' + meta + '</div>'
       + '<div class="pc-actions">'
-      + (avail ? '<button class="btn btn-primary" data-act="start">展卷</button>' : '<button class="btn" disabled>敬请期待</button>')
+      + (avail ? '<button class="btn btn-primary" data-act="start" data-poetid="' + esc(p.poetId) + '">展卷</button>' : '<button class="btn" disabled>敬请期待</button>')
       + (w.works.length ? '<button class="btn btn-ghost" data-act="works" data-poet="' + esc(p.name) + '">名作一览</button>' : '')
       + '</div></div>';
-  }
-  let resume = '';
-  if (state.save && state.save.acts && state.save.acts.some(a => a.cleared || a.reciteBest)) {
-    const lastAct = state.save.currentActNo || 1;
-    resume = '<div class="resume"><span>已有进度：上次到第 ' + lastAct + ' 幕</span>'
-      + '<button class="btn" data-act="resume">续卷</button>'
-      + '<button class="btn btn-ghost" data-act="reset">重开诗谱</button></div>';
   }
   app.innerHTML = topbar('卷首三 · 择诗人')
     + '<div class="screen poem-book">'
@@ -414,27 +408,58 @@ function renderPoemBook() {
     + '<div class="era-bar" role="tablist" aria-label="选择时代">' + eraTabs + '</div>'
     + eraNote
     + '<div class="cards">' + cards + '</div>'
-    + resume
     + pageNav('卷首三', 3, 3)
     + '</div>';
   bindCommon();
   app.querySelectorAll('[data-act]').forEach(btn => {
     btn.addEventListener('click', () => {
       const act = btn.getAttribute('data-act');
-      if (act === 'start') startPoet(0);
+      if (act === 'start') startPoet(0, btn.getAttribute('data-poetid'));
       else if (act === 'era') { state.eraId = btn.getAttribute('data-era'); renderPoemBook(); }
       else if (act === 'works') showWorks(btn.getAttribute('data-poet'));
-      else if (act === 'resume') startPoet((state.save.currentActNo || 1) - 1);
-      else if (act === 'reset') { storage.remove(POET_ID); state.save = null; renderPoemBook(); }
     });
   });
 }
 
+// ---------- 切换诗卷：换诗人名片时清空上一卷的幕与进度 ----------
+function poetMetaById(id) {
+  const eras = (state.eraCatalog && state.eraCatalog.eras) || [];
+  for (const e of eras) {
+    for (const p of (e.poets || [])) {
+      if (p.poetId === id) return p;
+    }
+  }
+  return (state.poets || []).find(p => p.poetId === id) || null;
+}
+
+function switchPoet(id) {
+  POET_ID = id;
+  const meta = poetMetaById(id);
+  state.poet = meta
+    ? { poetId: id, name: meta.name, dynasty: meta.dynasty || meta.years, actCount: meta.actCount }
+    : { poetId: id, name: id, actCount: 3 };
+  state.acts = [];
+  state.actIndex = 0;
+  state.detail = null;
+  state.questions = [];
+  state.unlocked = false;
+  state.recite = null;
+  state.reciteBest = 0;
+  state.quizAnswers = {};
+  state.quizResults = null;
+  state.actScore = null;
+  state.actScores = {};
+  state.actTab = 'background';
+  state.save = storage.get(id);
+}
+
 // ---------- 进入某幕 ----------
-async function startPoet(idx) {
+async function startPoet(idx, poetIdParam) {
+  const id = poetIdParam || POET_ID;
   try {
-    if (!state.acts.length) {
-      const r = await api.getActs(POET_ID);
+    if (id !== POET_ID || !state.acts.length) {
+      switchPoet(id);
+      const r = await api.getActs(id);
       state.acts = r.acts;
     }
     state.actIndex = Math.max(0, Math.min(idx, state.acts.length - 1));
@@ -463,7 +488,7 @@ function renderAct() {
   const poem = (d.poemText || []).map(l => '<div class="poem-line">' + esc(l) + '</div>').join('');
   const glos = (d.glossary || []).map(g => '<li><b>' + esc(g.word) + '</b>（' + esc(g.reading) + '）：' + esc(g.meaning) + '</li>').join('');
   const progress = state.acts.map((a, i) => '<span class="dot' + (i === idx ? ' active' : '') + (i < idx ? ' done' : '') + '">' + a.actNo + '</span>').join('');
-  app.innerHTML = topbar('第 ' + d.actNo + ' 幕 · ' + d.title)
+  app.innerHTML = topbar('第 ' + d.actNo + ' 幕 · ' + d.title, '<button class="tb-guide" data-act="to-book">返回卷首</button>')
     + '<div class="screen act">'
     + '<div class="progress">' + progress + '</div>'
     + '<div class="act-layout">'
@@ -472,9 +497,8 @@ function renderAct() {
     + '<span><i class="lg-dot lit"></i>已点亮城市</span>'
     + '<span><i class="lg-dot cur"></i>本幕待挑战</span>'
     + '<span><i class="lg-dot city"></i>隋唐城邑</span>'
-    + '<span class="lg-count">已点亮 ' + litActNos().length + ' / ' + state.acts.length + ' 城</span>'
     + '</div>'
-    + '<div class="map-caption">' + esc(d.era) + ' · ' + esc(d.yearLabel || ('' + d.year)) + ' · 创作地：' + esc(d.place.placeName) + '（拖拽平移 / 滚轮缩放）</div></div>'
+    + '</div>'
     + '<div class="text-panel">'
     + '<div class="act-title">' + esc(d.title) + ' <span class="by">' + esc(d.author) + '</span></div>'
     + '<div class="poem">' + poem + '</div>'
@@ -754,7 +778,7 @@ async function boot() {
   state.save = storage.get(POET_ID);
   const r = await api.getPoets();
   state.poets = r.poets;
-  state.poet = state.poets[0];
+  state.poet = state.poets.find(p => p.poetId === POET_ID) || state.poets[0];
   try { const a = await api.getActs(POET_ID); state.acts = a.acts; }
   catch (e) { state.acts = []; }
   try { state.eraCatalog = await fetch('./data/eras.json').then(r => r.json()); }

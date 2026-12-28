@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "poetId": "caozhi",
+    "name": "曹植",
+    "reading": "cáo zhí",
+    "dynasty": "三国·魏",
+    "era": "weijin",
+    "mapPeriod": "weijin",
+    "birthYear": 192,
+    "deathYear": 232,
+    "intro": "字子建，曹操第三子，封陈王，谥思，世称陈思王。诗骨气奇高、词采华茂，《白马篇》《洛神赋》为代表，被誉为“建安之杰”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《文选》通行本（公版）；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
+  },
+  "eraMap": {
+    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "caozhi-01",
+      "title": "白马篇",
+      "author": "曹植",
+      "year": 211,
+      "yearLabel": "建安中",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "白马饰金羁，连翩西北驰。",
+        "借问谁家子，幽并游侠儿。",
+        "少小去乡邑，扬声沙漠垂。",
+        "宿昔秉良弓，楛矢何参差。",
+        "控弦破左的，右发摧月支。",
+        "仰手接飞猱，俯身散马蹄。",
+        "狡捷过猴猿，勇剽若豹螭。",
+        "边城多警急，虏骑数迁移。",
+        "羽檄从北来，厉马登高堤。",
+        "长驱蹈匈奴，左顾凌鲜卑。",
+        "弃身锋刃端，性命安可怀？",
+        "父母且不顾，何言子与妻！",
+        "名编壮士籍，不得中顾私。",
+        "捐躯赴国难，视死忽如归！"
+      ],
+      "background": "曹植少有壮志，随父曹操居于邺城。时北方边警频传，他借乐府旧题写一位幽并游侠，寄托自己建功立业、捐躯报国之志。",
+      "appreciation": "前半以“仰手接飞猱，俯身散马蹄”等动作铺写游侠之勇，后半转写其志：“弃身锋刃端，性命安可怀”，末句“捐躯赴国难，视死忽如归”掷地有声，是建安“慷慨任气”的代表。",
+      "glossary": [
+        { "word": "羁", "reading": "jī", "meaning": "马笼头" },
+        { "word": "幽并", "reading": "yōu bīng", "meaning": "幽州、并州，今河北、山西北部" },
+        { "word": "楛矢", "reading": "kǔ shǐ", "meaning": "楛木做的箭" },
+        { "word": "羽檄", "reading": "yǔ xí", "meaning": "插羽毛的紧急军书" }
+      ],
+      "place": { "placeName": "邺城（临漳）", "lat": 36.33, "lon": 114.35, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-caozhi-01-1",
+          "type": "single",
+          "stem": "《白马篇》塑造的游侠形象最突出的品格是？",
+          "options": [
+            { "key": "A", "text": "放浪形骸、任情适性" },
+            { "key": "B", "text": "忠勇报国、视死如归" },
+            { "key": "C", "text": "隐居避世、自甘淡泊" },
+            { "key": "D", "text": "思乡念远、缠绵悱恻" }
+          ],
+          "answer": "B",
+          "analysis": "全篇写游侠武艺超群而“捐躯赴国难，视死忽如归”，其品格核心是忠勇报国。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-caozhi-01-2",
+          "type": "judge",
+          "stem": "《白马篇》是曹植前期抒写壮志的代表作。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "曹植前期诗多慷慨任气、抒写抱负，《白马篇》即为代表；后期则多写受压抑的愤激。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "caozhi-02",
+      "title": "洛神赋（节选）",
+      "author": "曹植",
+      "year": 222,
+      "yearLabel": "黄初三年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "其形也，翩若惊鸿，婉若游龙。",
+        "荣曜秋菊，华茂春松。",
+        "髣髴兮若轻云之蔽月，飘飖兮若流风之回雪。",
+        "远而望之，皎若太阳升朝霞；",
+        "迫而察之，灼若芙蕖出渌波。"
+      ],
+      "background": "黄初三年（222年），曹植朝京师后还渡洛水，感宋玉《神女赋》之事，遂作《洛神赋》，写与洛水之神宓妃相遇而终相隔阻的怅惘。",
+      "appreciation": "节选写洛神之形：“翩若惊鸿，婉若游龙”“皎若太阳升朝霞”，以一连串比喻叠加，由远望到近察，动静相生，被誉为古代描写美人的极致之笔。",
+      "glossary": [
+        { "word": "惊鸿", "reading": "jīng hóng", "meaning": "受惊的鸿雁，喻体态轻盈" },
+        { "word": "髣髴", "reading": "fǎng fú", "meaning": "隐约相似、仿佛" },
+        { "word": "飘飖", "reading": "piāo yáo", "meaning": "随风飘荡" },
+        { "word": "芙蕖", "reading": "fú qú", "meaning": "荷花" }
+      ],
+      "place": { "placeName": "洛水（洛阳）", "lat": 34.62, "lon": 112.45, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "caozhi-01" },
+      "questions": [
+        {
+          "questionId": "q-caozhi-02-1",
+          "type": "single",
+          "stem": "“翩若惊鸿，婉若游龙”主要写洛神的什么？",
+          "options": [
+            { "key": "A", "text": "体态轻盈、婉转优美" },
+            { "key": "B", "text": "服饰华美" },
+            { "key": "C", "text": "神情哀怨" },
+            { "key": "D", "text": "来去无踪" }
+          ],
+          "answer": "A",
+          "analysis": "以惊鸿、游龙为喻，取其轻捷宛转之态，写洛神身形之美。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-caozhi-02-2",
+          "type": "judge",
+          "stem": "《洛神赋》所写的洛水之神名为宓妃。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "赋中明言“斯水之神，名曰宓妃”，即传说中洛水之神。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "caozhi-03",
+      "title": "七步诗",
+      "author": "曹植",
+      "year": 223,
+      "yearLabel": "黄初四年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "煮豆燃豆萁，豆在釜中泣。",
+        "本是同根生，相煎何太急？"
+      ],
+      "background": "曹丕称帝后猜忌宗室。相传曹丕令曹植七步成诗，不成则行大法，曹植应声而作此诗，以煮豆燃萁为喻。此诗或经后人润色，而流传最广。",
+      "appreciation": "全诗以豆与萁同根相煎作比，二十字写尽骨肉相残之痛。“本是同根生，相煎何太急”以问句收束，哀而不怒，后世遂以“萁豆相煎”喻内部相残。",
+      "glossary": [
+        { "word": "萁", "reading": "qí", "meaning": "豆秸" },
+        { "word": "釜", "reading": "fǔ", "meaning": "锅" },
+        { "word": "煎", "reading": "jiān", "meaning": "煎熬，喻逼迫" }
+      ],
+      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
+      "trajectory": { "order": 3, "prevActId": "caozhi-02" },
+      "questions": [
+        {
+          "questionId": "q-caozhi-03-1",
+          "type": "single",
+          "stem": "“本是同根生，相煎何太急”中的“同根”比喻什么？",
+          "options": [
+            { "key": "A", "text": "同乡之人" },
+            { "key": "B", "text": "同胞兄弟" },
+            { "key": "C", "text": "同僚之谊" },
+            { "key": "D", "text": "师徒关系" }
+          ],
+          "answer": "B",
+          "analysis": "豆与萁同生于一根，喻曹丕与曹植同为曹操之子，故以“相煎”指骨肉相逼。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-caozhi-03-2",
+          "type": "judge",
+          "stem": "《七步诗》以煮豆燃萁比喻兄弟相残。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "全诗以萁豆相煎为喻，讽兄弟相逼，后世遂成典故。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

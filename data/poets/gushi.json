@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "poetId": "gushi",
+    "name": "古诗十九首",
+    "reading": "gǔ shī shí jiǔ shǒu",
+    "dynasty": "东汉（无名氏）",
+    "era": "qinhan",
+    "mapPeriod": "qinhan",
+    "birthYear": 140,
+    "deathYear": 200,
+    "intro": "东汉中后期文人五言诗十九首，作者不详，南朝萧统收入《文选》并题此名。写游子思妇、人生短促之感，语言浅近而情致深婉，被推为五言之冠冕。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《文选》卷二十九所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "qinhan": { "name": "秦汉", "yearStart": -221, "yearEnd": 220, "mapPeriod": "qinhan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "gushi-01",
+      "title": "行行重行行",
+      "author": "《古诗十九首》无名氏",
+      "year": 150,
+      "yearLabel": "东汉中后期",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "行行重行行，与君生别离。",
+        "相去万余里，各在天一涯。",
+        "道路阻且长，会面安可知？",
+        "胡马依北风，越鸟巢南枝。",
+        "相去日已远，衣带日已缓。",
+        "浮云蔽白日，游子不顾反。",
+        "思君令人老，岁月忽已晚。",
+        "弃捐勿复道，努力加餐饭。"
+      ],
+      "background": "此为《古诗十九首》首篇，写思妇怀念远行的丈夫。东汉末年士人游学求仕、行役远方，久别不归成为普遍的情境，此诗即由此生。",
+      "appreciation": "起句“行行重行行”五字叠用，行程愈远而别意愈深；“相去万余里，各在天一涯”以空间之隔写生离之痛。“胡马依北风，越鸟巢南枝”以物之恋故土反衬人之不归，含蓄有力。“衣带日已缓”不说消瘦而消瘦自见。“浮云蔽白日”暗喻谗蔽，怨而不怒。末二句强作宽解，愈见悲凉。",
+      "glossary": [
+        { "word": "重行行", "reading": "chóng xíng xíng", "meaning": "行了又行，越走越远" },
+        { "word": "生别离", "reading": "shēng bié lí", "meaning": "生离，与死别相对" },
+        { "word": "胡马依北风", "reading": "hú mǎ yī běi fēng", "meaning": "北方之马依恋北风，喻眷恋故土" },
+        { "word": "越鸟巢南枝", "reading": "yuè niǎo cháo nán zhī", "meaning": "南方之鸟筑巢于南枝，同喻思乡" },
+        { "word": "衣带日已缓", "reading": "yī dài rì yǐ huǎn", "meaning": "衣带一天天宽松，指人日渐消瘦" }
+      ],
+      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-gushi-01-1",
+          "type": "single",
+          "stem": "“胡马依北风，越鸟巢南枝”两句的作用是？",
+          "options": [
+            { "key": "A", "text": "实写北地与南方的景物" },
+            { "key": "B", "text": "以鸟兽恋故土反衬游子不归" },
+            { "key": "C", "text": "说明丈夫远行的路线" },
+            { "key": "D", "text": "比喻夫妻性情不同" }
+          ],
+          "answer": "B",
+          "analysis": "马恋北风、鸟巢南枝皆为故土之思，物犹如此而人不归，反衬最有力。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-gushi-01-2",
+          "type": "judge",
+          "stem": "“衣带日已缓”是以衣带宽松写人因相思而日渐消瘦。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "不说消瘦而说衣带缓，是古诗中典型的以物见人的写法，后世“衣带渐宽”即本此。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "gushi-02",
+      "title": "迢迢牵牛星",
+      "author": "《古诗十九首》无名氏",
+      "year": 160,
+      "yearLabel": "东汉中后期",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "迢迢牵牛星，皎皎河汉女。",
+        "纤纤擢素手，札札弄机杼。",
+        "终日不成章，泣涕零如雨。",
+        "河汉清且浅，相去复几许？",
+        "盈盈一水间，脉脉不得语。"
+      ],
+      "background": "此诗借牛郎织女隔河相望的神话，写人间男女相思而不得相见的苦情。东汉末年游宦之风盛行，夫妻久别，遂以此寄慨。",
+      "appreciation": "十句之中六用叠字——迢迢、皎皎、纤纤、札札、盈盈、脉脉，音节清婉而情致缠绵。“终日不成章”化用《诗经》“跂彼织女，终日七襄”，写因思而停机；“河汉清且浅，相去复几许”以极近之隔反衬极难之会，末句“脉脉不得语”更是无声之痛，尽在目成之间。",
+      "glossary": [
+        { "word": "迢迢", "reading": "tiáo tiáo", "meaning": "遥远的样子" },
+        { "word": "河汉女", "reading": "hé hàn nǚ", "meaning": "银河边的织女" },
+        { "word": "擢", "reading": "zhuó", "meaning": "摆动、伸出" },
+        { "word": "机杼", "reading": "jī zhù", "meaning": "织布机的梭子，代指织布" },
+        { "word": "不成章", "reading": "bù chéng zhāng", "meaning": "织不成布匹的纹理" }
+      ],
+      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "gushi-01" },
+      "questions": [
+        {
+          "questionId": "q-gushi-02-1",
+          "type": "single",
+          "stem": "“盈盈一水间，脉脉不得语”表达的是？",
+          "options": [
+            { "key": "A", "text": "水势浩大难以渡过的惊惧" },
+            { "key": "B", "text": "相隔极近却不得相见的无言深情" },
+            { "key": "C", "text": "织女对织布技艺的自得" },
+            { "key": "D", "text": "对银河天象的观测记录" }
+          ],
+          "answer": "B",
+          "analysis": "“一水”极言其近，“不得语”极言其难，近而不可亲，情更深痛。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-gushi-02-2",
+          "type": "judge",
+          "stem": "本诗十句连用六组叠字，增强了音韵与情致。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "迢迢、皎皎、纤纤、札札、盈盈、脉脉连缀而下，声情相生，为叠字运用之典范。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "gushi-03",
+      "title": "涉江采芙蓉",
+      "author": "《古诗十九首》无名氏",
+      "year": 170,
+      "yearLabel": "东汉中后期",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "涉江采芙蓉，兰泽多芳草。",
+        "采之欲遗谁？所思在远道。",
+        "还顾望旧乡，长路漫浩浩。",
+        "同心而离居，忧伤以终老。"
+      ],
+      "background": "此为《古诗十九首》之一，写漂泊江南的游子采芙蓉欲赠远人而不可得，回望故乡唯见长路漫漫，遂有“同心离居”之叹。",
+      "appreciation": "起手采芳本为赠人，一句“采之欲遗谁”陡然转空，乐事顿成悲端。“还顾望旧乡”是游子回望，“长路漫浩浩”则归途无望，空间愈阔而情愈迫。末句“同心而离居，忧伤以终老”直下断语，不作回旋，是汉末古诗特有的沉痛。",
+      "glossary": [
+        { "word": "芙蓉", "reading": "fú róng", "meaning": "荷花" },
+        { "word": "兰泽", "reading": "lán zé", "meaning": "生有兰草的水泽" },
+        { "word": "遗", "reading": "wèi", "meaning": "赠送" },
+        { "word": "还顾", "reading": "huán gù", "meaning": "回头望" },
+        { "word": "漫浩浩", "reading": "màn hào hào", "meaning": "广阔无边、遥远的样子" }
+      ],
+      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
+      "trajectory": { "order": 3, "prevActId": "gushi-02" },
+      "questions": [
+        {
+          "questionId": "q-gushi-03-1",
+          "type": "single",
+          "stem": "“采之欲遗谁？所思在远道”在诗中的作用是？",
+          "options": [
+            { "key": "A", "text": "交代采莲的收获" },
+            { "key": "B", "text": "由采芳欲赠转到所思远隔，情调陡转" },
+            { "key": "C", "text": "写江南水乡的风俗" },
+            { "key": "D", "text": "夸示芙蓉之美" }
+          ],
+          "answer": "B",
+          "analysis": "采芳本为赠人，而所思在远道，欲赠无从，乐事遂化为惆怅，是全诗的转折。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-gushi-03-2",
+          "type": "judge",
+          "stem": "“同心而离居”是说彼此心意相通却分隔两地。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "同心指情意相契，离居指异地分处，愈见“忧伤以终老”之无可如何。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

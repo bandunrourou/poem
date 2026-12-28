@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "poetId": "wentingyun",
+    "name": "温庭筠",
+    "reading": "wēn tíng yún",
+    "dynasty": "唐（晚唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 812,
+    "deathYear": 866,
+    "intro": "本名岐，字飞卿，太原祁人。才思敏捷，八叉手而成八韵，人称“温八叉”。屡试不第，终身潦倒。词作秾艳精工，为《花间集》之首，被尊为“花间鼻祖”，与韦庄并称“温韦”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗词据《全唐诗》《花间集》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wentingyun-01",
+      "title": "菩萨蛮（小山重叠金明灭）",
+      "author": "温庭筠",
+      "year": 845,
+      "yearLabel": "约会昌年间",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "小山重叠金明灭，鬓云欲度香腮雪。",
+        "懒起画蛾眉，弄妆梳洗迟。",
+        "照花前后镜，花面交相映。",
+        "新帖绣罗襦，双双金鹧鸪。"
+      ],
+      "background": "此词为《花间集》开卷之作，写一位女子晨起梳妆的过程。温庭筠的词以浓艳精工著称，不讲故事，只以物象与动作层层铺陈，把情绪藏在细节里。",
+      "appreciation": "起句写屏风上的小山在晨光里明明灭灭，光先入画；次句写鬓发如云，几乎要拂过雪白的脸颊——还没起身，人已在镜中。三四句是动作：懒懒地起来画眉，梳洗得极慢。“懒”与“迟”两个字，把无心思、无兴致写得明白。五六句写照镜：前后两面镜子对着照，花与人面互相映照，一层套一层，美得近乎自恋，也近乎寂寞。结句忽然收到一件衣服上：新绣的罗袄上，是一双金鹧鸪。人孤而衣上成双，这一对照不说破，愁绪便全出来了。全词四十八字，无一字言愁，而愁在眉、在鬓、在镜、在鹧鸪。",
+      "glossary": [
+        { "word": "小山", "reading": "xiǎo shān", "meaning": "屏风上所画的山景，一说指眉妆样式" },
+        { "word": "金明灭", "reading": "jīn míng miè", "meaning": "阳光照在屏风的金饰上，忽明忽暗" },
+        { "word": "鬓云", "reading": "bìn yún", "meaning": "鬓发如云" },
+        { "word": "香腮雪", "reading": "xiāng sāi xuě", "meaning": "脸颊洁白如雪" },
+        { "word": "蛾眉", "reading": "é méi", "meaning": "细长的眉毛，此指画眉" },
+        { "word": "帖", "reading": "tiē", "meaning": "同“贴”，绣贴上去" },
+        { "word": "金鹧鸪", "reading": "jīn zhè gū", "meaning": "用金线绣成的鹧鸪鸟，成双成对" }
+      ],
+      "place": { "placeName": "长安（今陕西西安）", "lat": 34.27, "lon": 108.95, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-wentingyun-01-1",
+          "type": "single",
+          "stem": "“新帖绣罗襦，双双金鹧鸪”在词中的作用是？",
+          "options": [
+            { "key": "A", "text": "说明女子的针线手艺精巧" },
+            { "key": "B", "text": "以衣上成双的鹧鸪反衬女子独处的孤寂" },
+            { "key": "C", "text": "交代时令已是春天" },
+            { "key": "D", "text": "表现女子对新衣的喜爱" }
+          ],
+          "answer": "B",
+          "analysis": "人单而鸟双，物象自成对照；不着一字说愁，愁在“双双”二字上。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wentingyun-01-2",
+          "type": "judge",
+          "stem": "“懒起画蛾眉，弄妆梳洗迟”以“懒”“迟”二字写女子无绪的心情。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "动作的迟缓正是心情的写照，温词擅长以细节传情，此为一例。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "wentingyun-02",
+      "title": "商山早行",
+      "author": "温庭筠",
+      "year": 850,
+      "yearLabel": "约大中年间",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "晨起动征铎，客行悲故乡。",
+        "鸡声茅店月，人迹板桥霜。",
+        "槲叶落山路，枳花明驿墙。",
+        "因思杜陵梦，凫雁满回塘。"
+      ],
+      "background": "温庭筠离长安赴襄阳，途经商山（今陕西商洛）早行而作。诗中“鸡声茅店月，人迹板桥霜”一联，被欧阳修称为写早行之绝唱。",
+      "appreciation": "首联点“早”：晨起车马铃响，客中人先已思乡。颔联最负盛名，十个字全是名词：鸡声、茅店、月、人迹、板桥、霜，没有一个动词，也没有一句说明，却把早行的情形完整托出——鸡叫时月色还在茅店上，板桥的霜上已有早行人的脚印。名词并置而意象自连，是汉语独有的写法，也是“状难写之景如在目前”的典范。颈联续写山路所见：槲叶落满山路，枳花在驿墙边开得明亮，一暗一明，一行一止。尾联忽然回望长安：梦中还是杜陵的春水，凫雁满塘——以故乡之暖反衬此际之寒，客愁便有了着落。",
+      "glossary": [
+        { "word": "商山", "reading": "shāng shān", "meaning": "在今陕西商洛东南，为唐代由长安赴东南的要道" },
+        { "word": "征铎", "reading": "zhēng duó", "meaning": "远行车马上挂的铃" },
+        { "word": "槲叶", "reading": "hú yè", "meaning": "槲树的叶子，落叶乔木，叶大" },
+        { "word": "枳花", "reading": "zhǐ huā", "meaning": "枳树的花，白色" },
+        { "word": "杜陵", "reading": "dù líng", "meaning": "在长安东南，汉宣帝陵所在，此代指长安" },
+        { "word": "凫雁", "reading": "fú yàn", "meaning": "野鸭与大雁" },
+        { "word": "回塘", "reading": "huí táng", "meaning": "曲折的池塘" }
+      ],
+      "place": { "placeName": "商山（今陕西商洛）", "lat": 33.87, "lon": 110.0, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "wentingyun-01" },
+      "questions": [
+        {
+          "questionId": "q-wentingyun-02-1",
+          "type": "single",
+          "stem": "“鸡声茅店月，人迹板桥霜”一联的突出特点是？",
+          "options": [
+            { "key": "A", "text": "连用动词，动作连贯" },
+            { "key": "B", "text": "全用名词并置，意象自相连属，写出早行之景" },
+            { "key": "C", "text": "大量用典，含蓄难解" },
+            { "key": "D", "text": "以议论为主，抒发感慨" }
+          ],
+          "answer": "B",
+          "analysis": "十字六象而无一动词，读者自能补出时间与动作，故被称为写早行的绝唱。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wentingyun-02-2",
+          "type": "judge",
+          "stem": "尾联以杜陵春水凫雁之景，反衬旅途中早行的清冷，客愁更显。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "故乡之暖与此刻之寒相形，梦与实对照，故“悲故乡”三字落到实处。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

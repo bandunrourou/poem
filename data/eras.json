@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "note": "诗人名片按时代编排；首期开放隋唐·李白，其余时代为筹备中展示。",
+  "version": "1.1.0",
+  "note": "诗人名片按时代编排，已入库诗卷均为可展卷状态（status=available，凭 poetId 取卷）；未入库诗人见 data/poets/roster.json 分批清单。",
   "eras": [
     {
       "id": "shanggu",
@@ -9,7 +9,7 @@
       "mapPeriod": "shanggu",
       "intro": "诗乐未分，歌谣偶发，先民以短句咏农耕、祭神与天时。",
       "poets": [
-        { "name": "上古歌谣", "title": "无名氏", "years": "先秦以前", "intro": "《弹歌》《击壤歌》等口头短歌，质朴自然，为华夏诗之滥觞。", "status": "soon" }
+        { "name": "上古歌谣", "title": "无名氏", "years": "先秦以前", "intro": "《弹歌》《击壤歌》等口头短歌，质朴自然，为华夏诗之滥觞。", "status": "available", "poetId": "shangguyao", "actCount": 3 }
       ]
     },
     {
@@ -19,8 +19,9 @@
       "mapPeriod": "shangzhou",
       "intro": "礼乐初兴，雅颂相和，甲骨文与金文载录早期咏叹。",
       "poets": [
-        { "name": "周公旦", "title": "礼乐之宗", "years": "西周初", "intro": "制礼作乐，相传参与《诗经·周颂》篇章的整理与吟咏。", "status": "soon" },
-        { "name": "尹吉甫", "title": "《诗经》采诗官", "years": "西周宣王时", "intro": "相传采录并润色《大雅》诸篇，开现实主义诗风之先。", "status": "soon" }
+        { "name": "周公旦", "title": "礼乐之宗", "years": "西周初", "intro": "制礼作乐，相传参与《诗经·周颂》篇章的整理与吟咏。", "status": "available", "poetId": "zhougongdan", "actCount": 2 },
+        { "name": "尹吉甫", "title": "《诗经》采诗官", "years": "西周宣王时", "intro": "相传采录并润色《大雅》诸篇，开现实主义诗风之先。", "status": "available", "poetId": "yinjifu", "actCount": 2 },
+        { "name": "诗经·雅颂", "title": "庙堂正乐", "years": "西周至春秋 无名氏", "intro": "小雅宴飨、大雅述德、周颂祭祖，《鹿鸣》《采薇》诸篇声律温厚。", "status": "available", "poetId": "shiya", "actCount": 3 }
       ]
     },
     {
@@ -30,8 +31,11 @@
       "mapPeriod": "shangzhou",
       "intro": "《诗经》集十五国风，楚辞起于江汉，赋比兴与浪漫想象并立。",
       "poets": [
-        { "name": "屈原", "title": "楚辞之祖", "years": "战国·楚", "intro": "名平，字原，作《离骚》《九歌》，以香草美人寄寓家国之思。", "status": "soon" },
-        { "name": "宋玉", "title": "辞赋名家", "years": "战国·楚", "intro": "师承屈原，作《九辩》《高唐赋》，开悲秋与铺陈之体。", "status": "soon" }
+        { "name": "诗经·国风", "title": "十五国风", "years": "西周至春秋 无名氏", "intro": "周南、秦风、卫风诸篇，饥者歌食、劳者歌事，五百年间民声尽在其中。", "status": "available", "poetId": "shijing", "actCount": 3 },
+        { "name": "屈原", "title": "楚辞之祖", "years": "战国·楚 约前340—前278", "intro": "名平，字原，作《离骚》《九歌》，以香草美人寄寓家国之思。", "status": "available", "poetId": "quyuan", "actCount": 3 },
+        { "name": "宋玉", "title": "辞赋名家", "years": "战国·楚 约前298—前222", "intro": "师承屈原，作《九辩》《高唐赋》，开悲秋与铺陈之体。", "status": "available", "poetId": "songyu", "actCount": 2 },
+        { "name": "荆轲", "title": "易水悲歌", "years": "战国·燕 前280—前227", "intro": "入秦刺秦王，易水送别所歌二句，为千古赴死之绝唱。", "status": "available", "poetId": "jingke", "actCount": 1 },
+        { "name": "荀况", "title": "赋体之始", "years": "战国·赵 约前313—前238", "intro": "即荀子，晚年居兰陵，《成相篇》以说唱体论政，《赋篇》开咏物赋之端。", "status": "available", "poetId": "xunkuang", "actCount": 2 }
       ]
     },
     {
@@ -41,9 +45,15 @@
       "mapPeriod": "qinhan",
       "intro": "乐府设官采诗，五言渐兴，歌行慷慨，边塞与咏史并盛。",
       "poets": [
-        { "name": "刘邦", "title": "大风歌主", "years": "西汉开国", "intro": "《大风歌》三句慷慨沉雄，开帝王歌行气象。", "status": "soon" },
-        { "name": "项羽", "title": "垓下悲歌", "years": "秦末", "intro": "《垓下歌》慷慨悲凉，千载之下犹见英雄末路。", "status": "soon" },
-        { "name": "司马相如", "title": "汉赋之宗", "years": "西汉", "intro": "《子虚赋》《上林赋》铺张扬厉，一代赋体之典范。", "status": "soon" }
+        { "name": "刘邦", "title": "大风歌主", "years": "西汉 前256—前195", "intro": "《大风歌》三句慷慨沉雄，开帝王歌行气象。", "status": "available", "poetId": "liubang", "actCount": 2 },
+        { "name": "项羽", "title": "垓下悲歌", "years": "秦末 前232—前202", "intro": "《垓下歌》慷慨悲凉，千载之下犹见英雄末路。", "status": "available", "poetId": "xiangyu", "actCount": 1 },
+        { "name": "汉乐府", "title": "感于哀乐", "years": "两汉 前140—220", "intro": "采诗夜诵，缘事而发，《陌上桑》《孔雀东南飞》为乐府双璧之属。", "status": "available", "poetId": "yuefu", "actCount": 3 },
+        { "name": "司马相如", "title": "汉赋之宗", "years": "西汉 前179—前118", "intro": "《子虚赋》《上林赋》铺张扬厉，一代赋体之典范。", "status": "available", "poetId": "simaxiangru", "actCount": 3 },
+        { "name": "李延年", "title": "协律都尉", "years": "西汉 约前150—前87", "intro": "武帝时乐官，《佳人歌》以“倾国倾城”写美人，成千古形容之典。", "status": "available", "poetId": "liyannian", "actCount": 1 },
+        { "name": "班婕妤", "title": "团扇之叹", "years": "西汉 前48—2", "intro": "成帝时婕妤，退居长信宫，《怨歌行》以秋扇自喻，开宫怨诗之体。", "status": "available", "poetId": "banjieyu", "actCount": 1 },
+        { "name": "张衡", "title": "四愁诗", "years": "东汉 78—139", "intro": "制浑天仪、地动仪，《四愁诗》为七言先声，《归田赋》开抒情小赋。", "status": "available", "poetId": "zhangheng", "actCount": 2 },
+        { "name": "蔡琰", "title": "悲愤诗人", "years": "东汉末 177—约249", "intro": "字文姬，陷胡十二年而归，《悲愤诗》为第一首长篇自传体五言叙事诗。", "status": "available", "poetId": "caiyan", "actCount": 2 },
+        { "name": "古诗十九首", "title": "五言之冠冕", "years": "东汉中后期 无名氏", "intro": "文人五言十九首，写游子思妇与人生短促，语浅情深，为五言诗之极则。", "status": "available", "poetId": "gushi", "actCount": 3 }
       ]
     },
     {
@@ -53,9 +63,21 @@
       "mapPeriod": "weijin",
       "intro": "建安风骨与正始之音交辉，山水田园初开，玄言渐入诗境。",
       "poets": [
-        { "name": "曹操", "title": "建安之骨", "years": "东汉末—魏", "intro": "《短歌行》《观沧海》沉雄苍凉，开建安慷慨之风。", "status": "soon" },
-        { "name": "曹植", "title": "陈思王", "years": "三国·魏", "intro": "《白马篇》《洛神赋》骨气奇高，词采华茂。", "status": "soon" },
-        { "name": "陶渊明", "title": "田园诗宗", "years": "东晋", "intro": "字元亮，号五柳先生，《归园田居》《饮酒》淡远自然。", "status": "soon" }
+        { "name": "曹操", "title": "建安之骨", "years": "东汉末—魏 155—220", "intro": "《短歌行》《观沧海》沉雄苍凉，开建安慷慨之风。", "status": "available", "poetId": "caocao", "actCount": 3 },
+        { "name": "王粲", "title": "七子之冠", "years": "东汉末 177—217", "intro": "《七哀诗》写乱世白骨，《登楼赋》寄去国之思，建安七子之首。", "status": "available", "poetId": "wangcan", "actCount": 2 },
+        { "name": "曹丕", "title": "魏文帝", "years": "三国·魏 187—226", "intro": "《燕歌行》是现存最早的完整七言诗，诗风清婉，长于言情。", "status": "available", "poetId": "caopi", "actCount": 2 },
+        { "name": "曹植", "title": "陈思王", "years": "三国·魏 192—232", "intro": "《白马篇》《洛神赋》骨气奇高，词采华茂。", "status": "available", "poetId": "caozhi", "actCount": 3 },
+        { "name": "阮籍", "title": "咏怀诗人", "years": "三国·魏 210—263", "intro": "竹林七贤之一，《咏怀》八十二首隐约其辞，开五言咏怀一体。", "status": "available", "poetId": "ruanji", "actCount": 2 },
+        { "name": "嵇康", "title": "竹林名士", "years": "三国·魏 223—262", "intro": "尚老庄、善琴，诗多四言，“目送归鸿，手挥五弦”为魏晋风度的写照。", "status": "available", "poetId": "jikang", "actCount": 2 },
+        { "name": "左思", "title": "咏史之杰", "years": "西晋 约250—305", "intro": "出身寒门，《咏史》借史抒愤，《三都赋》成而洛阳纸贵。", "status": "available", "poetId": "zuosi", "actCount": 2 },
+        { "name": "陆机", "title": "太康之英", "years": "西晋 261—303", "intro": "吴亡入洛，辞采繁富，《文赋》为文学批评名篇，《猛虎行》见志节。", "status": "available", "poetId": "luji", "actCount": 2 },
+        { "name": "陶渊明", "title": "田园诗宗", "years": "东晋 365—427", "intro": "字元亮，号五柳先生，《归园田居》《饮酒》淡远自然。", "status": "available", "poetId": "taoyuanming", "actCount": 3 },
+        { "name": "谢灵运", "title": "山水诗祖", "years": "南朝·宋 385—433", "intro": "袭封康乐公，山水诗的开创者，“池塘生春草”为千古名句。", "status": "available", "poetId": "xielingyun", "actCount": 2 },
+        { "name": "鲍照", "title": "俊逸参军", "years": "南朝·宋 约414—466", "intro": "出身寒微，《拟行路难》抒寒士不平，七言歌行尤见骨力。", "status": "available", "poetId": "baozhao", "actCount": 2 },
+        { "name": "木兰诗", "title": "乐府双璧", "years": "北朝 无名氏", "intro": "女扮男装代父从军的长篇叙事民歌，与《孔雀东南飞》并称乐府双璧。", "status": "available", "poetId": "mulan", "actCount": 1 },
+        { "name": "谢朓", "title": "小谢", "years": "南朝·齐 464—499", "intro": "永明体代表，诗风清新流丽，“余霞散成绮，澄江静如练”传诵千古。", "status": "available", "poetId": "xietiao", "actCount": 2 },
+        { "name": "西洲曲", "title": "言情绝唱", "years": "南朝 无名氏", "intro": "南朝乐府最长的一篇，写江南女子四时相思，接字钩句，流转如珠。", "status": "available", "poetId": "xizhou", "actCount": 1 },
+        { "name": "庾信", "title": "暮年诗赋", "years": "北周 513—581", "intro": "羁留北方终身不归，《拟咏怀》《哀江南赋》为乡关之思的绝唱。", "status": "available", "poetId": "yuxin", "actCount": 2 }
       ]
     },
     {
@@ -66,9 +88,33 @@
       "intro": "诗歌鼎盛，格律大备，李杜光芒万丈，山水边塞各臻其妙。",
       "poets": [
         { "name": "李白", "title": "诗仙", "years": "唐（盛唐）701—762", "intro": "字太白，号青莲居士，唐代浪漫主义诗人，世称“诗仙”。其诗想象雄奇、豪放飘逸。", "status": "available", "poetId": "libai", "actCount": 3 },
-        { "name": "杜甫", "title": "诗圣", "years": "唐（盛唐—中唐）712—770", "intro": "字子美，号少陵野老，诗风沉郁顿挫，记录乱世苍生，世称“诗史”。", "status": "soon" },
-        { "name": "王维", "title": "诗佛", "years": "唐（盛唐）701—761", "intro": "字摩诘，山水田园诗与禅意相融，苏轼评其“诗中有画”。", "status": "soon" },
-        { "name": "白居易", "title": "诗魔", "years": "唐（中唐）772—846", "intro": "字乐天，号香山居士，主张“文章合为时而著”，语言平易近人。", "status": "soon" }
+        { "name": "杜甫", "title": "诗圣", "years": "唐（盛唐—中唐）712—770", "intro": "字子美，号少陵野老，诗风沉郁顿挫，记录乱世苍生，世称“诗史”。", "status": "available", "poetId": "dufu", "actCount": 3 },
+        { "name": "王维", "title": "诗佛", "years": "唐（盛唐）701—761", "intro": "字摩诘，山水田园诗与禅意相融，苏轼评其“诗中有画”。", "status": "available", "poetId": "wangwei", "actCount": 3 },
+        { "name": "孟浩然", "title": "孟襄阳", "years": "唐（盛唐）689—740", "intro": "隐鹿门山，诗风清淡自然，与王维并称“王孟”。", "status": "available", "poetId": "menghaoran", "actCount": 3 },
+        { "name": "白居易", "title": "诗魔", "years": "唐（中唐）772—846", "intro": "字乐天，号香山居士，主张“文章合为时而著”，语言平易近人。", "status": "available", "poetId": "baijuyi", "actCount": 3 },
+        { "name": "王昌龄", "title": "七绝圣手", "years": "唐（盛唐）698—757", "intro": "七言绝句冠绝一时，边塞、送别皆有名篇，气象雄浑而含蓄。", "status": "available", "poetId": "wangchangling", "actCount": 2 },
+        { "name": "高适", "title": "边塞高岑", "years": "唐（盛唐）约704—765", "intro": "两度出塞，笔力沉雄，《燕歌行》为盛唐边塞诗的压卷之作。", "status": "available", "poetId": "gaoshi", "actCount": 2 },
+        { "name": "岑参", "title": "边塞奇气", "years": "唐（盛唐）约718—769", "intro": "久佐戎幕，写西域风雪奇丽壮阔，“千树万树梨花开”为千古名句。", "status": "available", "poetId": "censhen", "actCount": 2 },
+        { "name": "王之涣", "title": "凉州词", "years": "唐（盛唐）688—742", "intro": "存诗仅六首，而《登鹳雀楼》《凉州词》皆绝唱，以少胜多。", "status": "available", "poetId": "wangzhihuan", "actCount": 2 },
+        { "name": "贺知章", "title": "四明狂客", "years": "唐（盛唐）约659—744", "intro": "性旷达，晚岁归乡，《回乡偶书》《咏柳》清浅自然，传诵不衰。", "status": "available", "poetId": "hezhizhang", "actCount": 2 },
+        { "name": "张若虚", "title": "孤篇横绝", "years": "唐（初唐）约660—约720", "intro": "存诗二首，《春江花月夜》被誉为“孤篇横绝，竟为大家”。", "status": "available", "poetId": "zhangruoxu", "actCount": 1 },
+        { "name": "王勃", "title": "初唐四杰", "years": "唐（初唐）649—676", "intro": "六岁能文，诗风清新劲健，《滕王阁序》与“海内存知己”并传。", "status": "available", "poetId": "wangbo", "actCount": 2 },
+        { "name": "骆宾王", "title": "初唐四杰", "years": "唐（初唐）约619—684", "intro": "七岁咏鹅，才名早成，《在狱咏蝉》托物寄怀，悲愤而不失尊严。", "status": "available", "poetId": "luobinwang", "actCount": 2 },
+        { "name": "陈子昂", "title": "汉魏风骨", "years": "唐（初唐）661—702", "intro": "力倡汉魏风骨，《登幽州台歌》二十二字写尽千古孤独。", "status": "available", "poetId": "chenziang", "actCount": 2 },
+        { "name": "张九龄", "title": "曲江风度", "years": "唐（盛唐）678—740", "intro": "开元名相，诗清淡和雅，《望月怀远》为五律名篇。", "status": "available", "poetId": "zhangjiuling", "actCount": 2 },
+        { "name": "崔颢", "title": "黄鹤楼", "years": "唐（盛唐）约704—754", "intro": "《黄鹤楼》被推为唐人七律第一，李白登楼见之而搁笔。", "status": "available", "poetId": "cuihao", "actCount": 2 },
+        { "name": "王翰", "title": "凉州词", "years": "唐（盛唐）约687—726", "intro": "性豪迈不羁，一首《凉州词》以豪语写哀情，雄浑悲壮。", "status": "available", "poetId": "wanghan", "actCount": 1 },
+        { "name": "韦应物", "title": "韦苏州", "years": "唐（中唐）737—约792", "intro": "少年任侠，晚岁折节，诗闲淡简远，与王孟韦柳并称。", "status": "available", "poetId": "weiyingwu", "actCount": 2 },
+        { "name": "刘长卿", "title": "五言长城", "years": "唐（中唐）约726—约786", "intro": "自许“五言长城”，两度遭贬，诗多写风雪孤村、山水清冷。", "status": "available", "poetId": "liuchangqing", "actCount": 2 },
+        { "name": "韩愈", "title": "以文为诗", "years": "唐（中唐）768—824", "intro": "古文运动领袖，诗奇崛劲健，以文为诗，开宋诗门径。", "status": "available", "poetId": "hanyu", "actCount": 2 },
+        { "name": "柳宗元", "title": "永州八记", "years": "唐（中唐）773—819", "intro": "贬谪永州十年，山水游记与诗并绝，《江雪》冷绝千古。", "status": "available", "poetId": "liuzongyuan", "actCount": 2 },
+        { "name": "刘禹锡", "title": "诗豪", "years": "唐（中唐）772—842", "intro": "贬谪二十余年而不改豪气，怀古、民歌之作皆精，白居易称“诗豪”。", "status": "available", "poetId": "liuyuxi", "actCount": 2 },
+        { "name": "李贺", "title": "诗鬼", "years": "唐（中唐）790—816", "intro": "二十七岁而卒，诗奇诡瑰丽，多鬼神灵怪之象，人称“诗鬼”。", "status": "available", "poetId": "lihe", "actCount": 2 },
+        { "name": "元稹", "title": "新乐府", "years": "唐（中唐）779—831", "intro": "与白居易并称“元白”，悼亡诗尤称绝，“曾经沧海”传诵至今。", "status": "available", "poetId": "yuanzhen", "actCount": 2 },
+        { "name": "李商隐", "title": "无题诗人", "years": "唐（晚唐）约813—858", "intro": "诗风秾丽绵密，无题诗迷离深婉，与杜牧并称“小李杜”。", "status": "available", "poetId": "lishangyin", "actCount": 2 },
+        { "name": "杜牧", "title": "小杜", "years": "唐（晚唐）803—852", "intro": "七绝俊爽，咏史见识过人，《山行》《赤壁》为世传诵。", "status": "available", "poetId": "dumu", "actCount": 2 },
+        { "name": "温庭筠", "title": "花间之祖", "years": "唐（晚唐）约812—866", "intro": "词秾艳精工，《花间集》开卷即其作，被尊为花间鼻祖。", "status": "available", "poetId": "wentingyun", "actCount": 2 },
+        { "name": "薛道衡", "title": "隋诗之冠", "years": "隋 540—609", "intro": "历仕三朝，隋代诗名最盛，《人日思归》二十字而思归尽出。", "status": "available", "poetId": "xuedaoheng", "actCount": 2 }
       ]
     },
     {
@@ -78,9 +124,11 @@
       "mapPeriod": "songyuan",
       "intro": "词体极盛，诗格议论化，豪放婉约并流；入元而散曲兴起。",
       "poets": [
-        { "name": "苏轼", "title": "东坡居士", "years": "北宋 1037—1101", "intro": "诗词文书画皆精，词开豪放一派，《念奴娇》《水调歌头》传诵千古。", "status": "soon" },
-        { "name": "李清照", "title": "易安居士", "years": "两宋 1084—约1155", "intro": "婉约词宗，前期清丽、后期沉哀，《声声慢》《如梦令》脍炙人口。", "status": "soon" },
-        { "name": "辛弃疾", "title": "稼轩居士", "years": "南宋 1140—1207", "intro": "以豪气入词，志在恢复，《破阵子》《永遇乐》慷慨激越。", "status": "soon" }
+        { "name": "苏轼", "title": "东坡居士", "years": "北宋 1037—1101", "intro": "诗词文书画皆精，词开豪放一派，《念奴娇》《水调歌头》传诵千古。", "status": "available", "poetId": "sushi", "actCount": 3 },
+        { "name": "李清照", "title": "易安居士", "years": "两宋 1084—约1155", "intro": "婉约词宗，前期清丽、后期沉哀，《声声慢》《如梦令》脍炙人口。", "status": "available", "poetId": "liqingzhao", "actCount": 3 },
+        { "name": "陆游", "title": "放翁", "years": "南宋 1125—1210", "intro": "存诗九千余首，一生志在恢复，《示儿》《游山西村》传诵不绝。", "status": "available", "poetId": "luyou", "actCount": 3 },
+        { "name": "柳永", "title": "慢词之祖", "years": "北宋 约984—约1053", "intro": "专力填词，以慢词长调开一代风气，“凡有井水处皆能歌柳词”。", "status": "available", "poetId": "liuyong", "actCount": 2 },
+        { "name": "辛弃疾", "title": "稼轩居士", "years": "南宋 1140—1207", "intro": "以豪气入词，志在恢复，《破阵子》《永遇乐》慷慨激越。", "status": "available", "poetId": "xinqiji", "actCount": 3 }
       ]
     },
     {
@@ -90,9 +138,9 @@
       "mapPeriod": "ming",
       "intro": "拟古与性灵交迭，题画诗、竹枝词与近体唱和绵延不绝。",
       "poets": [
-        { "name": "唐寅", "title": "江南第一风流才子", "years": "明 1470—1524", "intro": "字伯虎，诗画兼擅，《桃花庵歌》洒脱旷达。", "status": "soon" },
-        { "name": "纳兰性德", "title": "饮水词人", "years": "清 1655—1685", "intro": "字容若，词风清丽哀婉，《木兰花·拟古决绝词》广为传诵。", "status": "soon" },
-        { "name": "龚自珍", "title": "剑气箫心", "years": "清 1792—1841", "intro": "《己亥杂诗》三百一十五首，开近代诗风之先声。", "status": "soon" }
+        { "name": "唐寅", "title": "江南第一风流才子", "years": "明 1470—1524", "intro": "字伯虎，诗画兼擅，《桃花庵歌》洒脱旷达。", "status": "available", "poetId": "tangyin", "actCount": 2 },
+        { "name": "纳兰性德", "title": "饮水词人", "years": "清 1655—1685", "intro": "字容若，词风清丽哀婉，《木兰花·拟古决绝词》广为传诵。", "status": "available", "poetId": "nalanxingde", "actCount": 3 },
+        { "name": "龚自珍", "title": "剑气箫心", "years": "清 1792—1841", "intro": "《己亥杂诗》三百一十五首，开近代诗风之先声。", "status": "available", "poetId": "gongzizhen", "actCount": 2 }
       ]
     }
   ]

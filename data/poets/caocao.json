@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "poetId": "caocao",
+    "name": "曹操",
+    "reading": "cáo cāo",
+    "dynasty": "东汉末—魏",
+    "era": "weijin",
+    "mapPeriod": "weijin",
+    "birthYear": 155,
+    "deathYear": 220,
+    "intro": "字孟德，沛国谯人，建安文学的开创者。其乐府诗借古题写时事，《观沧海》《短歌行》《蒿里行》沉雄苍凉，开建安风骨。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《乐府诗集》通行本（公版）；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
+  },
+  "eraMap": {
+    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "caocao-01",
+      "title": "蒿里行",
+      "author": "曹操",
+      "year": 190,
+      "yearLabel": "初平元年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "关东有义士，兴兵讨群凶。",
+        "初期会盟津，乃心在咸阳。",
+        "军合力不齐，踌躇而雁行。",
+        "势利使人争，嗣还自相戕。",
+        "淮南弟称号，刻玺于北方。",
+        "铠甲生虮虱，万姓以死亡。",
+        "白骨露于野，千里无鸡鸣。",
+        "生民百遗一，念之断人肠。"
+      ],
+      "background": "初平元年（190年），关东诸侯起兵讨董卓，会于盟津而各怀异心，未战先争，相互攻杀。曹操目击丧乱，借乐府旧题《蒿里行》记其实事。",
+      "appreciation": "前八句以史笔写诸侯“军合力不齐”“嗣还自相戕”，后四句转写民生：“铠甲生虮虱，万姓以死亡。白骨露于野，千里无鸡鸣”，被后人称为“汉末实录”，开建安风骨的写实一路。",
+      "glossary": [
+        { "word": "群凶", "reading": "qún xiōng", "meaning": "指董卓及其党羽" },
+        { "word": "盟津", "reading": "méng jīn", "meaning": "即孟津，古黄河渡口" },
+        { "word": "虮虱", "reading": "jǐ shī", "meaning": "虱子和虱卵" },
+        { "word": "嗣还", "reading": "sì xuán", "meaning": "随即、接着" }
+      ],
+      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-caocao-01-1",
+          "type": "single",
+          "stem": "“白骨露于野，千里无鸡鸣”主要写了什么？",
+          "options": [
+            { "key": "A", "text": "边塞的荒寒" },
+            { "key": "B", "text": "战乱后民生凋敝" },
+            { "key": "C", "text": "田园的萧疏" },
+            { "key": "D", "text": "军营的艰苦" }
+          ],
+          "answer": "B",
+          "analysis": "白骨遍野、鸡鸣断绝，极写战乱造成的人口锐减与生产破坏，故后人称此篇为“汉末实录”。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-caocao-01-2",
+          "type": "judge",
+          "stem": "《蒿里行》被后人称为“汉末实录”。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "诗中直书关东诸侯相攻、百姓死亡之状，钟惺等评其为“汉末实录，真诗史也”。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "caocao-02",
+      "title": "观沧海",
+      "author": "曹操",
+      "year": 207,
+      "yearLabel": "建安十二年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "东临碣石，以观沧海。",
+        "水何澹澹，山岛竦峙。",
+        "树木丛生，百草丰茂。",
+        "秋风萧瑟，洪波涌起。",
+        "日月之行，若出其中；",
+        "星汉灿烂，若出其里。",
+        "幸甚至哉，歌以咏志。"
+      ],
+      "background": "建安十二年（207年），曹操北征乌桓大胜，九月班师，途经碣石山，登高望海，写下此篇，为《步出夏门行》的首章。",
+      "appreciation": "全诗以“东临碣石，以观沧海”总起，实写水、岛、树、草、风、波，虚写日月星汉“若出其中”，以吞吐宇宙的气象写胸襟，是我国现存最早的完整写景诗之一。",
+      "glossary": [
+        { "word": "碣石", "reading": "jié shí", "meaning": "山名，在今河北昌黎一带" },
+        { "word": "澹澹", "reading": "dàn dàn", "meaning": "水波荡漾的样子" },
+        { "word": "竦峙", "reading": "sǒng zhì", "meaning": "高耸挺立" },
+        { "word": "星汉", "reading": "xīng hàn", "meaning": "银河" }
+      ],
+      "place": { "placeName": "碣石（昌黎）", "lat": 39.72, "lon": 119.16, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "caocao-01" },
+      "questions": [
+        {
+          "questionId": "q-caocao-02-1",
+          "type": "single",
+          "stem": "“日月之行，若出其中；星汉灿烂，若出其里”运用了什么手法？",
+          "options": [
+            { "key": "A", "text": "白描" },
+            { "key": "B", "text": "想象与夸张" },
+            { "key": "C", "text": "对比" },
+            { "key": "D", "text": "用典" }
+          ],
+          "answer": "B",
+          "analysis": "以沧海吞吐日月星汉的想象夸张之笔，写大海的浩渺与诗人的胸襟，是虚写之笔。",
+          "source": "改编",
+          "sourceNote": "改编自公开初中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-caocao-02-2",
+          "type": "judge",
+          "stem": "《观沧海》写于曹操北征乌桓班师途中。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "建安十二年北征乌桓凯旋，归途登碣石观海而作，故诗中有“秋风萧瑟”之景。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "caocao-03",
+      "title": "短歌行",
+      "author": "曹操",
+      "year": 208,
+      "yearLabel": "建安十三年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "对酒当歌，人生几何！",
+        "譬如朝露，去日苦多。",
+        "慨当以慷，忧思难忘。",
+        "何以解忧？唯有杜康。",
+        "青青子衿，悠悠我心。",
+        "但为君故，沉吟至今。",
+        "呦呦鹿鸣，食野之苹。",
+        "我有嘉宾，鼓瑟吹笙。",
+        "明明如月，何时可掇？",
+        "忧从中来，不可断绝。",
+        "越陌度阡，枉用相存。",
+        "契阔谈讌，心念旧恩。",
+        "月明星稀，乌鹊南飞。",
+        "绕树三匝，何枝可依？",
+        "山不厌高，海不厌深。",
+        "周公吐哺，天下归心。"
+      ],
+      "background": "建安十三年（208年），曹操平定北方后于邺城宴飨宾朋，感年华易逝、功业未就，作《短歌行》，以“周公吐哺”自期，广求贤才。",
+      "appreciation": "全篇以“对酒当歌”发端，忧思与求贤两线交织：借《诗经》“青青子衿”“呦呦鹿鸣”写渴慕，“月明星稀，乌鹊南飞”喻贤者无所依托，末以周公自比，气象阔大而情思沉郁。",
+      "glossary": [
+        { "word": "杜康", "reading": "dù kāng", "meaning": "相传为始造酒者，此处代指酒" },
+        { "word": "子衿", "reading": "zǐ jīn", "meaning": "《诗经》语，指贤才的衣领，代指贤才" },
+        { "word": "掇", "reading": "duō", "meaning": "拾取" },
+        { "word": "吐哺", "reading": "tǔ bǔ", "meaning": "吐出口中食物，形容礼贤下士" }
+      ],
+      "place": { "placeName": "邺城（临漳）", "lat": 36.33, "lon": 114.35, "approx": false },
+      "trajectory": { "order": 3, "prevActId": "caocao-02" },
+      "questions": [
+        {
+          "questionId": "q-caocao-03-1",
+          "type": "single",
+          "stem": "“周公吐哺，天下归心”表达了什么？",
+          "options": [
+            { "key": "A", "text": "对隐居生活的向往" },
+            { "key": "B", "text": "招纳贤才、一统天下的愿望" },
+            { "key": "C", "text": "对周朝的追慕" },
+            { "key": "D", "text": "对人生短暂的无奈" }
+          ],
+          "answer": "B",
+          "analysis": "以周公礼贤下士自比，表明自己渴求贤才、期于四海归心的抱负，是全诗的落脚点。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-caocao-03-2",
+          "type": "judge",
+          "stem": "“何以解忧？唯有杜康”中的“杜康”指酒。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "杜康相传为始造酒之人，诗中借为酒的代称。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

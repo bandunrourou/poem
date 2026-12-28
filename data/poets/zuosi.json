@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "poetId": "zuosi",
+    "name": "左思",
+    "reading": "zuǒ sī",
+    "dynasty": "西晋",
+    "era": "weijin",
+    "mapPeriod": "weijin",
+    "birthYear": 250,
+    "deathYear": 305,
+    "intro": "字太冲，齐国临淄人。出身寒门，貌寝口讷而辞藻壮丽，构思十年成《三都赋》，洛阳为之纸贵。《咏史》八首借史抒怀，开咏史诗寄托之体。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《文选》所录（公版），《娇女诗》为节选；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "zuosi-01",
+      "title": "咏史八首（其二）",
+      "author": "左思",
+      "year": 280,
+      "yearLabel": "约太康元年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "郁郁涧底松，离离山上苗。",
+        "以彼径寸茎，荫此百尺条。",
+        "世胄蹑高位，英俊沉下僚。",
+        "地势使之然，由来非一朝。",
+        "金张藉旧业，七叶珥汉貂。",
+        "冯公岂不伟，白首不见招。"
+      ],
+      "background": "西晋行九品中正制，门第高下决定仕途，寒门才士久沉下僚。左思出身寒微，虽有大才而不遇，故借咏史以抒愤，此篇为《咏史》八首中最锋利的一首。",
+      "appreciation": "开篇以涧底之松与山上之苗对举，一“百尺条”受“径寸茎”之荫，形象地画出高下倒置；随即以“世胄蹑高位，英俊沉下僚”点破，再以“地势使之然”一语道尽制度之弊。后半举金日磾、张汤子孙七世显贵与冯唐白首不遇作对照，不作一句议论而愤意自足，咏史至此遂成抒怀之具。",
+      "glossary": [
+        { "word": "郁郁", "reading": "yù yù", "meaning": "茂密的样子" },
+        { "word": "离离", "reading": "lí lí", "meaning": "草木繁茂下垂的样子" },
+        { "word": "世胄", "reading": "shì zhòu", "meaning": "世家贵族的后代" },
+        { "word": "下僚", "reading": "xià liáo", "meaning": "低微的官职" },
+        { "word": "七叶珥汉貂", "reading": "qī yè ěr hàn diāo", "meaning": "七代人在汉朝做高官、冠上插貂尾" }
+      ],
+      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-zuosi-01-1",
+          "type": "single",
+          "stem": "“郁郁涧底松，离离山上苗”一联的用意是？",
+          "options": [
+            { "key": "A", "text": "描写山林景色的高低错落" },
+            { "key": "B", "text": "以松苗因地势而高下倒置，喻门第决定人位" },
+            { "key": "C", "text": "说明松树生长缓慢" },
+            { "key": "D", "text": "感叹草木荣枯无常" }
+          ],
+          "answer": "B",
+          "analysis": "涧底百尺之松受山上径寸之苗荫蔽，正是“世胄蹑高位，英俊沉下僚”的形象写照。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zuosi-01-2",
+          "type": "judge",
+          "stem": "《咏史》八首虽题咏史事，实为借史抒写寒士不遇之愤。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "左思借金张、冯唐等史事对照自身遭际，咏史而寄怀，开后世咏史诗寄托之法。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "zuosi-02",
+      "title": "娇女诗（节选）",
+      "author": "左思",
+      "year": 290,
+      "yearLabel": "约太熙元年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "吾家有娇女，皎皎颇白皙。",
+        "小字为纨素，口齿自清历。",
+        "鬓发覆广额，双耳似连璧。",
+        "明朝弄梳台，黛眉类扫迹。",
+        "浓朱衍丹唇，黄吻澜漫赤。",
+        "娇语若连琐，忿速乃明集。"
+      ],
+      "background": "《娇女诗》写左思两个女儿的日常情态，从梳妆、涂唇写到嘻笑嗔怒，是古代诗歌中罕见的以儿童为题材的作品，开后世儿女诗之先。",
+      "appreciation": "全篇以父亲的目光细看女儿：先写容貌——“鬓发覆广额，双耳似连璧”，再写顽皮——“黛眉类扫迹”“浓朱衍丹唇”，眉画得像扫帚扫过，口红涂到唇外，皆是孩子学大人妆扮的实况。末写“娇语若连琐”与“忿速乃明集”，声口毕肖。不事雕琢而情趣盎然，在魏晋诗中最见人间烟火。",
+      "glossary": [
+        { "word": "小字", "reading": "xiǎo zì", "meaning": "小名、乳名" },
+        { "word": "清历", "reading": "qīng lì", "meaning": "清脆分明" },
+        { "word": "黛眉", "reading": "dài méi", "meaning": "用青黛描画的眉毛" },
+        { "word": "黄吻", "reading": "huáng wěn", "meaning": "小儿的嘴唇" },
+        { "word": "连琐", "reading": "lián suǒ", "meaning": "连环相扣，形容话语连续不断" }
+      ],
+      "place": { "placeName": "临淄（淄博）", "lat": 36.83, "lon": 118.31, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "zuosi-01" },
+      "questions": [
+        {
+          "questionId": "q-zuosi-02-1",
+          "type": "single",
+          "stem": "“黛眉类扫迹，浓朱衍丹唇”写娇女化妆，妙在？",
+          "options": [
+            { "key": "A", "text": "夸赞她妆容精致" },
+            { "key": "B", "text": "实录孩童学妆的笨拙，见其天真可爱" },
+            { "key": "C", "text": "讽刺当时妇女好饰" },
+            { "key": "D", "text": "描写化妆用具的精美" }
+          ],
+          "answer": "B",
+          "analysis": "眉如扫迹、口红漫出唇外，正是小孩乱涂的实况，父亲写来满含笑意。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zuosi-02-2",
+          "type": "judge",
+          "stem": "《娇女诗》是古代诗歌中少见以儿童生活为题材的作品。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "全篇写两个女儿的容貌、妆扮与言语情态，题材在魏晋诗中极为独特。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

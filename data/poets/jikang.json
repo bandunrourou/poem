@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "poetId": "jikang",
+    "name": "嵇康",
+    "reading": "jī kāng",
+    "dynasty": "三国·魏",
+    "era": "weijin",
+    "mapPeriod": "weijin",
+    "birthYear": 223,
+    "deathYear": 262,
+    "intro": "字叔夜，谯国铚人，竹林七贤之首。尚老庄、善琴，主张“越名教而任自然”，因不附司马氏被杀。诗多四言，清峻高远；临刑索琴奏《广陵散》，为士林绝响。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《文选》与《晋书》所录（公版），《幽愤诗》为节选；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "jikang-01",
+      "title": "赠秀才入军（其十四）",
+      "author": "嵇康",
+      "year": 250,
+      "yearLabel": "约嘉平二年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "息徒兰圃，秣马华山。",
+        "流磻平皋，垂纶长川。",
+        "目送归鸿，手挥五弦。",
+        "俯仰自得，游心太玄。",
+        "嘉彼钓叟，得鱼忘筌。",
+        "郢人逝矣，谁与尽言。"
+      ],
+      "background": "《赠秀才入军》十九首是嵇康赠其兄嵇喜从军之作，此为第十四首。诗中设想兄长征途休憩、弋钓自适之境，实寄自己超然物外的人生理想。",
+      "appreciation": "“目送归鸿，手挥五弦”十字，一向被视为魏晋风度的绝妙写照：目随飞鸿远去，手在琴上拨动，身与心分属两境而俱得自在。后面“俯仰自得，游心太玄”点出此种境界的哲学根柢；末二句用《庄子》郢人斫垩、得鱼忘筌之典，惋惜知音难遇，超旷中忽带孤寂。",
+      "glossary": [
+        { "word": "息徒", "reading": "xī tú", "meaning": "让士卒休息" },
+        { "word": "兰圃", "reading": "lán pǔ", "meaning": "生有兰草的野地" },
+        { "word": "流磻", "reading": "liú bō", "meaning": "在水边用石子系绳投掷射鸟" },
+        { "word": "太玄", "reading": "tài xuán", "meaning": "幽深玄妙的至道" },
+        { "word": "得鱼忘筌", "reading": "dé yú wàng quán", "meaning": "捕得鱼便忘掉捕具，喻得意忘言" }
+      ],
+      "place": { "placeName": "山阳（焦作）", "lat": 35.24, "lon": 113.42, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-jikang-01-1",
+          "type": "single",
+          "stem": "“目送归鸿，手挥五弦”一向被视为名句，其妙处在于？",
+          "options": [
+            { "key": "A", "text": "写弹琴技艺高超" },
+            { "key": "B", "text": "以两个同时进行的动作写出超然自得、身心两适的境界" },
+            { "key": "C", "text": "写鸿雁南归的时令" },
+            { "key": "D", "text": "以对仗工稳见长" }
+          ],
+          "answer": "B",
+          "analysis": "目随鸿去、手自挥弦，一远一近、一外一内并行不悖，正是魏晋人所向往的自由心境。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-jikang-01-2",
+          "type": "judge",
+          "stem": "《赠秀才入军》是嵇康赠其兄嵇喜从军之作。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“秀才”即嵇喜，曾举秀才而从军，嵇康作十九首赠之，此为其一。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "jikang-02",
+      "title": "幽愤诗（节选）",
+      "author": "嵇康",
+      "year": 262,
+      "yearLabel": "景元三年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "嗟余薄祜，少遭不造。",
+        "哀茕靡识，越在襁褓。",
+        "母兄鞠育，有慈无威。",
+        "恃爱肆姐，不训不师。",
+        "爰及冠带，冯宠自放。",
+        "抗心希古，任其所尚。",
+        "托好老庄，贱物贵身。",
+        "志在守朴，养素全真。"
+      ],
+      "background": "景元三年（262年），嵇康因友人吕安事牵连下狱，作《幽愤诗》自述平生。此段追叙幼失父恃、母兄溺爱、长而任性的成长，归本于“托好老庄”“志在守朴”，是理解其立身的关键自白。",
+      "appreciation": "开篇不言冤而先言身世，“薄祜”“不造”“茕靡识”层层写孤，语气极低；继写母兄“有慈无威”，自己“恃爱肆姐”，不讳言性情之偏；至“抗心希古”“贱物贵身”，则由自省转为自守。全段近乎自传，坦白处见其真，倔强处见其骨。",
+      "glossary": [
+        { "word": "薄祜", "reading": "bó hù", "meaning": "福分浅薄" },
+        { "word": "不造", "reading": "bù zào", "meaning": "遭逢不幸" },
+        { "word": "肆姐", "reading": "sì jiě", "meaning": "放纵娇纵" },
+        { "word": "冯宠", "reading": "píng chǒng", "meaning": "倚恃宠爱" },
+        { "word": "守朴", "reading": "shǒu pǔ", "meaning": "保持本真质朴" }
+      ],
+      "place": { "placeName": "洛阳（狱中）", "lat": 34.62, "lon": 112.45, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "jikang-01" },
+      "questions": [
+        {
+          "questionId": "q-jikang-02-1",
+          "type": "single",
+          "stem": "“托好老庄，贱物贵身。志在守朴，养素全真”表明嵇康的人生态度是？",
+          "options": [
+            { "key": "A", "text": "积极入世、建功立业" },
+            { "key": "B", "text": "轻外物而重自身，守朴全真" },
+            { "key": "C", "text": "避世求仙、炼丹长生" },
+            { "key": "D", "text": "恪守礼法、以名为重" }
+          ],
+          "answer": "B",
+          "analysis": "“贱物贵身”“守朴”“全真”皆老庄一路，正是其“越名教而任自然”的自述。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-jikang-02-2",
+          "type": "judge",
+          "stem": "《幽愤诗》作于嵇康因吕安事下狱之时。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "嵇康为吕安辩诬而得罪钟会，被构陷下狱，狱中作《幽愤诗》，次年遇害。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

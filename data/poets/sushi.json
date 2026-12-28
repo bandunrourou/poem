@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "poetId": "sushi",
+    "name": "苏轼",
+    "reading": "sū shì",
+    "dynasty": "北宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1037,
+    "deathYear": 1101,
+    "intro": "字子瞻，号东坡居士，眉州眉山人。诗词文书画皆精，词开豪放一派，《念奴娇·赤壁怀古》《水调歌头》传诵千古。",
+    "packVersion": "1.0.0",
+    "sourceNote": "原文据《东坡乐府》《苏轼诗集》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "sushi-01",
+      "title": "六月二十七日望湖楼醉书",
+      "author": "苏轼",
+      "year": 1072,
+      "yearLabel": "熙宁五年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "黑云翻墨未遮山，白雨跳珠乱入船。",
+        "卷地风来忽吹散，望湖楼下水如天。"
+      ],
+      "background": "熙宁五年（1072年），苏轼通判杭州。六月二十七日泛舟西湖，遇骤雨忽至忽止，醉中于望湖楼题壁，作诗五首，此为第一首。",
+      "appreciation": "四句写一场骤雨的起、盛、散、晴：“翻墨”写云之黑，“跳珠”写雨之白且急，一黑一白、一动一乱；后二句以“忽吹散”一转，收于“水如天”的澄澈，节奏疾徐相生，如观短片。",
+      "glossary": [
+        { "word": "望湖楼", "reading": "wàng hú lóu", "meaning": "杭州西湖畔楼名，又名看经楼" },
+        { "word": "翻墨", "reading": "fān mò", "meaning": "打翻的墨汁，形容黑云翻滚" },
+        { "word": "跳珠", "reading": "tiào zhū", "meaning": "跳动的珍珠，形容雨点大而急" }
+      ],
+      "place": { "placeName": "杭州（西湖）", "lat": 30.25, "lon": 120.16, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-sushi-01-1",
+          "type": "single",
+          "stem": "“黑云翻墨未遮山，白雨跳珠乱入船”主要用了哪两种修辞？",
+          "options": [
+            { "key": "A", "text": "比喻、拟人" },
+            { "key": "B", "text": "比喻、夸张" },
+            { "key": "C", "text": "对偶、用典" },
+            { "key": "D", "text": "反问、排比" }
+          ],
+          "answer": "B",
+          "analysis": "以“翻墨”喻黑云、以“跳珠”喻雨点，是比喻；云之浓、雨之急又带夸张，二字写尽骤雨声势。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-01-2",
+          "type": "judge",
+          "stem": "此诗四句依次写云起、雨落、风吹、天晴。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "黑云翻墨—白雨跳珠—卷地风来—水如天，正是一场骤雨由起至霁的完整过程。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "sushi-02",
+      "title": "江城子·密州出猎",
+      "author": "苏轼",
+      "year": 1075,
+      "yearLabel": "熙宁八年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "老夫聊发少年狂，左牵黄，右擎苍，锦帽貂裘，千骑卷平冈。",
+        "为报倾城随太守，亲射虎，看孙郎。",
+        "酒酣胸胆尚开张，鬓微霜，又何妨！",
+        "持节云中，何日遣冯唐？",
+        "会挽雕弓如满月，西北望，射天狼。"
+      ],
+      "background": "熙宁八年（1075年），苏轼知密州，因旱赴常山祈雨得应，归途与同官会猎于铁沟，作此词。此时他因反对新法外任，报国之志无所施展。",
+      "appreciation": "上片以“狂”字立骨：牵黄擎苍、千骑卷冈，写会猎之盛，“亲射虎，看孙郎”以孙权自比；下片由酒酣写到鬓霜，再以冯唐持节、天狼喻西夏，结于“会挽雕弓如满月”，豪气直贯，被视为宋词豪放派的开山之作。",
+      "glossary": [
+        { "word": "黄", "reading": "huáng", "meaning": "黄犬，猎犬" },
+        { "word": "擎苍", "reading": "qíng cāng", "meaning": "臂上架着苍鹰" },
+        { "word": "持节云中", "reading": "chí jié yún zhōng", "meaning": "用汉文帝遣冯唐持节赦魏尚事，喻希望受重用" },
+        { "word": "天狼", "reading": "tiān láng", "meaning": "星名，古以为主侵掠，此处喻西夏" }
+      ],
+      "place": { "placeName": "密州（诸城）", "lat": 35.99, "lon": 119.41, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "sushi-01" },
+      "questions": [
+        {
+          "questionId": "q-sushi-02-1",
+          "type": "single",
+          "stem": "“会挽雕弓如满月，西北望，射天狼”中的“天狼”指？",
+          "options": [
+            { "key": "A", "text": "天上的星宿，纯为写景" },
+            { "key": "B", "text": "喻指西北的西夏" },
+            { "key": "C", "text": "喻指朝中权臣" },
+            { "key": "D", "text": "猎场上的猛兽" }
+          ],
+          "answer": "B",
+          "analysis": "天狼星古以为主侵掠，宋代西北边患为西夏，故借以喻之，表达请缨杀敌之志。",
+          "source": "改编",
+          "sourceNote": "改编自公开初中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-02-2",
+          "type": "judge",
+          "stem": "此词被视为宋词豪放派的开山之作。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "苏轼以会猎入词、以军情国事入词，气象恢张，突破词为艳科的旧格，故有豪放开山之说。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "sushi-03",
+      "title": "念奴娇·赤壁怀古",
+      "author": "苏轼",
+      "year": 1082,
+      "yearLabel": "元丰五年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "大江东去，浪淘尽，千古风流人物。",
+        "故垒西边，人道是，三国周郎赤壁。",
+        "乱石穿空，惊涛拍岸，卷起千堆雪。",
+        "江山如画，一时多少豪杰。",
+        "遥想公瑾当年，小乔初嫁了，雄姿英发。",
+        "羽扇纶巾，谈笑间，樯橹灰飞烟灭。",
+        "故国神游，多情应笑我，早生华发。",
+        "人生如梦，一尊还酹江月。"
+      ],
+      "background": "元丰五年（1082年），苏轼因乌台诗案贬黄州已三年，七月游黄州赤鼻矶，误以为即三国赤壁战场，作此词。时年四十七，功业未就而身已老大。",
+      "appreciation": "起句“大江东去”以江水笼千古，气魄极大；“乱石穿空，惊涛拍岸”三句写景如刀刻。下片以周瑜之“雄姿英发”反照自身“早生华发”，豪壮中见苍凉，末以“人生如梦，一尊还酹江月”作旷达之解，为豪放词压卷之作。",
+      "glossary": [
+        { "word": "公瑾", "reading": "gōng jǐn", "meaning": "周瑜的字" },
+        { "word": "纶巾", "reading": "guān jīn", "meaning": "青丝带头巾，儒将装束" },
+        { "word": "樯橹", "reading": "qiáng lǔ", "meaning": "桅杆与船桨，代指曹军战船" },
+        { "word": "酹", "reading": "lèi", "meaning": "把酒洒在地上以祭奠" }
+      ],
+      "place": { "placeName": "黄州（赤壁）", "lat": 30.45, "lon": 114.87, "approx": false },
+      "trajectory": { "order": 3, "prevActId": "sushi-02" },
+      "questions": [
+        {
+          "questionId": "q-sushi-03-1",
+          "type": "single",
+          "stem": "词中写周瑜“雄姿英发”，其作用主要是？",
+          "options": [
+            { "key": "A", "text": "单纯赞美历史人物" },
+            { "key": "B", "text": "以周瑜的少年功业反衬自己的失意" },
+            { "key": "C", "text": "讥讽周瑜徒有虚名" },
+            { "key": "D", "text": "交代赤壁之战的经过" }
+          ],
+          "answer": "B",
+          "analysis": "周瑜年少即建大功，而词人四十七岁贬居黄州、华发早生，两相对照，正见其“多情应笑我”的自伤。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-03-2",
+          "type": "judge",
+          "stem": "苏轼所游的黄州赤壁，经考证并非三国赤壁之战的古战场。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "词中已用“人道是”三字存疑；黄州赤鼻矶并非赤壁之战旧址，苏轼借景抒情而已。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

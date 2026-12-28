@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "poetId": "luji",
+    "name": "陆机",
+    "reading": "lù jī",
+    "dynasty": "西晋",
+    "era": "weijin",
+    "mapPeriod": "weijin",
+    "birthYear": 261,
+    "deathYear": 303,
+    "intro": "字士衡，吴郡吴县人，吴亡后入洛，时称“二陆入洛，三张减价”。诗文辞采繁富，为太康文学代表；《文赋》为中国文学批评史上的名篇，终因谗遇害。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《文选》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "luji-01",
+      "title": "赴洛道中作（其二）",
+      "author": "陆机",
+      "year": 289,
+      "yearLabel": "太康十年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "远游越山川，山川修且广。",
+        "振策陟崇丘，案辔遵平莽。",
+        "夕息抱影寐，朝徂衔思往。",
+        "顿辔倚嵩岩，侧听悲风响。",
+        "清露坠素辉，明月一何朗。",
+        "抚枕不能寐，振衣独长想。"
+      ],
+      "background": "陆机兄弟于太康末自吴入洛，赴洛阳求仕。此诗写旅途所见与夜不能寐之情：故国已亡，前路未卜，行役之中自有一种无所归依的孤怀。",
+      "appreciation": "前四句写行旅之实——越山川、陟崇丘、遵平莽，动作连贯而心境未出；“夕息抱影寐”五字最妙，孤身无伴，唯抱影而眠；“朝徂衔思往”则以“衔”字写思之不能吐。后四句转入夜景，清露明月本是佳景，而“抚枕不能寐”一语使之全成凄凉，结句“振衣独长想”宕开不收，余味最长。",
+      "glossary": [
+        { "word": "振策", "reading": "zhèn cè", "meaning": "扬起马鞭" },
+        { "word": "陟", "reading": "zhì", "meaning": "登上" },
+        { "word": "案辔", "reading": "àn pèi", "meaning": "按住缰绳，使马缓行" },
+        { "word": "平莽", "reading": "píng mǎng", "meaning": "平坦的草野" },
+        { "word": "抱影寐", "reading": "bào yǐng mèi", "meaning": "孤身独眠，唯与影相伴" }
+      ],
+      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-luji-01-1",
+          "type": "single",
+          "stem": "“夕息抱影寐，朝徂衔思往”中“抱影”“衔思”的表达效果是？",
+          "options": [
+            { "key": "A", "text": "写旅舍简陋" },
+            { "key": "B", "text": "以孤影与含思写独行无伴、愁思难吐" },
+            { "key": "C", "text": "写行程昼夜兼程" },
+            { "key": "D", "text": "以对偶见辞采华美" }
+          ],
+          "answer": "B",
+          "analysis": "影可“抱”、思可“衔”，皆是化虚为实的写法，孤独与压抑遂成可触之物。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-luji-01-2",
+          "type": "judge",
+          "stem": "此诗作于陆机自吴入洛途中，故国有亡国之痛，前路有未卜之忧。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "吴亡于280年，陆机兄弟太康末入洛求仕，行役之中自多身世之感。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "luji-02",
+      "title": "猛虎行",
+      "author": "陆机",
+      "year": 300,
+      "yearLabel": "约永康元年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "渴不饮盗泉水，热不息恶木阴。",
+        "恶木岂无枝？志士多苦心。",
+        "整驾肃时命，杖策将远寻。",
+        "饥食猛虎窟，寒栖野雀林。",
+        "日归功未建，时往岁载阴。",
+        "崇云临岸骇，鸣条随风吟。",
+        "静言幽谷底，长啸高山岑。",
+        "急弦无懦响，亮节难为音。",
+        "人生诚未易，曷云开此衿？",
+        "眷我耿介怀，俯仰愧古今。"
+      ],
+      "background": "《猛虎行》为乐府旧题。陆机身处八王之乱，为避祸而周旋诸王之间，志节与仕途相冲突，故借题自明：虽饥寒颠沛，不肯饮盗泉、息恶木，末则以“愧古今”自省。",
+      "appreciation": "开篇两句立骨——渴不饮盗泉、热不息恶木，宁困顿而不失节；“恶木岂无枝”一转，说明非不知便利，而是“志士多苦心”。中段写饥寒奔走、功业未建，语势渐急；“急弦无懦响，亮节难为音”以弦音喻志节，谓刚直之人难合于世，是全篇警策。结以“俯仰愧古今”，自责亦自伤，风骨与悲凉并存。",
+      "glossary": [
+        { "word": "盗泉", "reading": "dào quán", "meaning": "泉名，相传孔子过而不饮，以恶其名" },
+        { "word": "恶木", "reading": "è mù", "meaning": "名字不好的树木，喻不义之地" },
+        { "word": "时命", "reading": "shí mìng", "meaning": "时君的诏命" },
+        { "word": "鸣条", "reading": "míng tiáo", "meaning": "被风吹响的树枝" },
+        { "word": "亮节", "reading": "liàng jié", "meaning": "高洁的节操" }
+      ],
+      "place": { "placeName": "洛阳", "lat": 34.62, "lon": 112.45, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "luji-01" },
+      "questions": [
+        {
+          "questionId": "q-luji-02-1",
+          "type": "single",
+          "stem": "“急弦无懦响，亮节难为音”的含义是？",
+          "options": [
+            { "key": "A", "text": "琴弦太紧便弹不出声音" },
+            { "key": "B", "text": "刚直的志节难以迎合世俗，故知音难遇" },
+            { "key": "C", "text": "劝人缓弦以免弦断" },
+            { "key": "D", "text": "形容音乐演奏的高妙" }
+          ],
+          "answer": "B",
+          "analysis": "急弦发不出柔懦之音，正如高洁之节难以谐俗，是陆机自伤其不合于时的比喻。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-luji-02-2",
+          "type": "judge",
+          "stem": "“渴不饮盗泉水，热不息恶木阴”表明诗人宁困顿而不失节操。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "连用两个“不”字立誓，虽饥寒亦不就恶地，是陆机自守之辞。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

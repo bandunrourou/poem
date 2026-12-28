@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "poetId": "hezhizhang",
+    "name": "贺知章",
+    "reading": "hè zhī zhāng",
+    "dynasty": "唐（盛唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 659,
+    "deathYear": 744,
+    "intro": "字季真，越州永兴人。性旷达，善谈笑，自号“四明狂客”，与李白同列“饮中八仙”。官至秘书监，天宝三载上疏请为道士，归乡不久即卒。诗不多而清浅可诵。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "hezhizhang-01",
+      "title": "回乡偶书（其一）",
+      "author": "贺知章",
+      "year": 744,
+      "yearLabel": "天宝三载",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "少小离家老大回，乡音无改鬓毛衰。",
+        "儿童相见不相识，笑问客从何处来。"
+      ],
+      "background": "贺知章三十七岁中进士离乡，八十六岁方得告老还乡，离乡已五十余年。归至越州永兴故里，写下《回乡偶书》二首，此为第一首。",
+      "appreciation": "前两句一句写时间，一句写变化：“少小离家”与“老大回”之间横着五十年；“乡音无改”是不变的，“鬓毛衰”是变了的。一不变一变的对照里，藏着一个人一生的漂泊。后两句最妙：不说自己感慨，只写儿童“笑问客从何处来”。在孩子们眼里，这位白发老人是外来的客人——一句天真无邪的问话，把“少小离家”的代价说得干干净净。全诗没有一字言悲，而悲在言外，所谓“以乐景写哀”，正是如此。",
+      "glossary": [
+        { "word": "偶书", "reading": "ǒu shū", "meaning": "随手写下的诗" },
+        { "word": "乡音", "reading": "xiāng yīn", "meaning": "家乡口音" },
+        { "word": "鬓毛衰", "reading": "bìn máo shuāi", "meaning": "鬓发疏落变白。衰，此处读 cuī，稀疏之意" },
+        { "word": "相识", "reading": "xiāng shí", "meaning": "认识，此指认出" },
+        { "word": "客", "reading": "kè", "meaning": "外来的人，此指诗人自己" }
+      ],
+      "place": { "placeName": "永兴（今浙江杭州萧山）", "lat": 30.16, "lon": 120.27, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-hezhizhang-01-1",
+          "type": "single",
+          "stem": "“儿童相见不相识，笑问客从何处来”在诗中的作用是？",
+          "options": [
+            { "key": "A", "text": "表现乡村儿童的活泼可爱" },
+            { "key": "B", "text": "以儿童的天真反衬诗人久客归乡的沧桑" },
+            { "key": "C", "text": "说明诗人离家太久，已经不会说乡音" },
+            { "key": "D", "text": "交代诗人回乡后受到热情接待" }
+          ],
+          "answer": "B",
+          "analysis": "孩子把归人当客人，一句“笑问”愈见其天真，也愈显出诗人离乡之久、人事之非，是以乐写哀。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-hezhizhang-01-2",
+          "type": "judge",
+          "stem": "“乡音无改鬓毛衰”中，不变的是乡音，变了的是容颜，两相对照而生感慨。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "乡音是身份的根，鬓毛是岁月的痕；一守一失，五十年光阴尽在其中。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "hezhizhang-02",
+      "title": "咏柳",
+      "author": "贺知章",
+      "year": 730,
+      "yearLabel": "约开元十八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "碧玉妆成一树高，万条垂下绿丝绦。",
+        "不知细叶谁裁出，二月春风似剪刀。"
+      ],
+      "background": "这首咏物绝句写早春柳色。唐人咏柳之作甚多，此篇以“剪刀”设喻，最为后人口碑。",
+      "appreciation": "首句把整株柳树说成碧玉妆饰而成，一“妆”字便有了人；次句写柳条下垂，如万条绿丝带。前两句是静态的形色，后两句忽然发问：这细细的柳叶是谁裁出来的？随即自答——是二月的春风，它像一把剪刀。设问在前，作答在后，把无形的春风变成有形的巧手，又把巧手变成一把剪刀，层层翻新。咏物诗贵在写出物之生意，此诗不止写柳，更写出春天创造万物的那股巧劲。",
+      "glossary": [
+        { "word": "碧玉", "reading": "bì yù", "meaning": "青绿色的美玉，此喻柳色" },
+        { "word": "妆", "reading": "zhuāng", "meaning": "装饰、打扮" },
+        { "word": "丝绦", "reading": "sī tāo", "meaning": "丝织的带子，此喻柳条" },
+        { "word": "裁", "reading": "cái", "meaning": "剪裁" },
+        { "word": "二月", "reading": "èr yuè", "meaning": "农历二月，早春时节" }
+      ],
+      "place": { "placeName": "长安（今陕西西安）", "lat": 34.27, "lon": 108.95, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "hezhizhang-01" },
+      "questions": [
+        {
+          "questionId": "q-hezhizhang-02-1",
+          "type": "single",
+          "stem": "“二月春风似剪刀”这一比喻的妙处在于？",
+          "options": [
+            { "key": "A", "text": "写出春风温暖和煦的感觉" },
+            { "key": "B", "text": "把无形的春风化为裁出细叶的巧手，化虚为实" },
+            { "key": "C", "text": "说明春风吹在脸上像刀割一样" },
+            { "key": "D", "text": "暗示春天短暂，转瞬即逝" }
+          ],
+          "answer": "B",
+          "analysis": "上句问“谁裁出”，此句以剪刀作答，春风因之有了形与巧，咏物而不粘于物。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-hezhizhang-02-2",
+          "type": "judge",
+          "stem": "全诗先写柳之形色，再由柳叶追问春风的创造力，咏物中含赞美春天之意。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "前两句实写柳树如碧玉妆成、丝绦下垂，后两句由“细叶”生出想象，落脚点正在春风之巧。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

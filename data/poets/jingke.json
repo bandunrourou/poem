@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "poetId": "jingke",
+    "name": "荆轲",
+    "reading": "jīng kē",
+    "dynasty": "战国·燕",
+    "era": "preqin",
+    "mapPeriod": "shangzhou",
+    "birthYear": -280,
+    "deathYear": -227,
+    "intro": "战国末刺客，受燕太子丹之托入秦刺秦王，事败被杀。易水送别时所歌《易水歌》二句，为千古悲歌之绝唱。",
+    "packVersion": "1.0.0",
+    "sourceNote": "歌辞据《史记·刺客列传》（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "preqin": { "name": "先秦", "yearStart": -770, "yearEnd": -221, "mapPeriod": "shangzhou" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "jingke-01",
+      "title": "易水歌",
+      "author": "荆轲",
+      "year": -227,
+      "yearLabel": "秦王政二十年",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "风萧萧兮易水寒，",
+        "壮士一去兮不复还。"
+      ],
+      "background": "公元前227年，荆轲奉命入秦，行刺秦王。燕太子丹及宾客皆白衣冠送于易水之上。高渐离击筑，荆轲和而歌，众人垂泪涕泣；复为慷慨羽声，士皆瞋目，发尽上指冠。歌毕就车，终不复还。",
+      "appreciation": "两句十四字，只用风声、水寒两个物象，便把诀别之地的肃杀写尽。“不复还”三字不是悲叹，而是早知的结局与既定的决心，故悲而壮。此歌之后，“易水”遂成慷慨赴死的代称，骆宾王“壮士发冲冠”、陶渊明“萧萧哀风逝”皆由此出。",
+      "glossary": [
+        { "word": "萧萧", "reading": "xiāo xiāo", "meaning": "风声，亦含凄清之意" },
+        { "word": "兮", "reading": "xī", "meaning": "楚辞体的语气词，相当于“啊”" },
+        { "word": "壮士", "reading": "zhuàng shì", "meaning": "意气壮烈之人，此指荆轲自谓" }
+      ],
+      "place": { "placeName": "易水（易县）", "lat": 39.36, "lon": 115.48, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-jingke-01-1",
+          "type": "single",
+          "stem": "“风萧萧兮易水寒”写景的作用是？",
+          "options": [
+            { "key": "A", "text": "交代行程远近" },
+            { "key": "B", "text": "以风寒水冷渲染诀别的悲壮气氛" },
+            { "key": "C", "text": "写易水的水势之盛" },
+            { "key": "D", "text": "点明送别的季节" }
+          ],
+          "answer": "B",
+          "analysis": "风声萧萧、水气寒冽，景之凄冷正映照行刺者必死之志，气氛由此凝重悲壮。",
+          "source": "改编",
+          "sourceNote": "改编自公开初中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-jingke-01-2",
+          "type": "judge",
+          "stem": "《易水歌》是荆轲入秦行刺前，于易水送别时所唱。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "事见《史记·刺客列传》：太子丹等白衣冠送之易水，高渐离击筑，荆轲和而歌此。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

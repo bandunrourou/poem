@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "poetId": "shiya",
+    "name": "诗经·雅颂",
+    "reading": "shī jīng · yǎ sòng",
+    "dynasty": "西周至春秋（无名氏）",
+    "era": "shangzhou",
+    "mapPeriod": "shangzhou",
+    "birthYear": -1046,
+    "deathYear": -476,
+    "intro": "雅颂为《诗经》中的朝廷正乐与庙堂祭歌：小雅多宴飨酬答、征戍劳怨，大雅述祖德与政教，周颂则祭天祀祖、祈年报赛。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《毛诗》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "shangzhou": { "name": "商周", "yearStart": -1600, "yearEnd": -771, "mapPeriod": "shangzhou" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "shiya-01",
+      "title": "小雅·鹿鸣",
+      "author": "《诗经》无名氏",
+      "year": -1000,
+      "yearLabel": "西周初",
+      "era": "shangzhou",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "呦呦鹿鸣，食野之苹。我有嘉宾，鼓瑟吹笙。",
+        "吹笙鼓簧，承筐是将。人之好我，示我周行。",
+        "呦呦鹿鸣，食野之蒿。我有嘉宾，德音孔昭。",
+        "视民不恌，君子是则是效。我有旨酒，嘉宾式燕以敖。",
+        "呦呦鹿鸣，食野之芩。我有嘉宾，鼓瑟鼓琴。",
+        "鼓瑟鼓琴，和乐且湛。我有旨酒，以燕乐嘉宾之心。"
+      ],
+      "background": "《鹿鸣》为《小雅》首篇，是西周宴飨宾客的乐歌。周人重礼，国君或贵族宴请群臣嘉宾，以瑟笙侑酒、以筐篚赠币，宾主赋诗言志，此诗即宴席间所歌。",
+      "appreciation": "三章皆以“呦呦鹿鸣，食野之苹”起兴——鹿得美草而呼其群，正如主人有酒而召其宾，兴象温厚。首章写迎宾之乐与求教之诚，次章称美嘉宾德音可法，末章归于“和乐且湛”，宴饮之欢与礼敬之意交融，后世“鹿鸣宴”即本于此。",
+      "glossary": [
+        { "word": "苹", "reading": "píng", "meaning": "藾蒿，一种野草" },
+        { "word": "承筐是将", "reading": "chéng kuāng shì jiāng", "meaning": "奉上盛币帛的竹筐相赠" },
+        { "word": "周行", "reading": "zhōu háng", "meaning": "大道，喻指至善之道" },
+        { "word": "恌", "reading": "tiāo", "meaning": "轻薄、轻佻" },
+        { "word": "湛", "reading": "dān", "meaning": "深厚、尽兴" }
+      ],
+      "place": { "placeName": "镐京（西安）", "lat": 34.24, "lon": 108.75, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-shiya-01-1",
+          "type": "single",
+          "stem": "“呦呦鹿鸣，食野之苹”在诗中的作用是？",
+          "options": [
+            { "key": "A", "text": "实写野外鹿群，与宴饮无关" },
+            { "key": "B", "text": "起兴，以鹿得草呼群引出主人宴宾" },
+            { "key": "C", "text": "比喻嘉宾如鹿般驯顺" },
+            { "key": "D", "text": "交代宴饮的季节" }
+          ],
+          "answer": "B",
+          "analysis": "鹿得美草而鸣呼同伴，与主人有旨酒而召嘉宾情致相通，故为起兴，兴中兼有比意。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shiya-01-2",
+          "type": "judge",
+          "stem": "《鹿鸣》是《小雅》的首篇，为宴飨宾客所用的乐歌。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "《毛诗序》列《鹿鸣》为《小雅》之首，诗写宴宾，后世乡饮酒礼、鹿鸣宴皆奏此篇。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "shiya-02",
+      "title": "小雅·采薇（节选）",
+      "author": "《诗经》无名氏",
+      "year": -820,
+      "yearLabel": "约西周宣王时",
+      "era": "shangzhou",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "采薇采薇，薇亦作止。曰归曰归，岁亦莫止。",
+        "靡室靡家，猃狁之故。不遑启居，猃狁之故。",
+        "昔我往矣，杨柳依依。今我来思，雨雪霏霏。",
+        "行道迟迟，载渴载饥。我心伤悲，莫知我哀。"
+      ],
+      "background": "《采薇》写戍卒随军征伐猃狁（北方部族），历岁经年而后归。周宣王时北方边患频仍，诗中“靡室靡家”正见久戍之苦。此处节选首末两章。",
+      "appreciation": "前三句以采薇起兴，薇菜由“作”而“柔”而“刚”，时序推移即戍期之久；“曰归曰归”叠语，见盼归之切而不得。末章“昔我往矣，杨柳依依；今我来思，雨雪霏霏”以景候之异写心境之变，春柳冬雪，乐景哀景互为映照，被推为《诗经》中最美的句子。",
+      "glossary": [
+        { "word": "薇", "reading": "wēi", "meaning": "野豌豆，可食" },
+        { "word": "猃狁", "reading": "xiǎn yǔn", "meaning": "古代北方部族名，即秦汉之匈奴" },
+        { "word": "不遑启居", "reading": "bù huáng qǐ jū", "meaning": "无暇安坐休息" },
+        { "word": "依依", "reading": "yī yī", "meaning": "柳枝柔弱随风摇曳的样子" },
+        { "word": "霏霏", "reading": "fēi fēi", "meaning": "雪花纷飞的样子" }
+      ],
+      "place": { "placeName": "岐周（岐山）", "lat": 34.44, "lon": 107.62, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "shiya-01" },
+      "questions": [
+        {
+          "questionId": "q-shiya-02-1",
+          "type": "single",
+          "stem": "“昔我往矣，杨柳依依。今我来思，雨雪霏霏”主要运用的手法是？",
+          "options": [
+            { "key": "A", "text": "直抒胸臆" },
+            { "key": "B", "text": "以乐景写哀、以哀景写乐，借景候变化映衬心境" },
+            { "key": "C", "text": "夸张铺排" },
+            { "key": "D", "text": "对话问答" }
+          ],
+          "answer": "B",
+          "analysis": "往时春柳依依而心悲，归时雨雪霏霏而身疲，景与情交错相形，故为《诗经》写景抒情之极致。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shiya-02-2",
+          "type": "judge",
+          "stem": "诗中“靡室靡家”是说戍卒因征战而长期不得安家。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“靡室靡家，猃狁之故”明言无室无家皆因征伐猃狁，久戍之苦由此见。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "shiya-03",
+      "title": "周颂·丰年",
+      "author": "《诗经》无名氏",
+      "year": -900,
+      "yearLabel": "西周中期",
+      "era": "shangzhou",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "丰年多黍多稌，亦有高廪，万亿及秭。",
+        "为酒为醴，烝畀祖妣，以洽百礼，降福孔皆。"
+      ],
+      "background": "《丰年》是周天子秋冬报祭祖先的乐歌，属《周颂》。丰收之后，以新谷酿酒，献于先祖，遍行百礼，祈请福泽普降。全篇仅七句，为《诗经》中最短的篇章之一。",
+      "appreciation": "先报收成——“多黍多稌”“万亿及秭”，数字层递见仓廪之实；再叙用途——酿酒以祭祖妣；末以“降福孔皆”收束，由丰年推及普天之福。语质而气厚，正是庙堂祭歌的本色，也留下西周农业丰饶的实录。",
+      "glossary": [
+        { "word": "稌", "reading": "tú", "meaning": "稻" },
+        { "word": "廪", "reading": "lǐn", "meaning": "粮仓" },
+        { "word": "秭", "reading": "zǐ", "meaning": "古代数目名，一说亿亿" },
+        { "word": "醴", "reading": "lǐ", "meaning": "甜酒" },
+        { "word": "烝畀祖妣", "reading": "zhēng bì zǔ bǐ", "meaning": "进献给男女祖先" }
+      ],
+      "place": { "placeName": "镐京（西安）", "lat": 34.24, "lon": 108.75, "approx": false },
+      "trajectory": { "order": 3, "prevActId": "shiya-02" },
+      "questions": [
+        {
+          "questionId": "q-shiya-03-1",
+          "type": "single",
+          "stem": "《丰年》一诗的性质是？",
+          "options": [
+            { "key": "A", "text": "民间恋歌" },
+            { "key": "B", "text": "秋冬报祭祖先的庙堂乐歌" },
+            { "key": "C", "text": "戍卒思归的征戍诗" },
+            { "key": "D", "text": "宴饮嘉宾的燕飨诗" }
+          ],
+          "answer": "B",
+          "analysis": "诗以丰收之谷酿酒献祖、遍行百礼为内容，属《周颂》祭歌，非民歌。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shiya-03-2",
+          "type": "judge",
+          "stem": "“万亿及秭”以数目层递形容粮食囤积之多。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "亿、秭皆古代大数之名，层层递进，极言丰年仓储之实。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

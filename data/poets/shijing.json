@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "poetId": "shijing",
+    "name": "诗经·国风",
+    "reading": "shī jīng guó fēng",
+    "dynasty": "无名氏",
+    "era": "preqin",
+    "mapPeriod": "shangzhou",
+    "birthYear": -1000,
+    "deathYear": -600,
+    "intro": "《诗经》十五国风，采自西周至春秋各国民歌，作者皆无姓名。以赋比兴咏婚恋、劳作与行役，是现实主义诗风之源。",
+    "packVersion": "1.0.0",
+    "sourceNote": "原文据《毛诗》通行本（公版）；背景与讲解为编者整理；诗中地名多有异说，坐标标为约略；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "preqin": { "name": "先秦", "yearStart": -770, "yearEnd": -221, "mapPeriod": "shangzhou" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "shijing-01",
+      "title": "周南·关雎",
+      "author": "诗经·国风",
+      "year": -750,
+      "yearLabel": "约西周晚期",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "关关雎鸠，在河之洲。窈窕淑女，君子好逑。",
+        "参差荇菜，左右流之。窈窕淑女，寤寐求之。",
+        "求之不得，寤寐思服。悠哉悠哉，辗转反侧。",
+        "参差荇菜，左右采之。窈窕淑女，琴瑟友之。",
+        "参差荇菜，左右芼之。窈窕淑女，钟鼓乐之。"
+      ],
+      "background": "《关雎》为《诗经》首篇，属《周南》，是周代南土（今江汉一带）的民歌。诗中写君子对淑女的思慕，由求之不得的辗转难眠，到想象以琴瑟钟鼓迎娶之乐。",
+      "appreciation": "全诗以“关关雎鸠”起兴，雎鸠和鸣喻男女相得，兴中有比；“流”“采”“芼”三字递进，写荇菜由可采到可食，暗写情之由慕到成；重章叠句、回环往复，为《诗经》最典型的形式。孔子评其“乐而不淫，哀而不伤”。",
+      "glossary": [
+        { "word": "雎鸠", "reading": "jū jiū", "meaning": "水鸟名，相传雌雄情笃，喻夫妇" },
+        { "word": "好逑", "reading": "hǎo qiú", "meaning": "好的配偶" },
+        { "word": "荇菜", "reading": "xìng cài", "meaning": "水生植物，可食" },
+        { "word": "芼", "reading": "mào", "meaning": "择取" }
+      ],
+      "place": { "placeName": "江汉（周南）", "lat": 30.6, "lon": 112.2, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-shijing-01-1",
+          "type": "single",
+          "stem": "“关关雎鸠，在河之洲”在全诗中起什么作用？",
+          "options": [
+            { "key": "A", "text": "单纯写景" },
+            { "key": "B", "text": "起兴，以雎鸠和鸣引出对淑女的思慕" },
+            { "key": "C", "text": "交代地点与时间" },
+            { "key": "D", "text": "讽刺贵族生活" }
+          ],
+          "answer": "B",
+          "analysis": "先言他物以引起所咏之词，是为“兴”；雎鸠雌雄情笃，又兼比义，故兴中有比。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shijing-01-2",
+          "type": "judge",
+          "stem": "《关雎》是《诗经》的第一篇，属十五国风中的《周南》。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "《诗经》以《关雎》冠首，其所属为《周南》，是南土民歌，非雅颂。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "shijing-02",
+      "title": "秦风·蒹葭",
+      "author": "诗经·国风",
+      "year": -700,
+      "yearLabel": "约春秋前期",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "蒹葭苍苍，白露为霜。所谓伊人，在水一方。",
+        "溯洄从之，道阻且长。溯游从之，宛在水中央。",
+        "蒹葭萋萋，白露未晞。所谓伊人，在水之湄。",
+        "溯洄从之，道阻且跻。溯游从之，宛在水中坻。",
+        "蒹葭采采，白露未已。所谓伊人，在水之涘。",
+        "溯洄从之，道阻且右。溯游从之，宛在水中沚。"
+      ],
+      "background": "《蒹葭》属《秦风》，是秦地（今陕西、甘肃一带）的民歌。秋水方盛，芦苇苍苍，诗人溯流上下以求所思之人，而其人终在可望不可即之处。",
+      "appreciation": "三章一意，只换“苍苍、萋萋、采采”与“霜、晞、已”等字，写白露由凝到干，时间暗暗推移；“宛在水中央”“水中坻”“水中沚”，位置愈寻愈远。凄婉朦胧，被誉为《诗经》中意境最深的一篇，后世“在水一方”之思皆自此出。",
+      "glossary": [
+        { "word": "蒹葭", "reading": "jiān jiā", "meaning": "芦苇，蒹是没长穗的，葭是初生的" },
+        { "word": "溯洄", "reading": "sù huí", "meaning": "逆流而上" },
+        { "word": "晞", "reading": "xī", "meaning": "晒干" },
+        { "word": "湄", "reading": "méi", "meaning": "水边草地" }
+      ],
+      "place": { "placeName": "秦地（渭水）", "lat": 34.36, "lon": 107.0, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "shijing-01" },
+      "questions": [
+        {
+          "questionId": "q-shijing-02-1",
+          "type": "single",
+          "stem": "诗中“白露为霜—白露未晞—白露未已”的变化，暗示了什么？",
+          "options": [
+            { "key": "A", "text": "季节由秋转冬" },
+            { "key": "B", "text": "时间推移，诗人久久徘徊" },
+            { "key": "C", "text": "天气由晴转雨" },
+            { "key": "D", "text": "地点由水边转到山上" }
+          ],
+          "answer": "B",
+          "analysis": "露由凝霜到未干，是一夜到天明的推移；诗人在水边往复寻求，时间正随之暗走。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shijing-02-2",
+          "type": "judge",
+          "stem": "《蒹葭》三章句式相同而只换少数词语，是《诗经》典型的重章叠句。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "三章结构全同，仅换韵脚与个别字，回环咏叹而意渐深，正是重章叠句之法。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "shijing-03",
+      "title": "卫风·氓（节选）",
+      "author": "诗经·国风",
+      "year": -660,
+      "yearLabel": "约春秋中期",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "氓之蚩蚩，抱布贸丝。匪来贸丝，来即我谋。",
+        "送子涉淇，至于顿丘。匪我愆期，子无良媒。",
+        "将子无怒，秋以为期。"
+      ],
+      "background": "《氓》属《卫风》，写卫国女子自述与“氓”相识、成婚到被弃的全过程，是《诗经》中叙事最完整的一首弃妇诗。此为开篇，写氓以贸丝为名前来求婚。",
+      "appreciation": "开篇八句全是女子口吻的追述：“蚩蚩”写氓伪作憨态，“匪来贸丝，来即我谋”一语揭破；送过淇水、直至顿丘，见其情深；“将子无怒，秋以为期”又见其委曲迁就。叙事简净而人物口吻毕肖，为后世叙事诗立范。",
+      "glossary": [
+        { "word": "氓", "reading": "méng", "meaning": "民、男子，此指诗中男子" },
+        { "word": "蚩蚩", "reading": "chī chī", "meaning": "憨厚的样子，此含讥讽" },
+        { "word": "愆期", "reading": "qiān qī", "meaning": "误期、拖延婚期" },
+        { "word": "将", "reading": "qiāng", "meaning": "请、愿" }
+      ],
+      "place": { "placeName": "卫地（濮阳）", "lat": 35.76, "lon": 115.03, "approx": true },
+      "trajectory": { "order": 3, "prevActId": "shijing-02" },
+      "questions": [
+        {
+          "questionId": "q-shijing-03-1",
+          "type": "single",
+          "stem": "“匪来贸丝，来即我谋”的意思是？",
+          "options": [
+            { "key": "A", "text": "他不是来买丝，是来与我商量婚事" },
+            { "key": "B", "text": "他买丝不成，就来偷东西" },
+            { "key": "C", "text": "他不想换丝，只想讨价还价" },
+            { "key": "D", "text": "他带来丝，却不肯交换" }
+          ],
+          "answer": "A",
+          "analysis": "“匪”通“非”，“即”是就、接近，“谋”指商量婚事；一句揭出男子以贸丝为借口前来求婚。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shijing-03-2",
+          "type": "judge",
+          "stem": "《氓》是一首弃妇诗，以女子口吻自述婚姻始末。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "全篇为女子追述恋爱、结婚与被弃经过，末章“反是不思，亦已焉哉”见其决绝，是《诗经》弃妇诗的代表。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

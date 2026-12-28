@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "poetId": "wanghan",
+    "name": "王翰",
+    "reading": "wáng hàn",
+    "dynasty": "唐（盛唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 687,
+    "deathYear": 726,
+    "intro": "字子羽，并州晋阳人。景云元年进士，性豪迈不羁，喜纵酒游猎，家中蓄名马歌妓。存诗不多，而《凉州词》一首雄浑悲壮，为唐人绝句中的名篇。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wanghan-01",
+      "title": "凉州词",
+      "author": "王翰",
+      "year": 720,
+      "yearLabel": "约开元八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "葡萄美酒夜光杯，欲饮琵琶马上催。",
+        "醉卧沙场君莫笑，古来征战几人回。"
+      ],
+      "background": "《凉州词》依凉州乐调而作，多写边塞军旅。此篇写军中宴饮：美酒、玉杯、琵琶，正欲痛饮而马上催行，于是有“醉卧沙场”之语。历来或解为豪迈，或解为悲凉，其实二者相生。",
+      "appreciation": "首句“葡萄美酒夜光杯”一连排出三样华贵之物，边塞的荒寒中忽现一片浓艳，色彩与酒香都扑到脸上。次句“欲饮琵琶马上催”，酒还没喝，琵琶已经催人上马——宴与战挤在同一刻，欢乐被军情打断，紧张感骤起。后两句是醉话，也是豪语：就算醉倒在沙场上，你也不要笑；“古来征战几人回”，一句话把生死说破。看似旷达，其实是最深的悲凉：正因为回去的人少，才要在此刻尽情一醉。以豪语写哀情，把无可奈何说得慷慨淋漓，是盛唐边塞诗特有的气度。",
+      "glossary": [
+        { "word": "凉州词", "reading": "liáng zhōu cí", "meaning": "唐代乐府曲名，依凉州一带曲调填词" },
+        { "word": "夜光杯", "reading": "yè guāng bēi", "meaning": "传说中夜间能发光的玉杯，此指精美的酒杯" },
+        { "word": "琵琶马上催", "reading": "pí pá mǎ shàng cuī", "meaning": "马上弹起琵琶，催人出征或劝人痛饮" },
+        { "word": "沙场", "reading": "shā chǎng", "meaning": "战场" },
+        { "word": "君", "reading": "jūn", "meaning": "你，此泛指旁人" }
+      ],
+      "place": { "placeName": "凉州（今甘肃武威）", "lat": 37.93, "lon": 102.63, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-wanghan-01-1",
+          "type": "single",
+          "stem": "“醉卧沙场君莫笑，古来征战几人回”的情感基调是？",
+          "options": [
+            { "key": "A", "text": "单纯的及时行乐" },
+            { "key": "B", "text": "以豪迈旷达之语写出生死难料的悲凉" },
+            { "key": "C", "text": "对战争的强烈反对与控诉" },
+            { "key": "D", "text": "对军中饮酒风气的批评" }
+          ],
+          "answer": "B",
+          "analysis": "“几人回”已把生死说破，醉卧的旷达正由这层悲凉托起，豪语与哀情相生。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wanghan-01-2",
+          "type": "judge",
+          "stem": "首句连用“葡萄美酒”“夜光杯”等华美意象，与边塞的荒寒形成鲜明反差。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "边地本苦寒，而酒器如此精美，愈见这一场痛饮的难得与决绝，色彩的反差正是情感的反差。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

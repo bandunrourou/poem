@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "poetId": "songyu",
+    "name": "宋玉",
+    "reading": "sòng yù",
+    "dynasty": "战国·楚",
+    "era": "preqin",
+    "mapPeriod": "shangzhou",
+    "birthYear": -298,
+    "deathYear": -222,
+    "intro": "屈原之后的楚国辞赋家，事楚顷襄王。作《九辩》《高唐赋》《风赋》，开悲秋与铺陈之体，与屈原并称“屈宋”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "原文据《楚辞》通行本（公版）；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
+  },
+  "eraMap": {
+    "preqin": { "name": "先秦", "yearStart": -770, "yearEnd": -221, "mapPeriod": "shangzhou" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "songyu-01",
+      "title": "九辩（首章节选）",
+      "author": "宋玉",
+      "year": -290,
+      "yearLabel": "约楚顷襄王初年",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "悲哉！秋之为气也。",
+        "萧瑟兮，草木摇落而变衰。",
+        "憭慄兮，若在远行；登山临水兮，送将归。",
+        "泬寥兮，天高而气清；寂漻兮，收潦而水清。",
+        "憯凄增欷兮，薄寒之中人；",
+        "怆怳懭悢兮，去故而就新；",
+        "坎廪兮，贫士失职而志不平；",
+        "廓落兮，羁旅而无友生；",
+        "惆怅兮，而私自怜。"
+      ],
+      "background": "宋玉曾事楚顷襄王，失职去乡、羁旅无友，感秋气之萧瑟而作《九辩》，抒贫士不遇之慨。此篇与《离骚》并称楚辞双璧。",
+      "appreciation": "开篇以“悲哉！秋之为气也”一声长叹立骨，继以草木摇落、天高气清、薄寒中人层层铺写，把秋景与失职之悲叠合，被推为“悲秋”之祖，为后世文人悲秋传统所本。",
+      "glossary": [
+        { "word": "憭慄", "reading": "liáo lì", "meaning": "凄凉悲伤" },
+        { "word": "泬寥", "reading": "xuè liáo", "meaning": "天空空旷清朗" },
+        { "word": "坎廪", "reading": "kǎn lǐn", "meaning": "坎坷不平，困顿失意" },
+        { "word": "廓落", "reading": "kuò luò", "meaning": "空寂孤独" }
+      ],
+      "place": { "placeName": "郢都（荆州）", "lat": 30.35, "lon": 112.19, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-songyu-01-1",
+          "type": "single",
+          "stem": "《九辩》开篇“悲哉！秋之为气也”在文学史上被视为什么传统的开端？",
+          "options": [
+            { "key": "A", "text": "悲秋" },
+            { "key": "B", "text": "伤春" },
+            { "key": "C", "text": "咏物" },
+            { "key": "D", "text": "边塞" }
+          ],
+          "answer": "A",
+          "analysis": "以秋气萧瑟起兴、寄失职之悲，后世“悲秋”之作多自此出，故宋玉被推为悲秋之祖。",
+          "source": "改编",
+          "sourceNote": "改编自公开文学史习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-songyu-01-2",
+          "type": "judge",
+          "stem": "《九辩》的作者是屈原。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "F",
+          "analysis": "《九辩》为宋玉所作，是屈原之后楚辞的代表篇目，与《离骚》并称。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "songyu-02",
+      "title": "风赋（节选）",
+      "author": "宋玉",
+      "year": -285,
+      "yearLabel": "约楚顷襄王时",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "楚襄王游于兰台之宫，宋玉、景差侍。",
+        "有风飒然而至，王乃披襟而当之，曰：",
+        "「快哉此风！寡人所与庶人共者邪？」",
+        "宋玉对曰：「此独大王之风耳，庶人安得而共之！」"
+      ],
+      "background": "楚顷襄王游于兰台之宫，宋玉、景差陪侍。有风飒然而至，襄王披襟当风，以为风乃人人可共；宋玉遂作《风赋》，分“大王之雄风”与“庶人之雌风”以讽。",
+      "appreciation": "节选以问答发端，借“此独大王之风耳”一句立起全文机锋。下文铺陈之风由盛转微，暗寓君臣悬隔、贵贱异遇，是汉赋“铺采摛文、托讽于颂”的先声。",
+      "glossary": [
+        { "word": "兰台", "reading": "lán tái", "meaning": "楚国宫苑名，在今湖北钟祥一带" },
+        { "word": "披襟", "reading": "pī jīn", "meaning": "敞开衣襟" },
+        { "word": "庶人", "reading": "shù rén", "meaning": "平民百姓" },
+        { "word": "飒然", "reading": "sà rán", "meaning": "形容风声" }
+      ],
+      "place": { "placeName": "兰台之宫（云梦）", "lat": 30.3, "lon": 112.6, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "songyu-01" },
+      "questions": [
+        {
+          "questionId": "q-songyu-02-1",
+          "type": "single",
+          "stem": "《风赋》中宋玉把风分为“雄风”与“雌风”，用意是？",
+          "options": [
+            { "key": "A", "text": "描写云梦泽的气候差异" },
+            { "key": "B", "text": "讽刺君王与百姓境遇悬殊" },
+            { "key": "C", "text": "赞美楚王的威仪" },
+            { "key": "D", "text": "说明风向与农事的关系" }
+          ],
+          "answer": "B",
+          "analysis": "同是一风，王侯得清凉之“雄风”，庶人受污浊之“雌风”，借以讽喻贵贱悬隔，是赋体托讽的典型手法。",
+          "source": "改编",
+          "sourceNote": "改编自公开文学史习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-songyu-02-2",
+          "type": "judge",
+          "stem": "《风赋》以主客问答铺陈，开汉赋铺叙讽喻之先声。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "问答体、铺陈体物、寓讽于颂，均为汉大赋所承，故《风赋》被视为赋体演进的重要一环。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

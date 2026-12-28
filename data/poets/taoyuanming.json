@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "poetId": "taoyuanming",
+    "name": "陶渊明",
+    "reading": "táo yuān míng",
+    "dynasty": "东晋",
+    "era": "weijin",
+    "mapPeriod": "weijin",
+    "birthYear": 365,
+    "deathYear": 427,
+    "intro": "名潜，字元亮，号五柳先生，浔阳柴桑人。中国田园诗的开创者，《归园田居》《饮酒》《桃花源记》淡远自然，为后世隐逸诗宗。",
+    "packVersion": "1.0.0",
+    "sourceNote": "原文据《陶渊明集》通行本（公版）；背景与讲解为编者整理；题目取材公开中学语文试题并改写。"
+  },
+  "eraMap": {
+    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "taoyuanming-01",
+      "title": "归去来兮辞（节选）",
+      "author": "陶渊明",
+      "year": 405,
+      "yearLabel": "义熙元年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "归去来兮，田园将芜胡不归？",
+        "既自以心为形役，奚惆怅而独悲？",
+        "悟已往之不谏，知来者之可追。",
+        "实迷途其未远，觉今是而昨非。",
+        "舟遥遥以轻飏，风飘飘而吹衣。",
+        "问征夫以前路，恨晨光之熹微。",
+        "木欣欣以向荣，泉涓涓而始流。",
+        "善万物之得时，感吾生之行休。"
+      ],
+      "background": "义熙元年（405年），陶渊明为彭泽令仅八十余日，不愿束带见督邮、“为五斗米折腰”，自免去职，作《归去来兮辞》以明归田之志。",
+      "appreciation": "节选以“归去来兮，田园将芜胡不归”一声呼唤开篇，继以“悟已往之不谏，知来者之可追”自省，再以“舟遥遥以轻飏，风飘飘而吹衣”写归途之乐，语调轻快，是辞赋中的归田绝唱。",
+      "glossary": [
+        { "word": "形役", "reading": "xíng yì", "meaning": "心为形体所役，指违心为官" },
+        { "word": "熹微", "reading": "xī wēi", "meaning": "天色微明" },
+        { "word": "征夫", "reading": "zhēng fū", "meaning": "行人" },
+        { "word": "行休", "reading": "xíng xiū", "meaning": "将要结束" }
+      ],
+      "place": { "placeName": "彭泽", "lat": 29.9, "lon": 116.55, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-taoyuanming-01-1",
+          "type": "single",
+          "stem": "“悟已往之不谏，知来者之可追”表达什么？",
+          "options": [
+            { "key": "A", "text": "追悔过去、决意归隐" },
+            { "key": "B", "text": "感慨时光易逝" },
+            { "key": "C", "text": "劝人及时行乐" },
+            { "key": "D", "text": "怀念仕途荣华" }
+          ],
+          "answer": "A",
+          "analysis": "“不谏”言过去不可挽回，“可追”言未来尚可把握，正写辞官归田的决断。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-taoyuanming-01-2",
+          "type": "judge",
+          "stem": "《归去来兮辞》作于陶渊明辞去彭泽令之后。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "据序，陶渊明为彭泽令八十余日即自免去职，归途作此辞，故有“田园将芜胡不归”之语。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "taoyuanming-02",
+      "title": "归园田居（其一）",
+      "author": "陶渊明",
+      "year": 406,
+      "yearLabel": "义熙二年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "少无适俗韵，性本爱丘山。",
+        "误落尘网中，一去三十年。",
+        "羁鸟恋旧林，池鱼思故渊。",
+        "开荒南野际，守拙归园田。",
+        "方宅十余亩，草屋八九间。",
+        "榆柳荫后檐，桃李罗堂前。",
+        "暧暧远人村，依依墟里烟。",
+        "狗吠深巷中，鸡鸣桑树颠。",
+        "户庭无尘杂，虚室有余闲。",
+        "久在樊笼里，复得返自然。"
+      ],
+      "background": "归田次年，陶渊明在柴桑旧宅躬耕自足，作《归园田居》五首，此为第一首，写摆脱尘网、复归田园的欣喜。",
+      "appreciation": "以“少无适俗韵，性本爱丘山”自道本性，“羁鸟”“池鱼”两喻写向慕自由；中段以方宅、草屋、榆柳、桃李、远村、墟烟、狗吠、鸡鸣白描田园，末以“复得返自然”点题，平淡中见深味。",
+      "glossary": [
+        { "word": "适俗韵", "reading": "shì sú yùn", "meaning": "迎合世俗的情性" },
+        { "word": "守拙", "reading": "shǒu zhuō", "meaning": "坚守本真，不事机巧" },
+        { "word": "暧暧", "reading": "ài ài", "meaning": "昏暗模糊的样子" },
+        { "word": "樊笼", "reading": "fán lóng", "meaning": "关鸟兽的笼子，喻仕途" }
+      ],
+      "place": { "placeName": "柴桑（九江）", "lat": 29.71, "lon": 115.98, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "taoyuanming-01" },
+      "questions": [
+        {
+          "questionId": "q-taoyuanming-02-1",
+          "type": "single",
+          "stem": "“羁鸟恋旧林，池鱼思故渊”比喻什么？",
+          "options": [
+            { "key": "A", "text": "对仕途的眷恋" },
+            { "key": "B", "text": "对田园自由的向往" },
+            { "key": "C", "text": "对亲友的思念" },
+            { "key": "D", "text": "对时光的惋惜" }
+          ],
+          "answer": "B",
+          "analysis": "以笼中鸟、池中鱼自比，写受束缚而思念故土自由，紧接“开荒南野际”即归田之志。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-taoyuanming-02-2",
+          "type": "judge",
+          "stem": "《归园田居（其一）》写于陶渊明归田之后。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "诗写辞官归田后的居处与心境，故有“久在樊笼里，复得返自然”之句。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "taoyuanming-03",
+      "title": "桃花源记（节选）",
+      "author": "陶渊明",
+      "year": 421,
+      "yearLabel": "约永初年间",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "晋太元中，武陵人捕鱼为业。",
+        "缘溪行，忘路之远近。",
+        "忽逢桃花林，夹岸数百步，中无杂树，",
+        "芳草鲜美，落英缤纷。",
+        "渔人甚异之，复前行，欲穷其林。",
+        "林尽水源，便得一山，山有小口，仿佛若有光。",
+        "便舍船，从口入。初极狭，才通人。",
+        "复行数十步，豁然开朗。",
+        "土地平旷，屋舍俨然，有良田、美池、桑竹之属。",
+        "阡陌交通，鸡犬相闻。",
+        "其中往来种作，男女衣着，悉如外人。",
+        "黄发垂髫，并怡然自乐。"
+      ],
+      "background": "入宋之后，陶渊明躬耕柴桑，感于世乱，托武陵渔人之行，写一处“与外人间隔”的理想乡。《桃花源记》以记为体，与《桃花源诗》并行。",
+      "appreciation": "节选以“缘溪行，忘路之远近”引人入胜，“芳草鲜美，落英缤纷”写景清丽；洞口“初极狭，才通人”后“豁然开朗”，一转而成“土地平旷，屋舍俨然”的乐土，虚实相生，为后世理想国的原型。",
+      "glossary": [
+        { "word": "太元", "reading": "tài yuán", "meaning": "东晋孝武帝年号" },
+        { "word": "落英", "reading": "luò yīng", "meaning": "落花" },
+        { "word": "俨然", "reading": "yǎn rán", "meaning": "整齐的样子" },
+        { "word": "黄发垂髫", "reading": "huáng fà chuí tiáo", "meaning": "黄发指老人，垂髫指儿童" }
+      ],
+      "place": { "placeName": "武陵（常德）", "lat": 29.03, "lon": 111.69, "approx": true },
+      "trajectory": { "order": 3, "prevActId": "taoyuanming-02" },
+      "questions": [
+        {
+          "questionId": "q-taoyuanming-03-1",
+          "type": "single",
+          "stem": "“黄发垂髫，并怡然自乐”写的是？",
+          "options": [
+            { "key": "A", "text": "青年男女耕作之乐" },
+            { "key": "B", "text": "老人与小孩都安适快乐" },
+            { "key": "C", "text": "渔人受到热情款待" },
+            { "key": "D", "text": "桃花盛开之景" }
+          ],
+          "answer": "B",
+          "analysis": "黄发指老人、垂髫指幼童，“并怡然自乐”写桃花源中老幼各得其所，正是理想乡的点睛之笔。",
+          "source": "改编",
+          "sourceNote": "改编自公开初中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-taoyuanming-03-2",
+          "type": "judge",
+          "stem": "《桃花源记》寄托了作者对没有战乱的理想社会的向往。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "文末“不足为外人道”“后遂无问津者”，正见其地不可复寻，寄托对太平乐土的向往与对现实的否定。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

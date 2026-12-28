@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "poetId": "yuxin",
+    "name": "庾信",
+    "reading": "yǔ xìn",
+    "dynasty": "北周",
+    "era": "weijin",
+    "mapPeriod": "weijin",
+    "birthYear": 513,
+    "deathYear": 581,
+    "intro": "字子山，南阳新野人。初仕梁，为宫体名家；出使西魏遇江陵陷落，被留北方终生不得南归。诗赋由绮丽转为沉郁，《拟咏怀》《哀江南赋》为乡关之思的绝唱。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《庾子山集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "yuxin-01",
+      "title": "寄王琳",
+      "author": "庾信",
+      "year": 555,
+      "yearLabel": "约承圣四年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "玉关道路远，金陵信使疏。",
+        "独下千行泪，开君万里书。"
+      ],
+      "background": "庾信被留长安，故人王琳在南方举兵，遣使寄书相问。此诗为答书之作，二十字写尽万里阻隔与故国之思，是南北朝最著名的短章之一。",
+      "appreciation": "前二句以“玉关”与“金陵”对举，一北一南，道路既远、信使又疏，空间与音讯的双重阻绝立见。后二句写接书之情：“独下千行泪”是未开书先已泪下，“开君万里书”则把“万里”与“千行”相形，情之重、路之远一并压在这二十字里。不着一字说悲而悲不可抑。",
+      "glossary": [
+        { "word": "玉关", "reading": "yù guān", "meaning": "玉门关，此代指北方羁留之地" },
+        { "word": "金陵", "reading": "jīn líng", "meaning": "今南京，南朝都城，代指故国" },
+        { "word": "信使", "reading": "xìn shǐ", "meaning": "传递书信的人" },
+        { "word": "万里书", "reading": "wàn lǐ shū", "meaning": "自万里之外寄来的书信" }
+      ],
+      "place": { "placeName": "长安（西安）", "lat": 34.27, "lon": 108.94, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-yuxin-01-1",
+          "type": "single",
+          "stem": "“独下千行泪，开君万里书”中“千行”与“万里”并置的效果是？",
+          "options": [
+            { "key": "A", "text": "夸张失实，只为凑对" },
+            { "key": "B", "text": "以泪之多与路之远相形，见情意之重与阻隔之深" },
+            { "key": "C", "text": "说明书信字迹潦草" },
+            { "key": "D", "text": "写诗人年老多病" }
+          ],
+          "answer": "B",
+          "analysis": "泪“千行”而书“万里”，数量与距离对举，故国之思遂不可计量。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuxin-01-2",
+          "type": "judge",
+          "stem": "庾信被留北方不得南归，其后期诗赋多写乡关之思。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "江陵陷落后庾信被留西魏、北周，终身未得南归，故杜甫称“庾信平生最萧瑟，暮年诗赋动江关”。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "yuxin-02",
+      "title": "拟咏怀（其七）",
+      "author": "庾信",
+      "year": 570,
+      "yearLabel": "约天和五年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "榆关断音信，汉使绝经过。",
+        "胡笳落泪曲，羌笛断肠歌。",
+        "纤腰减束素，别泪损横波。",
+        "恨心终不歇，红颜无复多。",
+        "枯木期填海，青山望断河。"
+      ],
+      "background": "《拟咏怀》二十七首为庾信晚年羁北之作，拟阮籍《咏怀》而自抒身世。此篇借汉使绝迹、胡笳羌笛之声写去国无归之痛，末以精卫填海、愚公断河自况，明知不可为而志不改。",
+      "appreciation": "前四句以“榆关”“汉使”写音讯断绝，以胡笳羌笛写异域之声，声入耳而泪先落。中四句忽以女子口吻自喻——腰减、泪损、红颜无多，把政治上的失节之痛化作容颜之衰，凄艳而沉痛。末二句用填海、断河两典，虽明知无成而心不肯已，是庾信晚年最坚硬的一句。",
+      "glossary": [
+        { "word": "榆关", "reading": "yú guān", "meaning": "北方关塞，此指羁留之地" },
+        { "word": "束素", "reading": "shù sù", "meaning": "一束白绢，形容腰细" },
+        { "word": "横波", "reading": "héng bō", "meaning": "形容目光流转的眼睛" },
+        { "word": "期填海", "reading": "qī tián hǎi", "meaning": "期待如精卫衔木填海" },
+        { "word": "望断河", "reading": "wàng duàn hé", "meaning": "指望如愚公移山断河" }
+      ],
+      "place": { "placeName": "长安（西安）", "lat": 34.27, "lon": 108.94, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "yuxin-01" },
+      "questions": [
+        {
+          "questionId": "q-yuxin-02-1",
+          "type": "single",
+          "stem": "“纤腰减束素，别泪损横波”在诗中的写法是？",
+          "options": [
+            { "key": "A", "text": "实写一位女子的相思" },
+            { "key": "B", "text": "以女子容颜之衰自喻去国之痛" },
+            { "key": "C", "text": "讽刺南朝宫廷的奢靡" },
+            { "key": "D", "text": "描写北地风俗" }
+          ],
+          "answer": "B",
+          "analysis": "庾信承宫体之笔法而移作自伤，腰减、泪损皆是自况，故凄艳中有沉痛。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuxin-02-2",
+          "type": "judge",
+          "stem": "“枯木期填海，青山望断河”借精卫、愚公之志，写虽明知无成而心不肯已。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "填海、断河皆是不可能之事，而曰“期”、曰“望”，正见其执念之深。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

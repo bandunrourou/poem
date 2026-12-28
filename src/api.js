@@ -11,16 +11,34 @@ const API_BASE = (typeof window !== 'undefined' && window.SHIYUN_API_BASE)
 
 export function createApi() {
   const state = { online: false };
-  let localData = null;
+  const packCache = new Map();   // poetId -> 诗卷包
+  let tolCache = null;           // tolerance.json 只取一次
+  let indexCache = null;         // 诗卷索引
 
-  async function loadLocal() {
-    if (localData) return localData;
-    const [pack, tol] = await Promise.all([
-      fetch('./data/poets/libai.json').then(r => r.json()),
-      fetch('./data/tolerance.json').then(r => r.json())
-    ]);
-    localData = { pack, tol };
-    return localData;
+  async function loadPack(poetId) {
+    const id = poetId || 'libai';
+    if (packCache.has(id)) return packCache.get(id);
+    const r = await fetch('./data/poets/' + encodeURIComponent(id) + '.json');
+    if (!r.ok) throw new Error('诗卷未找到：' + id);
+    const pack = await r.json();
+    packCache.set(id, pack);
+    return pack;
+  }
+
+  async function loadTol() {
+    if (tolCache) return tolCache;
+    const r = await fetch('./data/tolerance.json');
+    if (!r.ok) throw new Error('tolerance.json 未找到');
+    tolCache = await r.json();
+    return tolCache;
+  }
+
+  async function loadIndex() {
+    if (indexCache) return indexCache;
+    const r = await fetch('./data/poets/index.json');
+    if (!r.ok) throw new Error('index.json 未找到');
+    indexCache = await r.json();
+    return indexCache;
   }
 
   async function probe() {
@@ -55,8 +73,15 @@ export function createApi() {
     return j.data;
   }
 
-  function isNetErr(e) {
-    return e && (e.name === 'TypeError' || e.name === 'AbortError');
+  // 任何在线请求失败（网络不通、后端没有该卷、返回码异常）都回落到本地静态包。
+  async function tryOnline(fn) {
+    if (!state.online) return { ok: false };
+    try {
+      return { ok: true, data: await fn() };
+    } catch (e) {
+      state.online = false;
+      return { ok: false };
+    }
   }
 
   return {
@@ -65,29 +90,31 @@ export function createApi() {
     probe,
 
     async getPoets() {
-      if (state.online) {
-        try { return await get('/api/v1/poets'); } catch (e) { if (!isNetErr(e)) throw e; state.online = false; }
-      }
-      const { pack } = await loadLocal();
-      const m = pack.meta;
-      return { poets: [{ poetId: m.poetId, name: m.name, dynasty: m.dynasty, era: m.era, mapPeriod: m.mapPeriod, intro: m.intro, actCount: pack.acts.length }] };
+      const on = await tryOnline(() => get('/api/v1/poets'));
+      if (on.ok) return on.data;
+      const idx = await loadIndex();
+      return {
+        poets: idx.packs.map(p => ({
+          poetId: p.poetId, name: p.name, dynasty: p.dynasty, era: p.era,
+          mapPeriod: p.mapPeriod, actCount: p.actCount
+        }))
+      };
     },
 
     async getActs(poetId) {
-      if (state.online) {
-        try { return await get('/api/v1/poets/' + poetId + '/acts'); } catch (e) { if (!isNetErr(e)) throw e; state.online = false; }
-      }
-      const { pack } = await loadLocal();
+      const on = await tryOnline(() => get('/api/v1/poets/' + poetId + '/acts'));
+      if (on.ok) return on.data;
+      const pack = await loadPack(poetId);
       const acts = pack.acts.map(a => ({ actNo: a.actNo, actId: a.actId, title: a.title, year: a.year, yearLabel: a.yearLabel, era: a.era, mapPeriod: a.mapPeriod, placeName: a.place.placeName, lat: a.place.lat, lon: a.place.lon }));
       return { poetId, packVersion: pack.meta.packVersion, acts };
     },
 
     async getActDetail(poetId, actNo) {
-      if (state.online) {
-        try { return await get('/api/v1/poets/' + poetId + '/acts/' + actNo); } catch (e) { if (!isNetErr(e)) throw e; state.online = false; }
-      }
-      const { pack } = await loadLocal();
+      const on = await tryOnline(() => get('/api/v1/poets/' + poetId + '/acts/' + actNo));
+      if (on.ok) return on.data;
+      const pack = await loadPack(poetId);
       const a = pack.acts.find(x => x.actNo === actNo);
+      if (!a) throw new Error('幕不存在：' + actNo);
       const rest = Object.assign({}, a);
       delete rest.questions;
       rest.questionsAvailable = !!(a.questions && a.questions.length);
@@ -95,22 +122,22 @@ export function createApi() {
     },
 
     async getQuestions(actId) {
-      if (state.online) {
-        try { return await get('/api/v1/acts/' + actId + '/questions'); } catch (e) { if (!isNetErr(e)) throw e; state.online = false; }
-      }
-      const { pack } = await loadLocal();
+      const on = await tryOnline(() => get('/api/v1/acts/' + actId + '/questions'));
+      if (on.ok) return on.data;
+      const poetId = pickPoetFromActId(actId);
+      const pack = await loadPack(poetId);
       const a = pack.acts.find(x => x.actId === actId);
-      const qs = (a.questions || []).map(q => ({ questionId: q.questionId, type: q.type, stem: q.stem, options: q.options, source: q.source, maxScore: q.maxScore }));
+      const qs = (a && (a.questions || [])).map(q => ({ questionId: q.questionId, type: q.type, stem: q.stem, options: q.options, source: q.source, maxScore: q.maxScore }));
       if (qs.length === 0) throw new Error('本幕练习暂缺');
       return { actId, questions: qs };
     },
 
     async verify(poetId, actId, text, inputMode) {
       const mode = inputMode || 'keyboard';
-      if (state.online) {
-        try { return await post('/api/v1/recitations/verify', { poetId, actId, inputMode: mode, text }); } catch (e) { if (!isNetErr(e)) throw e; state.online = false; }
-      }
-      const { pack, tol } = await loadLocal();
+      const on = await tryOnline(() => post('/api/v1/recitations/verify', { poetId, actId, inputMode: mode, text }));
+      if (on.ok) return on.data;
+      const pack = await loadPack(poetId);
+      const tol = await loadTol();
       const a = pack.acts.find(x => x.actId === actId);
       if (!text || text.length === 0) throw new Error('请检查背诵内容（为空）');
       return localVerify(a.poemText, text, tol);
@@ -118,22 +145,27 @@ export function createApi() {
 
     async grade(poetId, actId, questionId, answer, attemptSeq) {
       const seq = attemptSeq || 1;
-      if (state.online) {
-        try { return await post('/api/v1/answers/grade', { poetId, actId, questionId, answer, attemptSeq: seq }); } catch (e) { if (!isNetErr(e)) throw e; state.online = false; }
-      }
-      const { pack } = await loadLocal();
+      const on = await tryOnline(() => post('/api/v1/answers/grade', { poetId, actId, questionId, answer, attemptSeq: seq }));
+      if (on.ok) return on.data;
+      const pack = await loadPack(poetId);
       const a = pack.acts.find(x => x.actId === actId);
       const q = a.questions.find(x => x.questionId === questionId);
       return gradeAnswer(q, answer);
     },
 
     async score(poetId, actId, reciteAccuracy, quizDetail) {
-      if (state.online) {
-        try { return await post('/api/v1/acts/' + actId + '/score', { poetId, actId, reciteAccuracy, quizDetail }); } catch (e) { if (!isNetErr(e)) throw e; state.online = false; }
-      }
-      const { pack, tol } = await loadLocal();
+      const on = await tryOnline(() => post('/api/v1/acts/' + actId + '/score', { poetId, actId, reciteAccuracy, quizDetail }));
+      if (on.ok) return on.data;
+      const pack = await loadPack(poetId);
+      const tol = await loadTol();
       const a = pack.acts.find(x => x.actId === actId);
       return scoreAct(reciteAccuracy, quizDetail, tol, a);
     }
   };
+}
+
+// actId 规则：<poetId>-NN
+function pickPoetFromActId(actId) {
+  const m = /^(.+)-\d+$/.exec(String(actId || ''));
+  return m ? m[1] : 'libai';
 }

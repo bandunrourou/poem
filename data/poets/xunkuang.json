@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "poetId": "xunkuang",
+    "name": "荀况",
+    "reading": "xún kuàng",
+    "dynasty": "战国·赵",
+    "era": "preqin",
+    "mapPeriod": "shangzhou",
+    "birthYear": -313,
+    "deathYear": -238,
+    "intro": "即荀子，名况，赵人，战国末大儒，两任兰陵令，晚年著书兰陵。《成相篇》以民间说唱体论政，《赋篇》以隐语咏物，为赋体之先声。",
+    "packVersion": "1.0.0",
+    "sourceNote": "篇辞据《荀子》通行本（公版），取上、中两篇首章；背景与讲解为编者整理；题目编者编写。"
+  },
+  "eraMap": {
+    "preqin": { "name": "先秦", "yearStart": -770, "yearEnd": -221, "mapPeriod": "shangzhou" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "xunkuang-01",
+      "title": "成相篇（上·首章）",
+      "author": "荀况",
+      "year": -250,
+      "yearLabel": "战国末",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "请成相，世之殃，愚闇愚闇堕贤良。",
+        "人主无贤，如瞽无相何伥伥！",
+        "请布基，慎圣人，愚而自专事不治。",
+        "主忌苟胜，群臣莫谏必逢灾。"
+      ],
+      "background": "“成相”是战国时的一种说唱体式，以鼓相伴、依节而歌，近于后世的盲词鼓书。荀子晚年退居兰陵，借这一俗体论君臣治乱之道，成《成相篇》三篇，此为上篇起首。",
+      "appreciation": "开篇即立论：“愚闇堕贤良”则世有殃，“人主无贤”则如盲者无相、茫然失措。以“瞽无相”为喻，把君主失贤写得触目；下章转论人主自专、群臣不谏必致灾祸。全用三、四、七言错落的节奏，朗朗可诵，是先秦说理诗的重要标本。",
+      "glossary": [
+        { "word": "成相", "reading": "chéng xiàng", "meaning": "先秦说唱体式，以鼓为节" },
+        { "word": "愚闇", "reading": "yú àn", "meaning": "愚昧昏暗" },
+        { "word": "瞽", "reading": "gǔ", "meaning": "盲人" },
+        { "word": "相", "reading": "xiàng", "meaning": "扶助、导引之人" },
+        { "word": "伥伥", "reading": "chāng chāng", "meaning": "无所适从、茫然的样子" }
+      ],
+      "place": { "placeName": "兰陵（兰陵县）", "lat": 34.85, "lon": 118.02, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-xunkuang-01-1",
+          "type": "single",
+          "stem": "“人主无贤，如瞽无相何伥伥”一句的论证方法是？",
+          "options": [
+            { "key": "A", "text": "举例论证" },
+            { "key": "B", "text": "比喻论证，以盲人失导喻君主失贤" },
+            { "key": "C", "text": "对比论证" },
+            { "key": "D", "text": "引用论证" }
+          ],
+          "answer": "B",
+          "analysis": "盲者无扶助之人则寸步难行，正喻君主无贤臣则政事茫然，是典型的比喻说理。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-xunkuang-01-2",
+          "type": "judge",
+          "stem": "《成相篇》采用战国民间说唱体式，以通俗节奏论治国之道。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“成相”本为以鼓相伴的说唱，荀子借俗体言政，句式短长错落，便于诵唱。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "xunkuang-02",
+      "title": "成相篇（中·首章）",
+      "author": "荀况",
+      "year": -250,
+      "yearLabel": "战国末",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "请成相，道圣王，尧舜尚贤身辞让。",
+        "尧让贤，以为民，泛利兼爱德施均。",
+        "尧授能，舜遇时，尚贤推德天下治。"
+      ],
+      "background": "《成相篇》中篇转述古圣之事，以尧舜禅让为政教典范，说明“尚贤推德”则天下治，与其《君道》《王制》诸篇的政治理想一脉相承。",
+      "appreciation": "三章短句迭下，“尚贤”“辞让”“授能”“推德”数语反复点出主旨，语势如鼓点推进。“以为民”“泛利兼爱”见荀子言禅让并非虚美，而归本于民之利，这正是先秦儒学政治理想的核心表述。",
+      "glossary": [
+        { "word": "辞让", "reading": "cí ràng", "meaning": "辞去权位、让与贤者" },
+        { "word": "泛利", "reading": "fàn lì", "meaning": "普遍地施利于众" },
+        { "word": "兼爱", "reading": "jiān ài", "meaning": "广泛地爱恤众人" },
+        { "word": "授能", "reading": "shòu néng", "meaning": "把权位交给有才能的人" }
+      ],
+      "place": { "placeName": "兰陵（兰陵县）", "lat": 34.85, "lon": 118.02, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "xunkuang-01" },
+      "questions": [
+        {
+          "questionId": "q-xunkuang-02-1",
+          "type": "single",
+          "stem": "此章举尧舜禅让之事，意在说明？",
+          "options": [
+            { "key": "A", "text": "古时君位应由长子继承" },
+            { "key": "B", "text": "尚贤推德则天下治" },
+            { "key": "C", "text": "禅让不利于国家安定" },
+            { "key": "D", "text": "贤者应避世隐居" }
+          ],
+          "answer": "B",
+          "analysis": "“尚贤推德天下治”为全章结句，尧舜之事只是例证，主旨仍在尚贤。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-xunkuang-02-2",
+          "type": "judge",
+          "stem": "“尧让贤，以为民”表明荀子认为禅让的出发点是民生之利。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“以为民，泛利兼爱德施均”紧承让贤而言，可见其立意在于利民。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

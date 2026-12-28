@@ -104,7 +104,7 @@ check('首屏为卷首一独立封面页', html.includes('cover-hero') && html.i
 check('封面引用游戏封面图', html.includes('./assets/cover.svg'));
 check('含标题与展卷入口', html.includes('诗云') && html.includes('展卷启程') && html.includes('玩法指南'));
 check('卷首一不含玩法介绍内容/篇目预览', !html.includes('how-grid') && !html.includes('how-card') && !html.includes('首卷篇目'));
-check('离线模式标识正常', html.includes('离线模式'));
+check('卷首页不再显示离线模式徽标', !html.includes('离线模式'));
 
 // 模拟点击「玩法指南」→ 引导弹窗 → 下一步 → 关闭
 const guideBtn = appEl.querySelector('[data-act="guide"]');
@@ -140,7 +140,7 @@ check('隋唐默认显示李白名片与展卷按钮', appEl.innerHTML.includes(
 // 切换时代 → 显示该时期诗人名片
 const preqin = appEl.querySelector('[data-act="era"][data-era="preqin"]');
 if (preqin) preqin.click();
-check('切到先秦显示屈原名片', appEl.innerHTML.includes('屈原') && appEl.innerHTML.includes('敬请期待'));
+check('切到先秦显示诗经与屈原名片', appEl.innerHTML.includes('诗经·国风') && appEl.innerHTML.includes('屈原') && appEl.querySelectorAll('[data-act="start"][data-poetid]').length >= 3);
 const suitang = appEl.querySelector('[data-act="era"][data-era="suitang"]');
 if (suitang) suitang.click();
 check('切回隋唐恢复李白展卷', appEl.innerHTML.includes('李白') && !!appEl.querySelector('[data-act="start"]'));

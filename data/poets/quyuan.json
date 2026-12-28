@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "poetId": "quyuan",
+    "name": "屈原",
+    "reading": "qū yuán",
+    "dynasty": "战国·楚",
+    "era": "preqin",
+    "mapPeriod": "shangzhou",
+    "birthYear": -340,
+    "deathYear": -278,
+    "intro": "名平，字原，楚国贵族，中国文学史上第一位留下姓名的诗人。作《离骚》《九歌》《九章》，以香草美人托寓美政理想，开浪漫主义诗风。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《楚辞》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "preqin": { "name": "先秦", "yearStart": -770, "yearEnd": -221, "mapPeriod": "shangzhou" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "quyuan-01",
+      "title": "九章·橘颂",
+      "author": "屈原",
+      "year": -330,
+      "yearLabel": "约楚威王年间",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "后皇嘉树，橘徕服兮。",
+        "受命不迁，生南国兮。",
+        "深固难徙，更壹志兮。",
+        "绿叶素荣，纷其可喜兮。",
+        "曾枝剡棘，圆果抟兮。",
+        "青黄杂糅，文章烂兮。",
+        "精色内白，类任道兮。",
+        "纷缊宜修，姱而不丑兮。",
+        "嗟尔幼志，有以异兮。",
+        "独立不迁，岂不可喜兮？",
+        "深固难徙，廓其无求兮。",
+        "苏世独立，横而不流兮。",
+        "闭心自慎，终不失过兮。",
+        "秉德无私，参天地兮。",
+        "愿岁并谢，与长友兮。",
+        "淑离不淫，梗其有理兮。",
+        "年岁虽少，可师长兮。",
+        "行比伯夷，置以为像兮。"
+      ],
+      "background": "屈原生于楚国秭归，少年时见橘树生于南国、不迁本土，遂作《橘颂》以橘自况。此篇是他现存最早的作品之一，借咏物寄托守志不移的品格。",
+      "appreciation": "全篇以四言为主，句式整饬，是咏物言志的开山之作。诗人写橘“受命不迁”“深固难徙”，实写自己“苏世独立，横而不流”的人格；末以“行比伯夷，置以为像兮”将物与人合一，为后世咏物诗立下范式。",
+      "glossary": [
+        { "word": "后皇", "reading": "hòu huáng", "meaning": "后土与皇天，指天地" },
+        { "word": "徕服", "reading": "lái fú", "meaning": "橘树适宜南国水土，如同遵从天性" },
+        { "word": "剡棘", "reading": "yǎn jí", "meaning": "尖利的枝刺" },
+        { "word": "姱", "reading": "kuā", "meaning": "美好" }
+      ],
+      "place": { "placeName": "秭归", "lat": 30.83, "lon": 110.98, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-quyuan-01-1",
+          "type": "single",
+          "stem": "《橘颂》通篇咏橘，主要寄托了什么？",
+          "options": [
+            { "key": "A", "text": "对南国物产的赞美" },
+            { "key": "B", "text": "以橘自况、坚守志节的品格" },
+            { "key": "C", "text": "对故乡风土的思念" },
+            { "key": "D", "text": "对楚王不辨贤愚的怨愤" }
+          ],
+          "answer": "B",
+          "analysis": "全篇以橘树“受命不迁”“苏世独立”为喻，实写诗人独立不流、秉德无私的人格，是咏物言志之作。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-quyuan-01-2",
+          "type": "judge",
+          "stem": "《橘颂》被视为中国咏物诗的开山之作。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "《橘颂》以物寄志、物我合一，体制完整，历来被视为咏物一体之祖。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "quyuan-02",
+      "title": "九歌·国殇",
+      "author": "屈原",
+      "year": -312,
+      "yearLabel": "楚怀王十七年",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "操吴戈兮被犀甲，车错毂兮短兵接。",
+        "旌蔽日兮敌若云，矢交坠兮士争先。",
+        "凌余阵兮躐余行，左骖殪兮右刃伤。",
+        "霾两轮兮絷四马，援玉枹兮击鸣鼓。",
+        "天时怼兮威灵怒，严杀尽兮弃原野。",
+        "出不入兮往不反，平原忽兮路超远。",
+        "带长剑兮挟秦弓，首身离兮心不惩。",
+        "诚既勇兮又以武，终刚强兮不可凌。",
+        "身既死兮神以灵，魂魄毅兮为鬼雄。"
+      ],
+      "background": "楚怀王十七年（前312年），楚军先后败于丹阳、蓝田，士卒死者无数。屈原痛悼阵亡将士，作《国殇》以祭，写其操戈披甲、捐躯原野的壮烈。",
+      "appreciation": "前段写战场之惨烈：车错毂、矢交坠、骖殪轮陷；后段转写将士死而不悔的气概。“身既死兮神以灵，魂魄毅兮为鬼雄”以颂扬收束，悲壮而不衰，是古代悼亡国殇的第一等文字。",
+      "glossary": [
+        { "word": "吴戈", "reading": "wú gē", "meaning": "吴地所产的戈，泛指精良兵器" },
+        { "word": "殪", "reading": "yì", "meaning": "死" },
+        { "word": "玉枹", "reading": "yù fú", "meaning": "玉饰的鼓槌" },
+        { "word": "鬼雄", "reading": "guǐ xióng", "meaning": "鬼中的英雄" }
+      ],
+      "place": { "placeName": "郢都（荆州）", "lat": 30.35, "lon": 112.19, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "quyuan-01" },
+      "questions": [
+        {
+          "questionId": "q-quyuan-02-1",
+          "type": "single",
+          "stem": "“首身离兮心不惩”中的“惩”意思是？",
+          "options": [
+            { "key": "A", "text": "惩罚" },
+            { "key": "B", "text": "悔恨、改变" },
+            { "key": "C", "text": "警戒" },
+            { "key": "D", "text": "整治" }
+          ],
+          "answer": "B",
+          "analysis": "“心不惩”即心志不因身首分离而悔改动摇，写出将士至死不屈的气节。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-quyuan-02-2",
+          "type": "judge",
+          "stem": "《国殇》所祭悼的是楚国阵亡的将士。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“国殇”指为国捐躯者，全篇写楚军将士血战覆没、魂魄为鬼雄，是一首祭悼阵亡将士的挽歌。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "quyuan-03",
+      "title": "离骚（节选）",
+      "author": "屈原",
+      "year": -304,
+      "yearLabel": "约楚怀王二十五年",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "帝高阳之苗裔兮，朕皇考曰伯庸。",
+        "摄提贞于孟陬兮，惟庚寅吾以降。",
+        "皇览揆余初度兮，肇锡余以嘉名：",
+        "名余曰正则兮，字余曰灵均。",
+        "纷吾既有此内美兮，又重之以修能。",
+        "扈江离与辟芷兮，纫秋兰以为佩。",
+        "汩余若将不及兮，恐年岁之不吾与。",
+        "朝搴阰之木兰兮，夕揽洲之宿莽。",
+        "日月忽其不淹兮，春与秋其代序。",
+        "惟草木之零落兮，恐美人之迟暮。",
+        "长太息以掩涕兮，哀民生之多艰。",
+        "亦余心之所善兮，虽九死其犹未悔。",
+        "路漫漫其修远兮，吾将上下而求索。"
+      ],
+      "background": "屈原被疏后放于汉北，行吟泽畔，回顾身世与抱负，写下《离骚》。此篇自叙高阳之裔、庚寅降生，继而以香草自饰，抒“恐美人之迟暮”的忧思与“上下而求索”的执着。",
+      "appreciation": "节选先立身世之高贵，再写修能之勤勉，最后以“哀民生之多艰”“虽九死其犹未悔”“路漫漫其修远兮，吾将上下而求索”三层递进，把个人遭际与家国命运熔为一体，奠定楚辞“香草美人”的象征体系。",
+      "glossary": [
+        { "word": "苗裔", "reading": "miáo yì", "meaning": "后代子孙" },
+        { "word": "摄提", "reading": "shè tí", "meaning": "摄提格，古以纪年的寅年" },
+        { "word": "扈", "reading": "hù", "meaning": "披、佩带" },
+        { "word": "宿莽", "reading": "sù mǎng", "meaning": "经冬不死的草" }
+      ],
+      "place": { "placeName": "汉北（襄阳）", "lat": 32.03, "lon": 112.14, "approx": true },
+      "trajectory": { "order": 3, "prevActId": "quyuan-02" },
+      "questions": [
+        {
+          "questionId": "q-quyuan-03-1",
+          "type": "single",
+          "stem": "“路漫漫其修远兮，吾将上下而求索”表达了什么？",
+          "options": [
+            { "key": "A", "text": "对归隐田园的向往" },
+            { "key": "B", "text": "对道路艰险的畏惧" },
+            { "key": "C", "text": "追求理想百折不挠的精神" },
+            { "key": "D", "text": "对故都的思念" }
+          ],
+          "answer": "C",
+          "analysis": "“修远”言路之长，“上下而求索”言求之不止，写出诗人为理想不懈追寻的执着。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-quyuan-03-2",
+          "type": "judge",
+          "stem": "《离骚》是中国古代最长的抒情诗。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "《离骚》三百七十余句、二千四百余字，自叙生平与理想，历来被视为我国古代最长的抒情诗。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

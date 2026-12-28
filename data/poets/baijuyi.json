@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "poetId": "baijuyi",
+    "name": "白居易",
+    "reading": "bái jū yì",
+    "dynasty": "唐（中唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 772,
+    "deathYear": 846,
+    "intro": "字乐天，晚号香山居士，祖籍太原，生于新郑。主张“文章合为时而著，歌诗合为事而作”，倡新乐府运动，语言平易近人，世称“诗魔”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《白氏长庆集》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "baijuyi-01",
+      "title": "赋得古原草送别",
+      "author": "白居易",
+      "year": 788,
+      "yearLabel": "贞元四年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "离离原上草，一岁一枯荣。",
+        "野火烧不尽，春风吹又生。",
+        "远芳侵古道，晴翠接荒城。",
+        "又送王孙去，萋萋满别情。"
+      ],
+      "background": "贞元四年（788年），十六岁的白居易自江南入长安应试，以此诗投谒顾况。顾况见其名而戏之，读至“野火烧不尽”一句，改容相待。",
+      "appreciation": "前四句写原草枯荣、焼之不尽，以草的生命力喻离情之不可断绝；后四句由草及人，“远芳”“晴翠”写送别时望去无际的青翠，末以“萋萋满别情”收束，物我合一。",
+      "glossary": [
+        { "word": "离离", "reading": "lí lí", "meaning": "草木繁茂的样子" },
+        { "word": "远芳", "reading": "yuǎn fāng", "meaning": "远处草香，指蔓延的春草" },
+        { "word": "王孙", "reading": "wáng sūn", "meaning": "本指贵族子弟，此处指远行的友人" },
+        { "word": "萋萋", "reading": "qī qī", "meaning": "草茂盛的样子" }
+      ],
+      "place": { "placeName": "长安", "lat": 34.27, "lon": 108.94, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-baijuyi-01-1",
+          "type": "single",
+          "stem": "“野火烧不尽，春风吹又生”常被用来比喻什么？",
+          "options": [
+            { "key": "A", "text": "离别的痛苦" },
+            { "key": "B", "text": "顽强的生命力与不可磨灭的希望" },
+            { "key": "C", "text": "时光的流逝" },
+            { "key": "D", "text": "战争的残酷" }
+          ],
+          "answer": "B",
+          "analysis": "野火虽烈而根在，春风一吹又生，写野草生命力的顽强，后世多借以喻坚韧不屈。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-baijuyi-01-2",
+          "type": "judge",
+          "stem": "这是一首送别诗，末句“萋萋满别情”点明了题旨。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "题中“送别”已示旨，末句以萋萋春草写满目离情，正是全诗落脚处。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "baijuyi-02",
+      "title": "琵琶行（并序·节选）",
+      "author": "白居易",
+      "year": 816,
+      "yearLabel": "元和十一年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "浔阳江头夜送客，枫叶荻花秋瑟瑟。",
+        "主人下马客在船，举酒欲饮无管弦。",
+        "醉不成欢惨将别，别时茫茫江浸月。",
+        "忽闻水上琵琶声，主人忘归客不发。",
+        "寻声暗问弹者谁？琵琶声停欲语迟。",
+        "移船相近邀相见，添酒回灯重开宴。",
+        "千呼万唤始出来，犹抱琵琶半遮面。",
+        "转轴拨弦三两声，未成曲调先有情。",
+        "弦弦掩抑声声思，似诉平生不得志。",
+        "低眉信手续续弹，说尽心中无限事。",
+        "大弦嘈嘈如急雨，小弦切切如私语。",
+        "嘈嘈切切错杂弹，大珠小珠落玉盘。",
+        "间关莺语花底滑，幽咽泉流冰下难。",
+        "冰泉冷涩弦凝绝，凝绝不通声暂歇。",
+        "别有幽愁暗恨生，此时无声胜有声。",
+        "银瓶乍破水浆迸，铁骑突出刀枪鸣。",
+        "曲终收拨当心画，四弦一声如裂帛。",
+        "东船西舫悄无言，唯见江心秋月白。",
+        "……",
+        "同是天涯沦落人，相逢何必曾相识！",
+        "……",
+        "座中泣下谁最多？江州司马青衫湿。"
+      ],
+      "background": "元和十一年（816年），白居易因上书言事被贬江州司马。秋夜送客湓浦口，闻舟中琵琶声，知弹者为长安倡女、年老色衰嫁作商人妇，遂作《琵琶行》，以“同是天涯沦落人”自伤。",
+      "appreciation": "全篇以琵琶声为骨：急雨、私语、珠落玉盘、莺语泉流、银瓶铁骑，一连串比喻把无形之声写得可触可感；“此时无声胜有声”更以留白写音乐的顿挫。声、情、事三线交织，终以“江州司马青衫湿”收，个人迁谪与倡女沦落合为一悲。",
+      "glossary": [
+        { "word": "浔阳江", "reading": "xún yáng jiāng", "meaning": "长江流经江州（今九江）一段" },
+        { "word": "回灯", "reading": "huí dēng", "meaning": "重新掌灯、添灯" },
+        { "word": "间关", "reading": "jiān guān", "meaning": "形容鸟鸣声婉转" },
+        { "word": "青衫", "reading": "qīng shān", "meaning": "唐代八、九品文官服色，诗人时为司马，官阶低微" }
+      ],
+      "place": { "placeName": "江州（九江）", "lat": 29.71, "lon": 116.0, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "baijuyi-01" },
+      "questions": [
+        {
+          "questionId": "q-baijuyi-02-1",
+          "type": "single",
+          "stem": "“大弦嘈嘈如急雨，小弦切切如私语”主要运用了什么手法写音乐？",
+          "options": [
+            { "key": "A", "text": "以形写声" },
+            { "key": "B", "text": "以声喻声、比喻" },
+            { "key": "C", "text": "用典" },
+            { "key": "D", "text": "夸张" }
+          ],
+          "answer": "B",
+          "analysis": "以急雨写大弦之浊重、以私语写小弦之轻柔，用可感的声响作比，化抽象乐音为具体形象。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-baijuyi-02-2",
+          "type": "judge",
+          "stem": "“同是天涯沦落人，相逢何必曾相识”写诗人与琵琶女的身世共鸣。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "诗人贬谪江州、琵琶女流落江湖，同有沦落之悲，故一见如故，此句正是全诗情感的交汇点。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "baijuyi-03",
+      "title": "钱塘湖春行",
+      "author": "白居易",
+      "year": 822,
+      "yearLabel": "长庆二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "孤山寺北贾亭西，水面初平云脚低。",
+        "几处早莺争暖树，谁家新燕啄春泥。",
+        "乱花渐欲迷人眼，浅草才能没马蹄。",
+        "最爱湖东行不足，绿杨阴里白沙堤。"
+      ],
+      "background": "长庆二年（822年），白居易出任杭州刺史。次年春游西湖，自孤山寺、贾公亭一路行至白沙堤，写下此诗，为西湖早春的名篇。",
+      "appreciation": "全诗紧扣“早春”：莺是“早莺”、燕是“新燕”、花“渐欲”迷人、草“才能”没马蹄，处处写初生之态而不着一个“春”字；结句“最爱湖东行不足”以流连忘返收束，情与景俱足。",
+      "glossary": [
+        { "word": "贾亭", "reading": "jiǎ tíng", "meaning": "贾公亭，唐时西湖畔名胜" },
+        { "word": "云脚", "reading": "yún jiǎo", "meaning": "低垂接近水面的云气" },
+        { "word": "白沙堤", "reading": "bái shā dī", "meaning": "即今西湖白堤" }
+      ],
+      "place": { "placeName": "杭州（西湖）", "lat": 30.25, "lon": 120.16, "approx": false },
+      "trajectory": { "order": 3, "prevActId": "baijuyi-02" },
+      "questions": [
+        {
+          "questionId": "q-baijuyi-03-1",
+          "type": "single",
+          "stem": "下列最能体现本诗写“早春”的一组词语是？",
+          "options": [
+            { "key": "A", "text": "早莺、新燕、渐欲、才能" },
+            { "key": "B", "text": "孤山、贾亭、湖东、白沙堤" },
+            { "key": "C", "text": "水面、云脚、绿杨、春泥" },
+            { "key": "D", "text": "乱花、浅草、马蹄、行不足" }
+          ],
+          "answer": "A",
+          "analysis": "“早”“新”点时节之初，“渐欲”“才能”写方生未盛之态，四处落笔而处处扣“早春”。",
+          "source": "改编",
+          "sourceNote": "改编自公开初中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-baijuyi-03-2",
+          "type": "judge",
+          "stem": "此诗写于白居易任杭州刺史期间。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "长庆二年白居易出为杭州刺史，西湖春行之作，故有“最爱湖东行不足”的闲适。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

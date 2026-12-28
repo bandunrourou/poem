@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "poetId": "luobinwang",
+    "name": "骆宾王",
+    "reading": "luò bīn wáng",
+    "dynasty": "唐（初唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 619,
+    "deathYear": 684,
+    "intro": "字观光，婺州义乌人，“初唐四杰”之一。七岁咏鹅，才名早成。一生仕途坎坷，曾从徐敬业起兵讨武后，作《讨武曌檄》，兵败后下落不明。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "luobinwang-01",
+      "title": "咏鹅",
+      "author": "骆宾王",
+      "year": 626,
+      "yearLabel": "约七岁时",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "鹅，鹅，鹅，曲项向天歌。",
+        "白毛浮绿水，红掌拨清波。"
+      ],
+      "background": "相传骆宾王七岁时，家中来客指池中白鹅试其才，他应声而成此诗。三字起句，如闻其声，是唐诗中最著名的童蒙之作。",
+      "appreciation": "开头连呼三声“鹅”，是孩子看见鹅时的直呼，也是鹅鸣的拟声，一落笔便有声音、有稚气。“曲项向天歌”写鹅的姿态与动作，弯着脖子朝天叫，形状与声音同时出来。后两句着色：白毛、绿水、红掌、清波，四种颜色两两相映，画面干净得像一幅小画。全诗十八字，不用一个生僻字，却把鹅的声、形、色写全了。看似童稚，其实已见炼字之功——“浮”与“拨”两个动词，一静一动，鹅在水上的神态就活了。",
+      "glossary": [
+        { "word": "曲项", "reading": "qū xiàng", "meaning": "弯着脖子。项，颈" },
+        { "word": "向天歌", "reading": "xiàng tiān gē", "meaning": "朝着天空鸣叫" },
+        { "word": "掌", "reading": "zhǎng", "meaning": "鹅的脚掌，色红" },
+        { "word": "拨", "reading": "bō", "meaning": "划动" },
+        { "word": "清波", "reading": "qīng bō", "meaning": "清澈的水波" }
+      ],
+      "place": { "placeName": "义乌（今浙江义乌）", "lat": 29.31, "lon": 120.07, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-luobinwang-01-1",
+          "type": "single",
+          "stem": "“白毛浮绿水，红掌拨清波”主要用了什么手法写鹅？",
+          "options": [
+            { "key": "A", "text": "夸张与拟人" },
+            { "key": "B", "text": "色彩对照与动静结合" },
+            { "key": "C", "text": "用典与对偶" },
+            { "key": "D", "text": "设问与反问" }
+          ],
+          "answer": "B",
+          "analysis": "白与绿、红与清相映成色，“浮”静而“拨”动，故画面明净而有生意。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-luobinwang-01-2",
+          "type": "judge",
+          "stem": "开头“鹅，鹅，鹅”既是摹拟鹅鸣，也写出儿童见鹅时的惊喜。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "三字连呼，声情俱出，是童稚口吻，也是全诗的声音起点。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "luobinwang-02",
+      "title": "在狱咏蝉",
+      "author": "骆宾王",
+      "year": 678,
+      "yearLabel": "仪凤三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "西陆蝉声唱，南冠客思深。",
+        "不堪玄鬓影，来对白头吟。",
+        "露重飞难进，风多响易沉。",
+        "无人信高洁，谁为表予心。"
+      ],
+      "background": "骆宾王任侍御史，因上疏论事触忤武后，被诬以贪赃下狱。狱中闻蝉声而作此诗，序中说蝉“有翼自薄，不以俗厚而易其真”，正是自况。",
+      "appreciation": "首联以蝉起兴：秋天蝉声长鸣，狱中客思愈深。“西陆”指秋，“南冠”是囚徒的代称，一物一人，两个身份就这样并置。颔联最见巧思：蝉的玄鬓（黑而薄的翼）对着自己的白头，物我相照，一年少一衰老，而同是辜负了好时光。颈联写蝉的处境，也写自己的处境：露重则翅难飞，风多则声易沉——环境压人，辩白难达。尾联直抒：无人相信我的高洁，谁能替我表白这颗心？蝉的高洁无人信，人的清白也无人信，物我合一，悲愤而不失尊严。这是唐人咏物诗中以物寄怀的典范。",
+      "glossary": [
+        { "word": "西陆", "reading": "xī lù", "meaning": "指秋天。古以日行西陆为秋" },
+        { "word": "南冠", "reading": "nán guān", "meaning": "囚徒的代称，典出《左传》楚囚钟仪" },
+        { "word": "玄鬓", "reading": "xuán bìn", "meaning": "黑色的鬓发，此喻蝉翼" },
+        { "word": "白头吟", "reading": "bái tóu yín", "meaning": "乐府曲名，此借指自己白头悲吟" },
+        { "word": "响易沉", "reading": "xiǎng yì chén", "meaning": "声音容易被风声淹没" }
+      ],
+      "place": { "placeName": "长安（狱中）", "lat": 34.27, "lon": 108.95, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "luobinwang-01" },
+      "questions": [
+        {
+          "questionId": "q-luobinwang-02-1",
+          "type": "single",
+          "stem": "“露重飞难进，风多响易沉”表面写蝉，实际写的是？",
+          "options": [
+            { "key": "A", "text": "秋天天气恶劣，蝉难以生存" },
+            { "key": "B", "text": "自己身处逆境，志向难伸、辩白难达" },
+            { "key": "C", "text": "狱中环境潮湿，使人身体衰弱" },
+            { "key": "D", "text": "蝉鸣被风声掩盖，故听不清楚" }
+          ],
+          "answer": "B",
+          "analysis": "露重、风多是外在压迫，难进、易沉是自身困境，咏物而寄怀，物我双写。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-luobinwang-02-2",
+          "type": "judge",
+          "stem": "“不堪玄鬓影，来对白头吟”以蝉之黑翼对己之白头，物我相照，倍增迟暮之悲。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "玄鬓与白头一色一龄，正成对照；蝉尚黑翼而人已白头，故曰“不堪”。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

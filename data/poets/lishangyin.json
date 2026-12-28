@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "poetId": "lishangyin",
+    "name": "李商隐",
+    "reading": "lǐ shāng yǐn",
+    "dynasty": "唐（晚唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 813,
+    "deathYear": 858,
+    "intro": "字义山，号玉谿生，怀州河内人。开成二年进士，因娶王茂元女而卷入牛李党争，一生沉沦幕府。诗风秾丽绵密，无题诗最为人称，与杜牧并称“小李杜”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "lishangyin-01",
+      "title": "锦瑟",
+      "author": "李商隐",
+      "year": 851,
+      "yearLabel": "约大中五年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "锦瑟无端五十弦，一弦一柱思华年。",
+        "庄生晓梦迷蝴蝶，望帝春心托杜鹃。",
+        "沧海月明珠有泪，蓝田日暖玉生烟。",
+        "此情可待成追忆，只是当时已惘然。"
+      ],
+      "background": "此诗为李商隐名作，作年与命意历来众说纷纭：有说是悼亡，有说是自伤身世，有说是编集自序。诗中四句各出一典，不着实事，只以意象相生，故千百年来解人无数而确解难得。",
+      "appreciation": "首联由锦瑟起兴：瑟本二十五弦，此说“无端五十弦”，一开口便有怨意；一弦一柱都在追想华年，于是乐器成了岁月的账簿。中间四句连用四典，如四幅画并置：庄周梦蝶，是梦与真的难分；望帝化鹃，是怨与春的不绝；沧海月明，珠有泪，是美与悲的相生；蓝田日暖，玉生烟，是美到不可把握的朦胧。四句之间没有逻辑，只有情绪的共振，这正是李商隐的独门手法。尾联收得极冷静：这样的情，本可以等到日后追忆，只是当时就已经惘然了——连“当时”都没弄明白，何况今日。诗的妙处正在不给出答案：它把一个人无法命名的怅惘，写成了人人可代入的形状。",
+      "glossary": [
+        { "word": "锦瑟", "reading": "jǐn sè", "meaning": "装饰华美的瑟，古拨弦乐器" },
+        { "word": "无端", "reading": "wú duān", "meaning": "没来由、平白无故" },
+        { "word": "柱", "reading": "zhù", "meaning": "瑟上系弦的小柱" },
+        { "word": "庄生晓梦", "reading": "zhuāng shēng xiǎo mèng", "meaning": "庄周梦为蝴蝶，醒后不知是庄周梦蝶还是蝶梦庄周" },
+        { "word": "望帝", "reading": "wàng dì", "meaning": "蜀王杜宇，死后魂化杜鹃，啼血悲鸣" },
+        { "word": "珠有泪", "reading": "zhū yǒu lèi", "meaning": "传说南海鲛人泣泪成珠" },
+        { "word": "蓝田", "reading": "lán tián", "meaning": "山名，在今陕西蓝田，以产美玉著名" },
+        { "word": "惘然", "reading": "wǎng rán", "meaning": "失意、迷惘、若有所失的样子" }
+      ],
+      "place": { "placeName": "长安（今陕西西安）", "lat": 34.27, "lon": 108.95, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-lishangyin-01-1",
+          "type": "single",
+          "stem": "“沧海月明珠有泪，蓝田日暖玉生烟”两句在诗中的作用是？",
+          "options": [
+            { "key": "A", "text": "实写自己游历沧海、蓝田的见闻" },
+            { "key": "B", "text": "以两个美丽而朦胧的意象，写可望而不可即的怅惘" },
+            { "key": "C", "text": "交代诗人的籍贯与家世" },
+            { "key": "D", "text": "说明珠玉之贵，暗讽世人重利" }
+          ],
+          "answer": "B",
+          "analysis": "鲛泪成珠、玉暖生烟，皆是美而不可把握之象，与全诗迷离的情调相合。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-lishangyin-01-2",
+          "type": "judge",
+          "stem": "“此情可待成追忆，只是当时已惘然”意为这份情感在当时就已迷惘难明，不必等到追忆时才觉怅然。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "“只是”作“就是”解，意谓当时已然惘然；今昔两层怅惘叠合，愈见其深。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "lishangyin-02",
+      "title": "夜雨寄北",
+      "author": "李商隐",
+      "year": 851,
+      "yearLabel": "约大中五年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "君问归期未有期，巴山夜雨涨秋池。",
+        "何当共剪西窗烛，却话巴山夜雨时。"
+      ],
+      "background": "李商隐滞留巴蜀，妻子（一说友人）来信问归期，他于夜雨中作答。诗中“巴山夜雨”两见，一实一虚，是全诗的结构机关。",
+      "appreciation": "第一句直答来信：你问归期，我还没有归期。七个字里两个“期”，一个是你问的，一个是我答不出的，往复之间已见窘迫。第二句不接着说，只说巴山夜雨涨满了秋池——涨的是池水，也是心事。后两句忽然跳到未来：什么时候能一起在西窗下剪烛，那时再回头说今晚巴山夜雨的情景。“何当”是设想，“却话”是回望，时间被折了一下：此刻的苦，成了将来灯下的谈资。这一折，把孤独写得温柔，也把希望写得渺茫。四句诗中“巴山夜雨”重复出现，一在眼前，一在想象中的将来，是唐诗里最精巧的一处回环。",
+      "glossary": [
+        { "word": "寄北", "reading": "jì běi", "meaning": "寄给北方的人（长安在巴蜀之北）" },
+        { "word": "巴山", "reading": "bā shān", "meaning": "泛指巴蜀一带的山" },
+        { "word": "秋池", "reading": "qiū chí", "meaning": "秋日的池塘" },
+        { "word": "何当", "reading": "hé dāng", "meaning": "何时能够" },
+        { "word": "共剪西窗烛", "reading": "gòng jiǎn xī chuāng zhú", "meaning": "同在西窗下剪烛夜谈，形容亲密长谈" },
+        { "word": "却话", "reading": "què huà", "meaning": "回过头来说、再说起" }
+      ],
+      "place": { "placeName": "巴山（今四川东北部）", "lat": 31.87, "lon": 106.75, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "lishangyin-01" },
+      "questions": [
+        {
+          "questionId": "q-lishangyin-02-1",
+          "type": "single",
+          "stem": "“巴山夜雨”在诗中两次出现，其作用是？",
+          "options": [
+            { "key": "A", "text": "重复以凑足音节" },
+            { "key": "B", "text": "一写眼前实景，一写想象中重逢时的追述，形成回环" },
+            { "key": "C", "text": "强调当地多雨的气候" },
+            { "key": "D", "text": "分别指两个不同的地方" }
+          ],
+          "answer": "B",
+          "analysis": "前一处是此刻的孤寂，后一处是将来灯下的谈资；同一景语两用，时间被折叠，情味倍增。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-lishangyin-02-2",
+          "type": "judge",
+          "stem": "“何当共剪西窗烛”是实写眼前与亲人团聚的情景。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "F",
+          "analysis": "“何当”意为“何时能够”，全句是设想未来的虚拟之景，非眼前实况。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

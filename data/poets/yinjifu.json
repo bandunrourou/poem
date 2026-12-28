@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "poetId": "yinjifu",
+    "name": "尹吉甫",
+    "reading": "yǐn jí fǔ",
+    "dynasty": "西周",
+    "era": "shangzhou",
+    "mapPeriod": "shangzhou",
+    "birthYear": -850,
+    "deathYear": -780,
+    "intro": "周宣王时卿士，兮氏，名甲，字吉父。曾率师北伐猃狁，《诗经·大雅》中《崧高》《烝民》等篇旧传为其所作，为《诗经》少数可考姓名之作者。",
+    "packVersion": "1.0.0",
+    "sourceNote": "原文据《诗经》毛传通行本（公版）；作者归属从《毛诗序》旧说，今人尚有异说；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "shangzhou": { "name": "商周", "yearStart": -1600, "yearEnd": -771, "mapPeriod": "shangzhou" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "yinjifu-01",
+      "title": "诗经·大雅·烝民（节选）",
+      "author": "尹吉甫",
+      "year": -822,
+      "yearLabel": "周宣王六年",
+      "era": "shangzhou",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "天生烝民，有物有则。",
+        "民之秉彝，好是懿德。",
+        "天监有周，昭假于下。",
+        "保兹天子，生仲山甫。"
+      ],
+      "background": "周宣王命卿士仲山甫筑城于齐、以御外患，尹吉甫作《烝民》赠行。诗中先言天理人情，再归美仲山甫之德，为《大雅》中著名的送别颂德之作。",
+      "appreciation": "开篇“天生烝民，有物有则”从天道立论，谓万物皆有法则、人性皆好美德；继以“天监有周”转出天命所归，末以“生仲山甫”落到所送之人，由天道到人事，气象正大，是《雅》诗说理一路的先声。",
+      "glossary": [
+        { "word": "烝民", "reading": "zhēng mín", "meaning": "众民、百姓" },
+        { "word": "秉彝", "reading": "bǐng yí", "meaning": "秉持常道、常性" },
+        { "word": "懿德", "reading": "yì dé", "meaning": "美德" },
+        { "word": "昭假", "reading": "zhāo gé", "meaning": "昭示、感通于下" }
+      ],
+      "place": { "placeName": "镐京（西安）", "lat": 34.24, "lon": 108.75, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-yinjifu-01-1",
+          "type": "single",
+          "stem": "“民之秉彝，好是懿德”的意思是？",
+          "options": [
+            { "key": "A", "text": "百姓守常道，因而爱好美德" },
+            { "key": "B", "text": "百姓畏惧法令，不敢为恶" },
+            { "key": "C", "text": "百姓生活困苦，盼有德者" },
+            { "key": "D", "text": "百姓各有其业，不相往来" }
+          ],
+          "answer": "A",
+          "analysis": "秉彝谓人所秉受的常性，懿德即美德；句意谓人守其常性，自然好慕美德，是孟子性善说所本。",
+          "source": "改编",
+          "sourceNote": "改编自公开语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yinjifu-01-2",
+          "type": "judge",
+          "stem": "《烝民》旧传为尹吉甫送仲山甫之作。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "《毛诗序》谓尹吉甫美宣王，而诗中归美仲山甫之德，故旧说以为送行之诗。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "yinjifu-02",
+      "title": "诗经·大雅·崧高（节选）",
+      "author": "尹吉甫",
+      "year": -821,
+      "yearLabel": "周宣王七年",
+      "era": "shangzhou",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "崧高维岳，骏极于天。",
+        "维岳降神，生甫及申。",
+        "维申及甫，维周之翰。",
+        "四国于蕃，四方于宣。"
+      ],
+      "background": "宣王封母舅申伯于谢（今河南南阳），以镇南方。尹吉甫作《崧高》送之，诗中由高山降神说起，推原申伯、甫侯之生，归美其屏藩周室之功。",
+      "appreciation": "起句“崧高维岳，骏极于天”以嵩山之高直插云天发端，气象雄浑；继以“维岳降神”把人物之生系于山川灵气，是古代“地灵人杰”观念的最早诗化表达；末二句以“维周之翰”“四方于宣”收，颂而有据。",
+      "glossary": [
+        { "word": "崧高", "reading": "sōng gāo", "meaning": "山高而大，此指嵩山" },
+        { "word": "骏极", "reading": "jùn jí", "meaning": "高峻至极" },
+        { "word": "翰", "reading": "hàn", "meaning": "桢干、骨干，喻国家柱石" },
+        { "word": "宣", "reading": "xuān", "meaning": "通“垣”，此指藩篱、屏障" }
+      ],
+      "place": { "placeName": "谢邑（南阳）", "lat": 33.0, "lon": 112.53, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "yinjifu-01" },
+      "questions": [
+        {
+          "questionId": "q-yinjifu-02-1",
+          "type": "single",
+          "stem": "“维岳降神，生甫及申”所体现的观念是？",
+          "options": [
+            { "key": "A", "text": "山川灵气孕育杰出人物" },
+            { "key": "B", "text": "神灵惩罚世人" },
+            { "key": "C", "text": "人定胜天" },
+            { "key": "D", "text": "富贵在天，努力无用" }
+          ],
+          "answer": "A",
+          "analysis": "谓高山降其神灵，而生甫侯、申伯，是“地灵人杰”观念最早的诗歌表达。",
+          "source": "改编",
+          "sourceNote": "改编自公开语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yinjifu-02-2",
+          "type": "judge",
+          "stem": "《崧高》所颂的申伯，是周宣王之母舅，受封于谢。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "宣王封元舅申伯于谢以镇南国，尹吉甫作诗送之，故诗中有“四国于蕃，四方于宣”之颂。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

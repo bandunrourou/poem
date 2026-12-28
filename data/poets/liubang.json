@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "poetId": "liubang",
+    "name": "刘邦",
+    "reading": "liú bāng",
+    "dynasty": "西汉",
+    "era": "qinhan",
+    "mapPeriod": "qinhan",
+    "birthYear": -256,
+    "deathYear": -195,
+    "intro": "字季，沛县人，汉朝开国皇帝。存诗二首，皆楚歌体，《大风歌》慷慨沉雄，开帝王歌行气象。",
+    "packVersion": "1.0.0",
+    "sourceNote": "原文据《史记》《汉书》所载（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "qinhan": { "name": "秦汉", "yearStart": -221, "yearEnd": 220, "mapPeriod": "qinhan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "liubang-01",
+      "title": "大风歌",
+      "author": "刘邦",
+      "year": -195,
+      "yearLabel": "汉高祖十二年",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "大风起兮云飞扬，",
+        "威加海内兮归故乡，",
+        "安得猛士兮守四方！"
+      ],
+      "background": "高祖十二年（前195年），刘邦平定英布之乱后返程过沛，置酒召故人父老共饮，酒酣击筑而歌，慷慨伤怀，泣数行下，遂有《大风歌》。",
+      "appreciation": "全篇仅三句，却以“大风起兮云飞扬”起势，继以“威加海内兮归故乡”写功成，终以“安得猛士兮守四方”收于忧患。一唱三叹，以楚歌之调写帝王胸襟，气象沉雄而余音苍凉。",
+      "glossary": [
+        { "word": "海内", "reading": "hǎi nèi", "meaning": "四海之内，指全国" },
+        { "word": "威加", "reading": "wēi jiā", "meaning": "威力施加、震慑" },
+        { "word": "猛士", "reading": "měng shì", "meaning": "勇猛善战的将士" }
+      ],
+      "place": { "placeName": "沛县", "lat": 34.72, "lon": 116.94, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-liubang-01-1",
+          "type": "single",
+          "stem": "《大风歌》三句依次写了起兵、功成与什么？",
+          "options": [
+            { "key": "A", "text": "归隐之乐" },
+            { "key": "B", "text": "守成之忧" },
+            { "key": "C", "text": "思乡之苦" },
+            { "key": "D", "text": "征战之苦" }
+          ],
+          "answer": "B",
+          "analysis": "前二句写风云起兵与威加海内，末句“安得猛士兮守四方”转出守成乏人的忧虑，是全诗落脚处。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-liubang-01-2",
+          "type": "judge",
+          "stem": "《大风歌》是楚歌体，句中多用“兮”字。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "三句皆以“兮”字为句中语助，正是楚歌体的典型句式。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "liubang-02",
+      "title": "鸿鹄歌",
+      "author": "刘邦",
+      "year": -195,
+      "yearLabel": "汉高祖十二年（晚年）",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "鸿鹄高飞，一举千里。",
+        "羽翮已就，横绝四海。",
+        "横绝四海，当可奈何！",
+        "虽有矰缴，尚安所施！"
+      ],
+      "background": "刘邦晚年宠爱戚夫人，欲废太子刘盈而立赵王如意，因大臣谏阻、吕后筹划而未能如愿。戚夫人泣涕，刘邦曰“为我楚舞，吾为若楚歌”，遂作此歌。",
+      "appreciation": "以鸿鹄“一举千里”“横绝四海”喻太子羽翼已成，虽“有矰缴”亦无所施。四言短句反复咏叹，写尽英雄迟暮、事与愿违的无奈，与其《大风歌》的雄张恰成对照。",
+      "glossary": [
+        { "word": "鸿鹄", "reading": "hóng hú", "meaning": "天鹅，喻志向远大者" },
+        { "word": "羽翮", "reading": "yǔ hé", "meaning": "羽翼" },
+        { "word": "矰缴", "reading": "zēng zhuó", "meaning": "系丝绳的短箭，喻制人之术" }
+      ],
+      "place": { "placeName": "长安", "lat": 34.27, "lon": 108.94, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "liubang-01" },
+      "questions": [
+        {
+          "questionId": "q-liubang-02-1",
+          "type": "single",
+          "stem": "“羽翮已就，横绝四海”在诗中比喻什么？",
+          "options": [
+            { "key": "A", "text": "汉军武功之盛" },
+            { "key": "B", "text": "太子羽翼已成、难以动摇" },
+            { "key": "C", "text": "戚夫人舞姿之美" },
+            { "key": "D", "text": "高祖年迈体衰" }
+          ],
+          "answer": "B",
+          "analysis": "鸿鹄高飞喻太子刘盈得群臣拥护、根基已固；下句“虽有矰缴，尚安所施”正承此意，写废立之谋无从施展。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-liubang-02-2",
+          "type": "judge",
+          "stem": "《鸿鹄歌》抒发了刘邦废太子成功后的喜悦。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "F",
+          "analysis": "此歌作于废立之议失败之后，情调悲凉无奈，并非喜悦。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

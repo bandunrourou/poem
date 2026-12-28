@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "poetId": "xiangyu",
+    "name": "项羽",
+    "reading": "xiàng yǔ",
+    "dynasty": "秦末",
+    "era": "qinhan",
+    "mapPeriod": "qinhan",
+    "birthYear": -232,
+    "deathYear": -202,
+    "intro": "名籍，字羽，下相人，秦末起义军领袖，自立为西楚霸王。《垓下歌》为其唯一传世之作，慷慨悲凉，千载之下犹见英雄末路。",
+    "packVersion": "1.0.0",
+    "sourceNote": "原文据《史记·项羽本纪》所载（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "qinhan": { "name": "秦汉", "yearStart": -221, "yearEnd": 220, "mapPeriod": "qinhan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "xiangyu-01",
+      "title": "垓下歌",
+      "author": "项羽",
+      "year": -202,
+      "yearLabel": "汉五年",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "力拔山兮气盖世，",
+        "时不利兮骓不逝。",
+        "骓不逝兮可奈何！",
+        "虞兮虞兮奈若何！"
+      ],
+      "background": "汉五年（前202年），项羽兵败被围于垓下，夜闻汉军四面皆楚歌，知大势已去。乃悲歌慷慨，自为诗曰“力拔山兮气盖世”，美人和之，左右皆泣。",
+      "appreciation": "首句以“力拔山兮气盖世”自道勇力，二句陡转为“时不利兮骓不逝”，由雄张入悲凉；末以“虞兮虞兮奈若何”作结，英雄末路而情不能已，二十余字写尽霸业成空之痛。",
+      "glossary": [
+        { "word": "骓", "reading": "zhuī", "meaning": "毛色青白相杂的马，此处指项羽坐骑" },
+        { "word": "盖世", "reading": "gài shì", "meaning": "超过当世一切人" },
+        { "word": "虞", "reading": "yú", "meaning": "虞姬，项羽宠姬" }
+      ],
+      "place": { "placeName": "垓下（固镇）", "lat": 33.32, "lon": 117.32, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-xiangyu-01-1",
+          "type": "single",
+          "stem": "《垓下歌》中“时不利兮骓不逝”一句表达了什么？",
+          "options": [
+            { "key": "A", "text": "对坐骑老病的惋惜" },
+            { "key": "B", "text": "天时不利、英雄失路的悲慨" },
+            { "key": "C", "text": "对汉军的赞佩" },
+            { "key": "D", "text": "对故乡的思念" }
+          ],
+          "answer": "B",
+          "analysis": "“时不利”归因于天时，“骓不逝”借坐骑难行写处境困窘，二者合为英雄末路的悲慨。",
+          "source": "改编",
+          "sourceNote": "改编自公开中小学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-xiangyu-01-2",
+          "type": "judge",
+          "stem": "《垓下歌》是项羽唯一传世的诗作。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "项羽传世之作仅《垓下歌》一首，见《史记·项羽本纪》。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "poetId": "menghaoran",
+    "name": "孟浩然",
+    "reading": "mèng hào rán",
+    "dynasty": "唐（盛唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 689,
+    "deathYear": 740,
+    "intro": "字浩然，襄州襄阳人，世称孟襄阳。一生多隐鹿门山，诗风清淡自然，为盛唐山水田园诗派代表，与王维并称“王孟”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《孟浩然集》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "menghaoran-01",
+      "title": "过故人庄",
+      "author": "孟浩然",
+      "year": 728,
+      "yearLabel": "约开元十六年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "故人具鸡黍，邀我至田家。",
+        "绿树村边合，青山郭外斜。",
+        "开轩面场圃，把酒话桑麻。",
+        "待到重阳日，还来就菊花。"
+      ],
+      "background": "孟浩然隐居鹿门山时，应友人之邀至其田庄做客。全篇写一次寻常的农家小聚，语淡而情真，是盛唐田园诗的名作。",
+      "appreciation": "首联以“具鸡黍”写主人之朴厚，一“邀”一“至”见情谊之自然；颔联“绿树村边合，青山郭外斜”一近一远，把村庄写得如在目前；颈联开窗对场圃、把酒说桑麻，全是农家语；尾联预约重阳再来，不说惜别而情自长。",
+      "glossary": [
+        { "word": "具", "reading": "jù", "meaning": "备办" },
+        { "word": "鸡黍", "reading": "jī shǔ", "meaning": "杀鸡做饭，指农家待客的朴素饭菜" },
+        { "word": "郭", "reading": "guō", "meaning": "外城，此指村庄外围" },
+        { "word": "就菊花", "reading": "jiù jú huā", "meaning": "靠近菊花，指重阳赏菊" }
+      ],
+      "place": { "placeName": "襄阳", "lat": 32.03, "lon": 112.14, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-menghaoran-01-1",
+          "type": "single",
+          "stem": "“绿树村边合，青山郭外斜”中“合”与“斜”的表达效果是？",
+          "options": [
+            { "key": "A", "text": "写出树木与山势的形态，一聚一远，层次分明" },
+            { "key": "B", "text": "写天气由阴转晴" },
+            { "key": "C", "text": "写村中道路的曲折" },
+            { "key": "D", "text": "写友人来访的方位" }
+          ],
+          "answer": "A",
+          "analysis": "“合”写绿树环绕村庄、近景团聚，“斜”写青山斜出城外、远景舒展，一近一远，画面顿开。",
+          "source": "改编",
+          "sourceNote": "改编自公开初中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-menghaoran-01-2",
+          "type": "judge",
+          "stem": "尾联“待到重阳日，还来就菊花”以预约再会作结，含依依不舍之情。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "不说留连，而说重阳再来，把惜别之情化作再聚之约，更见情谊之笃。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "menghaoran-02",
+      "title": "宿建德江",
+      "author": "孟浩然",
+      "year": 730,
+      "yearLabel": "开元十八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "移舟泊烟渚，日暮客愁新。",
+        "野旷天低树，江清月近人。"
+      ],
+      "background": "开元十八年（730年），孟浩然离乡赴越，舟行至建德江（今浙江建德境内新安江段），日暮泊舟，客中作此诗。",
+      "appreciation": "二十字写尽羁旅之愁：首句“移舟泊烟渚”是动作，次句“日暮客愁新”点出心绪，愁因日暮而新；后两句以景写情——“野旷”故觉天低于树，“江清”故觉月近于人，天地空阔而人独孤，愁在景外。",
+      "glossary": [
+        { "word": "建德江", "reading": "jiàn dé jiāng", "meaning": "新安江流经建德的一段" },
+        { "word": "烟渚", "reading": "yān zhǔ", "meaning": "暮霭笼罩的水中小洲" },
+        { "word": "野旷", "reading": "yě kuàng", "meaning": "原野空阔" }
+      ],
+      "place": { "placeName": "建德江（建德）", "lat": 29.47, "lon": 119.28, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "menghaoran-01" },
+      "questions": [
+        {
+          "questionId": "q-menghaoran-02-1",
+          "type": "single",
+          "stem": "“野旷天低树，江清月近人”所写之景传达的心境是？",
+          "options": [
+            { "key": "A", "text": "游赏山水的欣喜" },
+            { "key": "B", "text": "天地空阔而客身孤独的愁绪" },
+            { "key": "C", "text": "归隐田园的闲适" },
+            { "key": "D", "text": "思念故国的悲愤" }
+          ],
+          "answer": "B",
+          "analysis": "旷野使天显得低于树，清江使月显得近于人，景愈空阔，愈见孤舟客子之单，愁自在言外。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-menghaoran-02-2",
+          "type": "judge",
+          "stem": "“日暮客愁新”的“新”字，写愁因日暮而重新涌起。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "客愁本在，日暮泊舟时又添一层，故曰“新”，一字见情之层叠。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "menghaoran-03",
+      "title": "春晓",
+      "author": "孟浩然",
+      "year": 735,
+      "yearLabel": "约开元二十三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "春眠不觉晓，处处闻啼鸟。",
+        "夜来风雨声，花落知多少。"
+      ],
+      "background": "孟浩然晚年隐居鹿门山，春日酣睡至天明，闻鸟声而醒，追想夜来风雨，遂有此作。全诗二十字，是唐诗中流传最广的篇章之一。",
+      "appreciation": "四句全从“听”着笔：不觉晓而闻鸟，是醒后之听；夜来风雨，是忆中之听；花落多少，是由声而生的悬想。不写春景而春意盎然，不写惜春而惜春自见，冲淡自然，正是孟诗本色。",
+      "glossary": [
+        { "word": "不觉晓", "reading": "bù jué xiǎo", "meaning": "不知不觉天已亮" },
+        { "word": "啼鸟", "reading": "tí niǎo", "meaning": "鸟鸣声" },
+        { "word": "知多少", "reading": "zhī duō shǎo", "meaning": "不知有多少" }
+      ],
+      "place": { "placeName": "鹿门山（襄阳）", "lat": 31.87, "lon": 112.15, "approx": false },
+      "trajectory": { "order": 3, "prevActId": "menghaoran-02" },
+      "questions": [
+        {
+          "questionId": "q-menghaoran-03-1",
+          "type": "single",
+          "stem": "《春晓》四句主要从哪个角度写春？",
+          "options": [
+            { "key": "A", "text": "视觉，细写花木" },
+            { "key": "B", "text": "听觉，由鸟声、风雨声写春" },
+            { "key": "C", "text": "嗅觉，写花香" },
+            { "key": "D", "text": "触觉，写春寒" }
+          ],
+          "answer": "B",
+          "analysis": "闻啼鸟、忆风雨，全凭听觉；花落多少亦由雨声推想，故是不写景而春意自出。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-menghaoran-03-2",
+          "type": "judge",
+          "stem": "“花落知多少”一句含惜春之情。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "夜来风雨，晨起悬想落花几何，惋惜之意不言而喻，正是此诗余味所在。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

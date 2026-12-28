@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "poetId": "wangwei",
+    "name": "王维",
+    "reading": "wáng wéi",
+    "dynasty": "唐（盛唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 701,
+    "deathYear": 761,
+    "intro": "字摩诘，号摩诘居士，河东蒲州人。工诗善画、精音律，山水田园诗与禅意相融，苏轼评其“诗中有画，画中有诗”，世称“诗佛”。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《王右丞集》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wangwei-01",
+      "title": "九月九日忆山东兄弟",
+      "author": "王维",
+      "year": 717,
+      "yearLabel": "开元五年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "独在异乡为异客，每逢佳节倍思亲。",
+        "遥知兄弟登高处，遍插茱萸少一人。"
+      ],
+      "background": "开元五年（717年），十七岁的王维客游长安、洛阳一带，重阳佳节独处异乡，遥想蒲州家中兄弟登高插茱萸之景，写下此诗。",
+      "appreciation": "前两句以“独”“异”二字重叠，直写客中佳节之思，“每逢佳节倍思亲”遂成千古共情之语；后两句不写自己思乡，反向设想兄弟登高时“少一人”的缺憾，以彼之缺写己之思，转折愈深。",
+      "glossary": [
+        { "word": "山东", "reading": "shān dōng", "meaning": "华山以东，指诗人故乡蒲州一带" },
+        { "word": "茱萸", "reading": "zhū yú", "meaning": "重阳节所佩的香草，古人以为可辟邪" },
+        { "word": "登高", "reading": "dēng gāo", "meaning": "重阳登高的旧俗" }
+      ],
+      "place": { "placeName": "长安", "lat": 34.27, "lon": 108.94, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-wangwei-01-1",
+          "type": "single",
+          "stem": "“遥知兄弟登高处，遍插茱萸少一人”运用的手法是？",
+          "options": [
+            { "key": "A", "text": "直抒胸臆" },
+            { "key": "B", "text": "对面设想，以彼写己" },
+            { "key": "C", "text": "借古讽今" },
+            { "key": "D", "text": "比兴寄托" }
+          ],
+          "answer": "B",
+          "analysis": "诗人不写自己如何思亲，而设想兄弟登高时发觉少了自己，从对方落笔，思情更深一层。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-01-2",
+          "type": "judge",
+          "stem": "诗中“山东”指今天的山东省。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "F",
+          "analysis": "题中“山东”指华山以东，即诗人故乡蒲州（今山西永济）一带，并非今山东省。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "wangwei-02",
+      "title": "使至塞上",
+      "author": "王维",
+      "year": 737,
+      "yearLabel": "开元二十五年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "单车欲问边，属国过居延。",
+        "征蓬出汉塞，归雁入胡天。",
+        "大漠孤烟直，长河落日圆。",
+        "萧关逢候骑，都护在燕然。"
+      ],
+      "background": "开元二十五年（737年），河西节度使崔希逸大破吐蕃，王维奉使赴凉州宣慰，出塞途中作此诗。此时他因张九龄罢相而心绪落寞。",
+      "appreciation": "首联轻车问边，次联以“征蓬”“归雁”自比，写飘零之感；第三联“大漠孤烟直，长河落日圆”以直线与圆景勾勒塞外，极简而极阔，被王国维誉为“千古壮观”；尾联以候骑、燕然收束，气象顿开。",
+      "glossary": [
+        { "word": "属国", "reading": "shǔ guó", "meaning": "典属国，此处为使者自称" },
+        { "word": "居延", "reading": "jū yán", "meaning": "汉塞名，在今内蒙古额济纳一带" },
+        { "word": "征蓬", "reading": "zhēng péng", "meaning": "随风飘飞的蓬草，喻行踪飘泊" },
+        { "word": "候骑", "reading": "hòu jì", "meaning": "担任侦察、巡逻的骑兵" }
+      ],
+      "place": { "placeName": "凉州（武威）", "lat": 37.93, "lon": 102.63, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "wangwei-01" },
+      "questions": [
+        {
+          "questionId": "q-wangwei-02-1",
+          "type": "single",
+          "stem": "“大漠孤烟直，长河落日圆”被称为“千古壮观”，主要因为？",
+          "options": [
+            { "key": "A", "text": "色彩浓艳、辞藻华丽" },
+            { "key": "B", "text": "以极简的线条与圆景写出塞外的辽阔雄浑" },
+            { "key": "C", "text": "用了大量典故" },
+            { "key": "D", "text": "抒发了强烈的思乡之情" }
+          ],
+          "answer": "B",
+          "analysis": "“直”写孤烟之劲拔，“圆”写落日之浑茫，一竖一圆、一苍凉一温润，构图极简而境界极阔。",
+          "source": "改编",
+          "sourceNote": "改编自公开初中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-02-2",
+          "type": "judge",
+          "stem": "诗中“征蓬出汉塞，归雁入胡天”以蓬草、归雁自比，含飘零之感。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "诗人奉使离京，如蓬草飘出汉塞、如归雁飞入胡天，身不由己的落寞正在其中。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "wangwei-03",
+      "title": "送元二使安西",
+      "author": "王维",
+      "year": 740,
+      "yearLabel": "开元二十八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "渭城朝雨浥轻尘，客舍青青柳色新。",
+        "劝君更尽一杯酒，西出阳关无故人。"
+      ],
+      "background": "开元二十八年（740年）前后，友人元二奉命出使安西都护府，王维于渭城客舍置酒送行，作此诗。后谱入琴曲，成为送别名篇《阳关三叠》。",
+      "appreciation": "前两句以朝雨、轻尘、青青柳色写送别之晨，清新明净，不见悲色；后两句以“更尽一杯”的劝酒动作与“西出阳关无故人”的设想收束，深情尽在言外，故千载传唱。",
+      "glossary": [
+        { "word": "渭城", "reading": "wèi chéng", "meaning": "秦咸阳故城，在长安西北渭水北岸" },
+        { "word": "浥", "reading": "yì", "meaning": "润湿" },
+        { "word": "阳关", "reading": "yáng guān", "meaning": "汉置关隘，在今甘肃敦煌西南，出关即西域" }
+      ],
+      "place": { "placeName": "渭城（咸阳）", "lat": 34.33, "lon": 108.71, "approx": false },
+      "trajectory": { "order": 3, "prevActId": "wangwei-02" },
+      "questions": [
+        {
+          "questionId": "q-wangwei-03-1",
+          "type": "single",
+          "stem": "“劝君更尽一杯酒，西出阳关无故人”表达的情感是？",
+          "options": [
+            { "key": "A", "text": "对边塞风光的向往" },
+            { "key": "B", "text": "依依惜别与对友人远行的关切" },
+            { "key": "C", "text": "对朝廷的不满" },
+            { "key": "D", "text": "对故乡的思念" }
+          ],
+          "answer": "B",
+          "analysis": "“更尽一杯”是临别劝酒，“无故人”设想出关后的孤寂，惜别之情全在这两句中。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-03-2",
+          "type": "judge",
+          "stem": "此诗后谱为琴曲《阳关三叠》，成为古代送别诗的绝唱。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "此诗入乐后以三叠咏唱，故称《阳关三叠》，历代送别多歌之。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

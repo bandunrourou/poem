@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "poetId": "luyou",
+    "name": "陆游",
+    "reading": "lù yóu",
+    "dynasty": "南宋",
+    "era": "songyuan",
+    "mapPeriod": "songyuan",
+    "birthYear": 1125,
+    "deathYear": 1210,
+    "intro": "字务观，号放翁，越州山阴人。一生力主抗金，存诗九千余首，为古代存诗最多的诗人。《示儿》《游山西村》传诵不绝。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗原文据《剑南诗稿》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "luyou-01",
+      "title": "游山西村",
+      "author": "陆游",
+      "year": 1167,
+      "yearLabel": "乾道三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "莫笑农家腊酒浑，丰年留客足鸡豚。",
+        "山重水复疑无路，柳暗花明又一村。",
+        "箫鼓追随春社近，衣冠简朴古风存。",
+        "从今若许闲乘月，拄杖无时夜叩门。"
+      ],
+      "background": "乾道二年（1166年），陆游因主张抗金被罢官，归居山阴三山别业。次年春出游至山西村，村民待之殷勤，遂作此诗。",
+      "appreciation": "首联以“莫笑”二字起，写农家酒浑而情厚；颔联“山重水复疑无路，柳暗花明又一村”写行路之奇，遂成千古哲理名句；颈联写春社箫鼓、衣冠简朴，见古风犹存；尾联预约月夜叩门，见与村民之亲。",
+      "glossary": [
+        { "word": "腊酒", "reading": "là jiǔ", "meaning": "腊月所酿的酒" },
+        { "word": "豚", "reading": "tún", "meaning": "小猪，此指猪肉" },
+        { "word": "春社", "reading": "chūn shè", "meaning": "立春后祭土地神祈丰年的日子" },
+        { "word": "无时", "reading": "wú shí", "meaning": "随时、没有定时" }
+      ],
+      "place": { "placeName": "山阴（绍兴）", "lat": 30.0, "lon": 120.58, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-luyou-01-1",
+          "type": "single",
+          "stem": "“山重水复疑无路，柳暗花明又一村”除写景外，还常被用来比喻？",
+          "options": [
+            { "key": "A", "text": "路途遥远难行" },
+            { "key": "B", "text": "陷入困境而忽逢转机" },
+            { "key": "C", "text": "山村景色的优美" },
+            { "key": "D", "text": "世事变化无常" }
+          ],
+          "answer": "B",
+          "analysis": "由山水回环的行路实感，升为绝处逢生的普遍经验，故后世多引以喻困境中的转机。",
+          "source": "改编",
+          "sourceNote": "改编自公开初中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-luyou-01-2",
+          "type": "judge",
+          "stem": "此诗写于陆游因主张抗金被罢官、闲居山阴之时。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "乾道二年陆游罢官归山阴，次年春游山西村，诗中“农家”“春社”正见其村居生活。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "luyou-02",
+      "title": "剑门道中遇微雨",
+      "author": "陆游",
+      "year": 1172,
+      "yearLabel": "乾道八年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "衣上征尘杂酒痕，远游无处不销魂。",
+        "此身合是诗人未？细雨骑驴入剑门。"
+      ],
+      "background": "乾道八年（1172年），陆游在四川宣抚使王炎幕中参预军务，王炎被召还，幕府解散，陆游改任成都府安抚司参议官，自南郑赴成都，途经剑门遇雨而作。",
+      "appreciation": "前两句写征尘与酒痕相杂、远游处处销魂，身世飘零尽在其中；后两句忽以自问出之：“此身合是诗人未？”——不甘只作诗人，而“细雨骑驴入剑门”偏偏是一幅十足的诗人行状，自嘲与不甘交织，含蓄深婉。",
+      "glossary": [
+        { "word": "征尘", "reading": "zhēng chén", "meaning": "旅途中的尘土" },
+        { "word": "销魂", "reading": "xiāo hún", "meaning": "极言伤感、黯然神伤" },
+        { "word": "合是", "reading": "hé shì", "meaning": "应该是" },
+        { "word": "剑门", "reading": "jiàn mén", "meaning": "剑门关，在今四川剑阁县北" }
+      ],
+      "place": { "placeName": "剑门关", "lat": 32.2, "lon": 105.55, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "luyou-01" },
+      "questions": [
+        {
+          "questionId": "q-luyou-02-1",
+          "type": "single",
+          "stem": "“此身合是诗人未”一句表达的情感是？",
+          "options": [
+            { "key": "A", "text": "以诗人自许的得意" },
+            { "key": "B", "text": "不甘仅以诗人终身的自嘲与感慨" },
+            { "key": "C", "text": "对骑驴远行的厌倦" },
+            { "key": "D", "text": "对剑门风光的赞叹" }
+          ],
+          "answer": "B",
+          "analysis": "陆游志在恢复、以军功自期，如今幕府解散、骑驴入蜀，只能作诗人，故以自问出之，语含不甘。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-luyou-02-2",
+          "type": "judge",
+          "stem": "此诗作于陆游自南郑赴成都、途经剑门之时。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "王炎召还、幕府解散后，陆游改官成都，途中遇微雨入剑门，故有“衣上征尘”之语。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "luyou-03",
+      "title": "示儿",
+      "author": "陆游",
+      "year": 1210,
+      "yearLabel": "嘉定三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "死去元知万事空，但悲不见九州同。",
+        "王师北定中原日，家祭无忘告乃翁。"
+      ],
+      "background": "嘉定三年（1210年），八十五岁的陆游病逝于山阴。此为临终绝笔，写给儿子们，全篇只为一事：未见国土恢复。",
+      "appreciation": "首句以“元知万事空”作一让步，次句“但悲不见九州同”陡然转出，一生所系唯此一事；后两句以“王师北定”为必然之期，嘱儿家祭相告，明知身不能见而仍坚信其必见，悲慨中带着不可折的执念，故千载之下读之犹动人。",
+      "glossary": [
+        { "word": "元知", "reading": "yuán zhī", "meaning": "本来就知道" },
+        { "word": "九州同", "reading": "jiǔ zhōu tóng", "meaning": "全国统一" },
+        { "word": "家祭", "reading": "jiā jì", "meaning": "家中祭祖" },
+        { "word": "乃翁", "reading": "nǎi wēng", "meaning": "你们的父亲" }
+      ],
+      "place": { "placeName": "山阴（绍兴）", "lat": 30.0, "lon": 120.58, "approx": false },
+      "trajectory": { "order": 3, "prevActId": "luyou-02" },
+      "questions": [
+        {
+          "questionId": "q-luyou-03-1",
+          "type": "single",
+          "stem": "“但悲不见九州同”中的“悲”所指是？",
+          "options": [
+            { "key": "A", "text": "悲伤自己将死" },
+            { "key": "B", "text": "悲伤未能见到国家统一" },
+            { "key": "C", "text": "悲伤子孙不能尽孝" },
+            { "key": "D", "text": "悲伤家业无人继承" }
+          ],
+          "answer": "B",
+          "analysis": "上句已言“万事空”，所不能放下者唯“九州同”，故悲在国土未复。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-luyou-03-2",
+          "type": "judge",
+          "stem": "《示儿》是陆游的临终绝笔。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "此诗作于嘉定三年陆游去世前，嘱儿于家祭时以恢复中原相告，是公认的绝笔之作。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

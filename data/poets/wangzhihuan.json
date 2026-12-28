@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "poetId": "wangzhihuan",
+    "name": "王之涣",
+    "reading": "wáng zhī huàn",
+    "dynasty": "唐（盛唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 688,
+    "deathYear": 742,
+    "intro": "字季凌，并州晋阳人，少有侠气，曾任冀州衡水主簿，后漫游河朔。存诗仅六首，而《登鹳雀楼》《凉州词》皆为千古绝唱，是唐人中以少胜多的典型。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "wangzhihuan-01",
+      "title": "登鹳雀楼",
+      "author": "王之涣",
+      "year": 730,
+      "yearLabel": "约开元十八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "白日依山尽，黄河入海流。",
+        "欲穷千里目，更上一层楼。"
+      ],
+      "background": "鹳雀楼在唐蒲州（今山西永济），西临黄河，东对中条山，是当时登临胜地。诗人登上此楼，写下一首二十字的五绝，成为后世登高诗的第一名篇。",
+      "appreciation": "前两句写景，一句仰观、一句俯看：白日依着西山落下，黄河向海的方向奔流。山是静的、日是落的、河是动的、海是远的，两句话把天地的纵与横都收在眼前。后两句忽然从景入理：要看得更远，就再上一层楼。这道理本极寻常，但在这样开阔的画面之后说出来，便成了气象——人所能达到的境界，取决于他站的高度。全诗四句两两对仗，两两转折，二十字而含万里江山，是盛唐精神最凝练的一次表达。",
+      "glossary": [
+        { "word": "鹳雀楼", "reading": "guàn què lóu", "meaning": "唐代蒲州城楼，因常有鹳雀栖息得名" },
+        { "word": "白日", "reading": "bái rì", "meaning": "明亮的太阳，此指夕阳" },
+        { "word": "依", "reading": "yī", "meaning": "依傍、挨着" },
+        { "word": "穷", "reading": "qióng", "meaning": "尽，这里指看到尽头" },
+        { "word": "千里目", "reading": "qiān lǐ mù", "meaning": "极远的视野" }
+      ],
+      "place": { "placeName": "鹳雀楼（今山西永济）", "lat": 34.85, "lon": 110.28, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-wangzhihuan-01-1",
+          "type": "single",
+          "stem": "前两句写景的观察角度是？",
+          "options": [
+            { "key": "A", "text": "由远及近，先山后水" },
+            { "key": "B", "text": "一为仰观落日，一为俯瞰黄河" },
+            { "key": "C", "text": "全为想象，并非实见" },
+            { "key": "D", "text": "由夜及昼，写时间推移" }
+          ],
+          "answer": "B",
+          "analysis": "“白日依山尽”是向西远望的仰视，“黄河入海流”是向东俯视的江流，一高一下，构成开阔的空间。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangzhihuan-01-2",
+          "type": "judge",
+          "stem": "“更上一层楼”既是写实，也含有进取不息的人生哲理。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "登楼是实事，而“欲穷千里目”的追求被普遍化，于是景语成了理语，成为千古名句。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "wangzhihuan-02",
+      "title": "凉州词（其一）",
+      "author": "王之涣",
+      "year": 735,
+      "yearLabel": "约开元二十三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "黄河远上白云间，一片孤城万仞山。",
+        "羌笛何须怨杨柳，春风不度玉门关。"
+      ],
+      "background": "《凉州词》是凉州一带的乐府曲调，唐人多用它写边塞。王之涣此篇写玉门关外的孤城与笛声，苍茫中带哀怨，是唐人七绝中传唱最广的边塞之作。",
+      "appreciation": "首句“黄河远上白云间”把黄河推向天际，视线由下而上，一直到云里；次句“一片孤城万仞山”又把视线压回人间，孤城嵌在万仞群山中。“一片”与“万仞”一少一多，愈显城之孤、人之渺。第三句忽然听到羌笛吹奏《折杨柳》，诗人说：何必怨杨柳呢——第四句给出理由，春风本来就吹不到玉门关。表面是替春风辩解，实则是说皇恩不至、边地苦寒，戍卒的怨也就无处可诉。全诗由景入声，由声入情，含蓄而沉痛。",
+      "glossary": [
+        { "word": "凉州词", "reading": "liáng zhōu cí", "meaning": "唐代乐府曲名，据凉州一带曲调制成" },
+        { "word": "仞", "reading": "rèn", "meaning": "古代长度单位，七尺或八尺为一仞" },
+        { "word": "羌笛", "reading": "qiāng dí", "meaning": "羌族的管乐器，边地常见" },
+        { "word": "杨柳", "reading": "yáng liǔ", "meaning": "指乐府曲《折杨柳》，古人折柳送别，此曲多写离愁" },
+        { "word": "玉门关", "reading": "yù mén guān", "meaning": "汉代所置关隘，在今甘肃敦煌西北" }
+      ],
+      "place": { "placeName": "玉门关（今甘肃敦煌西北）", "lat": 40.36, "lon": 93.86, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "wangzhihuan-01" },
+      "questions": [
+        {
+          "questionId": "q-wangzhihuan-02-1",
+          "type": "single",
+          "stem": "“春风不度玉门关”表面写自然现象，实际暗指什么？",
+          "options": [
+            { "key": "A", "text": "边地气候苦寒，草木不生" },
+            { "key": "B", "text": "朝廷的恩泽到不了边关，戍卒的怨无处可诉" },
+            { "key": "C", "text": "春天来得比内地晚一些" },
+            { "key": "D", "text": "玉门关地势太高，风也吹不进" }
+          ],
+          "answer": "B",
+          "analysis": "“春风”喻君恩，“不度”即不到。诗人代戍卒立言，怨而不怒，含蓄地揭出边地之苦与朝廷之远。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangzhihuan-02-2",
+          "type": "judge",
+          "stem": "“一片孤城万仞山”中的“一片”极言城之小，与“万仞”形成对照，突出孤城之孤。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "城只“一片”，山有“万仞”，大小悬殊，人在其中的渺小与孤寂便不待言而自见。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

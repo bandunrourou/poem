@@ -43,9 +43,6 @@ body {
 .tb-right { display: flex; align-items: center; gap: 8px; }
 .tb-guide { font-family: inherit; font-size: clamp(11px, 1.4vh, 13px); color: var(--ink-soft); background: transparent; border: 1px solid var(--line); border-radius: 6px; padding: clamp(3px, 0.6vh, 5px) 10px; cursor: pointer; }
 .tb-guide:hover { color: var(--cinnabar); border-color: var(--cinnabar); }
-.badge { font-size: clamp(10px, 1.35vh, 12px); padding: 2px 9px; border-radius: 12px; white-space: nowrap; }
-.badge-online { background: rgba(74,143,123,0.15); color: var(--teal); border: 1px solid rgba(74,143,123,0.4); }
-.badge-offline { background: rgba(178,58,46,0.12); color: var(--cinnabar); border: 1px solid rgba(178,58,46,0.4); }
 
 /* 屏幕通用：占满顶栏以下空间，禁止外溢 */
 .screen { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; padding: clamp(10px, 2vh, 24px) clamp(14px, 2.5vw, 32px); }
@@ -136,7 +133,6 @@ body {
 .pc-meta { color: var(--muted); font-size: clamp(11px, 1.4vh, 13px); margin: clamp(5px, 0.9vh, 10px) 0; }
 .pc-actions { display: flex; flex-wrap: wrap; gap: 6px; }
 .pc-actions .btn { margin-right: 0; padding: clamp(4px, 0.8vh, 7px) 12px; font-size: clamp(12px, 1.55vh, 14px); }
-.resume { display: flex; align-items: center; gap: 10px; color: var(--ink-soft); font-size: clamp(12px, 1.55vh, 14px); flex: none; }
 
 /* 名作一览弹窗 */
 .works-overlay { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; }
@@ -192,8 +188,6 @@ body {
 .lg-dot.lit { background: var(--cinnabar); box-shadow: 0 0 0 3px rgba(176,141,87,0.35); }
 .lg-dot.cur { border: 2px solid var(--cinnabar); background: var(--paper); }
 .lg-dot.city { width: 6px; height: 6px; background: #7a7365; }
-.lg-count { margin-left: auto; color: var(--cinnabar); font-weight: 700; }
-.map-caption { color: var(--muted); font-size: clamp(10px, 1.35vh, 12px); margin-top: 3px; text-align: center; flex: none; }
 
 .text-panel { display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
 .act-title { font-size: clamp(18px, 2.7vh, 24px); font-weight: 700; letter-spacing: 2px; flex: none; }

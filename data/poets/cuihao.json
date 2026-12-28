@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "poetId": "cuihao",
+    "name": "崔颢",
+    "reading": "cuī hào",
+    "dynasty": "唐（盛唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 704,
+    "deathYear": 754,
+    "intro": "汴州人，开元十一年进士，官至司勋员外郎。早年诗多写闺情，轻薄浮艳；后历边塞，风骨凛然。一首《黄鹤楼》被严羽推为唐人七律第一。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "cuihao-01",
+      "title": "黄鹤楼",
+      "author": "崔颢",
+      "year": 730,
+      "yearLabel": "约开元十八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "昔人已乘黄鹤去，此地空余黄鹤楼。",
+        "黄鹤一去不复返，白云千载空悠悠。",
+        "晴川历历汉阳树，芳草萋萋鹦鹉洲。",
+        "日暮乡关何处是？烟波江上使人愁。"
+      ],
+      "background": "黄鹤楼在今武汉蛇山，相传仙人乘鹤于此登仙，故名。崔颢登楼远眺，由传说写到眼前江景，再写到日暮乡愁。相传李白登此楼本欲题诗，见此篇而叹“眼前有景道不得，崔颢题诗在上头”。",
+      "appreciation": "前四句几乎不守律诗的规矩：三个“黄鹤”连用，平仄也不尽合，却一气直下，如口语般自然。“昔人已乘黄鹤去”是传说，“此地空余黄鹤楼”是现实，“黄鹤一去不复返”是时间的判决，“白云千载空悠悠”是空间的空旷。四句里两个“空”字，把人事与传说一并掏空。后四句忽然落到眼前：晴川树影历历可数，鹦鹉洲上芳草萋萋——景是明的、近的、实在的，与前四句的渺茫恰成对照。末联日暮望乡，“烟波江上使人愁”，一个“愁”字收束全篇，把千载的空茫收进一个人的黄昏。严羽《沧浪诗话》称“唐人七言律诗，当以崔颢《黄鹤楼》为第一”。",
+      "glossary": [
+        { "word": "昔人", "reading": "xī rén", "meaning": "从前的人，指传说中乘鹤登仙的仙人" },
+        { "word": "悠悠", "reading": "yōu yōu", "meaning": "飘荡不尽、久远的样子" },
+        { "word": "晴川", "reading": "qíng chuān", "meaning": "晴朗天气下的江面与平野" },
+        { "word": "历历", "reading": "lì lì", "meaning": "分明可数的样子" },
+        { "word": "萋萋", "reading": "qī qī", "meaning": "草木茂盛的样子" },
+        { "word": "鹦鹉洲", "reading": "yīng wǔ zhōu", "meaning": "长江中的小洲，在今武汉西南，因祢衡《鹦鹉赋》得名" },
+        { "word": "乡关", "reading": "xiāng guān", "meaning": "故乡" }
+      ],
+      "place": { "placeName": "黄鹤楼（今湖北武汉）", "lat": 30.55, "lon": 114.3, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-cuihao-01-1",
+          "type": "single",
+          "stem": "前四句中两个“空”字反复出现，主要作用是？",
+          "options": [
+            { "key": "A", "text": "强调黄鹤楼建筑空旷" },
+            { "key": "B", "text": "写仙人已去、楼台空存，时间与空间的双重空茫" },
+            { "key": "C", "text": "形容白云飘荡的形态" },
+            { "key": "D", "text": "为下文的写景作铺垫" }
+          ],
+          "answer": "B",
+          "analysis": "“空余”是楼空，“空悠悠”是天宇空；人事已渺而白云千载，空茫之感层层加深。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-cuihao-01-2",
+          "type": "judge",
+          "stem": "“晴川历历汉阳树，芳草萋萋鹦鹉洲”写眼前明丽之景，与前四句的渺茫形成对照。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "前四句虚写传说，后四句实写江景；一虚一实、一空一明，故愈见末句“愁”字之重。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "cuihao-02",
+      "title": "长干行（其一）",
+      "author": "崔颢",
+      "year": 725,
+      "yearLabel": "约开元十三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "君家何处住？妾住在横塘。",
+        "停船暂借问，或恐是同乡。"
+      ],
+      "background": "《长干行》是乐府旧题，长干在今南京，是当时船民商旅聚居之地。崔颢用民歌口吻写江上相遇的一段问答，四句二十字，如闻其声。",
+      "appreciation": "这首诗全用一个女子的口吻：先问“君家何处住”，不等回答便自报“妾住在横塘”，又急忙解释“停船暂借问，或恐是同乡”。四句话里两次抢话，把一个水上女子的大方与急切写得活灵活现。妙处在于她并不掩饰：问路是借口，攀谈是真心，而“或恐是同乡”又为这份主动留了体面。全诗没有一句描写，只靠对话成篇，语言素净如口语，却有极强的现场感。李白《长干行》“妾发初覆额”写的是同一题材，而崔颢此篇更近民歌本色。",
+      "glossary": [
+        { "word": "长干", "reading": "cháng gān", "meaning": "地名，在今南京城南，多船户商旅" },
+        { "word": "妾", "reading": "qiè", "meaning": "古代女子自称的谦词" },
+        { "word": "横塘", "reading": "héng táng", "meaning": "在长干附近，亦为水边聚落" },
+        { "word": "借问", "reading": "jiè wèn", "meaning": "请问、打听" },
+        { "word": "或恐", "reading": "huò kǒng", "meaning": "也许、恐怕" }
+      ],
+      "place": { "placeName": "长干（今江苏南京）", "lat": 32.0, "lon": 118.78, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "cuihao-01" },
+      "questions": [
+        {
+          "questionId": "q-cuihao-02-1",
+          "type": "single",
+          "stem": "“停船暂借问，或恐是同乡”表现出女子怎样的心理？",
+          "options": [
+            { "key": "A", "text": "迷路之后急于问路" },
+            { "key": "B", "text": "主动攀谈，又用“或恐同乡”为自己留体面" },
+            { "key": "C", "text": "担心对方是坏人，故先试探" },
+            { "key": "D", "text": "思念远行的丈夫" }
+          ],
+          "answer": "B",
+          "analysis": "问路是引子，攀谈是实意；“或恐”二字轻轻遮了一层羞怯，民歌的活泼与矜持都在其中。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-cuihao-02-2",
+          "type": "judge",
+          "stem": "全诗不写景、不作描写，只以对话口吻成篇，语言接近民歌。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "四句全是女子口中语，无一句旁观者的形容，故有“如闻其声”之效。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

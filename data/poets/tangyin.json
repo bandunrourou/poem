@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "poetId": "tangyin",
+    "name": "唐寅",
+    "reading": "táng yín",
+    "dynasty": "明",
+    "era": "mingqing",
+    "mapPeriod": "ming",
+    "birthYear": 1470,
+    "deathYear": 1524,
+    "intro": "字伯虎，号六如居士，吴县（今苏州）人。诗画兼擅，与祝允明、文徵明、徐祯卿并称“吴中四才子”，《桃花庵歌》洒脱旷达，题画诗通俗明快。",
+    "packVersion": "1.0.0",
+    "sourceNote": "原文据《六如居士集》通行本（公版）；背景与讲解为编者整理；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "tangyin-01",
+      "title": "桃花庵歌",
+      "author": "唐寅",
+      "year": 1505,
+      "yearLabel": "约正德年间",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "桃花坞里桃花庵，桃花庵里桃花仙。",
+        "桃花仙人种桃树，又折花枝当酒钱。",
+        "酒醒只在花前坐，酒醉还须花下眠。",
+        "花前花后日复日，酒醉酒醒年复年。",
+        "不愿鞠躬车马前，但愿老死花酒间。",
+        "车尘马足贵者趣，酒盏花枝贫者缘。",
+        "若将富贵比贫贱，一在平地一在天。",
+        "若将贫贱比车马，他得驱驰我得闲。",
+        "世人笑我忒疯颠，我咲世人看不穿。",
+        "记得五陵豪杰墓，无酒无花锄作田。"
+      ],
+      "background": "唐寅二十九岁中乡试第一，次年赴京会试，因科场舞弊案牵连下狱，从此绝意仕进。归吴后筑桃花庵于桃花坞，以卖画自给，作此歌自道其志。",
+      "appreciation": "全篇以“桃花”二字回环复沓，六句连用桃花，音节流走如歌；中段以“车尘马足”与“酒盏花枝”对举，明写贫富之辨，实写仕隐之择；末以“五陵豪杰墓，无酒无花锄作田”作结，把功名看得比花酒更空，旷达中带一股傲气。",
+      "glossary": [
+        { "word": "桃花坞", "reading": "táo huā wù", "meaning": "苏州城北地名，唐寅在此筑桃花庵" },
+        { "word": "鞠躬", "reading": "jū gōng", "meaning": "弯腰行礼，此指奔走于权贵门下" },
+        { "word": "车尘马足", "reading": "chē chén mǎ zú", "meaning": "车马扬尘，喻富贵者奔波应酬" },
+        { "word": "五陵", "reading": "wǔ líng", "meaning": "汉代五个皇帝的陵墓，代指豪门贵戚" }
+      ],
+      "place": { "placeName": "苏州（桃花坞）", "lat": 31.32, "lon": 120.62, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-tangyin-01-1",
+          "type": "single",
+          "stem": "“若将贫贱比车马，他得驱驰我得闲”表现了作者怎样的态度？",
+          "options": [
+            { "key": "A", "text": "羡慕富贵者的权势" },
+            { "key": "B", "text": "以闲适自傲、甘于淡泊" },
+            { "key": "C", "text": "抱怨命运不公" },
+            { "key": "D", "text": "劝人及时行乐" }
+          ],
+          "answer": "B",
+          "analysis": "以“驱驰”与“闲”对举，看似自嘲贫贱，实则以清闲自在傲视奔竞之徒。",
+          "source": "改编",
+          "sourceNote": "改编自公开语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-tangyin-01-2",
+          "type": "judge",
+          "stem": "《桃花庵歌》作于唐寅科场失意、归隐苏州桃花坞之后。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "唐寅因科场案绝意仕进，筑桃花庵卖画为生，此歌正是他此后生活的自述。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "tangyin-02",
+      "title": "画鸡",
+      "author": "唐寅",
+      "year": 1515,
+      "yearLabel": "约正德末",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "头上红冠不用裁，满身雪白走将来。",
+        "平生不敢轻言语，一叫千门万户开。"
+      ],
+      "background": "此为唐寅题画之作。画中一只白羽公鸡昂然行来，诗人就画题诗，二十八字写尽其形与神，为明清题画诗中流传最广的一首。",
+      "appreciation": "前两句写形：“红冠不用裁”言其天成，“满身雪白”言其洁净，一红一白，色彩鲜明；后两句写神：“不敢轻言语”蓄势，“一叫千门万户开”陡然放开，以报晓之功写雄鸡之威，小诗而有大气。",
+      "glossary": [
+        { "word": "裁", "reading": "cái", "meaning": "剪裁，此指人工修饰" },
+        { "word": "将", "reading": "jiāng", "meaning": "助词，用于动词后，无实义" },
+        { "word": "千门万户", "reading": "qiān mén wàn hù", "meaning": "形容人家众多" }
+      ],
+      "place": { "placeName": "苏州（吴趋坊）", "lat": 31.3, "lon": 120.6, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "tangyin-01" },
+      "questions": [
+        {
+          "questionId": "q-tangyin-02-1",
+          "type": "single",
+          "stem": "“平生不敢轻言语，一叫千门万户开”主要运用了什么手法？",
+          "options": [
+            { "key": "A", "text": "先抑后扬" },
+            { "key": "B", "text": "直抒胸臆" },
+            { "key": "C", "text": "借古讽今" },
+            { "key": "D", "text": "托物言志" }
+          ],
+          "answer": "A",
+          "analysis": "前句写其“不敢轻言语”作抑，后句写一鸣而万户开门作扬，抑扬之间见雄鸡之威。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-tangyin-02-2",
+          "type": "judge",
+          "stem": "这是一首题画诗，写画中雄鸡的形貌与报晓之能。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "诗就画上雄鸡而作，先写红冠白羽之形，再写一鸣报晓之神，是题画诗的名篇。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

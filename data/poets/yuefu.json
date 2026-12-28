@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "poetId": "yuefu",
+    "name": "汉乐府",
+    "reading": "hàn yuè fǔ",
+    "dynasty": "两汉",
+    "era": "qinhan",
+    "mapPeriod": "qinhan",
+    "birthYear": -140,
+    "deathYear": 220,
+    "intro": "汉代乐府机关采集与制作的歌诗，作者多不可考。以“感于哀乐，缘事而发”写民生疾苦与世情，叙事完整，为五言诗之源。",
+    "packVersion": "1.0.0",
+    "sourceNote": "原文据《乐府诗集》通行本（公版）；背景与讲解为编者整理；作者均标为无名氏；题目取材公开中小学语文试题并改写。"
+  },
+  "eraMap": {
+    "qinhan": { "name": "秦汉", "yearStart": -221, "yearEnd": 220, "mapPeriod": "qinhan" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "yuefu-01",
+      "title": "长歌行",
+      "author": "汉乐府",
+      "year": -100,
+      "yearLabel": "约汉武帝时",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "青青园中葵，朝露待日晞。",
+        "阳春布德泽，万物生光辉。",
+        "常恐秋节至，焜黄华叶衰。",
+        "百川东到海，何时复西归？",
+        "少壮不努力，老大徒伤悲。"
+      ],
+      "background": "此篇为汉乐府古辞，属相和歌辞。汉武帝立乐府采诗夜诵，此类歌诗多由民间入乐。全篇以园葵起兴，由草木荣枯推及人生盛年。",
+      "appreciation": "前四句写春阳布泽、万物光辉，一派生机；五六句陡转“常恐秋节至”，荣枯之变已在其中；七八句以百川东流不复西归喻时光一去不返；末二句直揭题旨，“少壮不努力，老大徒伤悲”遂成千古劝学之语。由物及理，层层递进而不觉其说教。",
+      "glossary": [
+        { "word": "葵", "reading": "kuí", "meaning": "葵菜，古时常见蔬菜" },
+        { "word": "晞", "reading": "xī", "meaning": "晒干" },
+        { "word": "焜黄", "reading": "kūn huáng", "meaning": "色衰枯黄的样子" },
+        { "word": "徒", "reading": "tú", "meaning": "白白地" }
+      ],
+      "place": { "placeName": "长安", "lat": 34.27, "lon": 108.94, "approx": false },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-yuefu-01-1",
+          "type": "single",
+          "stem": "“百川东到海，何时复西归”在诗中的作用是？",
+          "options": [
+            { "key": "A", "text": "描写江河壮景" },
+            { "key": "B", "text": "以水不复西归喻时光一去不返" },
+            { "key": "C", "text": "说明东海之远" },
+            { "key": "D", "text": "寄托思乡之情" }
+          ],
+          "answer": "B",
+          "analysis": "百川东流不可逆，正如年华逝去不可回，是引出末句劝勉的比喻。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuefu-01-2",
+          "type": "judge",
+          "stem": "《长歌行》由园葵荣枯写起，最终归结为惜时奋进。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "由春阳生机到秋节枯衰，再以川流喻时，末以“少壮不努力”点题，正是由物及理的结构。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "yuefu-02",
+      "title": "陌上桑（节选）",
+      "author": "汉乐府",
+      "year": -80,
+      "yearLabel": "约西汉中叶",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "日出东南隅，照我秦氏楼。秦氏有好女，自名为罗敷。",
+        "罗敷喜蚕桑，采桑城南隅。青丝为笼系，桂枝为笼钩。",
+        "头上倭堕髻，耳中明月珠。缃绮为下裙，紫绮为上襦。",
+        "行者见罗敷，下担捋髭须。少年见罗敷，脱帽著帩头。",
+        "耕者忘其犁，锄者忘其锄。来归相怨怒，但坐观罗敷。"
+      ],
+      "background": "《陌上桑》为汉乐府相和歌辞，写采桑女罗敷严拒太守调戏之事。此为开篇，先以浓墨写罗敷之美，为下文拒婚张本。",
+      "appreciation": "写美人不写其面目，只写器物、衣饰与旁人的失态：行者下担、少年脱帽、耕者忘犁、锄者忘锄，归家互相怨怒，只因看了罗敷。以侧笔写正意，虚实相生，是古代侧面描写的典范。",
+      "glossary": [
+        { "word": "倭堕髻", "reading": "wō duò jì", "meaning": "汉代流行的一种偏垂发髻" },
+        { "word": "缃绮", "reading": "xiāng qǐ", "meaning": "浅黄色的丝织品" },
+        { "word": "帩头", "reading": "qiào tóu", "meaning": "古代男子束发的头巾" },
+        { "word": "但坐", "reading": "dàn zuò", "meaning": "只因" }
+      ],
+      "place": { "placeName": "邯郸（赵地）", "lat": 36.63, "lon": 114.54, "approx": true },
+      "trajectory": { "order": 2, "prevActId": "yuefu-01" },
+      "questions": [
+        {
+          "questionId": "q-yuefu-02-1",
+          "type": "single",
+          "stem": "节选部分写罗敷之美，主要用了什么手法？",
+          "options": [
+            { "key": "A", "text": "正面细写五官容貌" },
+            { "key": "B", "text": "侧面烘托，写旁人失态" },
+            { "key": "C", "text": "用典比喻" },
+            { "key": "D", "text": "夸张的数字铺排" }
+          ],
+          "answer": "B",
+          "analysis": "全不写罗敷面目，只写行者、少年、耕者、锄者的反应，以旁观者的失态烘托其美，是侧面描写。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuefu-02-2",
+          "type": "judge",
+          "stem": "《陌上桑》全篇写罗敷采桑时严拒太守调戏，节选为其开篇。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "诗先写罗敷之美，再写太守求共载、罗敷盛夸其夫以拒之，节选正当开篇写美之处。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "yuefu-03",
+      "title": "孔雀东南飞（节选）",
+      "author": "汉乐府",
+      "year": 200,
+      "yearLabel": "约汉末建安初",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "孔雀东南飞，五里一徘徊。",
+        "十三能织素，十四学裁衣，十五弹箜篌，十六诵诗书。十七为君妇，心中常苦悲。",
+        "君既为府吏，守节情不移。贱妾留空房，相见常日稀。",
+        "鸡鸣入机织，夜夜不得息。三日断五匹，大人故嫌迟。"
+      ],
+      "background": "《孔雀东南飞》为汉末建安年间庐江府小吏焦仲卿妻刘氏所作，后人传写增饰。全诗三百五十余句，写刘兰芝被婆母驱逐、与夫殉情之事，是现存最长的汉乐府叙事诗。此为其开篇。",
+      "appreciation": "起句“孔雀东南飞，五里一徘徊”以鸟飞徘徊起兴，笼罩全篇的悲怆气氛；以下以女子自述口吻历数十三至十七的教养与为妇之苦，“三日断五匹，大人故嫌迟”一句写婆母之苛与己之委屈，不着一“怨”字而怨自见。",
+      "glossary": [
+        { "word": "箜篌", "reading": "kōng hóu", "meaning": "古代拨弦乐器" },
+        { "word": "守节", "reading": "shǒu jié", "meaning": "坚守节操，此指忠于职守" },
+        { "word": "断", "reading": "duàn", "meaning": "织成、截下（布匹）" },
+        { "word": "大人", "reading": "dà rén", "meaning": "此处指婆母" }
+      ],
+      "place": { "placeName": "庐江（潜山）", "lat": 31.25, "lon": 117.29, "approx": true },
+      "trajectory": { "order": 3, "prevActId": "yuefu-02" },
+      "questions": [
+        {
+          "questionId": "q-yuefu-03-1",
+          "type": "single",
+          "stem": "“十三能织素……十六诵诗书”一连数句的作用是？",
+          "options": [
+            { "key": "A", "text": "炫耀家世富有" },
+            { "key": "B", "text": "写刘兰芝自幼教养完备，反衬其被弃之冤" },
+            { "key": "C", "text": "说明汉代女子必修的功课" },
+            { "key": "D", "text": "交代时间跨度之长" }
+          ],
+          "answer": "B",
+          "analysis": "越写其能，则越见“大人故嫌迟”之无理，是欲抑先扬、以美衬冤的写法。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuefu-03-2",
+          "type": "judge",
+          "stem": "《孔雀东南飞》是现存最长的汉乐府叙事诗。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "全诗三百五十余句、一千七百余字，与《木兰诗》并称“乐府双璧”，是汉乐府中最长的叙事诗。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}

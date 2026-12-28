@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "poetId": "hanyu",
+    "name": "韩愈",
+    "reading": "hán yù",
+    "dynasty": "唐（中唐）",
+    "era": "suitang",
+    "mapPeriod": "suitang",
+    "birthYear": 768,
+    "deathYear": 824,
+    "intro": "字退之，河阳人，郡望昌黎，世称韩昌黎。倡导古文运动，为唐宋八大家之首。诗主“不平则鸣”，以文为诗，奇崛劲健，开宋诗一代门径。",
+    "packVersion": "1.0.0",
+    "sourceNote": "诗据《全唐诗》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
+  },
+  "eraMap": {
+    "suitang": { "name": "隋唐", "yearStart": 581, "yearEnd": 907, "mapPeriod": "suitang" }
+  },
+  "acts": [
+    {
+      "actNo": 1,
+      "actId": "hanyu-01",
+      "title": "山石",
+      "author": "韩愈",
+      "year": 801,
+      "yearLabel": "约贞元十七年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "山石荦确行径微，黄昏到寺蝙蝠飞。",
+        "升堂坐阶新雨足，芭蕉叶大栀子肥。",
+        "僧言古壁佛画好，以火来照所见稀。",
+        "铺床拂席置羹饭，疏粝亦足饱我饥。",
+        "夜深静卧百虫绝，清月出岭光入扉。",
+        "天明独去无道路，出入高下穷烟霏。",
+        "山红涧碧纷烂漫，时见松枥皆十围。",
+        "当流赤足踏涧石，水声激激风吹衣。",
+        "人生如此自可乐，岂必局束为人鞿。",
+        "嗟哉吾党二三子，安得至老不更归。"
+      ],
+      "background": "贞元十七年，韩愈弃官闲居洛阳，与友人游惠林寺，宿于寺中，次日出山而作。诗以首二字为题，取游记笔法，是“以文为诗”的代表作。",
+      "appreciation": "全诗按时间顺序写一夜一日的游踪，像一篇游记：黄昏到寺，见蝙蝠乱飞；升堂坐阶，见芭蕉叶大、栀子花肥；僧人夸壁画，举火一照却看不清；铺床置饭，粗食也吃得饱；夜深虫声俱绝，清月入窗；天明独行，山雾里上下穿行；山红涧碧，松枥粗至十围；赤足踏石，水声风声扑面。最后两句忽然议论：人生如此便可乐，何必受人束缚？——前面一路的山水都成了这句的注脚。此诗句句押韵，句式长短错落，把散文的叙述与诗的韵律合在一起，字句间有一种不加修饰的野气，正是韩愈“以文为诗”的标本。",
+      "glossary": [
+        { "word": "荦确", "reading": "luò què", "meaning": "山石险峻不平的样子" },
+        { "word": "疏粝", "reading": "shū lì", "meaning": "粗糙的饭食" },
+        { "word": "烟霏", "reading": "yān fēi", "meaning": "云雾弥漫" },
+        { "word": "枥", "reading": "lì", "meaning": "同“栎”，落叶乔木" },
+        { "word": "十围", "reading": "shí wéi", "meaning": "形容树干极粗。两臂合抱为一围" },
+        { "word": "鞿", "reading": "jī", "meaning": "马缰绳，喻受人牵制束缚" }
+      ],
+      "place": { "placeName": "惠林寺（洛阳北）", "lat": 34.62, "lon": 112.45, "approx": true },
+      "trajectory": { "order": 1, "prevActId": null },
+      "questions": [
+        {
+          "questionId": "q-hanyu-01-1",
+          "type": "single",
+          "stem": "本诗在写法上最突出的特点是？",
+          "options": [
+            { "key": "A", "text": "以游记笔法按时间顺序叙事，以文为诗" },
+            { "key": "B", "text": "通篇对仗工整，严守律诗格律" },
+            { "key": "C", "text": "全用典故，含蓄不露" },
+            { "key": "D", "text": "以议论为主，几乎不写景" }
+          ],
+          "answer": "A",
+          "analysis": "从黄昏到天明，一路写来如游记；句式散文化而句句用韵，正是韩愈“以文为诗”的代表。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-hanyu-01-2",
+          "type": "judge",
+          "stem": "“人生如此自可乐，岂必局束为人鞿”由山水转入议理，是全文的归宿。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "T",
+          "analysis": "前文极写山寺之乐，此句点破：如此便足可乐，何必受人羁束，景语遂成议论之根。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "hanyu-02",
+      "title": "早春呈水部张十八员外",
+      "author": "韩愈",
+      "year": 823,
+      "yearLabel": "长庆三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "天街小雨润如酥，草色遥看近却无。",
+        "最是一年春好处，绝胜烟柳满皇都。"
+      ],
+      "background": "韩愈时任吏部侍郎，邀友人张籍（排行十八，任水部员外郎）同游，张籍以年老事忙辞谢，韩愈便写此诗相赠，写长安早春的草色。",
+      "appreciation": "首句写雨：天街上的小雨润得像酥油，一个“酥”字把春雨写得可触可感。次句最见观察之细：远远望去，地上已有一层草色；走近去看，却又什么都没有——这是早春独有的景象，草芽刚出，稀得看不见，却足以把大地染绿。这一句几乎是口语，却说出了画工画不出的东西。后两句作比较：一年之中最好的春色就在此刻，远胜过烟柳满城的暮春。理由不必说——因为早春的绿是“无”中的“有”，是最难得的一点生机。",
+      "glossary": [
+        { "word": "天街", "reading": "tiān jiē", "meaning": "京城长安的街道" },
+        { "word": "酥", "reading": "sū", "meaning": "酥油，喻春雨的润泽细腻" },
+        { "word": "遥看", "reading": "yáo kàn", "meaning": "远远地看" },
+        { "word": "绝胜", "reading": "jué shèng", "meaning": "远远胜过" },
+        { "word": "皇都", "reading": "huáng dū", "meaning": "京城，指长安" }
+      ],
+      "place": { "placeName": "长安（今陕西西安）", "lat": 34.27, "lon": 108.95, "approx": false },
+      "trajectory": { "order": 2, "prevActId": "hanyu-01" },
+      "questions": [
+        {
+          "questionId": "q-hanyu-02-1",
+          "type": "single",
+          "stem": "“草色遥看近却无”写出早春草色的什么特点？",
+          "options": [
+            { "key": "A", "text": "草已长高，近看反而杂乱" },
+            { "key": "B", "text": "草芽初生、稀疏难辨，远看却连成一片淡绿" },
+            { "key": "C", "text": "草色枯黄，远看近看都一样" },
+            { "key": "D", "text": "草被小雨打湿，近看才见" }
+          ],
+          "answer": "B",
+          "analysis": "远看有、近看无，正是早春草芽极细极稀的实况，也是此句被称为“画不成”的原因。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-hanyu-02-2",
+          "type": "judge",
+          "stem": "诗人认为早春胜于暮春，是因为早春之景更为繁盛浓艳。",
+          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "answer": "F",
+          "analysis": "早春之美恰在稀疏初生、若有若无，是“无”中之“有”，与暮春的浓艳相反。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        }
+      ]
+    }
+  ]
+}
