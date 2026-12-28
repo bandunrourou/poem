@@ -24,6 +24,109 @@
     {
       "actNo": 1,
       "actId": "censhen-01",
+      "title": "逢入京使",
+      "author": "岑参",
+      "year": 749,
+      "yearLabel": "天宝八载",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "故园东望路漫漫，双袖龙钟泪不干。",
+        "马上相逢无纸笔，凭君传语报平安。"
+      ],
+      "background": "岑参首次赴安西节度使高仙芝幕府，行至途中遇见东归长安的使者，匆匆一晤，写下这首诗。此时他离家万里，前路是陌生的西域。",
+      "appreciation": "第一句“故园东望路漫漫”，一个“望”字把身子与家乡拉成一条无尽的长路。第二句“双袖龙钟泪不干”不避形迹，写自己哭得两袖尽湿，是唐人诗里少见的坦白。后两句忽然收住：马上相逢，没有纸笔，只好托你带一句话——只报平安。满腔的话，到最后只剩两个字。愈是只说平安，愈见不能说尽的苦；愈是语浅，愈见情长。二十八字写尽远行人的软处。",
+      "glossary": [
+        {
+          "word": "入京使",
+          "reading": "rù jīng shǐ",
+          "meaning": "回京城长安的使者"
+        },
+        {
+          "word": "故园",
+          "reading": "gù yuán",
+          "meaning": "故乡，此指长安的家"
+        },
+        {
+          "word": "龙钟",
+          "reading": "lóng zhōng",
+          "meaning": "本指老态，此形容泪水淋漓沾湿的样子"
+        },
+        {
+          "word": "凭",
+          "reading": "píng",
+          "meaning": "请求、依靠"
+        },
+        {
+          "word": "传语",
+          "reading": "chuán yǔ",
+          "meaning": "捎个口信"
+        }
+      ],
+      "place": {
+        "placeName": "安西（今新疆库车）",
+        "lat": 41.7,
+        "lon": 82.9,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-censhen-01-1",
+          "type": "single",
+          "stem": "“凭君传语报平安”一句的好处在于？",
+          "options": [
+            {
+              "key": "A",
+              "text": "说明边地邮驿不便，交代背景"
+            },
+            {
+              "key": "B",
+              "text": "千言万语只报平安，语浅而情长"
+            },
+            {
+              "key": "C",
+              "text": "表现诗人性格爽朗、不重离别"
+            },
+            {
+              "key": "D",
+              "text": "点出友人身份，呼应诗题"
+            }
+          ],
+          "answer": "B",
+          "analysis": "相逢仓促、无纸笔可写，只能捎一句平安；话说得最少，牵挂反而最重。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-censhen-01-2",
+          "type": "judge",
+          "stem": "“双袖龙钟泪不干”直写自己泪湿双袖，情感坦露，不加掩饰。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“龙钟”在此形容泪流沾湿，诗人不避软弱之态，正见其思家之切。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "censhen-02",
       "title": "白雪歌送武判官归京",
       "author": "岑参",
       "year": 754,
@@ -87,12 +190,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 1,
-        "prevActId": null
+        "order": 2,
+        "prevActId": "censhen-01"
       },
       "questions": [
         {
-          "questionId": "q-censhen-01-1",
+          "questionId": "q-censhen-02-1",
           "type": "single",
           "stem": "“忽如一夜春风来，千树万树梨花开”所写的是什么景象？",
           "options": [
@@ -120,7 +223,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-censhen-01-2",
+          "questionId": "q-censhen-02-2",
           "type": "judge",
           "stem": "“山回路转不见君，雪上空留马行处”以景结情，含蓄地写出伫望之久与惜别之深。",
           "options": [
@@ -137,109 +240,6 @@
           "analysis": "人不写而写雪上蹄痕，诗人一直站到看不见友人仍在望，情在言外，是典型的以景结情。",
           "source": "改编",
           "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 2,
-      "actId": "censhen-02",
-      "title": "逢入京使",
-      "author": "岑参",
-      "year": 749,
-      "yearLabel": "天宝八载",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "故园东望路漫漫，双袖龙钟泪不干。",
-        "马上相逢无纸笔，凭君传语报平安。"
-      ],
-      "background": "岑参首次赴安西节度使高仙芝幕府，行至途中遇见东归长安的使者，匆匆一晤，写下这首诗。此时他离家万里，前路是陌生的西域。",
-      "appreciation": "第一句“故园东望路漫漫”，一个“望”字把身子与家乡拉成一条无尽的长路。第二句“双袖龙钟泪不干”不避形迹，写自己哭得两袖尽湿，是唐人诗里少见的坦白。后两句忽然收住：马上相逢，没有纸笔，只好托你带一句话——只报平安。满腔的话，到最后只剩两个字。愈是只说平安，愈见不能说尽的苦；愈是语浅，愈见情长。二十八字写尽远行人的软处。",
-      "glossary": [
-        {
-          "word": "入京使",
-          "reading": "rù jīng shǐ",
-          "meaning": "回京城长安的使者"
-        },
-        {
-          "word": "故园",
-          "reading": "gù yuán",
-          "meaning": "故乡，此指长安的家"
-        },
-        {
-          "word": "龙钟",
-          "reading": "lóng zhōng",
-          "meaning": "本指老态，此形容泪水淋漓沾湿的样子"
-        },
-        {
-          "word": "凭",
-          "reading": "píng",
-          "meaning": "请求、依靠"
-        },
-        {
-          "word": "传语",
-          "reading": "chuán yǔ",
-          "meaning": "捎个口信"
-        }
-      ],
-      "place": {
-        "placeName": "安西（今新疆库车）",
-        "lat": 41.7,
-        "lon": 82.9,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 2,
-        "prevActId": "censhen-01"
-      },
-      "questions": [
-        {
-          "questionId": "q-censhen-02-1",
-          "type": "single",
-          "stem": "“凭君传语报平安”一句的好处在于？",
-          "options": [
-            {
-              "key": "A",
-              "text": "说明边地邮驿不便，交代背景"
-            },
-            {
-              "key": "B",
-              "text": "千言万语只报平安，语浅而情长"
-            },
-            {
-              "key": "C",
-              "text": "表现诗人性格爽朗、不重离别"
-            },
-            {
-              "key": "D",
-              "text": "点出友人身份，呼应诗题"
-            }
-          ],
-          "answer": "B",
-          "analysis": "相逢仓促、无纸笔可写，只能捎一句平安；话说得最少，牵挂反而最重。",
-          "source": "改编",
-          "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-censhen-02-2",
-          "type": "judge",
-          "stem": "“双袖龙钟泪不干”直写自己泪湿双袖，情感坦露，不加掩饰。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "“龙钟”在此形容泪流沾湿，诗人不避软弱之态，正见其思家之切。",
-          "source": "自编",
-          "sourceNote": "编者编写",
           "maxScore": 10
         }
       ]

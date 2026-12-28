@@ -117,6 +117,104 @@
     {
       "actNo": 2,
       "actId": "sushi-02",
+      "title": "饮湖上初晴后雨",
+      "author": "苏轼",
+      "year": 1073,
+      "yearLabel": "熙宁六年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "水光潋滟晴方好，山色空蒙雨亦奇。",
+        "欲把西湖比西子，淡妆浓抹总相宜。"
+      ],
+      "background": "苏轼通判杭州时，陪客游西湖，初晴后雨，作二首，此其二。此诗一出，西湖遂有“西子湖”之名。",
+      "appreciation": "前两句写两种天气下的西湖：晴时水光潋滟，正好；雨时山色空蒙，也奇。一“好”一“奇”，晴雨并赏，不偏一端。后两句忽然一比：“欲把西湖比西子，淡妆浓抹总相宜。”西施无论淡妆浓抹都美，西湖无论晴雨都宜。这一比妙在不止比形，更比神 —— 天生丽质，不假修饰。从此西湖与西子，再分不开了。",
+      "glossary": [
+        {
+          "word": "潋滟",
+          "reading": "liàn yàn",
+          "meaning": "水波荡漾、光影闪动的样子"
+        },
+        {
+          "word": "空蒙",
+          "reading": "kōng méng",
+          "meaning": "细雨迷蒙"
+        },
+        {
+          "word": "西子",
+          "reading": "xī zǐ",
+          "meaning": "西施，春秋越国美女"
+        },
+        {
+          "word": "相宜",
+          "reading": "xiāng yí",
+          "meaning": "合适、适宜"
+        }
+      ],
+      "place": {
+        "placeName": "西湖（今浙江杭州）",
+        "lat": 30.24,
+        "lon": 120.15,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "sushi-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-sushi-02-1",
+          "type": "single",
+          "stem": "“欲把西湖比西子，淡妆浓抹总相宜”这一比喻的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "只是比较二者都很美"
+            },
+            {
+              "key": "B",
+              "text": "以美人之天生丽质比西湖晴雨皆宜，比出神韵而非形貌"
+            },
+            {
+              "key": "C",
+              "text": "说明西湖边多美女"
+            },
+            {
+              "key": "D",
+              "text": "写诗人思念西施"
+            }
+          ],
+          "answer": "B",
+          "analysis": "淡妆浓抹皆宜，正应前句晴好雨奇，比得空灵而贴切。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-02-2",
+          "type": "judge",
+          "stem": "前两句“晴方好”“雨亦奇”，已为后两句的比喻埋下伏笔。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "晴与雨皆好，故可比淡妆与浓抹；结构上前后相承。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "sushi-03",
       "title": "江城子·密州出猎",
       "author": "苏轼",
       "year": 1075,
@@ -161,12 +259,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 2,
-        "prevActId": "sushi-01"
+        "order": 3,
+        "prevActId": "sushi-02"
       },
       "questions": [
         {
-          "questionId": "q-sushi-02-1",
+          "questionId": "q-sushi-03-1",
           "type": "single",
           "stem": "“会挽雕弓如满月，西北望，射天狼”中的“天狼”指？",
           "options": [
@@ -194,7 +292,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-sushi-02-2",
+          "questionId": "q-sushi-03-2",
           "type": "judge",
           "stem": "此词被视为宋词豪放派的开山之作。",
           "options": [
@@ -216,210 +314,8 @@
       ]
     },
     {
-      "actNo": 3,
-      "actId": "sushi-03",
-      "title": "念奴娇·赤壁怀古",
-      "author": "苏轼",
-      "year": 1082,
-      "yearLabel": "元丰五年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "大江东去，浪淘尽，千古风流人物。",
-        "故垒西边，人道是，三国周郎赤壁。",
-        "乱石穿空，惊涛拍岸，卷起千堆雪。",
-        "江山如画，一时多少豪杰。",
-        "遥想公瑾当年，小乔初嫁了，雄姿英发。",
-        "羽扇纶巾，谈笑间，樯橹灰飞烟灭。",
-        "故国神游，多情应笑我，早生华发。",
-        "人生如梦，一尊还酹江月。"
-      ],
-      "background": "元丰五年（1082年），苏轼因乌台诗案贬黄州已三年，七月游黄州赤鼻矶，误以为即三国赤壁战场，作此词。时年四十七，功业未就而身已老大。",
-      "appreciation": "起句“大江东去”以江水笼千古，气魄极大；“乱石穿空，惊涛拍岸”三句写景如刀刻。下片以周瑜之“雄姿英发”反照自身“早生华发”，豪壮中见苍凉，末以“人生如梦，一尊还酹江月”作旷达之解，为豪放词压卷之作。",
-      "glossary": [
-        {
-          "word": "公瑾",
-          "reading": "gōng jǐn",
-          "meaning": "周瑜的字"
-        },
-        {
-          "word": "纶巾",
-          "reading": "guān jīn",
-          "meaning": "青丝带头巾，儒将装束"
-        },
-        {
-          "word": "樯橹",
-          "reading": "qiáng lǔ",
-          "meaning": "桅杆与船桨，代指曹军战船"
-        },
-        {
-          "word": "酹",
-          "reading": "lèi",
-          "meaning": "把酒洒在地上以祭奠"
-        }
-      ],
-      "place": {
-        "placeName": "黄州（赤壁）",
-        "lat": 30.45,
-        "lon": 114.87,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "sushi-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-sushi-03-1",
-          "type": "single",
-          "stem": "词中写周瑜“雄姿英发”，其作用主要是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "单纯赞美历史人物"
-            },
-            {
-              "key": "B",
-              "text": "以周瑜的少年功业反衬自己的失意"
-            },
-            {
-              "key": "C",
-              "text": "讥讽周瑜徒有虚名"
-            },
-            {
-              "key": "D",
-              "text": "交代赤壁之战的经过"
-            }
-          ],
-          "answer": "B",
-          "analysis": "周瑜年少即建大功，而词人四十七岁贬居黄州、华发早生，两相对照，正见其“多情应笑我”的自伤。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-sushi-03-2",
-          "type": "judge",
-          "stem": "苏轼所游的黄州赤壁，经考证并非三国赤壁之战的古战场。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "词中已用“人道是”三字存疑；黄州赤鼻矶并非赤壁之战旧址，苏轼借景抒情而已。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
       "actNo": 4,
       "actId": "sushi-04",
-      "title": "饮湖上初晴后雨",
-      "author": "苏轼",
-      "year": 1073,
-      "yearLabel": "熙宁六年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "水光潋滟晴方好，山色空蒙雨亦奇。",
-        "欲把西湖比西子，淡妆浓抹总相宜。"
-      ],
-      "background": "苏轼通判杭州时，陪客游西湖，初晴后雨，作二首，此其二。此诗一出，西湖遂有“西子湖”之名。",
-      "appreciation": "前两句写两种天气下的西湖：晴时水光潋滟，正好；雨时山色空蒙，也奇。一“好”一“奇”，晴雨并赏，不偏一端。后两句忽然一比：“欲把西湖比西子，淡妆浓抹总相宜。”西施无论淡妆浓抹都美，西湖无论晴雨都宜。这一比妙在不止比形，更比神 —— 天生丽质，不假修饰。从此西湖与西子，再分不开了。",
-      "glossary": [
-        {
-          "word": "潋滟",
-          "reading": "liàn yàn",
-          "meaning": "水波荡漾、光影闪动的样子"
-        },
-        {
-          "word": "空蒙",
-          "reading": "kōng méng",
-          "meaning": "细雨迷蒙"
-        },
-        {
-          "word": "西子",
-          "reading": "xī zǐ",
-          "meaning": "西施，春秋越国美女"
-        },
-        {
-          "word": "相宜",
-          "reading": "xiāng yí",
-          "meaning": "合适、适宜"
-        }
-      ],
-      "place": {
-        "placeName": "西湖（今浙江杭州）",
-        "lat": 30.24,
-        "lon": 120.15,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 4,
-        "prevActId": "sushi-03"
-      },
-      "questions": [
-        {
-          "questionId": "q-sushi-04-1",
-          "type": "single",
-          "stem": "“欲把西湖比西子，淡妆浓抹总相宜”这一比喻的妙处是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "只是比较二者都很美"
-            },
-            {
-              "key": "B",
-              "text": "以美人之天生丽质比西湖晴雨皆宜，比出神韵而非形貌"
-            },
-            {
-              "key": "C",
-              "text": "说明西湖边多美女"
-            },
-            {
-              "key": "D",
-              "text": "写诗人思念西施"
-            }
-          ],
-          "answer": "B",
-          "analysis": "淡妆浓抹皆宜，正应前句晴好雨奇，比得空灵而贴切。",
-          "source": "改编",
-          "sourceNote": "改编自公开小学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-sushi-04-2",
-          "type": "judge",
-          "stem": "前两句“晴方好”“雨亦奇”，已为后两句的比喻埋下伏笔。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "晴与雨皆好，故可比淡妆与浓抹；结构上前后相承。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 5,
-      "actId": "sushi-05",
       "title": "水调歌头（明月几时有）",
       "author": "苏轼",
       "year": 1076,
@@ -467,12 +363,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 5,
-        "prevActId": "sushi-04"
+        "order": 4,
+        "prevActId": "sushi-03"
       },
       "questions": [
         {
-          "questionId": "q-sushi-05-1",
+          "questionId": "q-sushi-04-1",
           "type": "single",
           "stem": "“人有悲欢离合，月有阴晴圆缺，此事古难全”在词中的作用是？",
           "options": [
@@ -500,7 +396,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-sushi-05-2",
+          "questionId": "q-sushi-04-2",
           "type": "judge",
           "stem": "“我欲乘风归去，又恐琼楼玉宇，高处不胜寒”写出世与入世之间的矛盾。",
           "options": [
@@ -515,6 +411,110 @@
           ],
           "answer": "T",
           "analysis": "欲去又恐，终以“何似在人间”作结，取舍分明。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "sushi-05",
+      "title": "念奴娇·赤壁怀古",
+      "author": "苏轼",
+      "year": 1082,
+      "yearLabel": "元丰五年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "大江东去，浪淘尽，千古风流人物。",
+        "故垒西边，人道是，三国周郎赤壁。",
+        "乱石穿空，惊涛拍岸，卷起千堆雪。",
+        "江山如画，一时多少豪杰。",
+        "遥想公瑾当年，小乔初嫁了，雄姿英发。",
+        "羽扇纶巾，谈笑间，樯橹灰飞烟灭。",
+        "故国神游，多情应笑我，早生华发。",
+        "人生如梦，一尊还酹江月。"
+      ],
+      "background": "元丰五年（1082年），苏轼因乌台诗案贬黄州已三年，七月游黄州赤鼻矶，误以为即三国赤壁战场，作此词。时年四十七，功业未就而身已老大。",
+      "appreciation": "起句“大江东去”以江水笼千古，气魄极大；“乱石穿空，惊涛拍岸”三句写景如刀刻。下片以周瑜之“雄姿英发”反照自身“早生华发”，豪壮中见苍凉，末以“人生如梦，一尊还酹江月”作旷达之解，为豪放词压卷之作。",
+      "glossary": [
+        {
+          "word": "公瑾",
+          "reading": "gōng jǐn",
+          "meaning": "周瑜的字"
+        },
+        {
+          "word": "纶巾",
+          "reading": "guān jīn",
+          "meaning": "青丝带头巾，儒将装束"
+        },
+        {
+          "word": "樯橹",
+          "reading": "qiáng lǔ",
+          "meaning": "桅杆与船桨，代指曹军战船"
+        },
+        {
+          "word": "酹",
+          "reading": "lèi",
+          "meaning": "把酒洒在地上以祭奠"
+        }
+      ],
+      "place": {
+        "placeName": "黄州（赤壁）",
+        "lat": 30.45,
+        "lon": 114.87,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "sushi-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-sushi-05-1",
+          "type": "single",
+          "stem": "词中写周瑜“雄姿英发”，其作用主要是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "单纯赞美历史人物"
+            },
+            {
+              "key": "B",
+              "text": "以周瑜的少年功业反衬自己的失意"
+            },
+            {
+              "key": "C",
+              "text": "讥讽周瑜徒有虚名"
+            },
+            {
+              "key": "D",
+              "text": "交代赤壁之战的经过"
+            }
+          ],
+          "answer": "B",
+          "analysis": "周瑜年少即建大功，而词人四十七岁贬居黄州、华发早生，两相对照，正见其“多情应笑我”的自伤。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-sushi-05-2",
+          "type": "judge",
+          "stem": "苏轼所游的黄州赤壁，经考证并非三国赤壁之战的古战场。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "词中已用“人道是”三字存疑；黄州赤鼻矶并非赤壁之战旧址，苏轼借景抒情而已。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

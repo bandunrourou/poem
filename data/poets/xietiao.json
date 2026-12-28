@@ -13,12 +13,115 @@
     "sourceNote": "诗据《文选》与《玉台新咏》所录（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "weijin": { "name": "魏晋", "yearStart": 220, "yearEnd": 589, "mapPeriod": "weijin" }
+    "weijin": {
+      "name": "魏晋",
+      "yearStart": 220,
+      "yearEnd": 589,
+      "mapPeriod": "weijin"
+    }
   },
   "acts": [
     {
       "actNo": 1,
       "actId": "xietiao-01",
+      "title": "玉阶怨",
+      "author": "谢朓",
+      "year": 490,
+      "yearLabel": "约永明八年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "夕殿下珠帘，流萤飞复息。",
+        "长夜缝罗衣，思君此何极。"
+      ],
+      "background": "《玉阶怨》为乐府旧题，写宫中女子夜望君恩不至的幽怨。谢朓此篇仅二十字，是宫怨诗中极简净的一首，李白同题之作“玉阶生白露”即承其绪。",
+      "appreciation": "“夕殿下珠帘”是候君的动作，“流萤飞复息”是久候的见证——萤火飞了又停，可见夜之深、候之久。“长夜缝罗衣”不说怨而说缝衣，一针一线皆是等待；“思君此何极”以问语收，怨而不露，含蓄之至。二十字中无一“怨”字，而题中之怨尽在其中。",
+      "glossary": [
+        {
+          "word": "夕殿",
+          "reading": "xī diàn",
+          "meaning": "傍晚的宫殿"
+        },
+        {
+          "word": "流萤",
+          "reading": "liú yíng",
+          "meaning": "飞动的萤火虫"
+        },
+        {
+          "word": "罗衣",
+          "reading": "luó yī",
+          "meaning": "轻软的丝织衣服"
+        },
+        {
+          "word": "何极",
+          "reading": "hé jí",
+          "meaning": "何时才有尽头"
+        }
+      ],
+      "place": {
+        "placeName": "建康（南京）",
+        "lat": 32.06,
+        "lon": 118.8,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-xietiao-01-1",
+          "type": "single",
+          "stem": "“流萤飞复息”一句在诗中的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "点明时令为夏秋之交"
+            },
+            {
+              "key": "B",
+              "text": "以萤火飞了又停暗示候君之久、夜之深"
+            },
+            {
+              "key": "C",
+              "text": "写宫中夜景的美丽"
+            },
+            {
+              "key": "D",
+              "text": "比喻君恩之短暂"
+            }
+          ],
+          "answer": "B",
+          "analysis": "萤飞复息是长时间静观所见，时间感由此而出，愈见独守长夜之寂。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-xietiao-01-2",
+          "type": "judge",
+          "stem": "全诗二十字不着一“怨”字，而宫怨之意自见。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "缝衣、望萤、问“何极”，皆是怨的表现，题目点出而诗中不露，正是含蓄之法。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "xietiao-02",
       "title": "晚登三山还望京邑",
       "author": "谢朓",
       "year": 495,
@@ -37,24 +140,64 @@
       "background": "谢朓出任宣城太守，行前登建康三山回望京城而作。诗中“余霞散成绮，澄江静如练”为千古名句，李白“解道澄江净如练，令人长忆谢玄晖”即由此而出。",
       "appreciation": "开篇借王粲、潘岳望京之典自比，一起便有去国之情。中四句写景极工：飞甍参差、余霞成绮、澄江如练、喧鸟满洲、杂英被甸，光色声态俱备，而“静”字尤妙，把长江写成一条素练。后四句转写别情，泪下如霰、黑发将变，愈见望乡之切。写景之丽与去国之悲并置，正是小谢的过人处。",
       "glossary": [
-        { "word": "灞涘", "reading": "bà sì", "meaning": "灞水之滨，王粲《七哀诗》有望长安之句" },
-        { "word": "飞甍", "reading": "fēi méng", "meaning": "高耸飞扬的屋脊" },
-        { "word": "绮", "reading": "qǐ", "meaning": "有花纹的丝织品" },
-        { "word": "芳甸", "reading": "fāng diàn", "meaning": "长满花草的郊野" },
-        { "word": "鬒", "reading": "zhěn", "meaning": "稠密的黑发" }
+        {
+          "word": "灞涘",
+          "reading": "bà sì",
+          "meaning": "灞水之滨，王粲《七哀诗》有望长安之句"
+        },
+        {
+          "word": "飞甍",
+          "reading": "fēi méng",
+          "meaning": "高耸飞扬的屋脊"
+        },
+        {
+          "word": "绮",
+          "reading": "qǐ",
+          "meaning": "有花纹的丝织品"
+        },
+        {
+          "word": "芳甸",
+          "reading": "fāng diàn",
+          "meaning": "长满花草的郊野"
+        },
+        {
+          "word": "鬒",
+          "reading": "zhěn",
+          "meaning": "稠密的黑发"
+        }
       ],
-      "place": { "placeName": "三山（南京西南）", "lat": 32.02, "lon": 118.72, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "三山（南京西南）",
+        "lat": 32.02,
+        "lon": 118.72,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "xietiao-01"
+      },
       "questions": [
         {
-          "questionId": "q-xietiao-01-1",
+          "questionId": "q-xietiao-02-1",
           "type": "single",
           "stem": "“余霞散成绮，澄江静如练”所用的修辞是？",
           "options": [
-            { "key": "A", "text": "拟人与夸张" },
-            { "key": "B", "text": "比喻：晚霞如散开的锦缎，清江如洁白的丝练" },
-            { "key": "C", "text": "借代与对偶" },
-            { "key": "D", "text": "设问与反问" }
+            {
+              "key": "A",
+              "text": "拟人与夸张"
+            },
+            {
+              "key": "B",
+              "text": "比喻：晚霞如散开的锦缎，清江如洁白的丝练"
+            },
+            {
+              "key": "C",
+              "text": "借代与对偶"
+            },
+            {
+              "key": "D",
+              "text": "设问与反问"
+            }
           ],
           "answer": "B",
           "analysis": "以“绮”“练”两种织物比霞与江，色与质皆切，故为千古写景名句。",
@@ -63,65 +206,21 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-xietiao-01-2",
-          "type": "judge",
-          "stem": "此诗作于谢朓出为宣城太守、离京之际，故有“望乡”之悲。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
-          "answer": "T",
-          "analysis": "“去矣方滞淫”“有情知望乡”皆写离京赴郡的留恋，三山正在建康西南江畔。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 2,
-      "actId": "xietiao-02",
-      "title": "玉阶怨",
-      "author": "谢朓",
-      "year": 490,
-      "yearLabel": "约永明八年",
-      "era": "weijin",
-      "mapPeriod": "weijin",
-      "poemText": [
-        "夕殿下珠帘，流萤飞复息。",
-        "长夜缝罗衣，思君此何极。"
-      ],
-      "background": "《玉阶怨》为乐府旧题，写宫中女子夜望君恩不至的幽怨。谢朓此篇仅二十字，是宫怨诗中极简净的一首，李白同题之作“玉阶生白露”即承其绪。",
-      "appreciation": "“夕殿下珠帘”是候君的动作，“流萤飞复息”是久候的见证——萤火飞了又停，可见夜之深、候之久。“长夜缝罗衣”不说怨而说缝衣，一针一线皆是等待；“思君此何极”以问语收，怨而不露，含蓄之至。二十字中无一“怨”字，而题中之怨尽在其中。",
-      "glossary": [
-        { "word": "夕殿", "reading": "xī diàn", "meaning": "傍晚的宫殿" },
-        { "word": "流萤", "reading": "liú yíng", "meaning": "飞动的萤火虫" },
-        { "word": "罗衣", "reading": "luó yī", "meaning": "轻软的丝织衣服" },
-        { "word": "何极", "reading": "hé jí", "meaning": "何时才有尽头" }
-      ],
-      "place": { "placeName": "建康（南京）", "lat": 32.06, "lon": 118.8, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "xietiao-01" },
-      "questions": [
-        {
-          "questionId": "q-xietiao-02-1",
-          "type": "single",
-          "stem": "“流萤飞复息”一句在诗中的作用是？",
-          "options": [
-            { "key": "A", "text": "点明时令为夏秋之交" },
-            { "key": "B", "text": "以萤火飞了又停暗示候君之久、夜之深" },
-            { "key": "C", "text": "写宫中夜景的美丽" },
-            { "key": "D", "text": "比喻君恩之短暂" }
-          ],
-          "answer": "B",
-          "analysis": "萤飞复息是长时间静观所见，时间感由此而出，愈见独守长夜之寂。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文习题",
-          "maxScore": 10
-        },
-        {
           "questionId": "q-xietiao-02-2",
           "type": "judge",
-          "stem": "全诗二十字不着一“怨”字，而宫怨之意自见。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "stem": "此诗作于谢朓出为宣城太守、离京之际，故有“望乡”之悲。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
-          "analysis": "缝衣、望萤、问“何极”，皆是怨的表现，题目点出而诗中不露，正是含蓄之法。",
+          "analysis": "“去矣方滞淫”“有情知望乡”皆写离京赴郡的留恋，三山正在建康西南江畔。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

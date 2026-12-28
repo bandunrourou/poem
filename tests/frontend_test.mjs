@@ -15,8 +15,10 @@ function check(name, cond, detail) {
   ok = ok && cond;
 }
 
-const act1 = pack.acts.find(a => a.actId === 'libai-01');
-const act2 = pack.acts.find(a => a.actId === 'libai-02');
+// 幕序按年代先后，故按诗题取幕，不依赖 actId 固定对应哪一首
+const findAct = (t) => pack.acts.find(a => a.title === t);
+const act1 = findAct('望庐山瀑布');
+const act2 = findAct('静夜思');
 
 // 正确
 let r = verify(act1.poemText, '日照香炉生紫烟遥看瀑布挂前川飞流直下三千尺疑是银河落九天', tol);
@@ -31,7 +33,7 @@ r = verify(act2.poemText, '床前明日光疑是地上霜举头望明夜低头�
 check('本地verify错3字 不通过 crit=3', r.passed === false && r.criticalErrors === 3, 'crit=' + r.criticalErrors);
 
 // 判分
-const q1 = act1.questions.find(q => q.questionId === 'q-libai-01-1');
+const q1 = act1.questions.find(q => q.questionId === 'q-' + act1.actId + '-1');
 const g = gradeAnswer(q1, 'B');
 check('gradeAnswer 选B correct', g.correct === true, JSON.stringify(g));
 

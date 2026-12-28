@@ -128,6 +128,112 @@
     {
       "actNo": 2,
       "actId": "taoyuanming-02",
+      "title": "饮酒（其五）",
+      "author": "陶渊明",
+      "year": 405,
+      "yearLabel": "义熙元年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "结庐在人境，而无车马喧。",
+        "问君何能尔？心远地自偏。",
+        "采菊东篱下，悠然见南山。",
+        "山气日夕佳，飞鸟相与还。",
+        "此中有真意，欲辨已忘言。"
+      ],
+      "background": "陶渊明归田后所作《饮酒》二十首之五。诗前有小序，云闲居寡欢，偶有名酒，辄饮而醉，醉后题诗自娱。",
+      "appreciation": "起四句是一问一答：结庐于人境，却不闻车马之喧；怎么能这样？—— 心远，地便自偏。这四句说理，却说得极自然，是陶诗的本色。中四句是名句：“采菊东篱下，悠然见南山。”一“见”字妙到毫巅 —— 不是“望”，不是“看”，是无意中一抬头，南山恰在眼前，人闲而山自来。“山气日夕佳，飞鸟相与还”，写日暮山色与归鸟，暗含归田之意。末二句收得极淡：此中有真意，想说，却已忘了言语。不是没有，是不可说。",
+      "glossary": [
+        {
+          "word": "结庐",
+          "reading": "jié lú",
+          "meaning": "建造住所"
+        },
+        {
+          "word": "人境",
+          "reading": "rén jìng",
+          "meaning": "人聚居之处"
+        },
+        {
+          "word": "尔",
+          "reading": "ěr",
+          "meaning": "如此、这样"
+        },
+        {
+          "word": "悠然",
+          "reading": "yōu rán",
+          "meaning": "闲适自得的样子"
+        },
+        {
+          "word": "忘言",
+          "reading": "wàng yán",
+          "meaning": "忘了怎样用言语表达"
+        }
+      ],
+      "place": {
+        "placeName": "柴桑（今江西九江）",
+        "lat": 29.7,
+        "lon": 115.98,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "taoyuanming-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-taoyuanming-02-1",
+          "type": "single",
+          "stem": "“采菊东篱下，悠然见南山”中“见”字（读 jiàn）的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写诗人特意抬头看山"
+            },
+            {
+              "key": "B",
+              "text": "写无意中抬头而山自入眼，见其心境之闲适"
+            },
+            {
+              "key": "C",
+              "text": "说明南山离得很近"
+            },
+            {
+              "key": "D",
+              "text": "表示诗人眼睛很好"
+            }
+          ],
+          "answer": "B",
+          "analysis": "若作“望”则有意，有意便不悠然；“见”是无心而得，最见其真。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-taoyuanming-02-2",
+          "type": "judge",
+          "stem": "“心远地自偏”是全诗的关键：境之喧静，系于心之远近。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "前四句以问答立理，后六句以景证之，全篇由此句生发。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "taoyuanming-03",
       "title": "归园田居（其一）",
       "author": "陶渊明",
       "year": 406,
@@ -177,12 +283,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 2,
-        "prevActId": "taoyuanming-01"
+        "order": 3,
+        "prevActId": "taoyuanming-02"
       },
       "questions": [
         {
-          "questionId": "q-taoyuanming-02-1",
+          "questionId": "q-taoyuanming-03-1",
           "type": "single",
           "stem": "“羁鸟恋旧林，池鱼思故渊”比喻什么？",
           "options": [
@@ -210,7 +316,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-taoyuanming-02-2",
+          "questionId": "q-taoyuanming-03-2",
           "type": "judge",
           "stem": "《归园田居（其一）》写于陶渊明归田之后。",
           "options": [
@@ -232,8 +338,210 @@
       ]
     },
     {
-      "actNo": 3,
-      "actId": "taoyuanming-03",
+      "actNo": 4,
+      "actId": "taoyuanming-04",
+      "title": "读山海经（其十）",
+      "author": "陶渊明",
+      "year": 412,
+      "yearLabel": "约义熙八年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "精卫衔微木，将以填沧海。",
+        "刑天舞干戚，猛志固常在。",
+        "同物既无虑，化去不复悔。",
+        "徒设在昔心，良辰讵可待！"
+      ],
+      "background": "陶渊明《读山海经》十三首之一，借《山海经》中精卫、刑天两个神话人物，抒发不屈之志。鲁迅称此诗有“金刚怒目”式的一面。",
+      "appreciation": "前四句两个神话：精卫衔着小木石要填大海，刑天被断首仍舞盾斧，猛志常在。“微木”与“沧海”相形，愈见其志之决绝；“舞干戚”三字，写无头之身仍战，画面极猛。后四句议论：同是生物便无所顾虑，既已化去也不后悔。末句一转悲音：“徒设在昔心，良辰讵可待！”—— 空有昔日之心，好时机哪还等得到？前半极壮，末句极悲，正是陶诗沉郁的一面。",
+      "glossary": [
+        {
+          "word": "精卫",
+          "reading": "jīng wèi",
+          "meaning": "神话鸟名，炎帝女溺死所化，衔木石填海"
+        },
+        {
+          "word": "刑天",
+          "reading": "xíng tiān",
+          "meaning": "神话人物，被断首仍以乳为目、脐为口而战"
+        },
+        {
+          "word": "干戚",
+          "reading": "gān qī",
+          "meaning": "盾与斧，古代武器"
+        },
+        {
+          "word": "讵",
+          "reading": "jù",
+          "meaning": "岂、怎么"
+        }
+      ],
+      "place": {
+        "placeName": "柴桑（今江西九江）",
+        "lat": 29.7,
+        "lon": 115.98,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "taoyuanming-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-taoyuanming-04-1",
+          "type": "single",
+          "stem": "“刑天舞干戚，猛志固常在”所表现的精神是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "对神话故事的单纯好奇"
+            },
+            {
+              "key": "B",
+              "text": "虽遭摧折而抗争之志不改"
+            },
+            {
+              "key": "C",
+              "text": "对战争的赞美"
+            },
+            {
+              "key": "D",
+              "text": "对永生的向往"
+            }
+          ],
+          "answer": "B",
+          "analysis": "断首犹战，故曰“猛志固常在”，是陶诗中的刚健一面。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-taoyuanming-04-2",
+          "type": "judge",
+          "stem": "末句“良辰讵可待”由壮转悲，见志士失时的感慨。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "前四句壮，后四句悲，一诗两境，最见陶诗之厚。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "taoyuanming-05",
+      "title": "杂诗（其一）",
+      "author": "陶渊明",
+      "year": 414,
+      "yearLabel": "约义熙十年",
+      "era": "weijin",
+      "mapPeriod": "weijin",
+      "poemText": [
+        "人生无根蒂，飘如陌上尘。",
+        "分散逐风转，此已非常身。",
+        "落地为兄弟，何必骨肉亲！",
+        "得欢当作乐，斗酒聚比邻。",
+        "盛年不重来，一日难再晨。",
+        "及时当勉励，岁月不待人。"
+      ],
+      "background": "陶渊明《杂诗》十二首之一，约作于五十岁前后。写人生飘忽、当及时为乐并自勉之意。",
+      "appreciation": "开头两个比喻极沉痛：人生没有根蒂，像路上的尘土，随风飘散，今日之我已非旧我。“落地为兄弟，何必骨肉亲”—— 既然人人都是飘尘，那么四海之内皆可作兄弟，何必限于骨肉。这句把悲感化成了宽厚。中段说当及时行乐：有酒便聚邻里共饮。末四句忽然一振：“盛年不重来，一日难再晨。及时当勉励，岁月不待人。”由悲入勉，是全诗的转折，也是陶诗少见的有力之语。",
+      "glossary": [
+        {
+          "word": "根蒂",
+          "reading": "gēn dì",
+          "meaning": "植物的根与蒂，喻人生的依托"
+        },
+        {
+          "word": "陌上尘",
+          "reading": "mò shàng chén",
+          "meaning": "路边的尘土"
+        },
+        {
+          "word": "非常身",
+          "reading": "fēi cháng shēn",
+          "meaning": "不再是原来的形体"
+        },
+        {
+          "word": "斗酒",
+          "reading": "dǒu jiǔ",
+          "meaning": "一斗酒，指少量酒"
+        }
+      ],
+      "place": {
+        "placeName": "柴桑（今江西九江）",
+        "lat": 29.7,
+        "lon": 115.98,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "taoyuanming-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-taoyuanming-05-1",
+          "type": "single",
+          "stem": "“落地为兄弟，何必骨肉亲”所表达的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "不必与亲人来往"
+            },
+            {
+              "key": "B",
+              "text": "由人生如尘推及四海皆兄弟的宽厚胸怀"
+            },
+            {
+              "key": "C",
+              "text": "抱怨自己没有兄弟"
+            },
+            {
+              "key": "D",
+              "text": "主张抛弃家庭"
+            }
+          ],
+          "answer": "B",
+          "analysis": "前四句写人生飘忽，此句反而推开去，由悲转厚。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-taoyuanming-05-2",
+          "type": "judge",
+          "stem": "末四句由感慨人生短促转为自我勉励，是全诗情感上的转折。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“及时当勉励”一振，使全诗不止于悲。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 6,
+      "actId": "taoyuanming-06",
       "title": "桃花源记（节选）",
       "author": "陶渊明",
       "year": 421,
@@ -285,12 +593,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 3,
-        "prevActId": "taoyuanming-02"
+        "order": 6,
+        "prevActId": "taoyuanming-05"
       },
       "questions": [
         {
-          "questionId": "q-taoyuanming-03-1",
+          "questionId": "q-taoyuanming-06-1",
           "type": "single",
           "stem": "“黄发垂髫，并怡然自乐”写的是？",
           "options": [
@@ -318,7 +626,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-taoyuanming-03-2",
+          "questionId": "q-taoyuanming-06-2",
           "type": "judge",
           "stem": "《桃花源记》寄托了作者对没有战乱的理想社会的向往。",
           "options": [
@@ -333,314 +641,6 @@
           ],
           "answer": "T",
           "analysis": "文末“不足为外人道”“后遂无问津者”，正见其地不可复寻，寄托对太平乐土的向往与对现实的否定。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "taoyuanming-04",
-      "title": "饮酒（其五）",
-      "author": "陶渊明",
-      "year": 405,
-      "yearLabel": "义熙元年",
-      "era": "weijin",
-      "mapPeriod": "weijin",
-      "poemText": [
-        "结庐在人境，而无车马喧。",
-        "问君何能尔？心远地自偏。",
-        "采菊东篱下，悠然见南山。",
-        "山气日夕佳，飞鸟相与还。",
-        "此中有真意，欲辨已忘言。"
-      ],
-      "background": "陶渊明归田后所作《饮酒》二十首之五。诗前有小序，云闲居寡欢，偶有名酒，辄饮而醉，醉后题诗自娱。",
-      "appreciation": "起四句是一问一答：结庐于人境，却不闻车马之喧；怎么能这样？—— 心远，地便自偏。这四句说理，却说得极自然，是陶诗的本色。中四句是名句：“采菊东篱下，悠然见南山。”一“见”字妙到毫巅 —— 不是“望”，不是“看”，是无意中一抬头，南山恰在眼前，人闲而山自来。“山气日夕佳，飞鸟相与还”，写日暮山色与归鸟，暗含归田之意。末二句收得极淡：此中有真意，想说，却已忘了言语。不是没有，是不可说。",
-      "glossary": [
-        {
-          "word": "结庐",
-          "reading": "jié lú",
-          "meaning": "建造住所"
-        },
-        {
-          "word": "人境",
-          "reading": "rén jìng",
-          "meaning": "人聚居之处"
-        },
-        {
-          "word": "尔",
-          "reading": "ěr",
-          "meaning": "如此、这样"
-        },
-        {
-          "word": "悠然",
-          "reading": "yōu rán",
-          "meaning": "闲适自得的样子"
-        },
-        {
-          "word": "忘言",
-          "reading": "wàng yán",
-          "meaning": "忘了怎样用言语表达"
-        }
-      ],
-      "place": {
-        "placeName": "柴桑（今江西九江）",
-        "lat": 29.7,
-        "lon": 115.98,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 4,
-        "prevActId": "taoyuanming-03"
-      },
-      "questions": [
-        {
-          "questionId": "q-taoyuanming-04-1",
-          "type": "single",
-          "stem": "“采菊东篱下，悠然见南山”中“见”字（读 jiàn）的妙处是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "写诗人特意抬头看山"
-            },
-            {
-              "key": "B",
-              "text": "写无意中抬头而山自入眼，见其心境之闲适"
-            },
-            {
-              "key": "C",
-              "text": "说明南山离得很近"
-            },
-            {
-              "key": "D",
-              "text": "表示诗人眼睛很好"
-            }
-          ],
-          "answer": "B",
-          "analysis": "若作“望”则有意，有意便不悠然；“见”是无心而得，最见其真。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-taoyuanming-04-2",
-          "type": "judge",
-          "stem": "“心远地自偏”是全诗的关键：境之喧静，系于心之远近。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "前四句以问答立理，后六句以景证之，全篇由此句生发。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 5,
-      "actId": "taoyuanming-05",
-      "title": "读山海经（其十）",
-      "author": "陶渊明",
-      "year": 412,
-      "yearLabel": "约义熙八年",
-      "era": "weijin",
-      "mapPeriod": "weijin",
-      "poemText": [
-        "精卫衔微木，将以填沧海。",
-        "刑天舞干戚，猛志固常在。",
-        "同物既无虑，化去不复悔。",
-        "徒设在昔心，良辰讵可待！"
-      ],
-      "background": "陶渊明《读山海经》十三首之一，借《山海经》中精卫、刑天两个神话人物，抒发不屈之志。鲁迅称此诗有“金刚怒目”式的一面。",
-      "appreciation": "前四句两个神话：精卫衔着小木石要填大海，刑天被断首仍舞盾斧，猛志常在。“微木”与“沧海”相形，愈见其志之决绝；“舞干戚”三字，写无头之身仍战，画面极猛。后四句议论：同是生物便无所顾虑，既已化去也不后悔。末句一转悲音：“徒设在昔心，良辰讵可待！”—— 空有昔日之心，好时机哪还等得到？前半极壮，末句极悲，正是陶诗沉郁的一面。",
-      "glossary": [
-        {
-          "word": "精卫",
-          "reading": "jīng wèi",
-          "meaning": "神话鸟名，炎帝女溺死所化，衔木石填海"
-        },
-        {
-          "word": "刑天",
-          "reading": "xíng tiān",
-          "meaning": "神话人物，被断首仍以乳为目、脐为口而战"
-        },
-        {
-          "word": "干戚",
-          "reading": "gān qī",
-          "meaning": "盾与斧，古代武器"
-        },
-        {
-          "word": "讵",
-          "reading": "jù",
-          "meaning": "岂、怎么"
-        }
-      ],
-      "place": {
-        "placeName": "柴桑（今江西九江）",
-        "lat": 29.7,
-        "lon": 115.98,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 5,
-        "prevActId": "taoyuanming-04"
-      },
-      "questions": [
-        {
-          "questionId": "q-taoyuanming-05-1",
-          "type": "single",
-          "stem": "“刑天舞干戚，猛志固常在”所表现的精神是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "对神话故事的单纯好奇"
-            },
-            {
-              "key": "B",
-              "text": "虽遭摧折而抗争之志不改"
-            },
-            {
-              "key": "C",
-              "text": "对战争的赞美"
-            },
-            {
-              "key": "D",
-              "text": "对永生的向往"
-            }
-          ],
-          "answer": "B",
-          "analysis": "断首犹战，故曰“猛志固常在”，是陶诗中的刚健一面。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-taoyuanming-05-2",
-          "type": "judge",
-          "stem": "末句“良辰讵可待”由壮转悲，见志士失时的感慨。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "前四句壮，后四句悲，一诗两境，最见陶诗之厚。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 6,
-      "actId": "taoyuanming-06",
-      "title": "杂诗（其一）",
-      "author": "陶渊明",
-      "year": 414,
-      "yearLabel": "约义熙十年",
-      "era": "weijin",
-      "mapPeriod": "weijin",
-      "poemText": [
-        "人生无根蒂，飘如陌上尘。",
-        "分散逐风转，此已非常身。",
-        "落地为兄弟，何必骨肉亲！",
-        "得欢当作乐，斗酒聚比邻。",
-        "盛年不重来，一日难再晨。",
-        "及时当勉励，岁月不待人。"
-      ],
-      "background": "陶渊明《杂诗》十二首之一，约作于五十岁前后。写人生飘忽、当及时为乐并自勉之意。",
-      "appreciation": "开头两个比喻极沉痛：人生没有根蒂，像路上的尘土，随风飘散，今日之我已非旧我。“落地为兄弟，何必骨肉亲”—— 既然人人都是飘尘，那么四海之内皆可作兄弟，何必限于骨肉。这句把悲感化成了宽厚。中段说当及时行乐：有酒便聚邻里共饮。末四句忽然一振：“盛年不重来，一日难再晨。及时当勉励，岁月不待人。”由悲入勉，是全诗的转折，也是陶诗少见的有力之语。",
-      "glossary": [
-        {
-          "word": "根蒂",
-          "reading": "gēn dì",
-          "meaning": "植物的根与蒂，喻人生的依托"
-        },
-        {
-          "word": "陌上尘",
-          "reading": "mò shàng chén",
-          "meaning": "路边的尘土"
-        },
-        {
-          "word": "非常身",
-          "reading": "fēi cháng shēn",
-          "meaning": "不再是原来的形体"
-        },
-        {
-          "word": "斗酒",
-          "reading": "dǒu jiǔ",
-          "meaning": "一斗酒，指少量酒"
-        }
-      ],
-      "place": {
-        "placeName": "柴桑（今江西九江）",
-        "lat": 29.7,
-        "lon": 115.98,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 6,
-        "prevActId": "taoyuanming-05"
-      },
-      "questions": [
-        {
-          "questionId": "q-taoyuanming-06-1",
-          "type": "single",
-          "stem": "“落地为兄弟，何必骨肉亲”所表达的是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "不必与亲人来往"
-            },
-            {
-              "key": "B",
-              "text": "由人生如尘推及四海皆兄弟的宽厚胸怀"
-            },
-            {
-              "key": "C",
-              "text": "抱怨自己没有兄弟"
-            },
-            {
-              "key": "D",
-              "text": "主张抛弃家庭"
-            }
-          ],
-          "answer": "B",
-          "analysis": "前四句写人生飘忽，此句反而推开去，由悲转厚。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-taoyuanming-06-2",
-          "type": "judge",
-          "stem": "末四句由感慨人生短促转为自我勉励，是全诗情感上的转折。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "“及时当勉励”一振，使全诗不止于悲。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

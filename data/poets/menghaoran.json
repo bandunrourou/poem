@@ -217,99 +217,6 @@
     {
       "actNo": 3,
       "actId": "menghaoran-03",
-      "title": "春晓",
-      "author": "孟浩然",
-      "year": 735,
-      "yearLabel": "约开元二十三年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "春眠不觉晓，处处闻啼鸟。",
-        "夜来风雨声，花落知多少。"
-      ],
-      "background": "孟浩然晚年隐居鹿门山，春日酣睡至天明，闻鸟声而醒，追想夜来风雨，遂有此作。全诗二十字，是唐诗中流传最广的篇章之一。",
-      "appreciation": "四句全从“听”着笔：不觉晓而闻鸟，是醒后之听；夜来风雨，是忆中之听；花落多少，是由声而生的悬想。不写春景而春意盎然，不写惜春而惜春自见，冲淡自然，正是孟诗本色。",
-      "glossary": [
-        {
-          "word": "不觉晓",
-          "reading": "bù jué xiǎo",
-          "meaning": "不知不觉天已亮"
-        },
-        {
-          "word": "啼鸟",
-          "reading": "tí niǎo",
-          "meaning": "鸟鸣声"
-        },
-        {
-          "word": "知多少",
-          "reading": "zhī duō shǎo",
-          "meaning": "不知有多少"
-        }
-      ],
-      "place": {
-        "placeName": "鹿门山（襄阳）",
-        "lat": 31.87,
-        "lon": 112.15,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "menghaoran-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-menghaoran-03-1",
-          "type": "single",
-          "stem": "《春晓》四句主要从哪个角度写春？",
-          "options": [
-            {
-              "key": "A",
-              "text": "视觉，细写花木"
-            },
-            {
-              "key": "B",
-              "text": "听觉，由鸟声、风雨声写春"
-            },
-            {
-              "key": "C",
-              "text": "嗅觉，写花香"
-            },
-            {
-              "key": "D",
-              "text": "触觉，写春寒"
-            }
-          ],
-          "answer": "B",
-          "analysis": "闻啼鸟、忆风雨，全凭听觉；花落多少亦由雨声推想，故是不写景而春意自出。",
-          "source": "改编",
-          "sourceNote": "改编自公开小学语文习题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-menghaoran-03-2",
-          "type": "judge",
-          "stem": "“花落知多少”一句含惜春之情。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "夜来风雨，晨起悬想落花几何，惋惜之意不言而喻，正是此诗余味所在。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "menghaoran-04",
       "title": "望洞庭湖赠张丞相",
       "author": "孟浩然",
       "year": 733,
@@ -358,12 +265,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 4,
-        "prevActId": "menghaoran-03"
+        "order": 3,
+        "prevActId": "menghaoran-02"
       },
       "questions": [
         {
-          "questionId": "q-menghaoran-04-1",
+          "questionId": "q-menghaoran-03-1",
           "type": "single",
           "stem": "“欲济无舟楫”在本诗中的双重含意是？",
           "options": [
@@ -391,7 +298,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-menghaoran-04-2",
+          "questionId": "q-menghaoran-03-2",
           "type": "judge",
           "stem": "“气蒸云梦泽，波撼岳阳城”以“蒸”“撼”二字写洞庭的磅礴气势。",
           "options": [
@@ -406,6 +313,99 @@
           ],
           "answer": "T",
           "analysis": "一向上弥漫，一横向冲激，湖之大乃见。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "menghaoran-04",
+      "title": "春晓",
+      "author": "孟浩然",
+      "year": 735,
+      "yearLabel": "约开元二十三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "春眠不觉晓，处处闻啼鸟。",
+        "夜来风雨声，花落知多少。"
+      ],
+      "background": "孟浩然晚年隐居鹿门山，春日酣睡至天明，闻鸟声而醒，追想夜来风雨，遂有此作。全诗二十字，是唐诗中流传最广的篇章之一。",
+      "appreciation": "四句全从“听”着笔：不觉晓而闻鸟，是醒后之听；夜来风雨，是忆中之听；花落多少，是由声而生的悬想。不写春景而春意盎然，不写惜春而惜春自见，冲淡自然，正是孟诗本色。",
+      "glossary": [
+        {
+          "word": "不觉晓",
+          "reading": "bù jué xiǎo",
+          "meaning": "不知不觉天已亮"
+        },
+        {
+          "word": "啼鸟",
+          "reading": "tí niǎo",
+          "meaning": "鸟鸣声"
+        },
+        {
+          "word": "知多少",
+          "reading": "zhī duō shǎo",
+          "meaning": "不知有多少"
+        }
+      ],
+      "place": {
+        "placeName": "鹿门山（襄阳）",
+        "lat": 31.87,
+        "lon": 112.15,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "menghaoran-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-menghaoran-04-1",
+          "type": "single",
+          "stem": "《春晓》四句主要从哪个角度写春？",
+          "options": [
+            {
+              "key": "A",
+              "text": "视觉，细写花木"
+            },
+            {
+              "key": "B",
+              "text": "听觉，由鸟声、风雨声写春"
+            },
+            {
+              "key": "C",
+              "text": "嗅觉，写花香"
+            },
+            {
+              "key": "D",
+              "text": "触觉，写春寒"
+            }
+          ],
+          "answer": "B",
+          "analysis": "闻啼鸟、忆风雨，全凭听觉；花落多少亦由雨声推想，故是不写景而春意自出。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-menghaoran-04-2",
+          "type": "judge",
+          "stem": "“花落知多少”一句含惜春之情。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "夜来风雨，晨起悬想落花几何，惋惜之意不言而喻，正是此诗余味所在。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

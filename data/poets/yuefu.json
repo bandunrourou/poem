@@ -226,106 +226,6 @@
     {
       "actNo": 3,
       "actId": "yuefu-03",
-      "title": "孔雀东南飞（节选）",
-      "author": "汉乐府",
-      "year": 200,
-      "yearLabel": "约汉末建安初",
-      "era": "qinhan",
-      "mapPeriod": "qinhan",
-      "poemText": [
-        "孔雀东南飞，五里一徘徊。",
-        "十三能织素，十四学裁衣，十五弹箜篌，十六诵诗书。十七为君妇，心中常苦悲。",
-        "君既为府吏，守节情不移。贱妾留空房，相见常日稀。",
-        "鸡鸣入机织，夜夜不得息。三日断五匹，大人故嫌迟。"
-      ],
-      "background": "《孔雀东南飞》为汉末建安年间庐江府小吏焦仲卿妻刘氏所作，后人传写增饰。全诗三百五十余句，写刘兰芝被婆母驱逐、与夫殉情之事，是现存最长的汉乐府叙事诗。此为其开篇。",
-      "appreciation": "起句“孔雀东南飞，五里一徘徊”以鸟飞徘徊起兴，笼罩全篇的悲怆气氛；以下以女子自述口吻历数十三至十七的教养与为妇之苦，“三日断五匹，大人故嫌迟”一句写婆母之苛与己之委屈，不着一“怨”字而怨自见。",
-      "glossary": [
-        {
-          "word": "箜篌",
-          "reading": "kōng hóu",
-          "meaning": "古代拨弦乐器"
-        },
-        {
-          "word": "守节",
-          "reading": "shǒu jié",
-          "meaning": "坚守节操，此指忠于职守"
-        },
-        {
-          "word": "断",
-          "reading": "duàn",
-          "meaning": "织成、截下（布匹）"
-        },
-        {
-          "word": "大人",
-          "reading": "dà rén",
-          "meaning": "此处指婆母"
-        }
-      ],
-      "place": {
-        "placeName": "庐江（潜山）",
-        "lat": 31.25,
-        "lon": 117.29,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "yuefu-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-yuefu-03-1",
-          "type": "single",
-          "stem": "“十三能织素……十六诵诗书”一连数句的作用是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "炫耀家世富有"
-            },
-            {
-              "key": "B",
-              "text": "写刘兰芝自幼教养完备，反衬其被弃之冤"
-            },
-            {
-              "key": "C",
-              "text": "说明汉代女子必修的功课"
-            },
-            {
-              "key": "D",
-              "text": "交代时间跨度之长"
-            }
-          ],
-          "answer": "B",
-          "analysis": "越写其能，则越见“大人故嫌迟”之无理，是欲抑先扬、以美衬冤的写法。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-yuefu-03-2",
-          "type": "judge",
-          "stem": "《孔雀东南飞》是现存最长的汉乐府叙事诗。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "全诗三百五十余句、一千七百余字，与《木兰诗》并称“乐府双璧”，是汉乐府中最长的叙事诗。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "yuefu-04",
       "title": "江南",
       "author": "汉乐府",
       "year": 100,
@@ -364,12 +264,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 4,
-        "prevActId": "yuefu-03"
+        "order": 3,
+        "prevActId": "yuefu-02"
       },
       "questions": [
         {
-          "questionId": "q-yuefu-04-1",
+          "questionId": "q-yuefu-03-1",
           "type": "single",
           "stem": "后四句只写鱼在莲叶东南西北戏耍，其艺术效果是？",
           "options": [
@@ -397,7 +297,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-yuefu-04-2",
+          "questionId": "q-yuefu-03-2",
           "type": "judge",
           "stem": "全诗不出现“乐”字，而欢快之意洋溢。",
           "options": [
@@ -419,8 +319,8 @@
       ]
     },
     {
-      "actNo": 5,
-      "actId": "yuefu-05",
+      "actNo": 4,
+      "actId": "yuefu-04",
       "title": "十五从军征",
       "author": "汉乐府",
       "year": 150,
@@ -473,12 +373,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 5,
-        "prevActId": "yuefu-04"
+        "order": 4,
+        "prevActId": "yuefu-03"
       },
       "questions": [
         {
-          "questionId": "q-yuefu-05-1",
+          "questionId": "q-yuefu-04-1",
           "type": "single",
           "stem": "“羹饭一时熟，不知贻阿谁”所表达的是？",
           "options": [
@@ -506,7 +406,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-yuefu-05-2",
+          "questionId": "q-yuefu-04-2",
           "type": "judge",
           "stem": "“兔从狗窦入，雉从梁上飞”以野生动物入宅，写家园之荒废。",
           "options": [
@@ -521,6 +421,106 @@
           ],
           "answer": "T",
           "analysis": "不写人亡而写兽入，愈见其荒。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "yuefu-05",
+      "title": "孔雀东南飞（节选）",
+      "author": "汉乐府",
+      "year": 200,
+      "yearLabel": "约汉末建安初",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "孔雀东南飞，五里一徘徊。",
+        "十三能织素，十四学裁衣，十五弹箜篌，十六诵诗书。十七为君妇，心中常苦悲。",
+        "君既为府吏，守节情不移。贱妾留空房，相见常日稀。",
+        "鸡鸣入机织，夜夜不得息。三日断五匹，大人故嫌迟。"
+      ],
+      "background": "《孔雀东南飞》为汉末建安年间庐江府小吏焦仲卿妻刘氏所作，后人传写增饰。全诗三百五十余句，写刘兰芝被婆母驱逐、与夫殉情之事，是现存最长的汉乐府叙事诗。此为其开篇。",
+      "appreciation": "起句“孔雀东南飞，五里一徘徊”以鸟飞徘徊起兴，笼罩全篇的悲怆气氛；以下以女子自述口吻历数十三至十七的教养与为妇之苦，“三日断五匹，大人故嫌迟”一句写婆母之苛与己之委屈，不着一“怨”字而怨自见。",
+      "glossary": [
+        {
+          "word": "箜篌",
+          "reading": "kōng hóu",
+          "meaning": "古代拨弦乐器"
+        },
+        {
+          "word": "守节",
+          "reading": "shǒu jié",
+          "meaning": "坚守节操，此指忠于职守"
+        },
+        {
+          "word": "断",
+          "reading": "duàn",
+          "meaning": "织成、截下（布匹）"
+        },
+        {
+          "word": "大人",
+          "reading": "dà rén",
+          "meaning": "此处指婆母"
+        }
+      ],
+      "place": {
+        "placeName": "庐江（潜山）",
+        "lat": 31.25,
+        "lon": 117.29,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "yuefu-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-yuefu-05-1",
+          "type": "single",
+          "stem": "“十三能织素……十六诵诗书”一连数句的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "炫耀家世富有"
+            },
+            {
+              "key": "B",
+              "text": "写刘兰芝自幼教养完备，反衬其被弃之冤"
+            },
+            {
+              "key": "C",
+              "text": "说明汉代女子必修的功课"
+            },
+            {
+              "key": "D",
+              "text": "交代时间跨度之长"
+            }
+          ],
+          "answer": "B",
+          "analysis": "越写其能，则越见“大人故嫌迟”之无理，是欲抑先扬、以美衬冤的写法。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yuefu-05-2",
+          "type": "judge",
+          "stem": "《孔雀东南飞》是现存最长的汉乐府叙事诗。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "全诗三百五十余句、一千七百余字，与《木兰诗》并称“乐府双璧”，是汉乐府中最长的叙事诗。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

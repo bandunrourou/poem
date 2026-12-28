@@ -124,207 +124,6 @@
     {
       "actNo": 2,
       "actId": "dufu-02",
-      "title": "春望",
-      "author": "杜甫",
-      "year": 757,
-      "yearLabel": "至德二载",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "国破山河在，城春草木深。",
-        "感时花溅泪，恨别鸟惊心。",
-        "烽火连三月，家书抵万金。",
-        "白头搔更短，浑欲不胜簪。"
-      ],
-      "background": "至德二载（757年）春，安史叛军据长安，杜甫被俘困居城中，妻儿远在羌村。他望春城而伤国事，写下此诗。",
-      "appreciation": "首联“国破”与“山河在”、“城春”与“草木深”两组反衬，写盛世都城荒芜之状；颔联移情于物，花鸟亦溅泪惊心；颈联以“家书抵万金”写乱世亲情之贵；尾联以白发搔短收束，忧愤入骨。",
-      "glossary": [
-        {
-          "word": "国破",
-          "reading": "guó pò",
-          "meaning": "国都沦陷，指长安被叛军所占"
-        },
-        {
-          "word": "浑欲",
-          "reading": "hún yù",
-          "meaning": "简直要"
-        },
-        {
-          "word": "不胜簪",
-          "reading": "bù shēng zān",
-          "meaning": "插不住簪子，形容白发稀疏"
-        }
-      ],
-      "place": {
-        "placeName": "长安",
-        "lat": 34.27,
-        "lon": 108.94,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 2,
-        "prevActId": "dufu-01"
-      },
-      "questions": [
-        {
-          "questionId": "q-dufu-02-1",
-          "type": "single",
-          "stem": "“感时花溅泪，恨别鸟惊心”主要运用了什么手法？",
-          "options": [
-            {
-              "key": "A",
-              "text": "借景抒情、移情于物"
-            },
-            {
-              "key": "B",
-              "text": "直抒胸臆"
-            },
-            {
-              "key": "C",
-              "text": "用典抒情"
-            },
-            {
-              "key": "D",
-              "text": "托物言志"
-            }
-          ],
-          "answer": "A",
-          "analysis": "花鸟本无情，诗人以我之悲观物，遂觉花亦溅泪、鸟亦惊心，是移情于物的写法。",
-          "source": "改编",
-          "sourceNote": "改编自公开初中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-dufu-02-2",
-          "type": "judge",
-          "stem": "“家书抵万金”写的是战乱中家信难得、亲情可贵。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "“烽火连三月”言战乱之久，“抵万金”极言家书之珍贵，正写乱世离散之苦。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 3,
-      "actId": "dufu-03",
-      "title": "茅屋为秋风所破歌",
-      "author": "杜甫",
-      "year": 761,
-      "yearLabel": "上元二年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "八月秋高风怒号，卷我屋上三重茅。",
-        "茅飞渡江洒江郊，高者挂罥长林梢，下者飘转沉塘坳。",
-        "南村群童欺我老无力，忍能对面为盗贼。",
-        "公然抱茅入竹去，唇焦口燥呼不得，归来倚杖自叹息。",
-        "俄顷风定云墨色，秋天漠漠向昏黑。",
-        "布衾多年冷似铁，娇儿恶卧踏里裂。",
-        "床头屋漏无干处，雨脚如麻未断绝。",
-        "自经丧乱少睡眠，长夜沾湿何由彻！",
-        "安得广厦千万间，大庇天下寒士俱欢颜！风雨不动安如山。",
-        "呜呼！何时眼前突兀见此屋，吾庐独破受冻死亦足！"
-      ],
-      "background": "上元二年（761年）秋，杜甫居成都浣花溪草堂，茅屋为秋风所破，连夜雨漏，长夜难眠，遂作此诗。此时他弃官漂泊已五年，家国身世之痛并集。",
-      "appreciation": "全篇由叙事入抒情：先写风卷茅、童抱茅的狼狈，再写雨夜沾湿的苦况，层层写个人困顿；末段忽转“安得广厦千万间，大庇天下寒士”，由一己之苦推及天下寒士，结以“吾庐独破受冻死亦足”，见仁者胸怀，是杜诗“沉郁顿挫”的极致。",
-      "glossary": [
-        {
-          "word": "挂罥",
-          "reading": "guà juàn",
-          "meaning": "缠挂"
-        },
-        {
-          "word": "塘坳",
-          "reading": "táng ào",
-          "meaning": "池塘低洼处"
-        },
-        {
-          "word": "布衾",
-          "reading": "bù qīn",
-          "meaning": "布被子"
-        },
-        {
-          "word": "突兀",
-          "reading": "tū wù",
-          "meaning": "高耸的样子，此处指忽然出现"
-        }
-      ],
-      "place": {
-        "placeName": "成都草堂",
-        "lat": 30.66,
-        "lon": 104.03,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "dufu-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-dufu-03-1",
-          "type": "single",
-          "stem": "“安得广厦千万间，大庇天下寒士俱欢颜”表现了杜甫怎样的情怀？",
-          "options": [
-            {
-              "key": "A",
-              "text": "对安居生活的羡慕"
-            },
-            {
-              "key": "B",
-              "text": "推己及人、忧念天下寒士的仁者胸怀"
-            },
-            {
-              "key": "C",
-              "text": "对富贵人家的讥讽"
-            },
-            {
-              "key": "D",
-              "text": "对归隐山林的向往"
-            }
-          ],
-          "answer": "B",
-          "analysis": "由自身茅屋破漏之苦推想天下寒士，宁“吾庐独破受冻死亦足”，正是推己及人的仁者之心。",
-          "source": "改编",
-          "sourceNote": "改编自公开初中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-dufu-03-2",
-          "type": "judge",
-          "stem": "此诗写于杜甫寓居成都草堂期间。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "上元元年杜甫于浣花溪畔营草堂，次年秋茅屋为风雨所破，遂有此作。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "dufu-04",
       "title": "兵车行",
       "author": "杜甫",
       "year": 751,
@@ -386,12 +185,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 4,
-        "prevActId": "dufu-03"
+        "order": 2,
+        "prevActId": "dufu-01"
       },
       "questions": [
         {
-          "questionId": "q-dufu-04-1",
+          "questionId": "q-dufu-02-1",
           "type": "single",
           "stem": "“信知生男恶，反是生女好”所反映的是？",
           "options": [
@@ -419,7 +218,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-dufu-04-2",
+          "questionId": "q-dufu-02-2",
           "type": "judge",
           "stem": "全诗以问答展开，借役夫之言揭露征兵之频与租税之急。",
           "options": [
@@ -441,8 +240,103 @@
       ]
     },
     {
-      "actNo": 5,
-      "actId": "dufu-05",
+      "actNo": 3,
+      "actId": "dufu-03",
+      "title": "春望",
+      "author": "杜甫",
+      "year": 757,
+      "yearLabel": "至德二载",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "国破山河在，城春草木深。",
+        "感时花溅泪，恨别鸟惊心。",
+        "烽火连三月，家书抵万金。",
+        "白头搔更短，浑欲不胜簪。"
+      ],
+      "background": "至德二载（757年）春，安史叛军据长安，杜甫被俘困居城中，妻儿远在羌村。他望春城而伤国事，写下此诗。",
+      "appreciation": "首联“国破”与“山河在”、“城春”与“草木深”两组反衬，写盛世都城荒芜之状；颔联移情于物，花鸟亦溅泪惊心；颈联以“家书抵万金”写乱世亲情之贵；尾联以白发搔短收束，忧愤入骨。",
+      "glossary": [
+        {
+          "word": "国破",
+          "reading": "guó pò",
+          "meaning": "国都沦陷，指长安被叛军所占"
+        },
+        {
+          "word": "浑欲",
+          "reading": "hún yù",
+          "meaning": "简直要"
+        },
+        {
+          "word": "不胜簪",
+          "reading": "bù shēng zān",
+          "meaning": "插不住簪子，形容白发稀疏"
+        }
+      ],
+      "place": {
+        "placeName": "长安",
+        "lat": 34.27,
+        "lon": 108.94,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "dufu-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-03-1",
+          "type": "single",
+          "stem": "“感时花溅泪，恨别鸟惊心”主要运用了什么手法？",
+          "options": [
+            {
+              "key": "A",
+              "text": "借景抒情、移情于物"
+            },
+            {
+              "key": "B",
+              "text": "直抒胸臆"
+            },
+            {
+              "key": "C",
+              "text": "用典抒情"
+            },
+            {
+              "key": "D",
+              "text": "托物言志"
+            }
+          ],
+          "answer": "A",
+          "analysis": "花鸟本无情，诗人以我之悲观物，遂觉花亦溅泪、鸟亦惊心，是移情于物的写法。",
+          "source": "改编",
+          "sourceNote": "改编自公开初中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-03-2",
+          "type": "judge",
+          "stem": "“家书抵万金”写的是战乱中家信难得、亲情可贵。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“烽火连三月”言战乱之久，“抵万金”极言家书之珍贵，正写乱世离散之苦。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "dufu-04",
       "title": "石壕吏",
       "author": "杜甫",
       "year": 759,
@@ -499,12 +393,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 5,
-        "prevActId": "dufu-04"
+        "order": 4,
+        "prevActId": "dufu-03"
       },
       "questions": [
         {
-          "questionId": "q-dufu-05-1",
+          "questionId": "q-dufu-04-1",
           "type": "single",
           "stem": "“天明登前途，独与老翁别”的“独”字暗含？",
           "options": [
@@ -532,7 +426,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-dufu-05-2",
+          "questionId": "q-dufu-04-2",
           "type": "judge",
           "stem": "全诗几乎不作议论，主要靠人物言语与场景白描见意。",
           "options": [
@@ -554,8 +448,8 @@
       ]
     },
     {
-      "actNo": 6,
-      "actId": "dufu-06",
+      "actNo": 5,
+      "actId": "dufu-05",
       "title": "月夜忆舍弟",
       "author": "杜甫",
       "year": 759,
@@ -599,12 +493,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 6,
-        "prevActId": "dufu-05"
+        "order": 5,
+        "prevActId": "dufu-04"
       },
       "questions": [
         {
-          "questionId": "q-dufu-06-1",
+          "questionId": "q-dufu-05-1",
           "type": "single",
           "stem": "“月是故乡明”一句的妙处是？",
           "options": [
@@ -632,7 +526,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-dufu-06-2",
+          "questionId": "q-dufu-05-2",
           "type": "judge",
           "stem": "“露从今夜白”既点白露节气，又为下句望月思乡作引。",
           "options": [
@@ -654,8 +548,8 @@
       ]
     },
     {
-      "actNo": 7,
-      "actId": "dufu-07",
+      "actNo": 6,
+      "actId": "dufu-06",
       "title": "蜀相",
       "author": "杜甫",
       "year": 760,
@@ -699,12 +593,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 7,
-        "prevActId": "dufu-06"
+        "order": 6,
+        "prevActId": "dufu-05"
       },
       "questions": [
         {
-          "questionId": "q-dufu-07-1",
+          "questionId": "q-dufu-06-1",
           "type": "single",
           "stem": "“映阶碧草自春色，隔叶黄鹂空好音”中“自”“空”二字的作用是？",
           "options": [
@@ -732,7 +626,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-dufu-07-2",
+          "questionId": "q-dufu-06-2",
           "type": "judge",
           "stem": "尾联“长使英雄泪满襟”中的“英雄”，也包括诗人自己。",
           "options": [
@@ -747,6 +641,112 @@
           ],
           "answer": "T",
           "analysis": "凡有志而不得遂者皆在其中，故千载下读之犹动人。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 7,
+      "actId": "dufu-07",
+      "title": "茅屋为秋风所破歌",
+      "author": "杜甫",
+      "year": 761,
+      "yearLabel": "上元二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "八月秋高风怒号，卷我屋上三重茅。",
+        "茅飞渡江洒江郊，高者挂罥长林梢，下者飘转沉塘坳。",
+        "南村群童欺我老无力，忍能对面为盗贼。",
+        "公然抱茅入竹去，唇焦口燥呼不得，归来倚杖自叹息。",
+        "俄顷风定云墨色，秋天漠漠向昏黑。",
+        "布衾多年冷似铁，娇儿恶卧踏里裂。",
+        "床头屋漏无干处，雨脚如麻未断绝。",
+        "自经丧乱少睡眠，长夜沾湿何由彻！",
+        "安得广厦千万间，大庇天下寒士俱欢颜！风雨不动安如山。",
+        "呜呼！何时眼前突兀见此屋，吾庐独破受冻死亦足！"
+      ],
+      "background": "上元二年（761年）秋，杜甫居成都浣花溪草堂，茅屋为秋风所破，连夜雨漏，长夜难眠，遂作此诗。此时他弃官漂泊已五年，家国身世之痛并集。",
+      "appreciation": "全篇由叙事入抒情：先写风卷茅、童抱茅的狼狈，再写雨夜沾湿的苦况，层层写个人困顿；末段忽转“安得广厦千万间，大庇天下寒士”，由一己之苦推及天下寒士，结以“吾庐独破受冻死亦足”，见仁者胸怀，是杜诗“沉郁顿挫”的极致。",
+      "glossary": [
+        {
+          "word": "挂罥",
+          "reading": "guà juàn",
+          "meaning": "缠挂"
+        },
+        {
+          "word": "塘坳",
+          "reading": "táng ào",
+          "meaning": "池塘低洼处"
+        },
+        {
+          "word": "布衾",
+          "reading": "bù qīn",
+          "meaning": "布被子"
+        },
+        {
+          "word": "突兀",
+          "reading": "tū wù",
+          "meaning": "高耸的样子，此处指忽然出现"
+        }
+      ],
+      "place": {
+        "placeName": "成都草堂",
+        "lat": 30.66,
+        "lon": 104.03,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 7,
+        "prevActId": "dufu-06"
+      },
+      "questions": [
+        {
+          "questionId": "q-dufu-07-1",
+          "type": "single",
+          "stem": "“安得广厦千万间，大庇天下寒士俱欢颜”表现了杜甫怎样的情怀？",
+          "options": [
+            {
+              "key": "A",
+              "text": "对安居生活的羡慕"
+            },
+            {
+              "key": "B",
+              "text": "推己及人、忧念天下寒士的仁者胸怀"
+            },
+            {
+              "key": "C",
+              "text": "对富贵人家的讥讽"
+            },
+            {
+              "key": "D",
+              "text": "对归隐山林的向往"
+            }
+          ],
+          "answer": "B",
+          "analysis": "由自身茅屋破漏之苦推想天下寒士，宁“吾庐独破受冻死亦足”，正是推己及人的仁者之心。",
+          "source": "改编",
+          "sourceNote": "改编自公开初中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-dufu-07-2",
+          "type": "judge",
+          "stem": "此诗写于杜甫寓居成都草堂期间。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "上元元年杜甫于浣花溪畔营草堂，次年秋茅屋为风雨所破，遂有此作。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

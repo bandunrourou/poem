@@ -130,99 +130,6 @@
     {
       "actNo": 2,
       "actId": "tangyin-02",
-      "title": "画鸡",
-      "author": "唐寅",
-      "year": 1515,
-      "yearLabel": "约正德末",
-      "era": "mingqing",
-      "mapPeriod": "ming",
-      "poemText": [
-        "头上红冠不用裁，满身雪白走将来。",
-        "平生不敢轻言语，一叫千门万户开。"
-      ],
-      "background": "此为唐寅题画之作。画中一只白羽公鸡昂然行来，诗人就画题诗，二十八字写尽其形与神，为明清题画诗中流传最广的一首。",
-      "appreciation": "前两句写形：“红冠不用裁”言其天成，“满身雪白”言其洁净，一红一白，色彩鲜明；后两句写神：“不敢轻言语”蓄势，“一叫千门万户开”陡然放开，以报晓之功写雄鸡之威，小诗而有大气。",
-      "glossary": [
-        {
-          "word": "裁",
-          "reading": "cái",
-          "meaning": "剪裁，此指人工修饰"
-        },
-        {
-          "word": "将",
-          "reading": "jiāng",
-          "meaning": "助词，用于动词后，无实义"
-        },
-        {
-          "word": "千门万户",
-          "reading": "qiān mén wàn hù",
-          "meaning": "形容人家众多"
-        }
-      ],
-      "place": {
-        "placeName": "苏州（吴趋坊）",
-        "lat": 31.3,
-        "lon": 120.6,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 2,
-        "prevActId": "tangyin-01"
-      },
-      "questions": [
-        {
-          "questionId": "q-tangyin-02-1",
-          "type": "single",
-          "stem": "“平生不敢轻言语，一叫千门万户开”主要运用了什么手法？",
-          "options": [
-            {
-              "key": "A",
-              "text": "先抑后扬"
-            },
-            {
-              "key": "B",
-              "text": "直抒胸臆"
-            },
-            {
-              "key": "C",
-              "text": "借古讽今"
-            },
-            {
-              "key": "D",
-              "text": "托物言志"
-            }
-          ],
-          "answer": "A",
-          "analysis": "前句写其“不敢轻言语”作抑，后句写一鸣而万户开门作扬，抑扬之间见雄鸡之威。",
-          "source": "改编",
-          "sourceNote": "改编自公开小学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-tangyin-02-2",
-          "type": "judge",
-          "stem": "这是一首题画诗，写画中雄鸡的形貌与报晓之能。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "诗就画上雄鸡而作，先写红冠白羽之形，再写一鸣报晓之神，是题画诗的名篇。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 3,
-      "actId": "tangyin-03",
       "title": "一剪梅·雨打梨花深闭门",
       "author": "唐寅",
       "year": 1505,
@@ -266,12 +173,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 3,
-        "prevActId": "tangyin-02"
+        "order": 2,
+        "prevActId": "tangyin-01"
       },
       "questions": [
         {
-          "questionId": "q-tangyin-03-1",
+          "questionId": "q-tangyin-02-1",
           "type": "single",
           "stem": "全词多组叠句（如“孤负青春，虚负青春”），其效果是？",
           "options": [
@@ -299,7 +206,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-tangyin-03-2",
+          "questionId": "q-tangyin-02-2",
           "type": "judge",
           "stem": "“行也思君，坐也思君”以行坐两个动作写思念之无时或已。",
           "options": [
@@ -321,8 +228,8 @@
       ]
     },
     {
-      "actNo": 4,
-      "actId": "tangyin-04",
+      "actNo": 3,
+      "actId": "tangyin-03",
       "title": "言志",
       "author": "唐寅",
       "year": 1509,
@@ -364,12 +271,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 4,
-        "prevActId": "tangyin-03"
+        "order": 3,
+        "prevActId": "tangyin-02"
       },
       "questions": [
         {
-          "questionId": "q-tangyin-04-1",
+          "questionId": "q-tangyin-03-1",
           "type": "single",
           "stem": "前两句连用四个“不”，其作用是？",
           "options": [
@@ -397,7 +304,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-tangyin-04-2",
+          "questionId": "q-tangyin-03-2",
           "type": "judge",
           "stem": "“不使人间造孽钱”以卖画所得为洁，见其自守之志。",
           "options": [
@@ -412,6 +319,99 @@
           ],
           "answer": "T",
           "analysis": "画为自写青山，钱为自食其力，故曰不使造孽钱。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "tangyin-04",
+      "title": "画鸡",
+      "author": "唐寅",
+      "year": 1515,
+      "yearLabel": "约正德末",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "头上红冠不用裁，满身雪白走将来。",
+        "平生不敢轻言语，一叫千门万户开。"
+      ],
+      "background": "此为唐寅题画之作。画中一只白羽公鸡昂然行来，诗人就画题诗，二十八字写尽其形与神，为明清题画诗中流传最广的一首。",
+      "appreciation": "前两句写形：“红冠不用裁”言其天成，“满身雪白”言其洁净，一红一白，色彩鲜明；后两句写神：“不敢轻言语”蓄势，“一叫千门万户开”陡然放开，以报晓之功写雄鸡之威，小诗而有大气。",
+      "glossary": [
+        {
+          "word": "裁",
+          "reading": "cái",
+          "meaning": "剪裁，此指人工修饰"
+        },
+        {
+          "word": "将",
+          "reading": "jiāng",
+          "meaning": "助词，用于动词后，无实义"
+        },
+        {
+          "word": "千门万户",
+          "reading": "qiān mén wàn hù",
+          "meaning": "形容人家众多"
+        }
+      ],
+      "place": {
+        "placeName": "苏州（吴趋坊）",
+        "lat": 31.3,
+        "lon": 120.6,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "tangyin-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-tangyin-04-1",
+          "type": "single",
+          "stem": "“平生不敢轻言语，一叫千门万户开”主要运用了什么手法？",
+          "options": [
+            {
+              "key": "A",
+              "text": "先抑后扬"
+            },
+            {
+              "key": "B",
+              "text": "直抒胸臆"
+            },
+            {
+              "key": "C",
+              "text": "借古讽今"
+            },
+            {
+              "key": "D",
+              "text": "托物言志"
+            }
+          ],
+          "answer": "A",
+          "analysis": "前句写其“不敢轻言语”作抑，后句写一鸣而万户开门作扬，抑扬之间见雄鸡之威。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-tangyin-04-2",
+          "type": "judge",
+          "stem": "这是一首题画诗，写画中雄鸡的形貌与报晓之能。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "诗就画上雄鸡而作，先写红冠白羽之形，再写一鸣报晓之神，是题画诗的名篇。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

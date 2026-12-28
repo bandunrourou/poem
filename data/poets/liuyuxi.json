@@ -24,6 +24,104 @@
     {
       "actNo": 1,
       "actId": "liuyuxi-01",
+      "title": "秋词（其一）",
+      "author": "刘禹锡",
+      "year": 808,
+      "yearLabel": "约元和三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "自古逢秋悲寂寥，我言秋日胜春朝。",
+        "晴空一鹤排云上，便引诗情到碧霄。"
+      ],
+      "background": "刘禹锡贬居朗州时作。历来悲秋之作甚多，此诗偏说秋胜于春，是翻案之作。",
+      "appreciation": "首句先立靶子：自古逢秋便悲寂寥。次句立刻翻案：“我言秋日胜春朝。”—— 一个“我言”，语气极硬。后两句替他作证：晴空里一只鹤排云直上，把我的诗情也带到碧霄去了。不写秋之萧瑟，只写秋之高爽；不写愁，只写兴。一鹤冲天，是景，也是人。二十八字，把千年的悲秋之调一举翻过。",
+      "glossary": [
+        {
+          "word": "寂寥",
+          "reading": "jì liáo",
+          "meaning": "冷落空旷"
+        },
+        {
+          "word": "春朝",
+          "reading": "chūn zhāo",
+          "meaning": "春天的早晨，指春日"
+        },
+        {
+          "word": "排云",
+          "reading": "pái yún",
+          "meaning": "推开云层"
+        },
+        {
+          "word": "碧霄",
+          "reading": "bì xiāo",
+          "meaning": "碧蓝的天空"
+        }
+      ],
+      "place": {
+        "placeName": "朗州（今湖南常德）",
+        "lat": 29.03,
+        "lon": 111.7,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-liuyuxi-01-1",
+          "type": "single",
+          "stem": "“晴空一鹤排云上，便引诗情到碧霄”所写的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "秋天的寂寥与凄凉"
+            },
+            {
+              "key": "B",
+              "text": "以一鹤冲天的景象写秋之高爽，寄托昂扬之志"
+            },
+            {
+              "key": "C",
+              "text": "描写鹤的飞行习性"
+            },
+            {
+              "key": "D",
+              "text": "说明秋天天高云淡"
+            }
+          ],
+          "answer": "B",
+          "analysis": "鹤即诗人自况，排云而上，正是翻案之证。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-liuyuxi-01-2",
+          "type": "judge",
+          "stem": "“我言秋日胜春朝”以“我言”二字见出翻案立论的自信。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "先立旧说再出己见，语气斩截，是此诗得力处。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "liuyuxi-02",
       "title": "竹枝词（其一）",
       "author": "刘禹锡",
       "year": 822,
@@ -70,12 +168,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 1,
-        "prevActId": null
+        "order": 2,
+        "prevActId": "liuyuxi-01"
       },
       "questions": [
         {
-          "questionId": "q-liuyuxi-01-1",
+          "questionId": "q-liuyuxi-02-1",
           "type": "single",
           "stem": "“道是无晴却有晴”中的“晴”用法是？",
           "options": [
@@ -103,7 +201,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-liuyuxi-01-2",
+          "questionId": "q-liuyuxi-02-2",
           "type": "judge",
           "stem": "全诗以少女口吻写成，写她听歌时猜测对方心意的微妙心理。",
           "options": [
@@ -125,8 +223,8 @@
       ]
     },
     {
-      "actNo": 2,
-      "actId": "liuyuxi-02",
+      "actNo": 3,
+      "actId": "liuyuxi-03",
       "title": "乌衣巷",
       "author": "刘禹锡",
       "year": 826,
@@ -173,12 +271,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 2,
-        "prevActId": "liuyuxi-01"
+        "order": 3,
+        "prevActId": "liuyuxi-02"
       },
       "questions": [
         {
-          "questionId": "q-liuyuxi-02-1",
+          "questionId": "q-liuyuxi-03-1",
           "type": "single",
           "stem": "“旧时王谢堂前燕，飞入寻常百姓家”抒发的是？",
           "options": [
@@ -206,7 +304,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-liuyuxi-02-2",
+          "questionId": "q-liuyuxi-03-2",
           "type": "judge",
           "stem": "“朱雀桥边野草花”的“花”字用作动词，意为开花，暗示此地已荒芜无人。",
           "options": [
@@ -221,104 +319,6 @@
           ],
           "answer": "T",
           "analysis": "野草自开自落，正因久无人迹；一字之用，荒凉之感已出。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 3,
-      "actId": "liuyuxi-03",
-      "title": "秋词（其一）",
-      "author": "刘禹锡",
-      "year": 808,
-      "yearLabel": "约元和三年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "自古逢秋悲寂寥，我言秋日胜春朝。",
-        "晴空一鹤排云上，便引诗情到碧霄。"
-      ],
-      "background": "刘禹锡贬居朗州时作。历来悲秋之作甚多，此诗偏说秋胜于春，是翻案之作。",
-      "appreciation": "首句先立靶子：自古逢秋便悲寂寥。次句立刻翻案：“我言秋日胜春朝。”—— 一个“我言”，语气极硬。后两句替他作证：晴空里一只鹤排云直上，把我的诗情也带到碧霄去了。不写秋之萧瑟，只写秋之高爽；不写愁，只写兴。一鹤冲天，是景，也是人。二十八字，把千年的悲秋之调一举翻过。",
-      "glossary": [
-        {
-          "word": "寂寥",
-          "reading": "jì liáo",
-          "meaning": "冷落空旷"
-        },
-        {
-          "word": "春朝",
-          "reading": "chūn zhāo",
-          "meaning": "春天的早晨，指春日"
-        },
-        {
-          "word": "排云",
-          "reading": "pái yún",
-          "meaning": "推开云层"
-        },
-        {
-          "word": "碧霄",
-          "reading": "bì xiāo",
-          "meaning": "碧蓝的天空"
-        }
-      ],
-      "place": {
-        "placeName": "朗州（今湖南常德）",
-        "lat": 29.03,
-        "lon": 111.7,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "liuyuxi-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-liuyuxi-03-1",
-          "type": "single",
-          "stem": "“晴空一鹤排云上，便引诗情到碧霄”所写的是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "秋天的寂寥与凄凉"
-            },
-            {
-              "key": "B",
-              "text": "以一鹤冲天的景象写秋之高爽，寄托昂扬之志"
-            },
-            {
-              "key": "C",
-              "text": "描写鹤的飞行习性"
-            },
-            {
-              "key": "D",
-              "text": "说明秋天天高云淡"
-            }
-          ],
-          "answer": "B",
-          "analysis": "鹤即诗人自况，排云而上，正是翻案之证。",
-          "source": "改编",
-          "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-liuyuxi-03-2",
-          "type": "judge",
-          "stem": "“我言秋日胜春朝”以“我言”二字见出翻案立论的自信。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "先立旧说再出己见，语气斩截，是此诗得力处。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

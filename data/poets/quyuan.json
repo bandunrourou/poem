@@ -243,115 +243,6 @@
     {
       "actNo": 3,
       "actId": "quyuan-03",
-      "title": "离骚（节选）",
-      "author": "屈原",
-      "year": -304,
-      "yearLabel": "约楚怀王二十五年",
-      "era": "preqin",
-      "mapPeriod": "shangzhou",
-      "poemText": [
-        "帝高阳之苗裔兮，朕皇考曰伯庸。",
-        "摄提贞于孟陬兮，惟庚寅吾以降。",
-        "皇览揆余初度兮，肇锡余以嘉名：",
-        "名余曰正则兮，字余曰灵均。",
-        "纷吾既有此内美兮，又重之以修能。",
-        "扈江离与辟芷兮，纫秋兰以为佩。",
-        "汩余若将不及兮，恐年岁之不吾与。",
-        "朝搴阰之木兰兮，夕揽洲之宿莽。",
-        "日月忽其不淹兮，春与秋其代序。",
-        "惟草木之零落兮，恐美人之迟暮。",
-        "长太息以掩涕兮，哀民生之多艰。",
-        "亦余心之所善兮，虽九死其犹未悔。",
-        "路漫漫其修远兮，吾将上下而求索。"
-      ],
-      "background": "屈原被疏后放于汉北，行吟泽畔，回顾身世与抱负，写下《离骚》。此篇自叙高阳之裔、庚寅降生，继而以香草自饰，抒“恐美人之迟暮”的忧思与“上下而求索”的执着。",
-      "appreciation": "节选先立身世之高贵，再写修能之勤勉，最后以“哀民生之多艰”“虽九死其犹未悔”“路漫漫其修远兮，吾将上下而求索”三层递进，把个人遭际与家国命运熔为一体，奠定楚辞“香草美人”的象征体系。",
-      "glossary": [
-        {
-          "word": "苗裔",
-          "reading": "miáo yì",
-          "meaning": "后代子孙"
-        },
-        {
-          "word": "摄提",
-          "reading": "shè tí",
-          "meaning": "摄提格，古以纪年的寅年"
-        },
-        {
-          "word": "扈",
-          "reading": "hù",
-          "meaning": "披、佩带"
-        },
-        {
-          "word": "宿莽",
-          "reading": "sù mǎng",
-          "meaning": "经冬不死的草"
-        }
-      ],
-      "place": {
-        "placeName": "汉北（襄阳）",
-        "lat": 32.03,
-        "lon": 112.14,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "quyuan-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-quyuan-03-1",
-          "type": "single",
-          "stem": "“路漫漫其修远兮，吾将上下而求索”表达了什么？",
-          "options": [
-            {
-              "key": "A",
-              "text": "对归隐田园的向往"
-            },
-            {
-              "key": "B",
-              "text": "对道路艰险的畏惧"
-            },
-            {
-              "key": "C",
-              "text": "追求理想百折不挠的精神"
-            },
-            {
-              "key": "D",
-              "text": "对故都的思念"
-            }
-          ],
-          "answer": "C",
-          "analysis": "“修远”言路之长，“上下而求索”言求之不止，写出诗人为理想不懈追寻的执着。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-quyuan-03-2",
-          "type": "judge",
-          "stem": "《离骚》是中国古代最长的抒情诗。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "《离骚》三百七十余句、二千四百余字，自叙生平与理想，历来被视为我国古代最长的抒情诗。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "quyuan-04",
       "title": "九歌·湘夫人（节选）",
       "author": "屈原",
       "year": -312,
@@ -407,12 +298,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 4,
-        "prevActId": "quyuan-03"
+        "order": 3,
+        "prevActId": "quyuan-02"
       },
       "questions": [
         {
-          "questionId": "q-quyuan-04-1",
+          "questionId": "q-quyuan-03-1",
           "type": "single",
           "stem": "“袅袅兮秋风，洞庭波兮木叶下”的表达效果是？",
           "options": [
@@ -440,7 +331,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-quyuan-04-2",
+          "questionId": "q-quyuan-03-2",
           "type": "judge",
           "stem": "“鸟何萃兮蘋中，罾何为兮木上”以颠倒失常之象，暗示所求不得。",
           "options": [
@@ -462,8 +353,8 @@
       ]
     },
     {
-      "actNo": 5,
-      "actId": "quyuan-05",
+      "actNo": 4,
+      "actId": "quyuan-04",
       "title": "九歌·东皇太一",
       "author": "屈原",
       "year": -310,
@@ -520,12 +411,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 5,
-        "prevActId": "quyuan-04"
+        "order": 4,
+        "prevActId": "quyuan-03"
       },
       "questions": [
         {
-          "questionId": "q-quyuan-05-1",
+          "questionId": "q-quyuan-04-1",
           "type": "single",
           "stem": "全篇写祭祀，主要借助什么来铺陈？",
           "options": [
@@ -553,7 +444,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-quyuan-05-2",
+          "questionId": "q-quyuan-04-2",
           "type": "judge",
           "stem": "“芳菲菲兮满堂”以香气弥漫写神灵降临的氛围。",
           "options": [
@@ -568,6 +459,115 @@
           ],
           "answer": "T",
           "analysis": "楚辞多以香草写神，香气即神之近。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "quyuan-05",
+      "title": "离骚（节选）",
+      "author": "屈原",
+      "year": -304,
+      "yearLabel": "约楚怀王二十五年",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "帝高阳之苗裔兮，朕皇考曰伯庸。",
+        "摄提贞于孟陬兮，惟庚寅吾以降。",
+        "皇览揆余初度兮，肇锡余以嘉名：",
+        "名余曰正则兮，字余曰灵均。",
+        "纷吾既有此内美兮，又重之以修能。",
+        "扈江离与辟芷兮，纫秋兰以为佩。",
+        "汩余若将不及兮，恐年岁之不吾与。",
+        "朝搴阰之木兰兮，夕揽洲之宿莽。",
+        "日月忽其不淹兮，春与秋其代序。",
+        "惟草木之零落兮，恐美人之迟暮。",
+        "长太息以掩涕兮，哀民生之多艰。",
+        "亦余心之所善兮，虽九死其犹未悔。",
+        "路漫漫其修远兮，吾将上下而求索。"
+      ],
+      "background": "屈原被疏后放于汉北，行吟泽畔，回顾身世与抱负，写下《离骚》。此篇自叙高阳之裔、庚寅降生，继而以香草自饰，抒“恐美人之迟暮”的忧思与“上下而求索”的执着。",
+      "appreciation": "节选先立身世之高贵，再写修能之勤勉，最后以“哀民生之多艰”“虽九死其犹未悔”“路漫漫其修远兮，吾将上下而求索”三层递进，把个人遭际与家国命运熔为一体，奠定楚辞“香草美人”的象征体系。",
+      "glossary": [
+        {
+          "word": "苗裔",
+          "reading": "miáo yì",
+          "meaning": "后代子孙"
+        },
+        {
+          "word": "摄提",
+          "reading": "shè tí",
+          "meaning": "摄提格，古以纪年的寅年"
+        },
+        {
+          "word": "扈",
+          "reading": "hù",
+          "meaning": "披、佩带"
+        },
+        {
+          "word": "宿莽",
+          "reading": "sù mǎng",
+          "meaning": "经冬不死的草"
+        }
+      ],
+      "place": {
+        "placeName": "汉北（襄阳）",
+        "lat": 32.03,
+        "lon": 112.14,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "quyuan-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-quyuan-05-1",
+          "type": "single",
+          "stem": "“路漫漫其修远兮，吾将上下而求索”表达了什么？",
+          "options": [
+            {
+              "key": "A",
+              "text": "对归隐田园的向往"
+            },
+            {
+              "key": "B",
+              "text": "对道路艰险的畏惧"
+            },
+            {
+              "key": "C",
+              "text": "追求理想百折不挠的精神"
+            },
+            {
+              "key": "D",
+              "text": "对故都的思念"
+            }
+          ],
+          "answer": "C",
+          "analysis": "“修远”言路之长，“上下而求索”言求之不止，写出诗人为理想不懈追寻的执着。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-quyuan-05-2",
+          "type": "judge",
+          "stem": "《离骚》是中国古代最长的抒情诗。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "《离骚》三百七十余句、二千四百余字，自叙生平与理想，历来被视为我国古代最长的抒情诗。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

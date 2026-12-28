@@ -24,6 +24,112 @@
     {
       "actNo": 1,
       "actId": "gushi-01",
+      "title": "青青河畔草",
+      "author": "古诗十九首",
+      "year": 140,
+      "yearLabel": "东汉",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "青青河畔草，郁郁园中柳。",
+        "盈盈楼上女，皎皎当窗牖。",
+        "娥娥红粉妆，纤纤出素手。",
+        "昔为倡家女，今为荡子妇。",
+        "荡子行不归，空床难独守。"
+      ],
+      "background": "《古诗十九首》之二。写一位女子春日当窗、思念远行丈夫的情景。开篇六句连用叠字，是汉末文人五言诗的名例。",
+      "appreciation": "前六句六组叠字：青青、郁郁、盈盈、皎皎、娥娥、纤纤 —— 由草及柳，由柳及楼，由楼及人，由人及妆，由妆及手，一层层推近，镜头愈收愈细，最后停在“纤纤出素手”上。这六句只写景与人，不写情。后四句忽然交代身世：昔为倡家女，今为荡子妇；荡子行不归，空床难独守。至此才知道前面那一身明艳，全无人看。以盛妆写寂寞，是最狠的写法。",
+      "glossary": [
+        {
+          "word": "郁郁",
+          "reading": "yù yù",
+          "meaning": "茂盛的样子"
+        },
+        {
+          "word": "盈盈",
+          "reading": "yíng yíng",
+          "meaning": "仪态美好的样子"
+        },
+        {
+          "word": "窗牖",
+          "reading": "chuāng yǒu",
+          "meaning": "窗户"
+        },
+        {
+          "word": "娥娥",
+          "reading": "é é",
+          "meaning": "容貌美好的样子"
+        },
+        {
+          "word": "荡子",
+          "reading": "dàng zǐ",
+          "meaning": "远行在外的人"
+        }
+      ],
+      "place": {
+        "placeName": "洛阳（今河南洛阳）",
+        "lat": 34.62,
+        "lon": 112.45,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-gushi-01-1",
+          "type": "single",
+          "stem": "前六句连用叠字，其表达效果是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "追求音律，与内容无关"
+            },
+            {
+              "key": "B",
+              "text": "由景及人层层推近，最后停在素手，为下文寂寞作反衬"
+            },
+            {
+              "key": "C",
+              "text": "说明园中草木茂盛"
+            },
+            {
+              "key": "D",
+              "text": "写女子的妆扮过程"
+            }
+          ],
+          "answer": "B",
+          "analysis": "镜头愈收愈细，而所写愈盛，则后文之空床愈冷。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-gushi-01-2",
+          "type": "judge",
+          "stem": "全诗以盛妆明艳之景，反衬“空床难独守”的寂寞。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "妆愈盛而无人看，愈见其孤。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "gushi-02",
       "title": "行行重行行",
       "author": "《古诗十九首》无名氏",
       "year": 150,
@@ -76,12 +182,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 1,
-        "prevActId": null
+        "order": 2,
+        "prevActId": "gushi-01"
       },
       "questions": [
         {
-          "questionId": "q-gushi-01-1",
+          "questionId": "q-gushi-02-1",
           "type": "single",
           "stem": "“胡马依北风，越鸟巢南枝”两句的作用是？",
           "options": [
@@ -109,7 +215,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-gushi-01-2",
+          "questionId": "q-gushi-02-2",
           "type": "judge",
           "stem": "“衣带日已缓”是以衣带宽松写人因相思而日渐消瘦。",
           "options": [
@@ -131,8 +237,8 @@
       ]
     },
     {
-      "actNo": 2,
-      "actId": "gushi-02",
+      "actNo": 3,
+      "actId": "gushi-03",
       "title": "迢迢牵牛星",
       "author": "《古诗十九首》无名氏",
       "year": 160,
@@ -182,12 +288,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 2,
-        "prevActId": "gushi-01"
+        "order": 3,
+        "prevActId": "gushi-02"
       },
       "questions": [
         {
-          "questionId": "q-gushi-02-1",
+          "questionId": "q-gushi-03-1",
           "type": "single",
           "stem": "“盈盈一水间，脉脉不得语”表达的是？",
           "options": [
@@ -215,7 +321,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-gushi-02-2",
+          "questionId": "q-gushi-03-2",
           "type": "judge",
           "stem": "本诗十句连用六组叠字，增强了音韵与情致。",
           "options": [
@@ -237,8 +343,8 @@
       ]
     },
     {
-      "actNo": 3,
-      "actId": "gushi-03",
+      "actNo": 4,
+      "actId": "gushi-04",
       "title": "涉江采芙蓉",
       "author": "《古诗十九首》无名氏",
       "year": 170,
@@ -287,12 +393,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 3,
-        "prevActId": "gushi-02"
+        "order": 4,
+        "prevActId": "gushi-03"
       },
       "questions": [
         {
-          "questionId": "q-gushi-03-1",
+          "questionId": "q-gushi-04-1",
           "type": "single",
           "stem": "“采之欲遗谁？所思在远道”在诗中的作用是？",
           "options": [
@@ -320,7 +426,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-gushi-03-2",
+          "questionId": "q-gushi-04-2",
           "type": "judge",
           "stem": "“同心而离居”是说彼此心意相通却分隔两地。",
           "options": [
@@ -335,112 +441,6 @@
           ],
           "answer": "T",
           "analysis": "同心指情意相契，离居指异地分处，愈见“忧伤以终老”之无可如何。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "gushi-04",
-      "title": "青青河畔草",
-      "author": "古诗十九首",
-      "year": 140,
-      "yearLabel": "东汉",
-      "era": "qinhan",
-      "mapPeriod": "qinhan",
-      "poemText": [
-        "青青河畔草，郁郁园中柳。",
-        "盈盈楼上女，皎皎当窗牖。",
-        "娥娥红粉妆，纤纤出素手。",
-        "昔为倡家女，今为荡子妇。",
-        "荡子行不归，空床难独守。"
-      ],
-      "background": "《古诗十九首》之二。写一位女子春日当窗、思念远行丈夫的情景。开篇六句连用叠字，是汉末文人五言诗的名例。",
-      "appreciation": "前六句六组叠字：青青、郁郁、盈盈、皎皎、娥娥、纤纤 —— 由草及柳，由柳及楼，由楼及人，由人及妆，由妆及手，一层层推近，镜头愈收愈细，最后停在“纤纤出素手”上。这六句只写景与人，不写情。后四句忽然交代身世：昔为倡家女，今为荡子妇；荡子行不归，空床难独守。至此才知道前面那一身明艳，全无人看。以盛妆写寂寞，是最狠的写法。",
-      "glossary": [
-        {
-          "word": "郁郁",
-          "reading": "yù yù",
-          "meaning": "茂盛的样子"
-        },
-        {
-          "word": "盈盈",
-          "reading": "yíng yíng",
-          "meaning": "仪态美好的样子"
-        },
-        {
-          "word": "窗牖",
-          "reading": "chuāng yǒu",
-          "meaning": "窗户"
-        },
-        {
-          "word": "娥娥",
-          "reading": "é é",
-          "meaning": "容貌美好的样子"
-        },
-        {
-          "word": "荡子",
-          "reading": "dàng zǐ",
-          "meaning": "远行在外的人"
-        }
-      ],
-      "place": {
-        "placeName": "洛阳（今河南洛阳）",
-        "lat": 34.62,
-        "lon": 112.45,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 4,
-        "prevActId": "gushi-03"
-      },
-      "questions": [
-        {
-          "questionId": "q-gushi-04-1",
-          "type": "single",
-          "stem": "前六句连用叠字，其表达效果是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "追求音律，与内容无关"
-            },
-            {
-              "key": "B",
-              "text": "由景及人层层推近，最后停在素手，为下文寂寞作反衬"
-            },
-            {
-              "key": "C",
-              "text": "说明园中草木茂盛"
-            },
-            {
-              "key": "D",
-              "text": "写女子的妆扮过程"
-            }
-          ],
-          "answer": "B",
-          "analysis": "镜头愈收愈细，而所写愈盛，则后文之空床愈冷。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-gushi-04-2",
-          "type": "judge",
-          "stem": "全诗以盛妆明艳之景，反衬“空床难独守”的寂寞。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "妆愈盛而无人看，愈见其孤。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

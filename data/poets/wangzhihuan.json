@@ -127,6 +127,99 @@
     {
       "actNo": 2,
       "actId": "wangzhihuan-02",
+      "title": "送别",
+      "author": "王之涣",
+      "year": 730,
+      "yearLabel": "约开元十八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "杨柳东风树，青青夹御河。",
+        "近来攀折苦，应为别离多。"
+      ],
+      "background": "王之涣长安送别之作。唐人有折柳送别之俗，诗人由柳枝被折之多，见离别之众。",
+      "appreciation": "前两句写柳：东风中的杨柳，青青地夹着御河两岸 —— 是寻常春景，也是送别之地。后两句一转：“近来攀折苦，应为别离多。”—— 近来这柳枝被折得太苦了，想来是因为离别的人太多。不写自己一别之恨，而写众人别离之多；不写人情，而写柳之受苦。以小见大，是唐人绝句的常法，而此篇尤见委婉。",
+      "glossary": [
+        {
+          "word": "御河",
+          "reading": "yù hé",
+          "meaning": "流经宫苑的河道，此指长安城边水渠"
+        },
+        {
+          "word": "攀折",
+          "reading": "pān zhé",
+          "meaning": "折柳枝赠别"
+        },
+        {
+          "word": "应为",
+          "reading": "yīng wèi",
+          "meaning": "大概因为"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "wangzhihuan-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangzhihuan-02-1",
+          "type": "single",
+          "stem": "“近来攀折苦，应为别离多”的写法特点是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "直说自己离别之恨"
+            },
+            {
+              "key": "B",
+              "text": "由柳枝被折之多推想离人之众，以小见大"
+            },
+            {
+              "key": "C",
+              "text": "埋怨行人损伤树木"
+            },
+            {
+              "key": "D",
+              "text": "描写春天柳树生长"
+            }
+          ],
+          "answer": "B",
+          "analysis": "不写情而情在其中，是绝句最见含蓄处。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangzhihuan-02-2",
+          "type": "judge",
+          "stem": "唐人折柳赠别，故“攀折”二字兼含送别之意。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "柳谐“留”，折柳即挽留，是唐诗常见的意象。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "wangzhihuan-03",
       "title": "凉州词（其一）",
       "author": "王之涣",
       "year": 735,
@@ -173,12 +266,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 2,
-        "prevActId": "wangzhihuan-01"
+        "order": 3,
+        "prevActId": "wangzhihuan-02"
       },
       "questions": [
         {
-          "questionId": "q-wangzhihuan-02-1",
+          "questionId": "q-wangzhihuan-03-1",
           "type": "single",
           "stem": "“春风不度玉门关”表面写自然现象，实际暗指什么？",
           "options": [
@@ -206,7 +299,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-wangzhihuan-02-2",
+          "questionId": "q-wangzhihuan-03-2",
           "type": "judge",
           "stem": "“一片孤城万仞山”中的“一片”极言城之小，与“万仞”形成对照，突出孤城之孤。",
           "options": [
@@ -221,99 +314,6 @@
           ],
           "answer": "T",
           "analysis": "城只“一片”，山有“万仞”，大小悬殊，人在其中的渺小与孤寂便不待言而自见。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 3,
-      "actId": "wangzhihuan-03",
-      "title": "送别",
-      "author": "王之涣",
-      "year": 730,
-      "yearLabel": "约开元十八年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "杨柳东风树，青青夹御河。",
-        "近来攀折苦，应为别离多。"
-      ],
-      "background": "王之涣长安送别之作。唐人有折柳送别之俗，诗人由柳枝被折之多，见离别之众。",
-      "appreciation": "前两句写柳：东风中的杨柳，青青地夹着御河两岸 —— 是寻常春景，也是送别之地。后两句一转：“近来攀折苦，应为别离多。”—— 近来这柳枝被折得太苦了，想来是因为离别的人太多。不写自己一别之恨，而写众人别离之多；不写人情，而写柳之受苦。以小见大，是唐人绝句的常法，而此篇尤见委婉。",
-      "glossary": [
-        {
-          "word": "御河",
-          "reading": "yù hé",
-          "meaning": "流经宫苑的河道，此指长安城边水渠"
-        },
-        {
-          "word": "攀折",
-          "reading": "pān zhé",
-          "meaning": "折柳枝赠别"
-        },
-        {
-          "word": "应为",
-          "reading": "yīng wèi",
-          "meaning": "大概因为"
-        }
-      ],
-      "place": {
-        "placeName": "长安（今陕西西安）",
-        "lat": 34.27,
-        "lon": 108.95,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "wangzhihuan-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-wangzhihuan-03-1",
-          "type": "single",
-          "stem": "“近来攀折苦，应为别离多”的写法特点是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "直说自己离别之恨"
-            },
-            {
-              "key": "B",
-              "text": "由柳枝被折之多推想离人之众，以小见大"
-            },
-            {
-              "key": "C",
-              "text": "埋怨行人损伤树木"
-            },
-            {
-              "key": "D",
-              "text": "描写春天柳树生长"
-            }
-          ],
-          "answer": "B",
-          "analysis": "不写情而情在其中，是绝句最见含蓄处。",
-          "source": "改编",
-          "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-wangzhihuan-03-2",
-          "type": "judge",
-          "stem": "唐人折柳赠别，故“攀折”二字兼含送别之意。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "柳谐“留”，折柳即挽留，是唐诗常见的意象。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

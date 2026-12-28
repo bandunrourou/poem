@@ -218,110 +218,6 @@
     {
       "actNo": 3,
       "actId": "liqingzhao-03",
-      "title": "声声慢（寻寻觅觅）",
-      "author": "李清照",
-      "year": 1135,
-      "yearLabel": "约绍兴年间",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "寻寻觅觅，冷冷清清，凄凄惨惨戚戚。",
-        "乍暖还寒时候，最难将息。",
-        "三杯两盏淡酒，怎敌他、晚来风急！",
-        "雁过也，正伤心，却是旧时相识。",
-        "满地黄花堆积，憔悴损，如今有谁堪摘？",
-        "守着窗儿，独自怎生得黑！",
-        "梧桐更兼细雨，到黄昏、点点滴滴。",
-        "这次第，怎一个愁字了得！"
-      ],
-      "background": "靖康之变后，李清照南渡，丈夫赵明诚病逝，所藏金石书画散佚殆尽。晚年寓居临安，孤苦无依，遂作此词，写尽国破家亡、夫死流离之痛。",
-      "appreciation": "开篇十四叠字，由动作之“寻寻觅觅”到环境之“冷冷清清”再到心境之“凄凄惨惨戚戚”，层层深入，为词史创格。后以淡酒、晚风、过雁、黄花、梧桐细雨层层铺写，结句“怎一个愁字了得”以问作收，愁到无法言说。",
-      "glossary": [
-        {
-          "word": "将息",
-          "reading": "jiāng xī",
-          "meaning": "调养、休息"
-        },
-        {
-          "word": "堪摘",
-          "reading": "kān zhāi",
-          "meaning": "可摘取"
-        },
-        {
-          "word": "怎生",
-          "reading": "zěn shēng",
-          "meaning": "怎样、如何"
-        },
-        {
-          "word": "次第",
-          "reading": "cì dì",
-          "meaning": "情形、光景"
-        }
-      ],
-      "place": {
-        "placeName": "临安（杭州）",
-        "lat": 30.25,
-        "lon": 120.16,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "liqingzhao-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-liqingzhao-03-1",
-          "type": "single",
-          "stem": "“寻寻觅觅，冷冷清清，凄凄惨惨戚戚”十四叠字的作用是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "仅为音律回环之美"
-            },
-            {
-              "key": "B",
-              "text": "由动作、环境到心境，层层写出孤苦无依"
-            },
-            {
-              "key": "C",
-              "text": "描写秋日天气变化"
-            },
-            {
-              "key": "D",
-              "text": "追忆往昔欢乐"
-            }
-          ],
-          "answer": "B",
-          "analysis": "先写无所依傍的寻找动作，再写周遭冷清，最后落到心境凄惨，十四字三层递进，是词史上有名的创格。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-liqingzhao-03-2",
-          "type": "judge",
-          "stem": "“雁过也，正伤心，却是旧时相识”借过雁写故国之思与怀人之痛。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "北雁南来，似曾相识，而中原已失、丈夫已亡，见雁而生“旧时”之感，正是双重的伤心。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "liqingzhao-04",
       "title": "夏日绝句",
       "author": "李清照",
       "year": 1129,
@@ -358,12 +254,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 4,
-        "prevActId": "liqingzhao-03"
+        "order": 3,
+        "prevActId": "liqingzhao-02"
       },
       "questions": [
         {
-          "questionId": "q-liqingzhao-04-1",
+          "questionId": "q-liqingzhao-03-1",
           "type": "single",
           "stem": "诗中借项羽“不肯过江东”之事，所讽刺的是？",
           "options": [
@@ -391,7 +287,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-liqingzhao-04-2",
+          "questionId": "q-liqingzhao-03-2",
           "type": "judge",
           "stem": "“生当作人杰，死亦为鬼雄”两句以生死并举，语气斩截。",
           "options": [
@@ -413,8 +309,8 @@
       ]
     },
     {
-      "actNo": 5,
-      "actId": "liqingzhao-05",
+      "actNo": 4,
+      "actId": "liqingzhao-04",
       "title": "渔家傲（天接云涛连晓雾）",
       "author": "李清照",
       "year": 1130,
@@ -463,12 +359,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 5,
-        "prevActId": "liqingzhao-04"
+        "order": 4,
+        "prevActId": "liqingzhao-03"
       },
       "questions": [
         {
-          "questionId": "q-liqingzhao-05-1",
+          "questionId": "q-liqingzhao-04-1",
           "type": "single",
           "stem": "“学诗谩有惊人句”所表达的是？",
           "options": [
@@ -496,7 +392,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-liqingzhao-05-2",
+          "questionId": "q-liqingzhao-04-2",
           "type": "judge",
           "stem": "“九万里风鹏正举”借《庄子》大鹏之典，写乘风远举的奇想。",
           "options": [
@@ -511,6 +407,110 @@
           ],
           "answer": "T",
           "analysis": "以大鹏自况，故能以小舟写出极大的气魄。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "liqingzhao-05",
+      "title": "声声慢（寻寻觅觅）",
+      "author": "李清照",
+      "year": 1135,
+      "yearLabel": "约绍兴年间",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "寻寻觅觅，冷冷清清，凄凄惨惨戚戚。",
+        "乍暖还寒时候，最难将息。",
+        "三杯两盏淡酒，怎敌他、晚来风急！",
+        "雁过也，正伤心，却是旧时相识。",
+        "满地黄花堆积，憔悴损，如今有谁堪摘？",
+        "守着窗儿，独自怎生得黑！",
+        "梧桐更兼细雨，到黄昏、点点滴滴。",
+        "这次第，怎一个愁字了得！"
+      ],
+      "background": "靖康之变后，李清照南渡，丈夫赵明诚病逝，所藏金石书画散佚殆尽。晚年寓居临安，孤苦无依，遂作此词，写尽国破家亡、夫死流离之痛。",
+      "appreciation": "开篇十四叠字，由动作之“寻寻觅觅”到环境之“冷冷清清”再到心境之“凄凄惨惨戚戚”，层层深入，为词史创格。后以淡酒、晚风、过雁、黄花、梧桐细雨层层铺写，结句“怎一个愁字了得”以问作收，愁到无法言说。",
+      "glossary": [
+        {
+          "word": "将息",
+          "reading": "jiāng xī",
+          "meaning": "调养、休息"
+        },
+        {
+          "word": "堪摘",
+          "reading": "kān zhāi",
+          "meaning": "可摘取"
+        },
+        {
+          "word": "怎生",
+          "reading": "zěn shēng",
+          "meaning": "怎样、如何"
+        },
+        {
+          "word": "次第",
+          "reading": "cì dì",
+          "meaning": "情形、光景"
+        }
+      ],
+      "place": {
+        "placeName": "临安（杭州）",
+        "lat": 30.25,
+        "lon": 120.16,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "liqingzhao-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-liqingzhao-05-1",
+          "type": "single",
+          "stem": "“寻寻觅觅，冷冷清清，凄凄惨惨戚戚”十四叠字的作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "仅为音律回环之美"
+            },
+            {
+              "key": "B",
+              "text": "由动作、环境到心境，层层写出孤苦无依"
+            },
+            {
+              "key": "C",
+              "text": "描写秋日天气变化"
+            },
+            {
+              "key": "D",
+              "text": "追忆往昔欢乐"
+            }
+          ],
+          "answer": "B",
+          "analysis": "先写无所依傍的寻找动作，再写周遭冷清，最后落到心境凄惨，十四字三层递进，是词史上有名的创格。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-liqingzhao-05-2",
+          "type": "judge",
+          "stem": "“雁过也，正伤心，却是旧时相识”借过雁写故国之思与怀人之痛。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "北雁南来，似曾相识，而中原已失、丈夫已亡，见雁而生“旧时”之感，正是双重的伤心。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

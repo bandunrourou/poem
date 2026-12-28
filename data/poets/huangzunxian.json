@@ -13,67 +13,17 @@
     "sourceNote": "诗据《人境庐诗草》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
   },
   "acts": [
     {
       "actNo": 1,
       "actId": "huangzunxian-01",
-      "title": "赠梁任父同年",
-      "author": "黄遵宪",
-      "year": 1896,
-      "yearLabel": "光绪二十二年",
-      "era": "mingqing",
-      "mapPeriod": "ming",
-      "poemText": [
-        "寸寸山河寸寸金，侉离分裂力谁任。",
-        "杜鹃再拜忧天泪，精卫无穷填海心。"
-      ],
-      "background": "甲午战后，梁启超（字任父）与黄遵宪订交，共倡变法。此诗为赠梁之作，写国势危急而志不可夺。",
-      "appreciation": "首句极重：“寸寸山河寸寸金。”国土每一寸都像金子一样贵重——越是割地赔款的时候，这句话越沉。次句一转而为问：“侉离分裂力谁任。”国土分裂离散，谁有力承担？“谁任”二字，问尽当时人物，也暗含自任之意。后两句连用两典：杜鹃啼血而忧天，是忧国之泪；精卫衔木而填海，是不死之心。一泪一心，正是晚清志士的两副面孔——既悲愤，又不肯止。二十八字，句句押在国家的痛处。",
-      "glossary": [
-        { "word": "梁任父", "reading": "liáng rèn fǔ", "meaning": "梁启超，字任父" },
-        { "word": "同年", "reading": "tóng nián", "meaning": "科举同榜之人，此处为敬称" },
-        { "word": "侉离", "reading": "kuǎ lí", "meaning": "割裂离散" },
-        { "word": "杜鹃再拜", "reading": "dù juān zài bài", "meaning": "杜鹃啼血，喻忧国之心" },
-        { "word": "忧天", "reading": "yōu tiān", "meaning": "杞人忧天，此指忧国" },
-        { "word": "精卫", "reading": "jīng wèi", "meaning": "衔木填海之鸟，喻志不稍懈" }
-      ],
-      "place": { "placeName": "上海（时务报馆）", "lat": 31.23, "lon": 121.47, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
-      "questions": [
-        {
-          "questionId": "q-huangzunxian-01-1",
-          "type": "single",
-          "stem": "“寸寸山河寸寸金”所表达的深意是？",
-          "options": [
-            { "key": "A", "text": "赞美山河景色如金" },
-            { "key": "B", "text": "国土珍贵，不容割裂丧失" },
-            { "key": "C", "text": "说明国家物产丰饶" },
-            { "key": "D", "text": "写边疆物产丰富" }
-          ],
-          "answer": "B",
-          "analysis": "以金比土，愈见割地之痛，与下句“分裂”紧相应。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-huangzunxian-01-2",
-          "type": "judge",
-          "stem": "末两句连用杜鹃、精卫之典，一写忧国之泪，一写不屈之心。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
-          "answer": "T",
-          "analysis": "两典并列，悲与壮兼有，正合晚清志士的心境。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 2,
-      "actId": "huangzunxian-02",
       "title": "今别离（其一·节选）",
       "author": "黄遵宪",
       "year": 1890,
@@ -91,25 +41,69 @@
       "background": "《今别离》四首分咏轮船、火车、电报、照相，以旧题乐府写新事物，是“诗界革命”的标本之作。此为其一，写轮船火车带给人的别离之速。",
       "appreciation": "起句以轮喻肠：离别之肠像轮子一样转，一刻就转上万圈——这是古人无法想见的比喻，却因轮船而自然生出。次句写眼见双轮飞驰，心里更添忧愁。中段拿古时作比：古时也有山川车舟，可车舟载着离别，快慢还由得人。今日则不然：轮船火车一并出力，反倒生出新的离愁。末两句最见新意：明知离别只是片刻，却不许稍有缠绵——汽笛一响，船就开了。旧题乐府装新事物，正是黄遵宪“我手写我口”的实践。",
       "glossary": [
-        { "word": "别肠", "reading": "bié cháng", "meaning": "离别的愁肠" },
-        { "word": "一刻既万周", "reading": "yī kè jì wàn zhōu", "meaning": "一刻之间已转万圈" },
-        { "word": "中心", "reading": "zhōng xīn", "meaning": "心中" },
-        { "word": "行止", "reading": "xíng zhǐ", "meaning": "走与停，指行程快慢" },
-        { "word": "须臾", "reading": "xū yú", "meaning": "极短的时间" },
-        { "word": "绸缪", "reading": "chóu móu", "meaning": "缠绵、殷勤不舍" }
+        {
+          "word": "别肠",
+          "reading": "bié cháng",
+          "meaning": "离别的愁肠"
+        },
+        {
+          "word": "一刻既万周",
+          "reading": "yī kè jì wàn zhōu",
+          "meaning": "一刻之间已转万圈"
+        },
+        {
+          "word": "中心",
+          "reading": "zhōng xīn",
+          "meaning": "心中"
+        },
+        {
+          "word": "行止",
+          "reading": "xíng zhǐ",
+          "meaning": "走与停，指行程快慢"
+        },
+        {
+          "word": "须臾",
+          "reading": "xū yú",
+          "meaning": "极短的时间"
+        },
+        {
+          "word": "绸缪",
+          "reading": "chóu móu",
+          "meaning": "缠绵、殷勤不舍"
+        }
       ],
-      "place": { "placeName": "人境庐（今广东梅州）", "lat": 24.29, "lon": 116.12, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "huangzunxian-01" },
+      "place": {
+        "placeName": "人境庐（今广东梅州）",
+        "lat": 24.29,
+        "lon": 116.12,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
-          "questionId": "q-huangzunxian-02-1",
+          "questionId": "q-huangzunxian-01-1",
           "type": "single",
           "stem": "此诗在诗歌史上的意义在于？",
           "options": [
-            { "key": "A", "text": "完全模仿古乐府，未出新意" },
-            { "key": "B", "text": "以旧题乐府写轮船火车等新事物，是“诗界革命”的实践" },
-            { "key": "C", "text": "专写山水景物" },
-            { "key": "D", "text": "用文言典故堆砌成篇" }
+            {
+              "key": "A",
+              "text": "完全模仿古乐府，未出新意"
+            },
+            {
+              "key": "B",
+              "text": "以旧题乐府写轮船火车等新事物，是“诗界革命”的实践"
+            },
+            {
+              "key": "C",
+              "text": "专写山水景物"
+            },
+            {
+              "key": "D",
+              "text": "用文言典故堆砌成篇"
+            }
           ],
           "answer": "B",
           "analysis": "旧题装新物，语言仍雅而意象全新，正是“我手写我口”的尝试。",
@@ -118,12 +112,129 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-huangzunxian-02-2",
+          "questionId": "q-huangzunxian-01-2",
           "type": "judge",
           "stem": "“明知须臾景，不许稍绸缪”写汽笛一响、车船即行，人不得缠绵。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "新式交通使离别变得仓促，正与古人“行止自由”相对。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "huangzunxian-02",
+      "title": "赠梁任父同年",
+      "author": "黄遵宪",
+      "year": 1896,
+      "yearLabel": "光绪二十二年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "寸寸山河寸寸金，侉离分裂力谁任。",
+        "杜鹃再拜忧天泪，精卫无穷填海心。"
+      ],
+      "background": "甲午战后，梁启超（字任父）与黄遵宪订交，共倡变法。此诗为赠梁之作，写国势危急而志不可夺。",
+      "appreciation": "首句极重：“寸寸山河寸寸金。”国土每一寸都像金子一样贵重——越是割地赔款的时候，这句话越沉。次句一转而为问：“侉离分裂力谁任。”国土分裂离散，谁有力承担？“谁任”二字，问尽当时人物，也暗含自任之意。后两句连用两典：杜鹃啼血而忧天，是忧国之泪；精卫衔木而填海，是不死之心。一泪一心，正是晚清志士的两副面孔——既悲愤，又不肯止。二十八字，句句押在国家的痛处。",
+      "glossary": [
+        {
+          "word": "梁任父",
+          "reading": "liáng rèn fǔ",
+          "meaning": "梁启超，字任父"
+        },
+        {
+          "word": "同年",
+          "reading": "tóng nián",
+          "meaning": "科举同榜之人，此处为敬称"
+        },
+        {
+          "word": "侉离",
+          "reading": "kuǎ lí",
+          "meaning": "割裂离散"
+        },
+        {
+          "word": "杜鹃再拜",
+          "reading": "dù juān zài bài",
+          "meaning": "杜鹃啼血，喻忧国之心"
+        },
+        {
+          "word": "忧天",
+          "reading": "yōu tiān",
+          "meaning": "杞人忧天，此指忧国"
+        },
+        {
+          "word": "精卫",
+          "reading": "jīng wèi",
+          "meaning": "衔木填海之鸟，喻志不稍懈"
+        }
+      ],
+      "place": {
+        "placeName": "上海（时务报馆）",
+        "lat": 31.23,
+        "lon": 121.47,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "huangzunxian-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-huangzunxian-02-1",
+          "type": "single",
+          "stem": "“寸寸山河寸寸金”所表达的深意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "赞美山河景色如金"
+            },
+            {
+              "key": "B",
+              "text": "国土珍贵，不容割裂丧失"
+            },
+            {
+              "key": "C",
+              "text": "说明国家物产丰饶"
+            },
+            {
+              "key": "D",
+              "text": "写边疆物产丰富"
+            }
+          ],
+          "answer": "B",
+          "analysis": "以金比土，愈见割地之痛，与下句“分裂”紧相应。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-huangzunxian-02-2",
+          "type": "judge",
+          "stem": "末两句连用杜鹃、精卫之典，一写忧国之泪，一写不屈之心。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "两典并列，悲与壮兼有，正合晚清志士的心境。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

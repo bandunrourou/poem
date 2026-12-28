@@ -144,6 +144,104 @@
     {
       "actNo": 2,
       "actId": "gaoshi-02",
+      "title": "塞上听吹笛",
+      "author": "高适",
+      "year": 738,
+      "yearLabel": "约开元二十六年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "雪净胡天牧马还，月明羌笛戍楼间。",
+        "借问梅花何处落，风吹一夜满关山。"
+      ],
+      "background": "高适在河西幕府时作。写塞上雪后月夜闻笛，笛曲为《梅花落》，遂由曲名生出一片梅花满山的奇想。",
+      "appreciation": "首句写塞上：雪已化尽，胡天清朗，牧马归来 —— 一片宁定。次句写声：月明之夜，羌笛起于戍楼之间。后两句是全诗的奇处：问那《梅花落》落在何处？风一吹，一夜之间便落满了关山。曲名本是《梅花落》，诗人偏当作真梅花，把它吹散在万里关山之上。以听觉作视觉，虚实相生，塞上之苦寒遂化为一片清丽。",
+      "glossary": [
+        {
+          "word": "雪净",
+          "reading": "xuě jìng",
+          "meaning": "雪化尽"
+        },
+        {
+          "word": "戍楼",
+          "reading": "shù lóu",
+          "meaning": "边防驻军的哨楼"
+        },
+        {
+          "word": "梅花",
+          "reading": "méi huā",
+          "meaning": "指笛曲《梅花落》"
+        },
+        {
+          "word": "关山",
+          "reading": "guān shān",
+          "meaning": "边关山岭"
+        }
+      ],
+      "place": {
+        "placeName": "凉州（今甘肃武威）",
+        "lat": 37.93,
+        "lon": 102.63,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "gaoshi-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-gaoshi-02-1",
+          "type": "single",
+          "stem": "“借问梅花何处落，风吹一夜满关山”的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写塞上真的有很多梅花"
+            },
+            {
+              "key": "B",
+              "text": "把笛曲《梅花落》当作真花，以听觉化视觉，虚实相生"
+            },
+            {
+              "key": "C",
+              "text": "问路人梅花开在哪里"
+            },
+            {
+              "key": "D",
+              "text": "说明边关风大"
+            }
+          ],
+          "answer": "B",
+          "analysis": "曲名落实为花，一夜满山，是极美的通感之笔。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-gaoshi-02-2",
+          "type": "judge",
+          "stem": "“雪净胡天牧马还”写雪化马归，塞上景象宁定。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "先写宁定之景，后以笛声与奇想翻出，是全诗层次。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "gaoshi-03",
       "title": "别董大（其一）",
       "author": "高适",
       "year": 747,
@@ -190,12 +288,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 2,
-        "prevActId": "gaoshi-01"
+        "order": 3,
+        "prevActId": "gaoshi-02"
       },
       "questions": [
         {
-          "questionId": "q-gaoshi-02-1",
+          "questionId": "q-gaoshi-03-1",
           "type": "single",
           "stem": "前两句写景营造的氛围是？",
           "options": [
@@ -223,7 +321,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-gaoshi-02-2",
+          "questionId": "q-gaoshi-03-2",
           "type": "judge",
           "stem": "“莫愁前路无知己，天下谁人不识君”以反问出之，语气豪壮，不同于一般送别诗的悲切。",
           "options": [
@@ -238,104 +336,6 @@
           ],
           "answer": "T",
           "analysis": "“谁人不识”是无疑而问，既称许友人才名，也见诗人胸襟，故能于凄景中翻出壮语。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 3,
-      "actId": "gaoshi-03",
-      "title": "塞上听吹笛",
-      "author": "高适",
-      "year": 738,
-      "yearLabel": "约开元二十六年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "雪净胡天牧马还，月明羌笛戍楼间。",
-        "借问梅花何处落，风吹一夜满关山。"
-      ],
-      "background": "高适在河西幕府时作。写塞上雪后月夜闻笛，笛曲为《梅花落》，遂由曲名生出一片梅花满山的奇想。",
-      "appreciation": "首句写塞上：雪已化尽，胡天清朗，牧马归来 —— 一片宁定。次句写声：月明之夜，羌笛起于戍楼之间。后两句是全诗的奇处：问那《梅花落》落在何处？风一吹，一夜之间便落满了关山。曲名本是《梅花落》，诗人偏当作真梅花，把它吹散在万里关山之上。以听觉作视觉，虚实相生，塞上之苦寒遂化为一片清丽。",
-      "glossary": [
-        {
-          "word": "雪净",
-          "reading": "xuě jìng",
-          "meaning": "雪化尽"
-        },
-        {
-          "word": "戍楼",
-          "reading": "shù lóu",
-          "meaning": "边防驻军的哨楼"
-        },
-        {
-          "word": "梅花",
-          "reading": "méi huā",
-          "meaning": "指笛曲《梅花落》"
-        },
-        {
-          "word": "关山",
-          "reading": "guān shān",
-          "meaning": "边关山岭"
-        }
-      ],
-      "place": {
-        "placeName": "凉州（今甘肃武威）",
-        "lat": 37.93,
-        "lon": 102.63,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "gaoshi-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-gaoshi-03-1",
-          "type": "single",
-          "stem": "“借问梅花何处落，风吹一夜满关山”的妙处是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "写塞上真的有很多梅花"
-            },
-            {
-              "key": "B",
-              "text": "把笛曲《梅花落》当作真花，以听觉化视觉，虚实相生"
-            },
-            {
-              "key": "C",
-              "text": "问路人梅花开在哪里"
-            },
-            {
-              "key": "D",
-              "text": "说明边关风大"
-            }
-          ],
-          "answer": "B",
-          "analysis": "曲名落实为花，一夜满山，是极美的通感之笔。",
-          "source": "改编",
-          "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-gaoshi-03-2",
-          "type": "judge",
-          "stem": "“雪净胡天牧马还”写雪化马归，塞上景象宁定。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "先写宁定之景，后以笛声与奇想翻出，是全诗层次。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

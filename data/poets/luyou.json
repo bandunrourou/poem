@@ -222,104 +222,6 @@
     {
       "actNo": 3,
       "actId": "luyou-03",
-      "title": "示儿",
-      "author": "陆游",
-      "year": 1210,
-      "yearLabel": "嘉定三年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "死去元知万事空，但悲不见九州同。",
-        "王师北定中原日，家祭无忘告乃翁。"
-      ],
-      "background": "嘉定三年（1210年），八十五岁的陆游病逝于山阴。此为临终绝笔，写给儿子们，全篇只为一事：未见国土恢复。",
-      "appreciation": "首句以“元知万事空”作一让步，次句“但悲不见九州同”陡然转出，一生所系唯此一事；后两句以“王师北定”为必然之期，嘱儿家祭相告，明知身不能见而仍坚信其必见，悲慨中带着不可折的执念，故千载之下读之犹动人。",
-      "glossary": [
-        {
-          "word": "元知",
-          "reading": "yuán zhī",
-          "meaning": "本来就知道"
-        },
-        {
-          "word": "九州同",
-          "reading": "jiǔ zhōu tóng",
-          "meaning": "全国统一"
-        },
-        {
-          "word": "家祭",
-          "reading": "jiā jì",
-          "meaning": "家中祭祖"
-        },
-        {
-          "word": "乃翁",
-          "reading": "nǎi wēng",
-          "meaning": "你们的父亲"
-        }
-      ],
-      "place": {
-        "placeName": "山阴（绍兴）",
-        "lat": 30,
-        "lon": 120.58,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "luyou-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-luyou-03-1",
-          "type": "single",
-          "stem": "“但悲不见九州同”中的“悲”所指是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "悲伤自己将死"
-            },
-            {
-              "key": "B",
-              "text": "悲伤未能见到国家统一"
-            },
-            {
-              "key": "C",
-              "text": "悲伤子孙不能尽孝"
-            },
-            {
-              "key": "D",
-              "text": "悲伤家业无人继承"
-            }
-          ],
-          "answer": "B",
-          "analysis": "上句已言“万事空”，所不能放下者唯“九州同”，故悲在国土未复。",
-          "source": "改编",
-          "sourceNote": "改编自公开小学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-luyou-03-2",
-          "type": "judge",
-          "stem": "《示儿》是陆游的临终绝笔。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "此诗作于嘉定三年陆游去世前，嘱儿于家祭时以恢复中原相告，是公认的绝笔之作。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "luyou-04",
       "title": "卜算子·咏梅",
       "author": "陆游",
       "year": 1179,
@@ -363,12 +265,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 4,
-        "prevActId": "luyou-03"
+        "order": 3,
+        "prevActId": "luyou-02"
       },
       "questions": [
         {
-          "questionId": "q-luyou-04-1",
+          "questionId": "q-luyou-03-1",
           "type": "single",
           "stem": "“零落成泥碾作尘，只有香如故”所表现的是？",
           "options": [
@@ -396,7 +298,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-luyou-04-2",
+          "questionId": "q-luyou-03-2",
           "type": "judge",
           "stem": "上片写梅的处境，愈是孤苦，愈见下片“香如故”的可贵。",
           "options": [
@@ -418,8 +320,8 @@
       ]
     },
     {
-      "actNo": 5,
-      "actId": "luyou-05",
+      "actNo": 4,
+      "actId": "luyou-04",
       "title": "秋夜将晓出篱门迎凉有感（其二）",
       "author": "陆游",
       "year": 1192,
@@ -461,12 +363,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 5,
-        "prevActId": "luyou-04"
+        "order": 4,
+        "prevActId": "luyou-03"
       },
       "questions": [
         {
-          "questionId": "q-luyou-05-1",
+          "questionId": "q-luyou-04-1",
           "type": "single",
           "stem": "“遗民泪尽胡尘里，南望王师又一年”中的“又”字含意是？",
           "options": [
@@ -494,7 +396,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-luyou-05-2",
+          "questionId": "q-luyou-04-2",
           "type": "judge",
           "stem": "前两句写山河之壮阔，反衬后两句遗民之悲。",
           "options": [
@@ -516,8 +418,8 @@
       ]
     },
     {
-      "actNo": 6,
-      "actId": "luyou-06",
+      "actNo": 5,
+      "actId": "luyou-05",
       "title": "十一月四日风雨大作（其二）",
       "author": "陆游",
       "year": 1192,
@@ -559,12 +461,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 6,
-        "prevActId": "luyou-05"
+        "order": 5,
+        "prevActId": "luyou-04"
       },
       "questions": [
         {
-          "questionId": "q-luyou-06-1",
+          "questionId": "q-luyou-05-1",
           "type": "single",
           "stem": "“夜阑卧听风吹雨，铁马冰河入梦来”的妙处是？",
           "options": [
@@ -592,7 +494,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-luyou-06-2",
+          "questionId": "q-luyou-05-2",
           "type": "judge",
           "stem": "“僵卧孤村不自哀”中的“不自哀”，见出诗人虽老病孤穷而不肯自伤。",
           "options": [
@@ -607,6 +509,104 @@
           ],
           "answer": "T",
           "analysis": "境可哀而不自哀，故能尚思戍边，气骨自见。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 6,
+      "actId": "luyou-06",
+      "title": "示儿",
+      "author": "陆游",
+      "year": 1210,
+      "yearLabel": "嘉定三年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "死去元知万事空，但悲不见九州同。",
+        "王师北定中原日，家祭无忘告乃翁。"
+      ],
+      "background": "嘉定三年（1210年），八十五岁的陆游病逝于山阴。此为临终绝笔，写给儿子们，全篇只为一事：未见国土恢复。",
+      "appreciation": "首句以“元知万事空”作一让步，次句“但悲不见九州同”陡然转出，一生所系唯此一事；后两句以“王师北定”为必然之期，嘱儿家祭相告，明知身不能见而仍坚信其必见，悲慨中带着不可折的执念，故千载之下读之犹动人。",
+      "glossary": [
+        {
+          "word": "元知",
+          "reading": "yuán zhī",
+          "meaning": "本来就知道"
+        },
+        {
+          "word": "九州同",
+          "reading": "jiǔ zhōu tóng",
+          "meaning": "全国统一"
+        },
+        {
+          "word": "家祭",
+          "reading": "jiā jì",
+          "meaning": "家中祭祖"
+        },
+        {
+          "word": "乃翁",
+          "reading": "nǎi wēng",
+          "meaning": "你们的父亲"
+        }
+      ],
+      "place": {
+        "placeName": "山阴（绍兴）",
+        "lat": 30,
+        "lon": 120.58,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 6,
+        "prevActId": "luyou-05"
+      },
+      "questions": [
+        {
+          "questionId": "q-luyou-06-1",
+          "type": "single",
+          "stem": "“但悲不见九州同”中的“悲”所指是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "悲伤自己将死"
+            },
+            {
+              "key": "B",
+              "text": "悲伤未能见到国家统一"
+            },
+            {
+              "key": "C",
+              "text": "悲伤子孙不能尽孝"
+            },
+            {
+              "key": "D",
+              "text": "悲伤家业无人继承"
+            }
+          ],
+          "answer": "B",
+          "analysis": "上句已言“万事空”，所不能放下者唯“九州同”，故悲在国土未复。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-luyou-06-2",
+          "type": "judge",
+          "stem": "《示儿》是陆游的临终绝笔。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "此诗作于嘉定三年陆游去世前，嘱儿于家祭时以恢复中原相告，是公认的绝笔之作。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

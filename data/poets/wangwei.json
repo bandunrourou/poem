@@ -117,6 +117,383 @@
     {
       "actNo": 2,
       "actId": "wangwei-02",
+      "title": "画",
+      "author": "王维",
+      "year": 725,
+      "yearLabel": "约开元十三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "远看山有色，近听水无声。",
+        "春去花还在，人来鸟不惊。"
+      ],
+      "background": "旧题王维所作，是一首咏画诗。四句写画中之景，处处点出“画”与“真”的不同。",
+      "appreciation": "四句都在写“像真而非真”：远看山有色 —— 山该有色，可远看才见；近听水无声 —— 水该有声，可近听却静。春去了花还在 —— 花该谢，可它不谢；人来了鸟不惊 —— 鸟该飞，可它不飞。四句两两相对，每句都藏着一个“不合常理”的地方，而这些不合常理之处，正是画的特点。全诗不着一个“画”字，而画意自明。",
+      "glossary": [
+        {
+          "word": "色",
+          "reading": "sè",
+          "meaning": "颜色、景色"
+        },
+        {
+          "word": "无声",
+          "reading": "wú shēng",
+          "meaning": "没有流水之声"
+        },
+        {
+          "word": "惊",
+          "reading": "jīng",
+          "meaning": "受惊飞走"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "wangwei-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwei-02-1",
+          "type": "single",
+          "stem": "这首诗四句所写的共同特点是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "描写真实的山水花鸟"
+            },
+            {
+              "key": "B",
+              "text": "句句写“似真而非真”，暗点所咏为画"
+            },
+            {
+              "key": "C",
+              "text": "写诗人游山所见"
+            },
+            {
+              "key": "D",
+              "text": "写四季的变化"
+            }
+          ],
+          "answer": "B",
+          "analysis": "水无声、花不谢、鸟不惊，皆是画之特点，故不着一“画”字而画自见。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-02-2",
+          "type": "judge",
+          "stem": "全诗没有出现“画”字，却处处在写画。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "以画境之异于真境来暗示所咏之物，是咏画诗的巧构。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "wangwei-03",
+      "title": "少年行（其一）",
+      "author": "王维",
+      "year": 730,
+      "yearLabel": "约开元十八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "新丰美酒斗十千，咸阳游侠多少年。",
+        "相逢意气为君饮，系马高楼垂柳边。"
+      ],
+      "background": "《少年行》四首写长安游侠少年。此其一，写相逢痛饮的豪气，是盛唐气象的一个侧影。",
+      "appreciation": "首句写酒：新丰美酒，一斗值十千 —— 酒贵，见人之不吝。次句写人：咸阳游侠，多是少年 —— 少年，见气之盛。三四句写相逢：意气相投，便为你痛饮；马系在高楼垂柳边。不写姓名，不问来处，只凭意气便可共醉，这正是盛唐游侠的风神。二十八字，豪宕而不粗率。",
+      "glossary": [
+        {
+          "word": "新丰",
+          "reading": "xīn fēng",
+          "meaning": "今陕西临潼，唐时以美酒著称"
+        },
+        {
+          "word": "斗十千",
+          "reading": "dǒu shí qiān",
+          "meaning": "一斗酒值万钱，极言酒贵"
+        },
+        {
+          "word": "游侠",
+          "reading": "yóu xiá",
+          "meaning": "重义气、好交游的少年"
+        },
+        {
+          "word": "意气",
+          "reading": "yì qì",
+          "meaning": "志趣性情"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "wangwei-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwei-03-1",
+          "type": "single",
+          "stem": "“相逢意气为君饮”所表现的盛唐精神是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "精打细算的处世之道"
+            },
+            {
+              "key": "B",
+              "text": "重意气、轻财物，一见相投便可痛饮的豪爽"
+            },
+            {
+              "key": "C",
+              "text": "借酒消愁的颓唐"
+            },
+            {
+              "key": "D",
+              "text": "严守礼法的拘谨"
+            }
+          ],
+          "answer": "B",
+          "analysis": "酒贵而人不惜，相逢不问姓名，正是盛唐少年的气概。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-03-2",
+          "type": "judge",
+          "stem": "“系马高楼垂柳边”以一个小小的动作收束，画面感极强。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "系马、高楼、垂柳，三样物象构成一幅游侠图。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "wangwei-04",
+      "title": "相思",
+      "author": "王维",
+      "year": 730,
+      "yearLabel": "约开元十八年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "红豆生南国，春来发几枝。",
+        "愿君多采撷，此物最相思。"
+      ],
+      "background": "红豆又名相思子，产于岭南。此诗以物寄情，是唐诗中最短小也最流传的相思之作。",
+      "appreciation": "首句点物：红豆生在南方。次句一问：春来发了几枝？问得轻，却含着关切的遥望。后两句转为嘱托：希望你多多采撷，因为这东西最相思。全诗不写自己如何相思，只托对方采红豆 —— 采得越多，念得越深。二十字明白如话，而情味隽永，故唐人谱入乐章，传唱不衰。",
+      "glossary": [
+        {
+          "word": "红豆",
+          "reading": "hóng dòu",
+          "meaning": "相思子，产于岭南，色红如豆"
+        },
+        {
+          "word": "南国",
+          "reading": "nán guó",
+          "meaning": "南方"
+        },
+        {
+          "word": "采撷",
+          "reading": "cǎi xié",
+          "meaning": "采摘"
+        }
+      ],
+      "place": {
+        "placeName": "长安（今陕西西安）",
+        "lat": 34.27,
+        "lon": 108.95,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "wangwei-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwei-04-1",
+          "type": "single",
+          "stem": "“愿君多采撷，此物最相思”的妙处是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "劝人多吃红豆养生"
+            },
+            {
+              "key": "B",
+              "text": "以嘱人采撷托寄相思，不说己思而思在其中"
+            },
+            {
+              "key": "C",
+              "text": "描写南国的物产"
+            },
+            {
+              "key": "D",
+              "text": "说明红豆可以出售"
+            }
+          ],
+          "answer": "B",
+          "analysis": "托物寄情，愈不说破，愈见深婉。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-04-2",
+          "type": "judge",
+          "stem": "“春来发几枝”以问句写出遥想南国的心情。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "一问之中已含遥望与关切，非闲笔。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "wangwei-05",
+      "title": "鸟鸣涧",
+      "author": "王维",
+      "year": 735,
+      "yearLabel": "约开元二十三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "人闲桂花落，夜静春山空。",
+        "月出惊山鸟，时鸣春涧中。"
+      ],
+      "background": "王维游若耶溪时作，为《皇甫岳云溪杂题》五首之一。写春山夜静，以动写静，是王维山水小诗的极致。",
+      "appreciation": "首句“人闲桂花落”—— 人闲才觉花落，是极细的感知。次句“夜静春山空”—— 夜静才觉山空。两句都在写“静”，却都用了“落”与“空”这样的字。后两句更妙：月出而惊了山鸟，鸟鸣声在春涧里时时响起。一鸟之鸣，反衬得山更静 —— 这便是“以动写静”。二十字，写的是一个“静”字，却句句有声音。",
+      "glossary": [
+        {
+          "word": "闲",
+          "reading": "xián",
+          "meaning": "安静闲适，心无挂碍"
+        },
+        {
+          "word": "桂花",
+          "reading": "guì huā",
+          "meaning": "此指春桂"
+        },
+        {
+          "word": "涧",
+          "reading": "jiàn",
+          "meaning": "山间溪流"
+        }
+      ],
+      "place": {
+        "placeName": "若耶溪（今浙江绍兴）",
+        "lat": 29.9,
+        "lon": 120.6,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "wangwei-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangwei-05-1",
+          "type": "single",
+          "stem": "“月出惊山鸟，时鸣春涧中”所用的手法是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "以动写静，以鸟鸣反衬山中之静"
+            },
+            {
+              "key": "B",
+              "text": "以静写动，突出鸟鸣"
+            },
+            {
+              "key": "C",
+              "text": "直抒胸臆"
+            },
+            {
+              "key": "D",
+              "text": "借典故抒情"
+            }
+          ],
+          "answer": "A",
+          "analysis": "一鸟时鸣，愈显山空夜静，是王维写静的常用手段。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangwei-05-2",
+          "type": "judge",
+          "stem": "“人闲桂花落”写人能察觉到桂花飘落，见其心境之静。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "花落极轻，唯闲静之人能觉，是静中之静。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 6,
+      "actId": "wangwei-06",
       "title": "使至塞上",
       "author": "王维",
       "year": 737,
@@ -160,12 +537,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 2,
-        "prevActId": "wangwei-01"
+        "order": 6,
+        "prevActId": "wangwei-05"
       },
       "questions": [
         {
-          "questionId": "q-wangwei-02-1",
+          "questionId": "q-wangwei-06-1",
           "type": "single",
           "stem": "“大漠孤烟直，长河落日圆”被称为“千古壮观”，主要因为？",
           "options": [
@@ -193,7 +570,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-wangwei-02-2",
+          "questionId": "q-wangwei-06-2",
           "type": "judge",
           "stem": "诗中“征蓬出汉塞，归雁入胡天”以蓬草、归雁自比，含飘零之感。",
           "options": [
@@ -215,8 +592,8 @@
       ]
     },
     {
-      "actNo": 3,
-      "actId": "wangwei-03",
+      "actNo": 7,
+      "actId": "wangwei-07",
       "title": "送元二使安西",
       "author": "王维",
       "year": 740,
@@ -253,12 +630,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 3,
-        "prevActId": "wangwei-02"
+        "order": 7,
+        "prevActId": "wangwei-06"
       },
       "questions": [
         {
-          "questionId": "q-wangwei-03-1",
+          "questionId": "q-wangwei-07-1",
           "type": "single",
           "stem": "“劝君更尽一杯酒，西出阳关无故人”表达的情感是？",
           "options": [
@@ -286,7 +663,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-wangwei-03-2",
+          "questionId": "q-wangwei-07-2",
           "type": "judge",
           "stem": "此诗后谱为琴曲《阳关三叠》，成为古代送别诗的绝唱。",
           "options": [
@@ -301,383 +678,6 @@
           ],
           "answer": "T",
           "analysis": "此诗入乐后以三叠咏唱，故称《阳关三叠》，历代送别多歌之。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "wangwei-04",
-      "title": "画",
-      "author": "王维",
-      "year": 725,
-      "yearLabel": "约开元十三年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "远看山有色，近听水无声。",
-        "春去花还在，人来鸟不惊。"
-      ],
-      "background": "旧题王维所作，是一首咏画诗。四句写画中之景，处处点出“画”与“真”的不同。",
-      "appreciation": "四句都在写“像真而非真”：远看山有色 —— 山该有色，可远看才见；近听水无声 —— 水该有声，可近听却静。春去了花还在 —— 花该谢，可它不谢；人来了鸟不惊 —— 鸟该飞，可它不飞。四句两两相对，每句都藏着一个“不合常理”的地方，而这些不合常理之处，正是画的特点。全诗不着一个“画”字，而画意自明。",
-      "glossary": [
-        {
-          "word": "色",
-          "reading": "sè",
-          "meaning": "颜色、景色"
-        },
-        {
-          "word": "无声",
-          "reading": "wú shēng",
-          "meaning": "没有流水之声"
-        },
-        {
-          "word": "惊",
-          "reading": "jīng",
-          "meaning": "受惊飞走"
-        }
-      ],
-      "place": {
-        "placeName": "长安（今陕西西安）",
-        "lat": 34.27,
-        "lon": 108.95,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 4,
-        "prevActId": "wangwei-03"
-      },
-      "questions": [
-        {
-          "questionId": "q-wangwei-04-1",
-          "type": "single",
-          "stem": "这首诗四句所写的共同特点是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "描写真实的山水花鸟"
-            },
-            {
-              "key": "B",
-              "text": "句句写“似真而非真”，暗点所咏为画"
-            },
-            {
-              "key": "C",
-              "text": "写诗人游山所见"
-            },
-            {
-              "key": "D",
-              "text": "写四季的变化"
-            }
-          ],
-          "answer": "B",
-          "analysis": "水无声、花不谢、鸟不惊，皆是画之特点，故不着一“画”字而画自见。",
-          "source": "改编",
-          "sourceNote": "改编自公开小学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-wangwei-04-2",
-          "type": "judge",
-          "stem": "全诗没有出现“画”字，却处处在写画。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "以画境之异于真境来暗示所咏之物，是咏画诗的巧构。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 5,
-      "actId": "wangwei-05",
-      "title": "少年行（其一）",
-      "author": "王维",
-      "year": 730,
-      "yearLabel": "约开元十八年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "新丰美酒斗十千，咸阳游侠多少年。",
-        "相逢意气为君饮，系马高楼垂柳边。"
-      ],
-      "background": "《少年行》四首写长安游侠少年。此其一，写相逢痛饮的豪气，是盛唐气象的一个侧影。",
-      "appreciation": "首句写酒：新丰美酒，一斗值十千 —— 酒贵，见人之不吝。次句写人：咸阳游侠，多是少年 —— 少年，见气之盛。三四句写相逢：意气相投，便为你痛饮；马系在高楼垂柳边。不写姓名，不问来处，只凭意气便可共醉，这正是盛唐游侠的风神。二十八字，豪宕而不粗率。",
-      "glossary": [
-        {
-          "word": "新丰",
-          "reading": "xīn fēng",
-          "meaning": "今陕西临潼，唐时以美酒著称"
-        },
-        {
-          "word": "斗十千",
-          "reading": "dǒu shí qiān",
-          "meaning": "一斗酒值万钱，极言酒贵"
-        },
-        {
-          "word": "游侠",
-          "reading": "yóu xiá",
-          "meaning": "重义气、好交游的少年"
-        },
-        {
-          "word": "意气",
-          "reading": "yì qì",
-          "meaning": "志趣性情"
-        }
-      ],
-      "place": {
-        "placeName": "长安（今陕西西安）",
-        "lat": 34.27,
-        "lon": 108.95,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 5,
-        "prevActId": "wangwei-04"
-      },
-      "questions": [
-        {
-          "questionId": "q-wangwei-05-1",
-          "type": "single",
-          "stem": "“相逢意气为君饮”所表现的盛唐精神是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "精打细算的处世之道"
-            },
-            {
-              "key": "B",
-              "text": "重意气、轻财物，一见相投便可痛饮的豪爽"
-            },
-            {
-              "key": "C",
-              "text": "借酒消愁的颓唐"
-            },
-            {
-              "key": "D",
-              "text": "严守礼法的拘谨"
-            }
-          ],
-          "answer": "B",
-          "analysis": "酒贵而人不惜，相逢不问姓名，正是盛唐少年的气概。",
-          "source": "改编",
-          "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-wangwei-05-2",
-          "type": "judge",
-          "stem": "“系马高楼垂柳边”以一个小小的动作收束，画面感极强。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "系马、高楼、垂柳，三样物象构成一幅游侠图。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 6,
-      "actId": "wangwei-06",
-      "title": "相思",
-      "author": "王维",
-      "year": 730,
-      "yearLabel": "约开元十八年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "红豆生南国，春来发几枝。",
-        "愿君多采撷，此物最相思。"
-      ],
-      "background": "红豆又名相思子，产于岭南。此诗以物寄情，是唐诗中最短小也最流传的相思之作。",
-      "appreciation": "首句点物：红豆生在南方。次句一问：春来发了几枝？问得轻，却含着关切的遥望。后两句转为嘱托：希望你多多采撷，因为这东西最相思。全诗不写自己如何相思，只托对方采红豆 —— 采得越多，念得越深。二十字明白如话，而情味隽永，故唐人谱入乐章，传唱不衰。",
-      "glossary": [
-        {
-          "word": "红豆",
-          "reading": "hóng dòu",
-          "meaning": "相思子，产于岭南，色红如豆"
-        },
-        {
-          "word": "南国",
-          "reading": "nán guó",
-          "meaning": "南方"
-        },
-        {
-          "word": "采撷",
-          "reading": "cǎi xié",
-          "meaning": "采摘"
-        }
-      ],
-      "place": {
-        "placeName": "长安（今陕西西安）",
-        "lat": 34.27,
-        "lon": 108.95,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 6,
-        "prevActId": "wangwei-05"
-      },
-      "questions": [
-        {
-          "questionId": "q-wangwei-06-1",
-          "type": "single",
-          "stem": "“愿君多采撷，此物最相思”的妙处是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "劝人多吃红豆养生"
-            },
-            {
-              "key": "B",
-              "text": "以嘱人采撷托寄相思，不说己思而思在其中"
-            },
-            {
-              "key": "C",
-              "text": "描写南国的物产"
-            },
-            {
-              "key": "D",
-              "text": "说明红豆可以出售"
-            }
-          ],
-          "answer": "B",
-          "analysis": "托物寄情，愈不说破，愈见深婉。",
-          "source": "改编",
-          "sourceNote": "改编自公开小学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-wangwei-06-2",
-          "type": "judge",
-          "stem": "“春来发几枝”以问句写出遥想南国的心情。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "一问之中已含遥望与关切，非闲笔。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 7,
-      "actId": "wangwei-07",
-      "title": "鸟鸣涧",
-      "author": "王维",
-      "year": 735,
-      "yearLabel": "约开元二十三年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "人闲桂花落，夜静春山空。",
-        "月出惊山鸟，时鸣春涧中。"
-      ],
-      "background": "王维游若耶溪时作，为《皇甫岳云溪杂题》五首之一。写春山夜静，以动写静，是王维山水小诗的极致。",
-      "appreciation": "首句“人闲桂花落”—— 人闲才觉花落，是极细的感知。次句“夜静春山空”—— 夜静才觉山空。两句都在写“静”，却都用了“落”与“空”这样的字。后两句更妙：月出而惊了山鸟，鸟鸣声在春涧里时时响起。一鸟之鸣，反衬得山更静 —— 这便是“以动写静”。二十字，写的是一个“静”字，却句句有声音。",
-      "glossary": [
-        {
-          "word": "闲",
-          "reading": "xián",
-          "meaning": "安静闲适，心无挂碍"
-        },
-        {
-          "word": "桂花",
-          "reading": "guì huā",
-          "meaning": "此指春桂"
-        },
-        {
-          "word": "涧",
-          "reading": "jiàn",
-          "meaning": "山间溪流"
-        }
-      ],
-      "place": {
-        "placeName": "若耶溪（今浙江绍兴）",
-        "lat": 29.9,
-        "lon": 120.6,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 7,
-        "prevActId": "wangwei-06"
-      },
-      "questions": [
-        {
-          "questionId": "q-wangwei-07-1",
-          "type": "single",
-          "stem": "“月出惊山鸟，时鸣春涧中”所用的手法是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "以动写静，以鸟鸣反衬山中之静"
-            },
-            {
-              "key": "B",
-              "text": "以静写动，突出鸟鸣"
-            },
-            {
-              "key": "C",
-              "text": "直抒胸臆"
-            },
-            {
-              "key": "D",
-              "text": "借典故抒情"
-            }
-          ],
-          "answer": "A",
-          "analysis": "一鸟时鸣，愈显山空夜静，是王维写静的常用手段。",
-          "source": "改编",
-          "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-wangwei-07-2",
-          "type": "judge",
-          "stem": "“人闲桂花落”写人能察觉到桂花飘落，见其心境之静。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "花落极轻，唯闲静之人能觉，是静中之静。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

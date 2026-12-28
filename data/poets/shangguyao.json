@@ -211,104 +211,6 @@
     {
       "actNo": 3,
       "actId": "shangguyao-03",
-      "title": "卿云歌（节选）",
-      "author": "上古歌谣",
-      "year": -2100,
-      "yearLabel": "相传舜禅禹时",
-      "era": "shanggu",
-      "mapPeriod": "shanggu",
-      "poemText": [
-        "卿云烂兮，纠缦缦兮。",
-        "日月光华，旦复旦兮。"
-      ],
-      "background": "此歌见《尚书大传》，相传舜将禅位于禹，与群臣相和而歌。“卿云”即庆云，古人以为祥瑞之气。民国初年曾采此句意制为国歌。",
-      "appreciation": "四句两韵，先写卿云灿烂、纠缦盘旋之状，再以日月的光华喻德政相继，“旦复旦兮”两字重叠，把一日复一日的恒久光明唱出，气象雍容，是上古歌谣中最具仪式感的一首。",
-      "glossary": [
-        {
-          "word": "卿云",
-          "reading": "qīng yún",
-          "meaning": "即庆云，古人以为祥瑞"
-        },
-        {
-          "word": "烂",
-          "reading": "làn",
-          "meaning": "光明灿烂"
-        },
-        {
-          "word": "纠缦缦",
-          "reading": "jiū màn màn",
-          "meaning": "萦回缭绕的样子"
-        },
-        {
-          "word": "旦复旦",
-          "reading": "dàn fù dàn",
-          "meaning": "一天又一天，光明相继不绝"
-        }
-      ],
-      "place": {
-        "placeName": "蒲坂（永济）",
-        "lat": 34.87,
-        "lon": 110.45,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "shangguyao-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-shangguyao-03-1",
-          "type": "single",
-          "stem": "“日月光华，旦复旦兮”的寓意是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "昼夜交替的自然规律"
-            },
-            {
-              "key": "B",
-              "text": "光明相继、德政不绝"
-            },
-            {
-              "key": "C",
-              "text": "对日食月食的恐惧"
-            },
-            {
-              "key": "D",
-              "text": "劝人珍惜时光"
-            }
-          ],
-          "answer": "B",
-          "analysis": "以日月之光日日相续，喻舜禹禅让、德政承续不断，是上古歌谣中典型的颂体比喻。",
-          "source": "改编",
-          "sourceNote": "改编自公开语文习题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-shangguyao-03-2",
-          "type": "judge",
-          "stem": "《卿云歌》相传作于舜禅位于禹之时。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "《尚书大传》载舜将禅禹，与群臣相和而歌卿云，故后世多系于此一时事。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "shangguyao-04",
       "title": "康衢谣",
       "author": "上古歌谣",
       "year": -2200,
@@ -350,12 +252,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 4,
-        "prevActId": "shangguyao-03"
+        "order": 3,
+        "prevActId": "shangguyao-02"
       },
       "questions": [
         {
-          "questionId": "q-shangguyao-04-1",
+          "questionId": "q-shangguyao-03-1",
           "type": "single",
           "stem": "“不识不知，顺帝之则”所赞美的是？",
           "options": [
@@ -383,7 +285,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-shangguyao-04-2",
+          "questionId": "q-shangguyao-03-2",
           "type": "judge",
           "stem": "此谣以四言十六字写成，句句为颂而无铺陈。",
           "options": [
@@ -405,8 +307,8 @@
       ]
     },
     {
-      "actNo": 5,
-      "actId": "shangguyao-05",
+      "actNo": 4,
+      "actId": "shangguyao-04",
       "title": "南风歌",
       "author": "上古歌谣",
       "year": -2200,
@@ -448,12 +350,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 5,
-        "prevActId": "shangguyao-04"
+        "order": 4,
+        "prevActId": "shangguyao-03"
       },
       "questions": [
         {
-          "questionId": "q-shangguyao-05-1",
+          "questionId": "q-shangguyao-04-1",
           "type": "single",
           "stem": "“可以解吾民之愠”“可以阜吾民之财”两句的共同点是？",
           "options": [
@@ -481,7 +383,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-shangguyao-05-2",
+          "questionId": "q-shangguyao-04-2",
           "type": "judge",
           "stem": "“南风之薰兮”“南风之时兮”中的“薰”“时”皆写南风之善。",
           "options": [
@@ -496,6 +398,104 @@
           ],
           "answer": "T",
           "analysis": "薰言其温，时言其应节，二者皆善，故能利民。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 5,
+      "actId": "shangguyao-05",
+      "title": "卿云歌（节选）",
+      "author": "上古歌谣",
+      "year": -2100,
+      "yearLabel": "相传舜禅禹时",
+      "era": "shanggu",
+      "mapPeriod": "shanggu",
+      "poemText": [
+        "卿云烂兮，纠缦缦兮。",
+        "日月光华，旦复旦兮。"
+      ],
+      "background": "此歌见《尚书大传》，相传舜将禅位于禹，与群臣相和而歌。“卿云”即庆云，古人以为祥瑞之气。民国初年曾采此句意制为国歌。",
+      "appreciation": "四句两韵，先写卿云灿烂、纠缦盘旋之状，再以日月的光华喻德政相继，“旦复旦兮”两字重叠，把一日复一日的恒久光明唱出，气象雍容，是上古歌谣中最具仪式感的一首。",
+      "glossary": [
+        {
+          "word": "卿云",
+          "reading": "qīng yún",
+          "meaning": "即庆云，古人以为祥瑞"
+        },
+        {
+          "word": "烂",
+          "reading": "làn",
+          "meaning": "光明灿烂"
+        },
+        {
+          "word": "纠缦缦",
+          "reading": "jiū màn màn",
+          "meaning": "萦回缭绕的样子"
+        },
+        {
+          "word": "旦复旦",
+          "reading": "dàn fù dàn",
+          "meaning": "一天又一天，光明相继不绝"
+        }
+      ],
+      "place": {
+        "placeName": "蒲坂（永济）",
+        "lat": 34.87,
+        "lon": 110.45,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "shangguyao-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-shangguyao-05-1",
+          "type": "single",
+          "stem": "“日月光华，旦复旦兮”的寓意是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "昼夜交替的自然规律"
+            },
+            {
+              "key": "B",
+              "text": "光明相继、德政不绝"
+            },
+            {
+              "key": "C",
+              "text": "对日食月食的恐惧"
+            },
+            {
+              "key": "D",
+              "text": "劝人珍惜时光"
+            }
+          ],
+          "answer": "B",
+          "analysis": "以日月之光日日相续，喻舜禹禅让、德政承续不断，是上古歌谣中典型的颂体比喻。",
+          "source": "改编",
+          "sourceNote": "改编自公开语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shangguyao-05-2",
+          "type": "judge",
+          "stem": "《卿云歌》相传作于舜禅位于禹之时。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "《尚书大传》载舜将禅禹，与群臣相和而歌卿云，故后世多系于此一时事。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

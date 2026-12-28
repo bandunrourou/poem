@@ -24,6 +24,111 @@
     {
       "actNo": 1,
       "actId": "zhangheng-01",
+      "title": "同声歌",
+      "author": "张衡",
+      "year": 120,
+      "yearLabel": "约永初年间",
+      "era": "qinhan",
+      "mapPeriod": "qinhan",
+      "poemText": [
+        "邂逅承际会，得充君后房。",
+        "情好新交接，恐懔若采薪。",
+        "不才勉自竭，贱妾职所当。",
+        "绸缪主中馈，奉礼助烝尝。"
+      ],
+      "background": "张衡拟乐府之作，以女子口吻自述侍奉君子之诚。张衡是东汉科学家、文学家，此诗喻以妇道事君之意。",
+      "appreciation": "起句写遇合：偶然相逢，得充后房。次句写心情：“恐懔若采薪”—— 惶恐戒惧，如同采薪（唯恐失手），把新妇的谨敬写得极真。后四句写自处：才虽不敏，也勉力自尽，这是贱妾职分所当为；殷勤操持家中饮食，奉礼相助祭祀。四句皆是家常语，而“勉自竭”“职所当”六字最见分寸：不夸才，不避责，只以尽职自守。汉乐府多写实事，此篇则以妇道喻臣节。",
+      "glossary": [
+        {
+          "word": "邂逅",
+          "reading": "xiè hòu",
+          "meaning": "偶然相遇"
+        },
+        {
+          "word": "后房",
+          "reading": "hòu fáng",
+          "meaning": "内室，指姬妾之位"
+        },
+        {
+          "word": "恐懔",
+          "reading": "kǒng lǐn",
+          "meaning": "惶恐戒惧"
+        },
+        {
+          "word": "中馈",
+          "reading": "zhōng kuì",
+          "meaning": "家中饮食之事"
+        },
+        {
+          "word": "烝尝",
+          "reading": "zhēng cháng",
+          "meaning": "冬祭与秋祭，泛指祭祀"
+        }
+      ],
+      "place": {
+        "placeName": "洛阳（今河南洛阳）",
+        "lat": 34.62,
+        "lon": 112.45,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-zhangheng-01-1",
+          "type": "single",
+          "stem": "“恐懔若采薪”以采薪为喻，所写的是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "家中柴薪不足"
+            },
+            {
+              "key": "B",
+              "text": "新妇谨敬戒惧、唯恐有失的心情"
+            },
+            {
+              "key": "C",
+              "text": "劳作十分辛苦"
+            },
+            {
+              "key": "D",
+              "text": "山中砍柴的危险"
+            }
+          ],
+          "answer": "B",
+          "analysis": "采薪唯恐失手，正喻事人之慎。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-zhangheng-01-2",
+          "type": "judge",
+          "stem": "全诗以妇道自守为喻，寄托臣子事君以敬之意。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "汉魏乐府多以闺情寓君臣，此篇尤为典型。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "zhangheng-02",
       "title": "四愁诗（其一）",
       "author": "张衡",
       "year": 138,
@@ -72,12 +177,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 1,
-        "prevActId": null
+        "order": 2,
+        "prevActId": "zhangheng-01"
       },
       "questions": [
         {
-          "questionId": "q-zhangheng-01-1",
+          "questionId": "q-zhangheng-02-1",
           "type": "single",
           "stem": "“美人赠我金错刀，何以报之英琼瑶”在诗中的用意是？",
           "options": [
@@ -105,7 +210,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-zhangheng-01-2",
+          "questionId": "q-zhangheng-02-2",
           "type": "judge",
           "stem": "《四愁诗》被视为七言诗发展过程中的重要作品。",
           "options": [
@@ -127,8 +232,8 @@
       ]
     },
     {
-      "actNo": 2,
-      "actId": "zhangheng-02",
+      "actNo": 3,
+      "actId": "zhangheng-03",
       "title": "归田赋（节选）",
       "author": "张衡",
       "year": 139,
@@ -178,12 +283,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 2,
-        "prevActId": "zhangheng-01"
+        "order": 3,
+        "prevActId": "zhangheng-02"
       },
       "questions": [
         {
-          "questionId": "q-zhangheng-02-1",
+          "questionId": "q-zhangheng-03-1",
           "type": "single",
           "stem": "《归田赋》在赋体发展史上的意义是？",
           "options": [
@@ -211,7 +316,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-zhangheng-02-2",
+          "questionId": "q-zhangheng-03-2",
           "type": "judge",
           "stem": "“俟河清乎未期”是说太平盛世不知何时到来。",
           "options": [
@@ -226,111 +331,6 @@
           ],
           "answer": "T",
           "analysis": "河清喻政治清明，句谓等待清明之世而无期，正承上文有志难施之意。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 3,
-      "actId": "zhangheng-03",
-      "title": "同声歌",
-      "author": "张衡",
-      "year": 120,
-      "yearLabel": "约永初年间",
-      "era": "qinhan",
-      "mapPeriod": "qinhan",
-      "poemText": [
-        "邂逅承际会，得充君后房。",
-        "情好新交接，恐懔若采薪。",
-        "不才勉自竭，贱妾职所当。",
-        "绸缪主中馈，奉礼助烝尝。"
-      ],
-      "background": "张衡拟乐府之作，以女子口吻自述侍奉君子之诚。张衡是东汉科学家、文学家，此诗喻以妇道事君之意。",
-      "appreciation": "起句写遇合：偶然相逢，得充后房。次句写心情：“恐懔若采薪”—— 惶恐戒惧，如同采薪（唯恐失手），把新妇的谨敬写得极真。后四句写自处：才虽不敏，也勉力自尽，这是贱妾职分所当为；殷勤操持家中饮食，奉礼相助祭祀。四句皆是家常语，而“勉自竭”“职所当”六字最见分寸：不夸才，不避责，只以尽职自守。汉乐府多写实事，此篇则以妇道喻臣节。",
-      "glossary": [
-        {
-          "word": "邂逅",
-          "reading": "xiè hòu",
-          "meaning": "偶然相遇"
-        },
-        {
-          "word": "后房",
-          "reading": "hòu fáng",
-          "meaning": "内室，指姬妾之位"
-        },
-        {
-          "word": "恐懔",
-          "reading": "kǒng lǐn",
-          "meaning": "惶恐戒惧"
-        },
-        {
-          "word": "中馈",
-          "reading": "zhōng kuì",
-          "meaning": "家中饮食之事"
-        },
-        {
-          "word": "烝尝",
-          "reading": "zhēng cháng",
-          "meaning": "冬祭与秋祭，泛指祭祀"
-        }
-      ],
-      "place": {
-        "placeName": "洛阳（今河南洛阳）",
-        "lat": 34.62,
-        "lon": 112.45,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "zhangheng-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-zhangheng-03-1",
-          "type": "single",
-          "stem": "“恐懔若采薪”以采薪为喻，所写的是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "家中柴薪不足"
-            },
-            {
-              "key": "B",
-              "text": "新妇谨敬戒惧、唯恐有失的心情"
-            },
-            {
-              "key": "C",
-              "text": "劳作十分辛苦"
-            },
-            {
-              "key": "D",
-              "text": "山中砍柴的危险"
-            }
-          ],
-          "answer": "B",
-          "analysis": "采薪唯恐失手，正喻事人之慎。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-zhangheng-03-2",
-          "type": "judge",
-          "stem": "全诗以妇道自守为喻，寄托臣子事君以敬之意。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "汉魏乐府多以闺情寓君臣，此篇尤为典型。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

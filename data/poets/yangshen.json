@@ -13,12 +13,122 @@
     "sourceNote": "词据《廿一史弹词》通行本（公版）；诗据《升庵集》；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "mingqing": { "name": "明清", "yearStart": 1368, "yearEnd": 1912, "mapPeriod": "ming" }
+    "mingqing": {
+      "name": "明清",
+      "yearStart": 1368,
+      "yearEnd": 1912,
+      "mapPeriod": "ming"
+    }
   },
   "acts": [
     {
       "actNo": 1,
       "actId": "yangshen-01",
+      "title": "宿金沙江",
+      "author": "杨慎",
+      "year": 1524,
+      "yearLabel": "嘉靖三年",
+      "era": "mingqing",
+      "mapPeriod": "ming",
+      "poemText": [
+        "往年曾向嘉陵宿，驿楼东畔阑干曲。",
+        "江声彻夜搅离愁，月色中天照幽独。",
+        "岂意飘零瘴海头，嘉陵回首转悠悠。",
+        "江声月色那堪说，肠断金沙万里楼。"
+      ],
+      "background": "嘉靖三年，杨慎因“大礼议”廷杖谪戍云南，途中夜宿金沙江畔。十年前他曾泊嘉陵江，今又宿金沙，两番江声月色，心境已大不同。",
+      "appreciation": "首联回忆：往年曾在嘉陵江边住宿，驿楼东边的栏杆曲处。颔联写那时的夜：江声整夜搅着离愁，月色在中天照着独坐的人。四句之后忽然一转：“岂意飘零瘴海头”——哪里想到会飘零到瘴疠之地。同一江声、同一月色，当年在嘉陵，如今在金沙，回首之间已是万里。尾联把两句旧景重新说出：“江声月色那堪说，肠断金沙万里楼。”一样的声音一样的光，如今听不得了。全诗以重复的景写变化的情，最见沉痛。",
+      "glossary": [
+        {
+          "word": "嘉陵",
+          "reading": "jiā líng",
+          "meaning": "嘉陵江，在四川"
+        },
+        {
+          "word": "阑干曲",
+          "reading": "lán gān qū",
+          "meaning": "栏杆曲折处"
+        },
+        {
+          "word": "瘴海",
+          "reading": "zhàng hǎi",
+          "meaning": "南方多瘴气之地，指云南"
+        },
+        {
+          "word": "悠悠",
+          "reading": "yōu yōu",
+          "meaning": "遥远、绵长"
+        },
+        {
+          "word": "那堪",
+          "reading": "nǎ kān",
+          "meaning": "怎堪、怎能忍受"
+        }
+      ],
+      "place": {
+        "placeName": "金沙江（今云南丽江一带）",
+        "lat": 26.87,
+        "lon": 100.23,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-yangshen-01-1",
+          "type": "single",
+          "stem": "诗中“江声月色”两度出现，其作用是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "只是写景重复，无深意"
+            },
+            {
+              "key": "B",
+              "text": "以同一景物的重现对照前后境遇之变，愈见飘零之痛"
+            },
+            {
+              "key": "C",
+              "text": "说明两处江景完全相同"
+            },
+            {
+              "key": "D",
+              "text": "强调诗人喜欢夜宿江边"
+            }
+          ],
+          "answer": "B",
+          "analysis": "景同而情异，旧景已不堪听，正见十年沦谪之痛。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-yangshen-01-2",
+          "type": "judge",
+          "stem": "“岂意飘零瘴海头”以“岂意”二字写谪戍之出人意料。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "由嘉陵到瘴海，中间是廷杖与贬谪，“岂意”二字含无尽惊痛。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "yangshen-02",
       "title": "临江仙（滚滚长江东逝水）",
       "author": "杨慎",
       "year": 1530,
@@ -36,24 +146,64 @@
       "background": "此为杨慎《廿一史弹词》第三段《说秦汉》的开场词，后清人毛宗岗父子评刻《三国演义》时置于卷首，遂家喻户晓。杨慎谪戍云南多年，此词是他读史的心得。",
       "appreciation": "上片以长江起兴：滚滚东流，浪花把英雄都淘尽了。“是非成败转头空”一句斩截，把功业一笔抹平；紧接着“青山依旧在，几度夕阳红”，山水长存而人事代谢，两句一虚一实，境界顿开。下片换一个视角：江渚上的白发渔樵，看惯了秋月春风。一壶浊酒，偶然相逢便欢喜。末两句最旷达：“古今多少事，都付笑谈中。”不是不屑，是看透之后的从容。此词之所以流传极广，正在于它把历史的沉重化成了一声笑。",
       "glossary": [
-        { "word": "淘尽", "reading": "táo jìn", "meaning": "冲刷净尽" },
-        { "word": "转头空", "reading": "zhuǎn tóu kōng", "meaning": "转眼成空" },
-        { "word": "江渚", "reading": "jiāng zhǔ", "meaning": "江中的小洲" },
-        { "word": "渔樵", "reading": "yú qiáo", "meaning": "渔夫与樵夫，指隐于江湖的普通人" },
-        { "word": "浊酒", "reading": "zhuó jiǔ", "meaning": "未滤清的酒，粗劣之酒" }
+        {
+          "word": "淘尽",
+          "reading": "táo jìn",
+          "meaning": "冲刷净尽"
+        },
+        {
+          "word": "转头空",
+          "reading": "zhuǎn tóu kōng",
+          "meaning": "转眼成空"
+        },
+        {
+          "word": "江渚",
+          "reading": "jiāng zhǔ",
+          "meaning": "江中的小洲"
+        },
+        {
+          "word": "渔樵",
+          "reading": "yú qiáo",
+          "meaning": "渔夫与樵夫，指隐于江湖的普通人"
+        },
+        {
+          "word": "浊酒",
+          "reading": "zhuó jiǔ",
+          "meaning": "未滤清的酒，粗劣之酒"
+        }
       ],
-      "place": { "placeName": "永昌（今云南保山）", "lat": 25.11, "lon": 99.16, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "永昌（今云南保山）",
+        "lat": 25.11,
+        "lon": 99.16,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "yangshen-01"
+      },
       "questions": [
         {
-          "questionId": "q-yangshen-01-1",
+          "questionId": "q-yangshen-02-1",
           "type": "single",
           "stem": "“青山依旧在，几度夕阳红”与上句“是非成败转头空”的关系是？",
           "options": [
-            { "key": "A", "text": "重复强调功业之虚" },
-            { "key": "B", "text": "以青山夕阳之永恒反衬人事之短暂" },
-            { "key": "C", "text": "写景而与人世无关" },
-            { "key": "D", "text": "赞美自然风光之美" }
+            {
+              "key": "A",
+              "text": "重复强调功业之虚"
+            },
+            {
+              "key": "B",
+              "text": "以青山夕阳之永恒反衬人事之短暂"
+            },
+            {
+              "key": "C",
+              "text": "写景而与人世无关"
+            },
+            {
+              "key": "D",
+              "text": "赞美自然风光之美"
+            }
           ],
           "answer": "B",
           "analysis": "人事转头空，山水依旧在；永恒与短暂相形，感慨自深。",
@@ -62,68 +212,21 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-yangshen-01-2",
-          "type": "judge",
-          "stem": "“古今多少事，都付笑谈中”表现的是看透历史兴亡后的旷达。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
-          "answer": "T",
-          "analysis": "不是轻蔑，而是历经荣辱之后的从容，故能付之一笑。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 2,
-      "actId": "yangshen-02",
-      "title": "宿金沙江",
-      "author": "杨慎",
-      "year": 1524,
-      "yearLabel": "嘉靖三年",
-      "era": "mingqing",
-      "mapPeriod": "ming",
-      "poemText": [
-        "往年曾向嘉陵宿，驿楼东畔阑干曲。",
-        "江声彻夜搅离愁，月色中天照幽独。",
-        "岂意飘零瘴海头，嘉陵回首转悠悠。",
-        "江声月色那堪说，肠断金沙万里楼。"
-      ],
-      "background": "嘉靖三年，杨慎因“大礼议”廷杖谪戍云南，途中夜宿金沙江畔。十年前他曾泊嘉陵江，今又宿金沙，两番江声月色，心境已大不同。",
-      "appreciation": "首联回忆：往年曾在嘉陵江边住宿，驿楼东边的栏杆曲处。颔联写那时的夜：江声整夜搅着离愁，月色在中天照着独坐的人。四句之后忽然一转：“岂意飘零瘴海头”——哪里想到会飘零到瘴疠之地。同一江声、同一月色，当年在嘉陵，如今在金沙，回首之间已是万里。尾联把两句旧景重新说出：“江声月色那堪说，肠断金沙万里楼。”一样的声音一样的光，如今听不得了。全诗以重复的景写变化的情，最见沉痛。",
-      "glossary": [
-        { "word": "嘉陵", "reading": "jiā líng", "meaning": "嘉陵江，在四川" },
-        { "word": "阑干曲", "reading": "lán gān qū", "meaning": "栏杆曲折处" },
-        { "word": "瘴海", "reading": "zhàng hǎi", "meaning": "南方多瘴气之地，指云南" },
-        { "word": "悠悠", "reading": "yōu yōu", "meaning": "遥远、绵长" },
-        { "word": "那堪", "reading": "nǎ kān", "meaning": "怎堪、怎能忍受" }
-      ],
-      "place": { "placeName": "金沙江（今云南丽江一带）", "lat": 26.87, "lon": 100.23, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "yangshen-01" },
-      "questions": [
-        {
-          "questionId": "q-yangshen-02-1",
-          "type": "single",
-          "stem": "诗中“江声月色”两度出现，其作用是？",
-          "options": [
-            { "key": "A", "text": "只是写景重复，无深意" },
-            { "key": "B", "text": "以同一景物的重现对照前后境遇之变，愈见飘零之痛" },
-            { "key": "C", "text": "说明两处江景完全相同" },
-            { "key": "D", "text": "强调诗人喜欢夜宿江边" }
-          ],
-          "answer": "B",
-          "analysis": "景同而情异，旧景已不堪听，正见十年沦谪之痛。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
           "questionId": "q-yangshen-02-2",
           "type": "judge",
-          "stem": "“岂意飘零瘴海头”以“岂意”二字写谪戍之出人意料。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "stem": "“古今多少事，都付笑谈中”表现的是看透历史兴亡后的旷达。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
-          "analysis": "由嘉陵到瘴海，中间是廷杖与贬谪，“岂意”二字含无尽惊痛。",
+          "analysis": "不是轻蔑，而是历经荣辱之后的从容，故能付之一笑。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

@@ -24,270 +24,6 @@
     {
       "actNo": 1,
       "actId": "libai-01",
-      "title": "望庐山瀑布",
-      "author": "李白",
-      "year": 725,
-      "yearLabel": "开元十三年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "日照香炉生紫烟，遥看瀑布挂前川。",
-        "飞流直下三千尺，疑是银河落九天。"
-      ],
-      "background": "开元十三年（725年），李白出蜀漫游，途经庐山，见香炉峰瀑布飞泻而下，奇景壮观，遂写下此诗。",
-      "appreciation": "全诗以夸张和想象写庐山瀑布的雄奇壮美。“生紫烟”写日光水汽之幻，“挂前川”化动为静；“三千尺”“银河落九天”以极度夸张和奇妙比喻，尽显浪漫主义气象。",
-      "glossary": [
-        {
-          "word": "香炉",
-          "reading": "xiāng lú",
-          "meaning": "指庐山香炉峰，因形似香炉、云雾缭绕而得名"
-        },
-        {
-          "word": "九天",
-          "reading": "jiǔ tiān",
-          "meaning": "天的最高处，形容极高"
-        }
-      ],
-      "place": {
-        "placeName": "庐山",
-        "lat": 29.55,
-        "lon": 115.99,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 1,
-        "prevActId": null
-      },
-      "questions": [
-        {
-          "questionId": "q-libai-01-1",
-          "type": "single",
-          "stem": "“飞流直下三千尺”主要运用了什么修辞手法？",
-          "options": [
-            {
-              "key": "A",
-              "text": "比喻"
-            },
-            {
-              "key": "B",
-              "text": "夸张"
-            },
-            {
-              "key": "C",
-              "text": "拟人"
-            },
-            {
-              "key": "D",
-              "text": "排比"
-            }
-          ],
-          "answer": "B",
-          "analysis": "“三千尺”以夸张极言瀑布之高、水势之猛，突出雄奇气势。",
-          "source": "改编",
-          "sourceNote": "改编自公开小学语文习题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-libai-01-2",
-          "type": "judge",
-          "stem": "“疑是银河落九天”中的“疑”是“怀疑”的意思。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "F",
-          "analysis": "此处“疑”意为“好像、仿佛”，是比喻性想象，并非“怀疑”。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 2,
-      "actId": "libai-02",
-      "title": "静夜思",
-      "author": "李白",
-      "year": 726,
-      "yearLabel": "开元十四年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "床前明月光，疑是地上霜。",
-        "举头望明月，低头思故乡。"
-      ],
-      "background": "开元十四年（726年），李白客居扬州，秋夜独处，见床前月光如霜，举头望月，思乡之情油然而生，写下这首千古名篇。",
-      "appreciation": "全诗以白描手法写羁旅思乡之情。由“疑霜”到“望月”再到“思乡”，语言质朴自然，意境清远，于平淡中见深情。",
-      "glossary": [
-        {
-          "word": "床",
-          "reading": "chuáng",
-          "meaning": "一说指井栏，一说指卧具、坐具，此处泛指诗人所处之处"
-        },
-        {
-          "word": "疑",
-          "reading": "yí",
-          "meaning": "好像、仿佛"
-        }
-      ],
-      "place": {
-        "placeName": "扬州",
-        "lat": 32.39,
-        "lon": 119.42,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 2,
-        "prevActId": "libai-01"
-      },
-      "questions": [
-        {
-          "questionId": "q-libai-02-1",
-          "type": "single",
-          "stem": "《静夜思》中“疑是地上霜”的“疑”字意思是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "怀疑"
-            },
-            {
-              "key": "B",
-              "text": "好像"
-            },
-            {
-              "key": "C",
-              "text": "疑惑"
-            },
-            {
-              "key": "D",
-              "text": "疑问"
-            }
-          ],
-          "answer": "B",
-          "analysis": "“疑”意为“好像、仿佛”，写月光皎洁如霜，并非“怀疑”。",
-          "source": "改编",
-          "sourceNote": "改编自公开中考语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-libai-02-2",
-          "type": "judge",
-          "stem": "《静夜思》表达了诗人羁旅思乡之情。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "全诗由望月到思乡，抒发深切的羁旅思乡之情。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 3,
-      "actId": "libai-03",
-      "title": "早发白帝城",
-      "author": "李白",
-      "year": 759,
-      "yearLabel": "乾元二年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "朝辞白帝彩云间，千里江陵一日还。",
-        "两岸猿声啼不住，轻舟已过万重山。"
-      ],
-      "background": "乾元二年（759年），李白因永王事获罪流放夜郎，行至白帝城遇赦放还，惊喜交加，旋即乘舟东下江陵，写下此诗。",
-      "appreciation": "全诗写舟行三峡的迅疾与遇赦东归的喜悦。“彩云间”见地势高峻，“一日还”“已过万重山”以夸张写船行之快，字里行间洋溢轻快欢畅之情。",
-      "glossary": [
-        {
-          "word": "白帝",
-          "reading": "bái dì",
-          "meaning": "白帝城，在今重庆奉节东"
-        },
-        {
-          "word": "江陵",
-          "reading": "jiāng líng",
-          "meaning": "今湖北荆州，距白帝城千里"
-        }
-      ],
-      "place": {
-        "placeName": "白帝城（奉节）",
-        "lat": 31.02,
-        "lon": 109.57,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "libai-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-libai-03-1",
-          "type": "single",
-          "stem": "“千里江陵一日还”主要表现了什么？",
-          "options": [
-            {
-              "key": "A",
-              "text": "江陵离白帝城很近"
-            },
-            {
-              "key": "B",
-              "text": "船行速度极快、心情畅快"
-            },
-            {
-              "key": "C",
-              "text": "旅途十分凶险"
-            },
-            {
-              "key": "D",
-              "text": "诗人不愿离去"
-            }
-          ],
-          "answer": "B",
-          "analysis": "“千里”与“一日”对比，极写船行之快，衬托遇赦东归的畅快心情。",
-          "source": "改编",
-          "sourceNote": "改编自公开小学语文习题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-libai-03-2",
-          "type": "judge",
-          "stem": "《早发白帝城》抒发了诗人遇赦东归时轻松愉悦的心情。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "遇赦放还、顺流东下，全诗轻快明朗，洋溢喜悦之情。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "libai-04",
       "title": "峨眉山月歌",
       "author": "李白",
       "year": 724,
@@ -329,12 +65,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 4,
-        "prevActId": "libai-03"
+        "order": 1,
+        "prevActId": null
       },
       "questions": [
         {
-          "questionId": "q-libai-04-1",
+          "questionId": "q-libai-01-1",
           "type": "single",
           "stem": "诗中连用峨眉、平羌、清溪、三峡、渝州五处地名，其效果是？",
           "options": [
@@ -362,7 +98,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-04-2",
+          "questionId": "q-libai-01-2",
           "type": "judge",
           "stem": "“影入平羌江水流”写月影入江随水而动，暗含舟行。",
           "options": [
@@ -384,8 +120,96 @@
       ]
     },
     {
-      "actNo": 5,
-      "actId": "libai-05",
+      "actNo": 2,
+      "actId": "libai-02",
+      "title": "望庐山瀑布",
+      "author": "李白",
+      "year": 725,
+      "yearLabel": "开元十三年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "日照香炉生紫烟，遥看瀑布挂前川。",
+        "飞流直下三千尺，疑是银河落九天。"
+      ],
+      "background": "开元十三年（725年），李白出蜀漫游，途经庐山，见香炉峰瀑布飞泻而下，奇景壮观，遂写下此诗。",
+      "appreciation": "全诗以夸张和想象写庐山瀑布的雄奇壮美。“生紫烟”写日光水汽之幻，“挂前川”化动为静；“三千尺”“银河落九天”以极度夸张和奇妙比喻，尽显浪漫主义气象。",
+      "glossary": [
+        {
+          "word": "香炉",
+          "reading": "xiāng lú",
+          "meaning": "指庐山香炉峰，因形似香炉、云雾缭绕而得名"
+        },
+        {
+          "word": "九天",
+          "reading": "jiǔ tiān",
+          "meaning": "天的最高处，形容极高"
+        }
+      ],
+      "place": {
+        "placeName": "庐山",
+        "lat": 29.55,
+        "lon": 115.99,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "libai-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-libai-02-1",
+          "type": "single",
+          "stem": "“飞流直下三千尺”主要运用了什么修辞手法？",
+          "options": [
+            {
+              "key": "A",
+              "text": "比喻"
+            },
+            {
+              "key": "B",
+              "text": "夸张"
+            },
+            {
+              "key": "C",
+              "text": "拟人"
+            },
+            {
+              "key": "D",
+              "text": "排比"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“三千尺”以夸张极言瀑布之高、水势之猛，突出雄奇气势。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-libai-02-2",
+          "type": "judge",
+          "stem": "“疑是银河落九天”中的“疑”是“怀疑”的意思。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "F",
+          "analysis": "此处“疑”意为“好像、仿佛”，是比喻性想象，并非“怀疑”。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "libai-03",
       "title": "渡荆门送别",
       "author": "李白",
       "year": 725,
@@ -429,12 +253,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 5,
-        "prevActId": "libai-04"
+        "order": 3,
+        "prevActId": "libai-02"
       },
       "questions": [
         {
-          "questionId": "q-libai-05-1",
+          "questionId": "q-libai-03-1",
           "type": "single",
           "stem": "“山随平野尽，江入大荒流”中“随”“入”二字的妙处是？",
           "options": [
@@ -462,7 +286,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-05-2",
+          "questionId": "q-libai-03-2",
           "type": "judge",
           "stem": "尾联“仍怜故乡水，万里送行舟”把故乡之水写得有情。",
           "options": [
@@ -484,8 +308,8 @@
       ]
     },
     {
-      "actNo": 6,
-      "actId": "libai-06",
+      "actNo": 4,
+      "actId": "libai-04",
       "title": "望天门山",
       "author": "李白",
       "year": 725,
@@ -527,12 +351,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 6,
-        "prevActId": "libai-05"
+        "order": 4,
+        "prevActId": "libai-03"
       },
       "questions": [
         {
-          "questionId": "q-libai-06-1",
+          "questionId": "q-libai-04-1",
           "type": "single",
           "stem": "“两岸青山相对出”中的“出”字表现了？",
           "options": [
@@ -560,7 +384,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-06-2",
+          "questionId": "q-libai-04-2",
           "type": "judge",
           "stem": "全诗四句都着眼于景物的动态，很少静写。",
           "options": [
@@ -582,8 +406,96 @@
       ]
     },
     {
-      "actNo": 7,
-      "actId": "libai-07",
+      "actNo": 5,
+      "actId": "libai-05",
+      "title": "静夜思",
+      "author": "李白",
+      "year": 726,
+      "yearLabel": "开元十四年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "床前明月光，疑是地上霜。",
+        "举头望明月，低头思故乡。"
+      ],
+      "background": "开元十四年（726年），李白客居扬州，秋夜独处，见床前月光如霜，举头望月，思乡之情油然而生，写下这首千古名篇。",
+      "appreciation": "全诗以白描手法写羁旅思乡之情。由“疑霜”到“望月”再到“思乡”，语言质朴自然，意境清远，于平淡中见深情。",
+      "glossary": [
+        {
+          "word": "床",
+          "reading": "chuáng",
+          "meaning": "一说指井栏，一说指卧具、坐具，此处泛指诗人所处之处"
+        },
+        {
+          "word": "疑",
+          "reading": "yí",
+          "meaning": "好像、仿佛"
+        }
+      ],
+      "place": {
+        "placeName": "扬州",
+        "lat": 32.39,
+        "lon": 119.42,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 5,
+        "prevActId": "libai-04"
+      },
+      "questions": [
+        {
+          "questionId": "q-libai-05-1",
+          "type": "single",
+          "stem": "《静夜思》中“疑是地上霜”的“疑”字意思是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "怀疑"
+            },
+            {
+              "key": "B",
+              "text": "好像"
+            },
+            {
+              "key": "C",
+              "text": "疑惑"
+            },
+            {
+              "key": "D",
+              "text": "疑问"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“疑”意为“好像、仿佛”，写月光皎洁如霜，并非“怀疑”。",
+          "source": "改编",
+          "sourceNote": "改编自公开中考语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-libai-05-2",
+          "type": "judge",
+          "stem": "《静夜思》表达了诗人羁旅思乡之情。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "全诗由望月到思乡，抒发深切的羁旅思乡之情。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 6,
+      "actId": "libai-06",
       "title": "古朗月行（节选）",
       "author": "李白",
       "year": 726,
@@ -622,12 +534,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 7,
-        "prevActId": "libai-06"
+        "order": 6,
+        "prevActId": "libai-05"
       },
       "questions": [
         {
-          "questionId": "q-libai-07-1",
+          "questionId": "q-libai-06-1",
           "type": "single",
           "stem": "“小时不识月，呼作白玉盘”的妙处在于？",
           "options": [
@@ -655,7 +567,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-07-2",
+          "questionId": "q-libai-06-2",
           "type": "judge",
           "stem": "“又疑瑶台镜，飞在青云端”中的“疑”字，写出孩子将信将疑的想象。",
           "options": [
@@ -677,8 +589,8 @@
       ]
     },
     {
-      "actNo": 8,
-      "actId": "libai-08",
+      "actNo": 7,
+      "actId": "libai-07",
       "title": "黄鹤楼送孟浩然之广陵",
       "author": "李白",
       "year": 730,
@@ -720,12 +632,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 8,
-        "prevActId": "libai-07"
+        "order": 7,
+        "prevActId": "libai-06"
       },
       "questions": [
         {
-          "questionId": "q-libai-08-1",
+          "questionId": "q-libai-07-1",
           "type": "single",
           "stem": "“孤帆远影碧空尽，唯见长江天际流”所写的是？",
           "options": [
@@ -753,7 +665,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-08-2",
+          "questionId": "q-libai-07-2",
           "type": "judge",
           "stem": "“烟花三月下扬州”以明媚春景写送别，冲淡了离愁。",
           "options": [
@@ -775,8 +687,8 @@
       ]
     },
     {
-      "actNo": 9,
-      "actId": "libai-09",
+      "actNo": 8,
+      "actId": "libai-08",
       "title": "夜宿山寺",
       "author": "李白",
       "year": 731,
@@ -818,12 +730,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 9,
-        "prevActId": "libai-08"
+        "order": 8,
+        "prevActId": "libai-07"
       },
       "questions": [
         {
-          "questionId": "q-libai-09-1",
+          "questionId": "q-libai-08-1",
           "type": "single",
           "stem": "“不敢高声语，恐惊天上人”表现了诗人怎样的心理？",
           "options": [
@@ -851,7 +763,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-09-2",
+          "questionId": "q-libai-08-2",
           "type": "judge",
           "stem": "“手可摘星辰”以夸张写楼之高，与“恐惊天上人”同属想象之笔。",
           "options": [
@@ -873,8 +785,8 @@
       ]
     },
     {
-      "actNo": 10,
-      "actId": "libai-10",
+      "actNo": 9,
+      "actId": "libai-09",
       "title": "春夜洛城闻笛",
       "author": "李白",
       "year": 734,
@@ -916,12 +828,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 10,
-        "prevActId": "libai-09"
+        "order": 9,
+        "prevActId": "libai-08"
       },
       "questions": [
         {
-          "questionId": "q-libai-10-1",
+          "questionId": "q-libai-09-1",
           "type": "single",
           "stem": "“散入春风满洛城”中的“满”字表现了？",
           "options": [
@@ -949,7 +861,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-10-2",
+          "questionId": "q-libai-09-2",
           "type": "judge",
           "stem": "“何人不起故园情”以反问收束，实指人人皆起乡思。",
           "options": [
@@ -971,8 +883,8 @@
       ]
     },
     {
-      "actNo": 11,
-      "actId": "libai-11",
+      "actNo": 10,
+      "actId": "libai-10",
       "title": "蜀道难",
       "author": "李白",
       "year": 742,
@@ -1043,12 +955,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 11,
-        "prevActId": "libai-10"
+        "order": 10,
+        "prevActId": "libai-09"
       },
       "questions": [
         {
-          "questionId": "q-libai-11-1",
+          "questionId": "q-libai-10-1",
           "type": "single",
           "stem": "“蜀道之难，难于上青天”在篇中反复出现，其作用是？",
           "options": [
@@ -1076,7 +988,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-11-2",
+          "questionId": "q-libai-10-2",
           "type": "judge",
           "stem": "末段写剑阁“所守或匪亲，化为狼与豺”，由山川之险转入对割据之患的忧思。",
           "options": [
@@ -1098,8 +1010,8 @@
       ]
     },
     {
-      "actNo": 12,
-      "actId": "libai-12",
+      "actNo": 11,
+      "actId": "libai-11",
       "title": "行路难（其一）",
       "author": "李白",
       "year": 744,
@@ -1150,12 +1062,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 12,
-        "prevActId": "libai-11"
+        "order": 11,
+        "prevActId": "libai-10"
       },
       "questions": [
         {
-          "questionId": "q-libai-12-1",
+          "questionId": "q-libai-11-1",
           "type": "single",
           "stem": "“停杯投箸不能食，拔剑四顾心茫然”连用四个动作，其效果是？",
           "options": [
@@ -1183,7 +1095,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-12-2",
+          "questionId": "q-libai-11-2",
           "type": "judge",
           "stem": "诗中用吕尚、伊尹之典，表明诗人相信终有得遇明主之时。",
           "options": [
@@ -1205,8 +1117,8 @@
       ]
     },
     {
-      "actNo": 13,
-      "actId": "libai-13",
+      "actNo": 12,
+      "actId": "libai-12",
       "title": "梦游天姥吟留别",
       "author": "李白",
       "year": 745,
@@ -1278,12 +1190,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 13,
-        "prevActId": "libai-12"
+        "order": 12,
+        "prevActId": "libai-11"
       },
       "questions": [
         {
-          "questionId": "q-libai-13-1",
+          "questionId": "q-libai-12-1",
           "type": "single",
           "stem": "“安能摧眉折腰事权贵，使我不得开心颜”在全诗中的作用是？",
           "options": [
@@ -1311,7 +1223,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-13-2",
+          "questionId": "q-libai-12-2",
           "type": "judge",
           "stem": "诗中写梦醒后“惟觉时之枕席，失向来之烟霞”，以梦之幻灭反衬现实之压抑。",
           "options": [
@@ -1333,8 +1245,8 @@
       ]
     },
     {
-      "actNo": 14,
-      "actId": "libai-14",
+      "actNo": 13,
+      "actId": "libai-13",
       "title": "闻王昌龄左迁龙标遥有此寄",
       "author": "李白",
       "year": 750,
@@ -1376,12 +1288,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 14,
-        "prevActId": "libai-13"
+        "order": 13,
+        "prevActId": "libai-12"
       },
       "questions": [
         {
-          "questionId": "q-libai-14-1",
+          "questionId": "q-libai-13-1",
           "type": "single",
           "stem": "“我寄愁心与明月，随风直到夜郎西”的妙处是？",
           "options": [
@@ -1409,7 +1321,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-14-2",
+          "questionId": "q-libai-13-2",
           "type": "judge",
           "stem": "首句“杨花落尽子规啼”以飘零之花与悲啼之鸟起兴，暗含迁谪之意。",
           "options": [
@@ -1431,8 +1343,8 @@
       ]
     },
     {
-      "actNo": 15,
-      "actId": "libai-15",
+      "actNo": 14,
+      "actId": "libai-14",
       "title": "将进酒",
       "author": "李白",
       "year": 752,
@@ -1489,12 +1401,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 15,
-        "prevActId": "libai-14"
+        "order": 14,
+        "prevActId": "libai-13"
       },
       "questions": [
         {
-          "questionId": "q-libai-15-1",
+          "questionId": "q-libai-14-1",
           "type": "single",
           "stem": "“君不见黄河之水天上来……朝如青丝暮成雪”两组起句的作用是？",
           "options": [
@@ -1522,7 +1434,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-15-2",
+          "questionId": "q-libai-14-2",
           "type": "judge",
           "stem": "“与尔同销万古愁”中的“万古愁”，已不限于一时一己之愁。",
           "options": [
@@ -1544,8 +1456,8 @@
       ]
     },
     {
-      "actNo": 16,
-      "actId": "libai-16",
+      "actNo": 15,
+      "actId": "libai-15",
       "title": "独坐敬亭山",
       "author": "李白",
       "year": 753,
@@ -1587,12 +1499,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 16,
-        "prevActId": "libai-15"
+        "order": 15,
+        "prevActId": "libai-14"
       },
       "questions": [
         {
-          "questionId": "q-libai-16-1",
+          "questionId": "q-libai-15-1",
           "type": "single",
           "stem": "“相看两不厌，只有敬亭山”所表达的是？",
           "options": [
@@ -1620,7 +1532,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-16-2",
+          "questionId": "q-libai-15-2",
           "type": "judge",
           "stem": "前两句写鸟尽云去，是把周围的景物一一撤去，以见独坐之静。",
           "options": [
@@ -1642,8 +1554,8 @@
       ]
     },
     {
-      "actNo": 17,
-      "actId": "libai-17",
+      "actNo": 16,
+      "actId": "libai-16",
       "title": "秋浦歌（其十五）",
       "author": "李白",
       "year": 753,
@@ -1685,12 +1597,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 17,
-        "prevActId": "libai-16"
+        "order": 16,
+        "prevActId": "libai-15"
       },
       "questions": [
         {
-          "questionId": "q-libai-17-1",
+          "questionId": "q-libai-16-1",
           "type": "single",
           "stem": "“白发三千丈，缘愁似个长”所用的手法是？",
           "options": [
@@ -1718,7 +1630,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-17-2",
+          "questionId": "q-libai-16-2",
           "type": "judge",
           "stem": "“不知明镜里，何处得秋霜”以问作结，明知故问，愈见沉痛。",
           "options": [
@@ -1740,8 +1652,8 @@
       ]
     },
     {
-      "actNo": 18,
-      "actId": "libai-18",
+      "actNo": 17,
+      "actId": "libai-17",
       "title": "宣州谢朓楼饯别校书叔云",
       "author": "李白",
       "year": 753,
@@ -1793,12 +1705,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 18,
-        "prevActId": "libai-17"
+        "order": 17,
+        "prevActId": "libai-16"
       },
       "questions": [
         {
-          "questionId": "q-libai-18-1",
+          "questionId": "q-libai-17-1",
           "type": "single",
           "stem": "“抽刀断水水更流，举杯消愁愁更愁”所用的手法是？",
           "options": [
@@ -1826,7 +1738,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-18-2",
+          "questionId": "q-libai-17-2",
           "type": "judge",
           "stem": "诗中以“蓬莱文章”“建安骨”“小谢”称许对方，也隐含自许之意。",
           "options": [
@@ -1848,8 +1760,8 @@
       ]
     },
     {
-      "actNo": 19,
-      "actId": "libai-19",
+      "actNo": 18,
+      "actId": "libai-18",
       "title": "送友人",
       "author": "李白",
       "year": 754,
@@ -1893,12 +1805,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 19,
-        "prevActId": "libai-18"
+        "order": 18,
+        "prevActId": "libai-17"
       },
       "questions": [
         {
-          "questionId": "q-libai-19-1",
+          "questionId": "q-libai-18-1",
           "type": "single",
           "stem": "“浮云游子意，落日故人情”的表达特点是？",
           "options": [
@@ -1926,7 +1838,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-19-2",
+          "questionId": "q-libai-18-2",
           "type": "judge",
           "stem": "尾句以“萧萧班马鸣”作结，以马鸣衬人别，余味不尽。",
           "options": [
@@ -1948,8 +1860,8 @@
       ]
     },
     {
-      "actNo": 20,
-      "actId": "libai-20",
+      "actNo": 19,
+      "actId": "libai-19",
       "title": "赠汪伦",
       "author": "李白",
       "year": 754,
@@ -1986,12 +1898,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 20,
-        "prevActId": "libai-19"
+        "order": 19,
+        "prevActId": "libai-18"
       },
       "questions": [
         {
-          "questionId": "q-libai-20-1",
+          "questionId": "q-libai-19-1",
           "type": "single",
           "stem": "“桃花潭水深千尺，不及汪伦送我情”的妙处是？",
           "options": [
@@ -2019,7 +1931,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-libai-20-2",
+          "questionId": "q-libai-19-2",
           "type": "judge",
           "stem": "“忽闻岸上踏歌声”的“忽”字，写出送行出于意料，愈见情谊。",
           "options": [
@@ -2034,6 +1946,94 @@
           ],
           "answer": "T",
           "analysis": "不期而至的送别最动人，一个“忽”字全出。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 20,
+      "actId": "libai-20",
+      "title": "早发白帝城",
+      "author": "李白",
+      "year": 759,
+      "yearLabel": "乾元二年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "朝辞白帝彩云间，千里江陵一日还。",
+        "两岸猿声啼不住，轻舟已过万重山。"
+      ],
+      "background": "乾元二年（759年），李白因永王事获罪流放夜郎，行至白帝城遇赦放还，惊喜交加，旋即乘舟东下江陵，写下此诗。",
+      "appreciation": "全诗写舟行三峡的迅疾与遇赦东归的喜悦。“彩云间”见地势高峻，“一日还”“已过万重山”以夸张写船行之快，字里行间洋溢轻快欢畅之情。",
+      "glossary": [
+        {
+          "word": "白帝",
+          "reading": "bái dì",
+          "meaning": "白帝城，在今重庆奉节东"
+        },
+        {
+          "word": "江陵",
+          "reading": "jiāng líng",
+          "meaning": "今湖北荆州，距白帝城千里"
+        }
+      ],
+      "place": {
+        "placeName": "白帝城（奉节）",
+        "lat": 31.02,
+        "lon": 109.57,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 20,
+        "prevActId": "libai-19"
+      },
+      "questions": [
+        {
+          "questionId": "q-libai-20-1",
+          "type": "single",
+          "stem": "“千里江陵一日还”主要表现了什么？",
+          "options": [
+            {
+              "key": "A",
+              "text": "江陵离白帝城很近"
+            },
+            {
+              "key": "B",
+              "text": "船行速度极快、心情畅快"
+            },
+            {
+              "key": "C",
+              "text": "旅途十分凶险"
+            },
+            {
+              "key": "D",
+              "text": "诗人不愿离去"
+            }
+          ],
+          "answer": "B",
+          "analysis": "“千里”与“一日”对比，极写船行之快，衬托遇赦东归的畅快心情。",
+          "source": "改编",
+          "sourceNote": "改编自公开小学语文习题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-libai-20-2",
+          "type": "judge",
+          "stem": "《早发白帝城》抒发了诗人遇赦东归时轻松愉悦的心情。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "遇赦放还、顺流东下，全诗轻快明朗，洋溢喜悦之情。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

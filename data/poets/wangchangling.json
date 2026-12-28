@@ -127,109 +127,6 @@
     {
       "actNo": 2,
       "actId": "wangchangling-02",
-      "title": "芙蓉楼送辛渐",
-      "author": "王昌龄",
-      "year": 742,
-      "yearLabel": "约天宝元年",
-      "era": "suitang",
-      "mapPeriod": "suitang",
-      "poemText": [
-        "寒雨连江夜入吴，平明送客楚山孤。",
-        "洛阳亲友如相问，一片冰心在玉壶。"
-      ],
-      "background": "王昌龄时任江宁丞，友人辛渐将取道扬州北上洛阳，诗人陪至润州芙蓉楼送别。此时他因谗言被贬，心中自有块垒，故末句以“冰心玉壶”自明。",
-      "appreciation": "前两句全是景：寒雨连江、夜入吴地，是送别前夜的凄冷；平明送客、楚山孤立，是天明分手时的空落。“孤”字写山，其实写人——友人去后，只剩自己独立江边。后两句忽然撇开眼前，托友人带一句口信给洛阳亲友，却不说思念，只说“一片冰心在玉壶”。玉壶本已莹洁，冰心更在壶中，两层洁净相叠，把清白自守说得晶莹可鉴。以景起，以志结，二十八字中有雨、有山、有心，是唐人送别绝句中的绝唱。",
-      "glossary": [
-        {
-          "word": "芙蓉楼",
-          "reading": "fú róng lóu",
-          "meaning": "在唐润州（今江苏镇江），原名西北楼"
-        },
-        {
-          "word": "平明",
-          "reading": "píng míng",
-          "meaning": "天刚亮的时候"
-        },
-        {
-          "word": "楚山",
-          "reading": "chǔ shān",
-          "meaning": "润州一带的山，古属楚地"
-        },
-        {
-          "word": "冰心",
-          "reading": "bīng xīn",
-          "meaning": "像冰一样纯洁的心，喻清白自守"
-        },
-        {
-          "word": "玉壶",
-          "reading": "yù hú",
-          "meaning": "玉制的壶，喻高洁"
-        }
-      ],
-      "place": {
-        "placeName": "芙蓉楼（镇江）",
-        "lat": 32.21,
-        "lon": 119.44,
-        "approx": false
-      },
-      "trajectory": {
-        "order": 2,
-        "prevActId": "wangchangling-01"
-      },
-      "questions": [
-        {
-          "questionId": "q-wangchangling-02-1",
-          "type": "single",
-          "stem": "“一片冰心在玉壶”主要表达了什么？",
-          "options": [
-            {
-              "key": "A",
-              "text": "对洛阳亲友的思念之情"
-            },
-            {
-              "key": "B",
-              "text": "自己清白高洁、不因遭贬而改节的操守"
-            },
-            {
-              "key": "C",
-              "text": "希望友人代为美言的用意"
-            },
-            {
-              "key": "D",
-              "text": "送别时天气寒冷、身心俱凉"
-            }
-          ],
-          "answer": "B",
-          "analysis": "冰心玉壶是六朝以来形容高洁的熟语，诗人遭谗被贬，借此向亲友表明心迹，非关思念与请托。",
-          "source": "改编",
-          "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-wangchangling-02-2",
-          "type": "judge",
-          "stem": "“楚山孤”的“孤”字只是写山势孤单，与诗人心情无关。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "F",
-          "analysis": "山本无所谓孤，孤的是送客之后的诗人。景中含情，是以景写情的移情之笔。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 3,
-      "actId": "wangchangling-03",
       "title": "从军行（其四）",
       "author": "王昌龄",
       "year": 725,
@@ -276,12 +173,12 @@
         "approx": false
       },
       "trajectory": {
-        "order": 3,
-        "prevActId": "wangchangling-02"
+        "order": 2,
+        "prevActId": "wangchangling-01"
       },
       "questions": [
         {
-          "questionId": "q-wangchangling-03-1",
+          "questionId": "q-wangchangling-02-1",
           "type": "single",
           "stem": "“黄沙百战穿金甲，不破楼兰终不还”的表达效果是？",
           "options": [
@@ -309,7 +206,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-wangchangling-03-2",
+          "questionId": "q-wangchangling-02-2",
           "type": "judge",
           "stem": "“青海长云暗雪山”的“暗”字，写出云层低压、遮暗雪山之势。",
           "options": [
@@ -324,6 +221,109 @@
           ],
           "answer": "T",
           "analysis": "一字而使云天压下，境界顿觉沉重。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 3,
+      "actId": "wangchangling-03",
+      "title": "芙蓉楼送辛渐",
+      "author": "王昌龄",
+      "year": 742,
+      "yearLabel": "约天宝元年",
+      "era": "suitang",
+      "mapPeriod": "suitang",
+      "poemText": [
+        "寒雨连江夜入吴，平明送客楚山孤。",
+        "洛阳亲友如相问，一片冰心在玉壶。"
+      ],
+      "background": "王昌龄时任江宁丞，友人辛渐将取道扬州北上洛阳，诗人陪至润州芙蓉楼送别。此时他因谗言被贬，心中自有块垒，故末句以“冰心玉壶”自明。",
+      "appreciation": "前两句全是景：寒雨连江、夜入吴地，是送别前夜的凄冷；平明送客、楚山孤立，是天明分手时的空落。“孤”字写山，其实写人——友人去后，只剩自己独立江边。后两句忽然撇开眼前，托友人带一句口信给洛阳亲友，却不说思念，只说“一片冰心在玉壶”。玉壶本已莹洁，冰心更在壶中，两层洁净相叠，把清白自守说得晶莹可鉴。以景起，以志结，二十八字中有雨、有山、有心，是唐人送别绝句中的绝唱。",
+      "glossary": [
+        {
+          "word": "芙蓉楼",
+          "reading": "fú róng lóu",
+          "meaning": "在唐润州（今江苏镇江），原名西北楼"
+        },
+        {
+          "word": "平明",
+          "reading": "píng míng",
+          "meaning": "天刚亮的时候"
+        },
+        {
+          "word": "楚山",
+          "reading": "chǔ shān",
+          "meaning": "润州一带的山，古属楚地"
+        },
+        {
+          "word": "冰心",
+          "reading": "bīng xīn",
+          "meaning": "像冰一样纯洁的心，喻清白自守"
+        },
+        {
+          "word": "玉壶",
+          "reading": "yù hú",
+          "meaning": "玉制的壶，喻高洁"
+        }
+      ],
+      "place": {
+        "placeName": "芙蓉楼（镇江）",
+        "lat": 32.21,
+        "lon": 119.44,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 3,
+        "prevActId": "wangchangling-02"
+      },
+      "questions": [
+        {
+          "questionId": "q-wangchangling-03-1",
+          "type": "single",
+          "stem": "“一片冰心在玉壶”主要表达了什么？",
+          "options": [
+            {
+              "key": "A",
+              "text": "对洛阳亲友的思念之情"
+            },
+            {
+              "key": "B",
+              "text": "自己清白高洁、不因遭贬而改节的操守"
+            },
+            {
+              "key": "C",
+              "text": "希望友人代为美言的用意"
+            },
+            {
+              "key": "D",
+              "text": "送别时天气寒冷、身心俱凉"
+            }
+          ],
+          "answer": "B",
+          "analysis": "冰心玉壶是六朝以来形容高洁的熟语，诗人遭谗被贬，借此向亲友表明心迹，非关思念与请托。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-wangchangling-03-2",
+          "type": "judge",
+          "stem": "“楚山孤”的“孤”字只是写山势孤单，与诗人心情无关。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "F",
+          "analysis": "山本无所谓孤，孤的是送客之后的诗人。景中含情，是以景写情的移情之笔。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

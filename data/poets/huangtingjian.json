@@ -13,68 +13,17 @@
     "sourceNote": "诗据《山谷集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
   },
   "acts": [
     {
       "actNo": 1,
       "actId": "huangtingjian-01",
-      "title": "寄黄几复",
-      "author": "黄庭坚",
-      "year": 1085,
-      "yearLabel": "元丰八年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "我居北海君南海，寄雁传书谢不能。",
-        "桃李春风一杯酒，江湖夜雨十年灯。",
-        "持家但有四立壁，治病不蕲三折肱。",
-        "想见读书头已白，隔溪猿哭瘴溪藤。"
-      ],
-      "background": "黄几复是黄庭坚少时好友，时任广州四会县令，诗人则在德州德平镇，南北相隔。此诗写十年别后的思念与对友人处境的怜惜。",
-      "appreciation": "首联化用《左传》“君处北海，寡人处南海”，一开口便是天涯之隔；再借雁足传书的典故说“谢不能”——连雁也推辞，音信之难可知。颔联最负盛名：“桃李春风一杯酒，江湖夜雨十年灯。”上句是十年前同游的春景，下句是十年来各自的孤旅，两句都不着一动词，却把欢聚之短与离别之长写尽。颈联转写友人：家中只有四壁，却不肯学那“三折肱”的圆滑以求富贵。尾联设想对方白头读书，隔着瘴溪听猿啼——怜其才而伤其遇。全诗典故密集而不隔，是江西诗派的正体。",
-      "glossary": [
-        { "word": "黄几复", "reading": "huáng jǐ fù", "meaning": "黄介，字几复，作者少年好友" },
-        { "word": "寄雁传书", "reading": "jì yàn chuán shū", "meaning": "借大雁传信，用苏武雁足系书之典" },
-        { "word": "四立壁", "reading": "sì lì bì", "meaning": "家徒四壁，形容清贫" },
-        { "word": "三折肱", "reading": "sān zhé gōng", "meaning": "三次折断手臂便成良医，喻阅历多而老练；此反用" },
-        { "word": "瘴溪", "reading": "zhàng xī", "meaning": "南方多瘴气之地的溪流" }
-      ],
-      "place": { "placeName": "德平镇（今山东德州一带）", "lat": 37.45, "lon": 116.8, "approx": true },
-      "trajectory": { "order": 1, "prevActId": null },
-      "questions": [
-        {
-          "questionId": "q-huangtingjian-01-1",
-          "type": "single",
-          "stem": "“桃李春风一杯酒，江湖夜雨十年灯”的妙处在于？",
-          "options": [
-            { "key": "A", "text": "写春天与秋夜的景色变化" },
-            { "key": "B", "text": "以两组意象对比，写欢聚之短与飘泊之长" },
-            { "key": "C", "text": "说明诗人喜欢饮酒与夜读" },
-            { "key": "D", "text": "以对偶写景，与友情无关" }
-          ],
-          "answer": "B",
-          "analysis": "桃李春风是昔日的欢，江湖夜雨是十年的孤；十字之内，时间与境遇俱变。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-huangtingjian-01-2",
-          "type": "judge",
-          "stem": "“治病不蕲三折肱”是称赞友人无需多经挫折便已练达，暗含对其不得志的惋惜。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
-          "answer": "T",
-          "analysis": "“蕲”通“祈”，不求；言其才具本高而不待折肱，反衬其沉沦下僚。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 2,
-      "actId": "huangtingjian-02",
       "title": "登快阁",
       "author": "黄庭坚",
       "year": 1082,
@@ -90,24 +39,64 @@
       "background": "黄庭坚任太和知县时，公余登快阁而作。快阁在赣江边上，为当地名胜。此诗写登临所见与胸中块垒，是山谷七律中最阔大的一首。",
       "appreciation": "首联以自嘲起：“痴儿了却公家事”，办完公事便登阁倚晚晴，一句便见其不耐烦俗务。“落木千山天远大，澄江一道月分明”是名联：千山落叶之后，天空显得更远更大；一道澄江，月色分明。前句因“空”而见“大”，后句因“静”而见“明”，写景中已有胸襟。颈联转写知音难遇：琴弦为佳人而绝，青眼只因美酒而横——世无知己，只好与酒相对。尾联放舟长笛，与白鸥结盟，归隐之志跃然。全诗由公事之烦到江山之阔，再到知音之叹，最后到归隐之愿，一路推高。",
       "glossary": [
-        { "word": "痴儿", "reading": "chī ér", "meaning": "作者自称，含自嘲之意" },
-        { "word": "快阁", "reading": "kuài gé", "meaning": "在太和县东澄江之上，宋时名胜" },
-        { "word": "朱弦已为佳人绝", "reading": "zhū xián yǐ wèi jiā rén jué", "meaning": "用伯牙绝弦之典，谓知音难遇" },
-        { "word": "青眼", "reading": "qīng yǎn", "meaning": "阮籍以青眼待所敬之人，此指以喜色相对" },
-        { "word": "白鸥盟", "reading": "bái ōu méng", "meaning": "与鸥鸟结盟，喻归隐之志" }
+        {
+          "word": "痴儿",
+          "reading": "chī ér",
+          "meaning": "作者自称，含自嘲之意"
+        },
+        {
+          "word": "快阁",
+          "reading": "kuài gé",
+          "meaning": "在太和县东澄江之上，宋时名胜"
+        },
+        {
+          "word": "朱弦已为佳人绝",
+          "reading": "zhū xián yǐ wèi jiā rén jué",
+          "meaning": "用伯牙绝弦之典，谓知音难遇"
+        },
+        {
+          "word": "青眼",
+          "reading": "qīng yǎn",
+          "meaning": "阮籍以青眼待所敬之人，此指以喜色相对"
+        },
+        {
+          "word": "白鸥盟",
+          "reading": "bái ōu méng",
+          "meaning": "与鸥鸟结盟，喻归隐之志"
+        }
       ],
-      "place": { "placeName": "快阁（今江西泰和）", "lat": 26.79, "lon": 114.9, "approx": false },
-      "trajectory": { "order": 2, "prevActId": "huangtingjian-01" },
+      "place": {
+        "placeName": "快阁（今江西泰和）",
+        "lat": 26.79,
+        "lon": 114.9,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
       "questions": [
         {
-          "questionId": "q-huangtingjian-02-1",
+          "questionId": "q-huangtingjian-01-1",
           "type": "single",
           "stem": "“落木千山天远大，澄江一道月分明”所写之景的特点是？",
           "options": [
-            { "key": "A", "text": "繁密拥挤，色彩浓艳" },
-            { "key": "B", "text": "空阔澄净，由景见胸襟" },
-            { "key": "C", "text": "昏暗模糊，气氛压抑" },
-            { "key": "D", "text": "热闹喧腾，人声鼎沸" }
+            {
+              "key": "A",
+              "text": "繁密拥挤，色彩浓艳"
+            },
+            {
+              "key": "B",
+              "text": "空阔澄净，由景见胸襟"
+            },
+            {
+              "key": "C",
+              "text": "昏暗模糊，气氛压抑"
+            },
+            {
+              "key": "D",
+              "text": "热闹喧腾，人声鼎沸"
+            }
           ],
           "answer": "B",
           "analysis": "木落而天空愈远，江澄而月色愈明；景之空阔正写胸中之阔大。",
@@ -116,14 +105,128 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-huangtingjian-02-2",
+          "questionId": "q-huangtingjian-01-2",
           "type": "judge",
           "stem": "尾联“万里归船弄长笛，此心吾与白鸥盟”表达了归隐江湖之志。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
           "answer": "T",
           "analysis": "乘船吹笛、与鸥结盟，皆是弃官归隐的意象，收束全诗之志。",
           "source": "自编",
           "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "huangtingjian-02",
+      "title": "寄黄几复",
+      "author": "黄庭坚",
+      "year": 1085,
+      "yearLabel": "元丰八年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "我居北海君南海，寄雁传书谢不能。",
+        "桃李春风一杯酒，江湖夜雨十年灯。",
+        "持家但有四立壁，治病不蕲三折肱。",
+        "想见读书头已白，隔溪猿哭瘴溪藤。"
+      ],
+      "background": "黄几复是黄庭坚少时好友，时任广州四会县令，诗人则在德州德平镇，南北相隔。此诗写十年别后的思念与对友人处境的怜惜。",
+      "appreciation": "首联化用《左传》“君处北海，寡人处南海”，一开口便是天涯之隔；再借雁足传书的典故说“谢不能”——连雁也推辞，音信之难可知。颔联最负盛名：“桃李春风一杯酒，江湖夜雨十年灯。”上句是十年前同游的春景，下句是十年来各自的孤旅，两句都不着一动词，却把欢聚之短与离别之长写尽。颈联转写友人：家中只有四壁，却不肯学那“三折肱”的圆滑以求富贵。尾联设想对方白头读书，隔着瘴溪听猿啼——怜其才而伤其遇。全诗典故密集而不隔，是江西诗派的正体。",
+      "glossary": [
+        {
+          "word": "黄几复",
+          "reading": "huáng jǐ fù",
+          "meaning": "黄介，字几复，作者少年好友"
+        },
+        {
+          "word": "寄雁传书",
+          "reading": "jì yàn chuán shū",
+          "meaning": "借大雁传信，用苏武雁足系书之典"
+        },
+        {
+          "word": "四立壁",
+          "reading": "sì lì bì",
+          "meaning": "家徒四壁，形容清贫"
+        },
+        {
+          "word": "三折肱",
+          "reading": "sān zhé gōng",
+          "meaning": "三次折断手臂便成良医，喻阅历多而老练；此反用"
+        },
+        {
+          "word": "瘴溪",
+          "reading": "zhàng xī",
+          "meaning": "南方多瘴气之地的溪流"
+        }
+      ],
+      "place": {
+        "placeName": "德平镇（今山东德州一带）",
+        "lat": 37.45,
+        "lon": 116.8,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "huangtingjian-01"
+      },
+      "questions": [
+        {
+          "questionId": "q-huangtingjian-02-1",
+          "type": "single",
+          "stem": "“桃李春风一杯酒，江湖夜雨十年灯”的妙处在于？",
+          "options": [
+            {
+              "key": "A",
+              "text": "写春天与秋夜的景色变化"
+            },
+            {
+              "key": "B",
+              "text": "以两组意象对比，写欢聚之短与飘泊之长"
+            },
+            {
+              "key": "C",
+              "text": "说明诗人喜欢饮酒与夜读"
+            },
+            {
+              "key": "D",
+              "text": "以对偶写景，与友情无关"
+            }
+          ],
+          "answer": "B",
+          "analysis": "桃李春风是昔日的欢，江湖夜雨是十年的孤；十字之内，时间与境遇俱变。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-huangtingjian-02-2",
+          "type": "judge",
+          "stem": "“治病不蕲三折肱”是称赞友人无需多经挫折便已练达，暗含对其不得志的惋惜。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "“蕲”通“祈”，不求；言其才具本高而不待折肱，反衬其沉沦下僚。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
           "maxScore": 10
         }
       ]

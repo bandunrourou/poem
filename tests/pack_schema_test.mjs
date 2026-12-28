@@ -47,6 +47,8 @@ for (const f of files) {
     if (ak.length) { bad(f, '第' + (i + 1) + '幕缺字段 ' + ak.join(',')); actOk = false; return; }
     if (a.actNo !== i + 1) { bad(f, 'actNo 非连续'); actOk = false; }
     if (a.actId !== poetId + '-' + String(i + 1).padStart(2, '0')) { bad(f, 'actId 命名不符 ' + a.actId); actOk = false; }
+    if (typeof a.year !== 'number' || Number.isNaN(a.year)) { bad(f, '第' + (i + 1) + '幕 year 非数字'); actOk = false; }
+    if (i > 0 && !(a.year >= pack.acts[i - 1].year)) { bad(f, '第' + (i + 1) + '幕未按年代先后排序（' + pack.acts[i - 1].year + ' → ' + a.year + '）'); actOk = false; }
     if (a.era !== m.era || a.mapPeriod !== m.mapPeriod) { bad(f, '第' + a.actNo + '幕 era/mapPeriod 与 meta 不一致'); actOk = false; }
     if (!Array.isArray(a.poemText) || a.poemText.length === 0 || a.poemText.some(l => !l.trim())) { bad(f, '第' + a.actNo + '幕 poemText 为空行'); actOk = false; }
     if (String(a.background).length < 20 || String(a.appreciation).length < 20) { bad(f, '第' + a.actNo + '幕背景/讲解过短'); actOk = false; }

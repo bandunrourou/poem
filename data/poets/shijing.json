@@ -227,105 +227,6 @@
     {
       "actNo": 3,
       "actId": "shijing-03",
-      "title": "卫风·氓（节选）",
-      "author": "诗经·国风",
-      "year": -660,
-      "yearLabel": "约春秋中期",
-      "era": "preqin",
-      "mapPeriod": "shangzhou",
-      "poemText": [
-        "氓之蚩蚩，抱布贸丝。匪来贸丝，来即我谋。",
-        "送子涉淇，至于顿丘。匪我愆期，子无良媒。",
-        "将子无怒，秋以为期。"
-      ],
-      "background": "《氓》属《卫风》，写卫国女子自述与“氓”相识、成婚到被弃的全过程，是《诗经》中叙事最完整的一首弃妇诗。此为开篇，写氓以贸丝为名前来求婚。",
-      "appreciation": "开篇八句全是女子口吻的追述：“蚩蚩”写氓伪作憨态，“匪来贸丝，来即我谋”一语揭破；送过淇水、直至顿丘，见其情深；“将子无怒，秋以为期”又见其委曲迁就。叙事简净而人物口吻毕肖，为后世叙事诗立范。",
-      "glossary": [
-        {
-          "word": "氓",
-          "reading": "méng",
-          "meaning": "民、男子，此指诗中男子"
-        },
-        {
-          "word": "蚩蚩",
-          "reading": "chī chī",
-          "meaning": "憨厚的样子，此含讥讽"
-        },
-        {
-          "word": "愆期",
-          "reading": "qiān qī",
-          "meaning": "误期、拖延婚期"
-        },
-        {
-          "word": "将",
-          "reading": "qiāng",
-          "meaning": "请、愿"
-        }
-      ],
-      "place": {
-        "placeName": "卫地（濮阳）",
-        "lat": 35.76,
-        "lon": 115.03,
-        "approx": true
-      },
-      "trajectory": {
-        "order": 3,
-        "prevActId": "shijing-02"
-      },
-      "questions": [
-        {
-          "questionId": "q-shijing-03-1",
-          "type": "single",
-          "stem": "“匪来贸丝，来即我谋”的意思是？",
-          "options": [
-            {
-              "key": "A",
-              "text": "他不是来买丝，是来与我商量婚事"
-            },
-            {
-              "key": "B",
-              "text": "他买丝不成，就来偷东西"
-            },
-            {
-              "key": "C",
-              "text": "他不想换丝，只想讨价还价"
-            },
-            {
-              "key": "D",
-              "text": "他带来丝，却不肯交换"
-            }
-          ],
-          "answer": "A",
-          "analysis": "“匪”通“非”，“即”是就、接近，“谋”指商量婚事；一句揭出男子以贸丝为借口前来求婚。",
-          "source": "改编",
-          "sourceNote": "改编自公开高中语文试题",
-          "maxScore": 10
-        },
-        {
-          "questionId": "q-shijing-03-2",
-          "type": "judge",
-          "stem": "《氓》是一首弃妇诗，以女子口吻自述婚姻始末。",
-          "options": [
-            {
-              "key": "T",
-              "text": "正确"
-            },
-            {
-              "key": "F",
-              "text": "错误"
-            }
-          ],
-          "answer": "T",
-          "analysis": "全篇为女子追述恋爱、结婚与被弃经过，末章“反是不思，亦已焉哉”见其决绝，是《诗经》弃妇诗的代表。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 4,
-      "actId": "shijing-04",
       "title": "秦风·无衣",
       "author": "诗经·国风",
       "year": -700,
@@ -373,12 +274,12 @@
         "approx": true
       },
       "trajectory": {
-        "order": 4,
-        "prevActId": "shijing-03"
+        "order": 3,
+        "prevActId": "shijing-02"
       },
       "questions": [
         {
-          "questionId": "q-shijing-04-1",
+          "questionId": "q-shijing-03-1",
           "type": "single",
           "stem": "全诗三章只更换少量字句，这种写法的效果是？",
           "options": [
@@ -406,7 +307,7 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-shijing-04-2",
+          "questionId": "q-shijing-03-2",
           "type": "judge",
           "stem": "“与子同仇”意为与你共同对敌，是全诗精神所在。",
           "options": [
@@ -421,6 +322,105 @@
           ],
           "answer": "T",
           "analysis": "同袍、同泽、同裳是物质上的共，同仇、偕作、偕行是意志上的共。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 4,
+      "actId": "shijing-04",
+      "title": "卫风·氓（节选）",
+      "author": "诗经·国风",
+      "year": -660,
+      "yearLabel": "约春秋中期",
+      "era": "preqin",
+      "mapPeriod": "shangzhou",
+      "poemText": [
+        "氓之蚩蚩，抱布贸丝。匪来贸丝，来即我谋。",
+        "送子涉淇，至于顿丘。匪我愆期，子无良媒。",
+        "将子无怒，秋以为期。"
+      ],
+      "background": "《氓》属《卫风》，写卫国女子自述与“氓”相识、成婚到被弃的全过程，是《诗经》中叙事最完整的一首弃妇诗。此为开篇，写氓以贸丝为名前来求婚。",
+      "appreciation": "开篇八句全是女子口吻的追述：“蚩蚩”写氓伪作憨态，“匪来贸丝，来即我谋”一语揭破；送过淇水、直至顿丘，见其情深；“将子无怒，秋以为期”又见其委曲迁就。叙事简净而人物口吻毕肖，为后世叙事诗立范。",
+      "glossary": [
+        {
+          "word": "氓",
+          "reading": "méng",
+          "meaning": "民、男子，此指诗中男子"
+        },
+        {
+          "word": "蚩蚩",
+          "reading": "chī chī",
+          "meaning": "憨厚的样子，此含讥讽"
+        },
+        {
+          "word": "愆期",
+          "reading": "qiān qī",
+          "meaning": "误期、拖延婚期"
+        },
+        {
+          "word": "将",
+          "reading": "qiāng",
+          "meaning": "请、愿"
+        }
+      ],
+      "place": {
+        "placeName": "卫地（濮阳）",
+        "lat": 35.76,
+        "lon": 115.03,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 4,
+        "prevActId": "shijing-03"
+      },
+      "questions": [
+        {
+          "questionId": "q-shijing-04-1",
+          "type": "single",
+          "stem": "“匪来贸丝，来即我谋”的意思是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "他不是来买丝，是来与我商量婚事"
+            },
+            {
+              "key": "B",
+              "text": "他买丝不成，就来偷东西"
+            },
+            {
+              "key": "C",
+              "text": "他不想换丝，只想讨价还价"
+            },
+            {
+              "key": "D",
+              "text": "他带来丝，却不肯交换"
+            }
+          ],
+          "answer": "A",
+          "analysis": "“匪”通“非”，“即”是就、接近，“谋”指商量婚事；一句揭出男子以贸丝为借口前来求婚。",
+          "source": "改编",
+          "sourceNote": "改编自公开高中语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-shijing-04-2",
+          "type": "judge",
+          "stem": "《氓》是一首弃妇诗，以女子口吻自述婚姻始末。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "全篇为女子追述恋爱、结婚与被弃经过，末章“反是不思，亦已焉哉”见其决绝，是《诗经》弃妇诗的代表。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10

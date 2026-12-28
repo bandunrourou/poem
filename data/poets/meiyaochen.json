@@ -13,12 +13,115 @@
     "sourceNote": "诗据《宛陵先生集》通行本（公版）；背景与讲解为编者整理；题目取材公开语文试题并改写。"
   },
   "eraMap": {
-    "songyuan": { "name": "宋元", "yearStart": 960, "yearEnd": 1368, "mapPeriod": "songyuan" }
+    "songyuan": {
+      "name": "宋元",
+      "yearStart": 960,
+      "yearEnd": 1368,
+      "mapPeriod": "songyuan"
+    }
   },
   "acts": [
     {
       "actNo": 1,
       "actId": "meiyaochen-01",
+      "title": "陶者",
+      "author": "梅尧臣",
+      "year": 1034,
+      "yearLabel": "约景祐元年",
+      "era": "songyuan",
+      "mapPeriod": "songyuan",
+      "poemText": [
+        "陶尽门前土，屋上无片瓦。",
+        "十指不沾泥，鳞鳞居大厦。"
+      ],
+      "background": "此诗写烧瓦工人的处境。诗人不着一句议论，只把两幅画并排放在一起，北宋社会的不平便自现。",
+      "appreciation": "前两句写烧瓦的人：门前的土都挖尽了，自家的屋顶却没有一片瓦。后两句写住大厦的人：十指不沾泥，住的却是鳞鳞瓦房。四句两两相对：泥土与瓦、十指与大厦，中间不作一句评论。这种写法源自《诗经·伐檀》的传统，而更冷、更硬。二十字，没有一个形容词，却比长篇议论更让人难受。梅尧臣主张诗要“平淡”，此诗便是平淡到极处的锋利。",
+      "glossary": [
+        {
+          "word": "陶",
+          "reading": "táo",
+          "meaning": "制陶，此指烧瓦"
+        },
+        {
+          "word": "陶尽",
+          "reading": "táo jìn",
+          "meaning": "挖尽、用尽"
+        },
+        {
+          "word": "鳞鳞",
+          "reading": "lín lín",
+          "meaning": "瓦片排列如鱼鳞的样子"
+        },
+        {
+          "word": "大厦",
+          "reading": "dà shà",
+          "meaning": "高大的房子"
+        }
+      ],
+      "place": {
+        "placeName": "宣城（今安徽宣城）",
+        "lat": 30.94,
+        "lon": 118.75,
+        "approx": true
+      },
+      "trajectory": {
+        "order": 1,
+        "prevActId": null
+      },
+      "questions": [
+        {
+          "questionId": "q-meiyaochen-01-1",
+          "type": "single",
+          "stem": "此诗在写法上的主要特点是？",
+          "options": [
+            {
+              "key": "A",
+              "text": "大发议论，直斥时弊"
+            },
+            {
+              "key": "B",
+              "text": "不作评论，以两幅对比的画面并置见意"
+            },
+            {
+              "key": "C",
+              "text": "借神话故事讽喻现实"
+            },
+            {
+              "key": "D",
+              "text": "以华丽辞藻描写建筑"
+            }
+          ],
+          "answer": "B",
+          "analysis": "烧瓦者无瓦、不沾泥者居大厦，对比自明，无须议论。",
+          "source": "改编",
+          "sourceNote": "改编自公开中学语文试题",
+          "maxScore": 10
+        },
+        {
+          "questionId": "q-meiyaochen-01-2",
+          "type": "judge",
+          "stem": "“十指不沾泥”与“陶尽门前土”构成鲜明对照。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "T",
+          "analysis": "一边是手上的泥，一边是不沾泥的手，劳动与享用分离，讽刺自见。",
+          "source": "自编",
+          "sourceNote": "编者编写",
+          "maxScore": 10
+        }
+      ]
+    },
+    {
+      "actNo": 2,
+      "actId": "meiyaochen-02",
       "title": "鲁山山行",
       "author": "梅尧臣",
       "year": 1036,
@@ -34,24 +137,64 @@
       "background": "鲁山在今河南鲁山县。诗人行于山中，随步换景，写独游之趣。此诗为宋诗“平淡”一路的代表作。",
       "appreciation": "首联点出心境：正合我爱野趣的性子，千山高低起伏，随意走去。颔联写行路之乐：好峰一处一个样子，幽径独行竟迷了路——迷路在此不是狼狈，反是趣事。颈联写山中生灵：霜降之后熊爬上树，林叶落尽，鹿在溪边饮水。两句都极静，却又都是活的。尾联最妙：人家在哪里？云外传来一声鸡。不见村舍，只闻鸡声，山便有了人烟，也有了余味。全诗不用一个奇字，而景在眼前。",
       "glossary": [
-        { "word": "适", "reading": "shì", "meaning": "恰好、正" },
-        { "word": "野情", "reading": "yě qíng", "meaning": "爱好山野的情趣" },
-        { "word": "惬", "reading": "qiè", "meaning": "满足、合意" },
-        { "word": "随处改", "reading": "suí chù gǎi", "meaning": "随着所到之处而变化" },
-        { "word": "何许", "reading": "hé xǔ", "meaning": "何处" }
+        {
+          "word": "适",
+          "reading": "shì",
+          "meaning": "恰好、正"
+        },
+        {
+          "word": "野情",
+          "reading": "yě qíng",
+          "meaning": "爱好山野的情趣"
+        },
+        {
+          "word": "惬",
+          "reading": "qiè",
+          "meaning": "满足、合意"
+        },
+        {
+          "word": "随处改",
+          "reading": "suí chù gǎi",
+          "meaning": "随着所到之处而变化"
+        },
+        {
+          "word": "何许",
+          "reading": "hé xǔ",
+          "meaning": "何处"
+        }
       ],
-      "place": { "placeName": "鲁山（今河南鲁山）", "lat": 33.74, "lon": 112.9, "approx": false },
-      "trajectory": { "order": 1, "prevActId": null },
+      "place": {
+        "placeName": "鲁山（今河南鲁山）",
+        "lat": 33.74,
+        "lon": 112.9,
+        "approx": false
+      },
+      "trajectory": {
+        "order": 2,
+        "prevActId": "meiyaochen-01"
+      },
       "questions": [
         {
-          "questionId": "q-meiyaochen-01-1",
+          "questionId": "q-meiyaochen-02-1",
           "type": "single",
           "stem": "“人家在何许，云外一声鸡”的妙处是？",
           "options": [
-            { "key": "A", "text": "直接描写村庄的房屋与炊烟" },
-            { "key": "B", "text": "不见人家而闻鸡声，以声写形，余味不尽" },
-            { "key": "C", "text": "说明山中无人居住" },
-            { "key": "D", "text": "写诗人向人问路" }
+            {
+              "key": "A",
+              "text": "直接描写村庄的房屋与炊烟"
+            },
+            {
+              "key": "B",
+              "text": "不见人家而闻鸡声，以声写形，余味不尽"
+            },
+            {
+              "key": "C",
+              "text": "说明山中无人居住"
+            },
+            {
+              "key": "D",
+              "text": "写诗人向人问路"
+            }
           ],
           "answer": "B",
           "analysis": "云外一声鸡，人烟自现而形不露，是以少胜多、以声写境之法。",
@@ -60,65 +203,21 @@
           "maxScore": 10
         },
         {
-          "questionId": "q-meiyaochen-01-2",
-          "type": "judge",
-          "stem": "“幽径独行迷”中的“迷”写出诗人的狼狈与懊恼。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
-          "answer": "F",
-          "analysis": "与首联“适与野情惬”相合，迷路正是野趣的一部分，非懊恼。",
-          "source": "自编",
-          "sourceNote": "编者编写",
-          "maxScore": 10
-        }
-      ]
-    },
-    {
-      "actNo": 2,
-      "actId": "meiyaochen-02",
-      "title": "陶者",
-      "author": "梅尧臣",
-      "year": 1034,
-      "yearLabel": "约景祐元年",
-      "era": "songyuan",
-      "mapPeriod": "songyuan",
-      "poemText": [
-        "陶尽门前土，屋上无片瓦。",
-        "十指不沾泥，鳞鳞居大厦。"
-      ],
-      "background": "此诗写烧瓦工人的处境。诗人不着一句议论，只把两幅画并排放在一起，北宋社会的不平便自现。",
-      "appreciation": "前两句写烧瓦的人：门前的土都挖尽了，自家的屋顶却没有一片瓦。后两句写住大厦的人：十指不沾泥，住的却是鳞鳞瓦房。四句两两相对：泥土与瓦、十指与大厦，中间不作一句评论。这种写法源自《诗经·伐檀》的传统，而更冷、更硬。二十字，没有一个形容词，却比长篇议论更让人难受。梅尧臣主张诗要“平淡”，此诗便是平淡到极处的锋利。",
-      "glossary": [
-        { "word": "陶", "reading": "táo", "meaning": "制陶，此指烧瓦" },
-        { "word": "陶尽", "reading": "táo jìn", "meaning": "挖尽、用尽" },
-        { "word": "鳞鳞", "reading": "lín lín", "meaning": "瓦片排列如鱼鳞的样子" },
-        { "word": "大厦", "reading": "dà shà", "meaning": "高大的房子" }
-      ],
-      "place": { "placeName": "宣城（今安徽宣城）", "lat": 30.94, "lon": 118.75, "approx": true },
-      "trajectory": { "order": 2, "prevActId": "meiyaochen-01" },
-      "questions": [
-        {
-          "questionId": "q-meiyaochen-02-1",
-          "type": "single",
-          "stem": "此诗在写法上的主要特点是？",
-          "options": [
-            { "key": "A", "text": "大发议论，直斥时弊" },
-            { "key": "B", "text": "不作评论，以两幅对比的画面并置见意" },
-            { "key": "C", "text": "借神话故事讽喻现实" },
-            { "key": "D", "text": "以华丽辞藻描写建筑" }
-          ],
-          "answer": "B",
-          "analysis": "烧瓦者无瓦、不沾泥者居大厦，对比自明，无须议论。",
-          "source": "改编",
-          "sourceNote": "改编自公开中学语文试题",
-          "maxScore": 10
-        },
-        {
           "questionId": "q-meiyaochen-02-2",
           "type": "judge",
-          "stem": "“十指不沾泥”与“陶尽门前土”构成鲜明对照。",
-          "options": [ { "key": "T", "text": "正确" }, { "key": "F", "text": "错误" } ],
-          "answer": "T",
-          "analysis": "一边是手上的泥，一边是不沾泥的手，劳动与享用分离，讽刺自见。",
+          "stem": "“幽径独行迷”中的“迷”写出诗人的狼狈与懊恼。",
+          "options": [
+            {
+              "key": "T",
+              "text": "正确"
+            },
+            {
+              "key": "F",
+              "text": "错误"
+            }
+          ],
+          "answer": "F",
+          "analysis": "与首联“适与野情惬”相合，迷路正是野趣的一部分，非懊恼。",
           "source": "自编",
           "sourceNote": "编者编写",
           "maxScore": 10
