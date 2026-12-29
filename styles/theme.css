@@ -193,13 +193,13 @@ body {
 .recite-badge { display: inline-block; margin-left: 10px; padding: 1px 7px 2px; border-radius: 3px; background: var(--cinnabar); color: #fffdf8; font-size: clamp(10px, 1.4vh, 12px); font-weight: 500; letter-spacing: 2px; line-height: 1.6; vertical-align: middle; }
 .poem { margin: clamp(6px, 1.1vh, 14px) 0; padding: clamp(8px, 1.3vh, 16px); background: #fffdf8; border-left: 3px solid var(--cinnabar); border-radius: 4px; flex: none; }
 .poem-wrap { position: relative; flex: none; }
-.poem-wrap .poem { margin: clamp(6px, 1.1vh, 14px) 0; padding-right: clamp(40px, 5vw, 48px); max-height: clamp(140px, 38vh, 420px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #cbbfa8 transparent; }
+.poem-wrap .poem { margin: clamp(6px, 1.1vh, 14px) 0; padding-right: clamp(46px, 5vw, 52px); max-height: clamp(140px, 38vh, 420px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #cbbfa8 transparent; }
 .poem-wrap .poem::-webkit-scrollbar { width: 6px; }
 .poem-wrap .poem::-webkit-scrollbar-thumb { background: #cbbfa8; border-radius: 3px; }
 .poem-wrap .poem::-webkit-scrollbar-track { background: transparent; }
-.speak-btn { position: absolute; top: clamp(7px, 1.2vh, 14px); right: clamp(7px, 1vw, 12px); width: 28px; height: 28px; padding: 0; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--ink-soft); cursor: pointer; transition: color .15s, border-color .15s; }
+.speak-btn { position: absolute; top: calc(clamp(6px, 1.1vh, 14px) + 2px); right: clamp(6px, 0.9vw, 10px); width: 36px; height: 36px; padding: 0; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--ink-soft); cursor: pointer; transition: color .15s, border-color .15s; }
 .speak-btn:hover { color: var(--cinnabar); border-color: var(--cinnabar); }
-.speak-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.speak-btn svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .speak-btn.speaking { color: var(--cinnabar); border-color: var(--cinnabar); }
 .speak-btn.speaking .wv { display: none; }
 .speak-btn:hover .w1 { animation: speak-wave 1.1s ease-in-out infinite; }
@@ -207,7 +207,7 @@ body {
 @keyframes speak-wave { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .speak-btn .w1, .speak-btn .w2 { animation: none; } }
 /* 朗读语速切换：与朗读按钮同款描边，位于其正下方、右缘对齐 */
-.speak-rate { position: absolute; top: calc(clamp(7px, 1.2vh, 14px) + 28px + 6px); right: clamp(7px, 1vw, 12px); width: 28px; height: 28px; padding: 0; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 14px; background: transparent; color: var(--ink-soft); font-family: inherit; font-size: 8px; letter-spacing: 0; line-height: 1; white-space: nowrap; cursor: pointer; transition: color .15s, border-color .15s; }
+.speak-rate { position: absolute; top: calc(clamp(6px, 1.1vh, 14px) + 2px + 36px + 7px); right: clamp(6px, 0.9vw, 10px); width: 36px; height: 36px; padding: 0; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 18px; background: transparent; color: var(--ink-soft); font-family: inherit; font-size: 11px; letter-spacing: 0; line-height: 1; white-space: nowrap; cursor: pointer; transition: color .15s, border-color .15s; }
 .speak-rate:hover { color: var(--cinnabar); border-color: var(--cinnabar); }
 .poem-line { font-size: clamp(14px, 2.2vh, 24px); line-height: 1.7; letter-spacing: 2px; }
 .act-tabs { display: flex; gap: 6px; flex: none; margin-bottom: clamp(5px, 0.8vh, 10px); }
@@ -371,9 +371,9 @@ body {
   .poem-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
   .poem-wrap .poem { order: 3; flex: 1 0 100%; margin-top: 2px; max-height: 24dvh; padding: 8px 10px; }
   .poem-line { font-size: 17px; line-height: 1.8; letter-spacing: 1px; }
-  .speak-rate { order: 1; position: static; margin-left: auto; width: 34px; height: 34px; padding: 0; border-radius: 15px; font-size: 10.5px; white-space: nowrap; }
-  .speak-btn { order: 2; position: static; width: 32px; height: 32px; }
-  .speak-btn svg { width: 18px; height: 18px; }
+  .speak-rate { order: 1; position: static; margin-left: auto; width: 45px; height: 45px; padding: 0; border-radius: 20px; font-size: 13px; white-space: nowrap; }
+  .speak-btn { order: 2; position: static; width: 45px; height: 45px; }
+  .speak-btn svg { width: 24px; height: 24px; }
   .act-tabs { gap: 6px; margin-bottom: 5px; }
   .act-tab { flex: 1; padding: 8px 0; font-size: 12.5px; text-align: center; min-height: 36px; }
   .act-info { flex: 1 1 0; min-height: 0; padding-right: 2px; }
