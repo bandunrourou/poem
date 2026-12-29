@@ -388,12 +388,16 @@ function renderPoemBook() {
     const meta = w.works.length
       ? '收录 ' + w.works.length + ' 首（教材 ' + tb + ' 首）'
       : (avail ? '篇目 · ' + (p.actCount || state.acts.length || 3) + ' 首' : '诗卷筹备中');
-    const hay = [p.name, p.title, p.years, p.dynasty, p.intro].filter(Boolean).join(' ');
-    cards += '<div class="poet-card' + (avail ? ' available' : ' upcoming') + '" data-hay="' + esc(hay) + '">'
+    const poetHay = [p.name, p.title, p.years, p.dynasty, p.intro].filter(Boolean).join(' ');
+    const workTitles = w.works.map(x => x.title || '').filter(Boolean);
+    const workHay = w.works.map(x => [x.title, x.form, (x.lines || []).join(' '), x.note].filter(Boolean).join(' ')).join(' ');
+    const hay = (poetHay + ' ' + workHay).toLowerCase();
+    cards += '<div class="poet-card' + (avail ? ' available' : ' upcoming') + '" data-hay="' + esc(hay) + '" data-titles="' + esc(workTitles.join('||')) + '">'
       + '<div class="pc-head"><div class="pc-name">' + esc(p.name) + '</div>'
       + '<div class="pc-seal">' + esc(p.title || '诗人') + '</div></div>'
       + '<div class="pc-dyn">' + esc(p.years || '') + '</div>'
       + '<div class="pc-intro">' + esc(p.intro) + '</div>'
+      + '<div class="pc-hits" hidden></div>'
       + '<div class="pc-meta">' + meta + '</div>'
       + '<div class="pc-actions">'
       + (avail ? '<button class="btn btn-primary" data-act="start" data-poetid="' + esc(p.poetId) + '">展卷</button>' : '<button class="btn" disabled>敬请期待</button>')
@@ -405,7 +409,7 @@ function renderPoemBook() {
     + '<div class="screen poem-book">'
     + '<p class="lead">择时代、择诗人，展其诗卷；按其行年次第读诗，背诵以记，答题以悟，循迹于九州舆图。</p>'
     + '<div class="era-bar" role="tablist" aria-label="选择时代">' + eraTabs
-    + '<input class="poet-filter" id="poet-filter" type="search" placeholder="检索诗人、朝代或关键词" aria-label="检索诗人" value="' + esc(state.filter || '') + '">'
+    + '<input class="poet-filter" id="poet-filter" type="search" placeholder="检索诗人或关键词" aria-label="检索诗人或关键词" value="' + esc(state.filter || '') + '">'
     + '</div>'
     + eraNote
     + '<div class="book-stat">全站已点亮 <b>' + stat.lit + '</b> / ' + stat.total + ' 幕 · 收录诗人 <b>' + stat.poets + '</b> 位</div>'
@@ -426,14 +430,30 @@ function renderPoemBook() {
     const applyFilter = () => {
       const q = filter.value.trim().toLowerCase();
       state.filter = q;
-      let shown = 0;
+      let shown = 0, poemHits = 0;
       app.querySelectorAll('.poet-card').forEach(c => {
-        const hit = !q || (c.getAttribute('data-hay') || '').toLowerCase().includes(q);
+        const hay = (c.getAttribute('data-hay') || '').toLowerCase();
+        const titles = (c.getAttribute('data-titles') || '').split('||').filter(Boolean);
+        const matchedTitles = q ? titles.filter(t => t.toLowerCase().includes(q)) : [];
+        const hit = !q || hay.includes(q);
         c.style.display = hit ? '' : 'none';
+        const hitsEl = c.querySelector('.pc-hits');
+        if (q && matchedTitles.length) {
+          poemHits += matchedTitles.length;
+          if (hitsEl) {
+            hitsEl.hidden = false;
+            hitsEl.textContent = '相关篇目：' + matchedTitles.slice(0, 3).join('、') + (matchedTitles.length > 3 ? ' 等' + matchedTitles.length + ' 首' : '');
+          }
+        } else if (hitsEl) {
+          hitsEl.hidden = true;
+          hitsEl.textContent = '';
+        }
         if (hit) shown += 1;
       });
       const st = app.querySelector('.book-stat');
-      if (st) st.innerHTML = (q ? '筛选出 <b>' + shown + '</b> 位诗人' : '全站已点亮 <b>' + stat.lit + '</b> / ' + stat.total + ' 幕 · 收录诗人 <b>' + stat.poets + '</b> 位');
+      if (st) st.innerHTML = q
+        ? '筛选出 <b>' + shown + '</b> 位诗人' + (poemHits ? ' · 匹配篇目 <b>' + poemHits + '</b> 首' : '')
+        : '全站已点亮 <b>' + stat.lit + '</b> / ' + stat.total + ' 幕 · 收录诗人 <b>' + stat.poets + '</b> 位';
     };
     filter.addEventListener('input', applyFilter);
     if (state.filter) applyFilter();

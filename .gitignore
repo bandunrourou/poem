@@ -11,6 +11,7 @@
 
 # 依赖与临时文件
 node_modules/
+/.cache/
 *.log
 *.bak
 bat-log.txt

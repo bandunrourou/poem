@@ -47,9 +47,33 @@ export async function createMapView(container) {
   let period = 'suitang';
   let geo = null;
   let lastDraw = null;
+  // 视窗比例跟随容器：手机竖屏、平板竖屏、宽屏桌面上都不裁掉两侧地名
+  let viewAspect = MAP_W / MAP_H;
+  const BASE_H = BASE_W * (MAP_H / MAP_W);
 
   function applyViewBox() {
     if (svg) svg.setAttribute('viewBox', vb.x + ' ' + vb.y + ' ' + vb.w + ' ' + vb.h);
+  }
+
+  // 容器宽高比（限制在不受极端窗口影响的范围内），用于让 viewBox 与容器同比例
+  function containerAspect() {
+    try {
+      const r = container.getBoundingClientRect();
+      if (r.width > 40 && r.height > 40) {
+        return Math.min(2.6, Math.max(0.42, r.width / r.height));
+      }
+    } catch (e) { /* 无法度量时退回底图比例 */ }
+    return MAP_W / MAP_H;
+  }
+
+  // 按容器比例算出「至少包含默认聚焦窗口」的视窗，避免 slice 裁切
+  function fitWindow(aspect) {
+    const a = aspect || viewAspect || (MAP_W / MAP_H);
+    let w = Math.max(BASE_W, BASE_H * a);
+    let h = w / a;
+    if (h > MAP_H * 0.96) { h = MAP_H * 0.96; w = h * a; }
+    if (w > MAP_W * 0.96) { w = MAP_W * 0.96; h = w / a; }
+    return { w, h };
   }
 
   function el(tag, attrs) {
@@ -366,8 +390,9 @@ export async function createMapView(container) {
     };
     // 以图内锚点缩放：锚点下的地理位置在缩放前后保持不动
     const zoomAt = (targetW, anchorX, anchorY) => {
+      const a = viewAspect || (MAP_W / MAP_H);
       const nw = Math.max(220, Math.min(MAP_W, targetW));
-      const nh = nw * (MAP_H / MAP_W);
+      const nh = Math.min(MAP_H, nw / a);
       vb.x = anchorX - (anchorX - vb.x) * (nw / vb.w);
       vb.y = anchorY - (anchorY - vb.y) * (nh / vb.h);
       vb.w = nw; vb.h = nh;
@@ -422,6 +447,20 @@ export async function createMapView(container) {
       const factor = e.deltaY < 0 ? 0.85 : 1.18;
       zoomAt(vb.w * factor, px, py);
     }, { passive: false });
+
+    // 旋转屏幕 / 改变窗口尺寸后重新贴合容器比例（只按比例变化重绘，避免抖动）
+    if (typeof ResizeObserver !== 'undefined') {
+      let lastAspect = viewAspect;
+      const ro = new ResizeObserver(() => {
+        const a = containerAspect();
+        if (Math.abs(a - lastAspect) / lastAspect < 0.07) return;
+        lastAspect = a;
+        if (lastDraw && lastDraw.currentIndex >= 0) {
+          draw(lastDraw.acts, lastDraw.currentIndex, lastDraw.opts);
+        }
+      });
+      ro.observe(container);
+    }
   }
 
   async function load(p) {
@@ -458,7 +497,9 @@ export async function createMapView(container) {
     const pts = acts.map(a => project(a.lon, a.lat));
     if (currentIndex >= 0 && pts[currentIndex]) {
       const p = pts[currentIndex];
-      const w = BASE_W, h = w * (MAP_H / MAP_W);
+      viewAspect = containerAspect();
+      const fit = fitWindow(viewAspect);
+      const w = fit.w, h = fit.h;
       vb = {
         x: Math.max(0, Math.min(MAP_W - w, p.x - w / 2)),
         y: Math.max(0, Math.min(MAP_H - h, p.y - h / 2)),
